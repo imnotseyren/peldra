@@ -19,42 +19,56 @@
   </header>
 
   <section class="auth-card">
-    <div class="progress"><div id="progress-fill"></div></div>
+    <div class="progress">
+      <div id="progress-fill"></div>
+    </div>
+
     <p id="step-label" class="eyebrow">STEP 1 OF 2 — ACCOUNT</p>
 
+    <!-- STEP 1 -->
     <form id="account-form">
       <div class="form-heading">
         <h2>Create your account</h2>
         <p>Start your learning journey with PELDRA.</p>
       </div>
 
-      <label>Full name</label>
-      <input id="full-name" placeholder="Enter your full name" required>
+      <label for="full-name">Full name</label>
+      <input id="full-name" type="text" placeholder="Enter your full name" required>
 
-      <label>Email address</label>
+      <label for="email">Email address</label>
       <input id="email" type="email" placeholder="you@example.com" required>
 
-      <label>Password</label>
-      <input id="password" type="password" minlength="8" placeholder="At least 8 characters" required>
+      <label for="password">Password</label>
+      <input id="password" type="password" minlength="8"
+        placeholder="At least 8 characters" required>
 
-      <label>Confirm password</label>
-      <input id="confirm-password" type="password" placeholder="Enter your password again" required>
+      <label for="confirm-password">Confirm password</label>
+      <input id="confirm-password" type="password"
+        placeholder="Enter your password again" required>
 
-      <p id="password-error" class="error"></p>
+      <p id="password-error" class="error" aria-live="polite"></p>
 
       <button class="primary-button" type="submit">Continue</button>
+
       <div class="or-divider">OR</div>
-      <button class="secondary-button" type="button">Continue with Google</button>
-      <p class="signin-text">Already have an account? <a href="#">Sign in</a></p>
+
+      <button class="secondary-button" type="button">
+        Continue with Google
+      </button>
+
+      <p class="signin-text">
+        Already have an account? <a href="#">Sign in</a>
+      </p>
     </form>
 
+    <!-- STEP 2 -->
     <form id="learning-form" class="hidden">
       <div class="form-heading">
         <h2>Your learning profile</h2>
         <p>Help us personalize your experience.</p>
       </div>
 
-      <label>Education level</label>
+      <label for="education-level">Education level</label>
       <select id="education-level" required>
         <option value="">Select education level</option>
         <option>Early Childhood Education</option>
@@ -69,19 +83,21 @@
       </select>
 
       <div id="grade-group">
-        <label>Grade / Year / Program</label>
-        <select id="grade-level">
+        <label for="grade-level">Grade / Year / Program</label>
+        <select id="grade-level" required disabled>
           <option value="">Select your level</option>
         </select>
       </div>
 
       <div id="school-group">
-        <label>School / Institution <span class="muted">(Optional)</span></label>
-        <input id="school" placeholder="Your school or institution">
+        <label for="school">
+          School / Institution <span class="muted">(Optional)</span>
+        </label>
+        <input id="school" type="text" placeholder="Your school or institution">
       </div>
 
       <div id="academic-settings">
-        <label>Academic calendar</label>
+        <label for="calendar">Academic calendar</label>
         <select id="calendar">
           <option value="">Select calendar</option>
           <option>Semester</option>
@@ -93,21 +109,27 @@
         </select>
 
         <div id="period-group">
-          <label>Academic period</label>
+          <label for="academic-period">Academic period</label>
           <select id="academic-period">
             <option value="">Select period</option>
           </select>
         </div>
 
-        <label>Academic year</label>
-        <input id="academic-year" placeholder="Example: 2026–2027">
+        <label for="academic-year">Academic year</label>
+        <input id="academic-year" type="text"
+          placeholder="Example: 2026–2027">
       </div>
 
-      <p id="learning-error" class="error"></p>
+      <p id="learning-error" class="error" aria-live="polite"></p>
 
       <div class="button-row">
-        <button id="back-button" class="secondary-button" type="button">Back</button>
-        <button class="primary-button" type="submit">Complete registration</button>
+        <button id="back-button" class="secondary-button" type="button">
+          Back
+        </button>
+
+        <button class="primary-button" type="submit">
+          Complete registration
+        </button>
       </div>
     </form>
   </section>
@@ -120,9 +142,11 @@
 
   <header class="app-header">
     <div class="brand-small">PELDRA</div>
+
     <div class="header-actions">
-      <button class="icon-button" aria-label="Notifications">♧</button>
-      <button class="icon-button" data-open="Profile" aria-label="Profile">◉</button>
+      <button class="icon-button" type="button" aria-label="Notifications">♧</button>
+      <button class="icon-button" type="button"
+        data-open="Profile" aria-label="Profile">◉</button>
     </div>
   </header>
 
@@ -219,7 +243,6 @@
         </p>
       </section>
 
-      <!-- SERYEN AI PREVIEW -->
       <section class="ai-panel">
         <div class="ai-header">
           <div class="ai-avatar">S</div>
@@ -530,9 +553,11 @@
     <div class="profile-card">
       <h3>Personal Information</h3>
       <p>Your basic account details.</p>
-      <label>Full name</label>
+
+      <label for="profile-name">Full name</label>
       <input id="profile-name" placeholder="Your full name">
-      <label>Email address</label>
+
+      <label for="profile-email">Email address</label>
       <input id="profile-email" disabled>
     </div>
 
@@ -540,7 +565,7 @@
       <h3>Learning Profile</h3>
       <p>Your current education information.</p>
 
-      <label>Education level</label>
+      <label for="profile-education">Education level</label>
       <select id="profile-education">
         <option>Early Childhood Education</option>
         <option>Elementary School</option>
@@ -553,16 +578,19 @@
         <option>Independent Learner</option>
       </select>
 
-      <label>Grade / Year / Program</label>
+      <label for="profile-grade">Grade / Year / Program</label>
       <input id="profile-grade" placeholder="Your level">
 
-      <label>School / Institution</label>
+      <label for="profile-school">School / Institution</label>
       <input id="profile-school" placeholder="Optional">
 
-      <label>Academic year</label>
+      <label for="profile-year">Academic year</label>
       <input id="profile-year" placeholder="Example: 2026–2027">
 
-      <button class="primary-button" id="save-profile">Save Changes</button>
+      <button class="primary-button" id="save-profile" type="button">
+        Save Changes
+      </button>
+
       <p id="profile-message" class="profile-message"></p>
     </div>
 
@@ -575,7 +603,10 @@
 
     <div class="profile-card">
       <h3>Appearance</h3>
-      <label class="setting-row">Dark mode <input type="checkbox" id="dark-mode-toggle"></label>
+      <label class="setting-row">
+        Dark mode
+        <input type="checkbox" id="dark-mode-toggle">
+      </label>
     </div>
 
     <div class="profile-card">
