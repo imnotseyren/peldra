@@ -1,103 +1,70 @@
-// ========================================
-// PELDRA — MAIN APPLICATION SCRIPT
-// Registration, Profile, Navigation & Theme
-// ========================================
 
 document.addEventListener("DOMContentLoaded", () => {
+  const $ = id => document.getElementById(id);
 
-  // ======================================
-  // ELEMENTS
-  // ======================================
+  const registration = $("registration");
+  const dashboard = $("dashboard");
 
-  const registration = document.getElementById("registration");
-  const dashboard = document.getElementById("dashboard");
+  const accountForm = $("account-form");
+  const learningForm = $("learning-form");
 
-  const accountForm = document.getElementById("account-form");
-  const learningForm = document.getElementById("learning-form");
+  const levelSelect = $("education-level");
+  const gradeSelect = $("grade-level");
 
-  const accountStep = document.getElementById("account-step");
-  const learningStep = document.getElementById("learning-step");
-
-  const levelSelect = document.getElementById("education-level");
-  const gradeSelect = document.getElementById("grade-level");
-
-  const welcomeName = document.getElementById("welcome-name");
-  const profileName = document.getElementById("profile-name");
-
-  // ======================================
-  // REGISTRATION — ACCOUNT STEP
-  // ======================================
-
+  // REGISTRATION STEP 1
   if (accountForm) {
     accountForm.addEventListener("submit", event => {
       event.preventDefault();
 
-      const password = document.getElementById("password");
-      const confirmPassword =
-        document.getElementById("confirm-password");
+      const name = $("full-name")?.value.trim();
+      const email = $("email")?.value.trim();
+      const password = $("password")?.value;
+      const confirmPassword = $("confirm-password")?.value;
+      const error = $("password-error");
 
-      if (password && confirmPassword) {
+      if (error) error.textContent = "";
 
-        if (password.value.length < 8) {
-          alert("Your password must contain at least 8 characters.");
-          return;
-        }
-
-        if (password.value !== confirmPassword.value) {
-          alert("Your passwords do not match.");
-          return;
-        }
+      if (!name || !email || !password || !confirmPassword) {
+        if (error) error.textContent = "Please complete all fields.";
+        return;
       }
 
-      if (accountStep) accountStep.style.display = "none";
-      if (learningStep) learningStep.style.display = "block";
+      if (password.length < 8) {
+        if (error) error.textContent = "Password must contain at least 8 characters.";
+        return;
+      }
+
+      if (password !== confirmPassword) {
+        if (error) error.textContent = "Passwords do not match.";
+        return;
+      }
+
+      accountForm.classList.add("hidden");
+      learningForm?.classList.remove("hidden");
     });
   }
 
-  // ======================================
-  // EDUCATION LEVEL OPTIONS
-  // ======================================
+  // BACK BUTTON
+  $("back-button")?.addEventListener("click", () => {
+    learningForm?.classList.add("hidden");
+    accountForm?.classList.remove("hidden");
+  });
 
+  // EDUCATION LEVELS
   const gradeOptions = {
-    "Elementary": [
-      "Grade 1", "Grade 2", "Grade 3",
-      "Grade 4", "Grade 5", "Grade 6"
-    ],
-
-    "Junior High School": [
-      "Grade 7", "Grade 8",
-      "Grade 9", "Grade 10"
-    ],
-
-    "Senior High School": [
-      "Grade 11", "Grade 12"
-    ],
-
-    "College / University": [
-      "1st Year", "2nd Year",
-      "3rd Year", "4th Year",
-      "5th Year", "6th Year"
-    ],
-
-    "Postgraduate": [
-      "Master's Degree", "Doctoral Degree"
-    ],
-
-    "Independent Learner": [
-      "Beginner", "Intermediate",
-      "Advanced", "Specialized"
-    ]
+    "Elementary": ["Grade 1", "Grade 2", "Grade 3", "Grade 4", "Grade 5", "Grade 6"],
+    "Junior High School": ["Grade 7", "Grade 8", "Grade 9", "Grade 10"],
+    "Senior High School": ["Grade 11", "Grade 12"],
+    "College / University": ["1st Year", "2nd Year", "3rd Year", "4th Year", "5th Year", "6th Year"],
+    "Postgraduate": ["Master's Degree", "Doctoral Degree"],
+    "Independent Learner": ["Beginner", "Intermediate", "Advanced", "Specialized"]
   };
 
   if (levelSelect && gradeSelect) {
-
     levelSelect.addEventListener("change", () => {
+      const options = gradeOptions[levelSelect.value] || [];
 
-      const selectedLevel = levelSelect.value;
-      const options = gradeOptions[selectedLevel] || [];
-
-      gradeSelect.innerHTML =
-        '<option value="">Select your grade or level</option>';
+      gradeSelect.innerHTML = '<option value="">Select your grade or level</option>';
 
       options.forEach(option => {
         const item = document.createElement("option");
@@ -110,99 +77,44 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // ======================================
-  // REGISTRATION — LEARNING PROFILE
-  // ======================================
-
+  // REGISTRATION STEP 2
   if (learningForm) {
-
     learningForm.addEventListener("submit", event => {
       event.preventDefault();
 
-      const nameInput =
-        document.getElementById("full-name");
+      const name = $("full-name")?.value.trim() || "Learner";
+      const error = $("learning-error");
 
-      const name = nameInput
-        ? nameInput.value.trim()
-        : "Learner";
+      if (error) error.textContent = "";
 
-      if (!name) {
-        alert("Please enter your name.");
-        return;
-      }
-
-      // Save only non-sensitive demo profile details.
       const profile = {
         name,
         educationLevel: levelSelect?.value || "",
         grade: gradeSelect?.value || "",
-        createdAt: new Date().toISOString()
+        school: $("school")?.value.trim() || "",
+        academicYear: $("academic-year")?.value || ""
       };
 
       try {
-        localStorage.setItem(
-          "peldraProfile",
-          JSON.stringify(profile)
-        );
-      } catch (error) {
-        console.warn("Profile could not be saved.", error);
+        localStorage.setItem("peldraProfile", JSON.stringify(profile));
+      } catch (e) {
+        console.warn("Profile could not be saved.", e);
       }
 
       if (registration) registration.style.display = "none";
       if (dashboard) dashboard.style.display = "block";
 
-      updateProfile(profile);
+      const welcome = $("welcome-heading");
+      if (welcome) welcome.textContent = `Welcome, ${name}!`;
+
+      const profileName = $("profile-name");
+      if (profileName) profileName.value = name;
+
       openPage("page-home");
     });
   }
 
-  // ======================================
-  // PROFILE DISPLAY
-  // ======================================
-
-  function updateProfile(profile) {
-
-    if (welcomeName) {
-      welcomeName.textContent = profile.name;
-    }
-
-    if (profileName) {
-      profileName.textContent = profile.name;
-    }
-
-    const levelDisplay =
-      document.getElementById("profile-education");
-
-    const gradeDisplay =
-      document.getElementById("profile-grade");
-
-    if (levelDisplay) {
-      levelDisplay.textContent =
-        profile.educationLevel || "Not specified";
-    }
-
-    if (gradeDisplay) {
-      gradeDisplay.textContent =
-        profile.grade || "Not specified";
-    }
-  }
-
-  // Restore demo profile if available.
-  try {
-    const savedProfile =
-      JSON.parse(localStorage.getItem("peldraProfile"));
-
-    if (savedProfile && savedProfile.name) {
-      updateProfile(savedProfile);
-    }
-  } catch (error) {
-    console.warn("Could not restore profile.", error);
-  }
-
-  // ======================================
-  // DASHBOARD NAVIGATION
-  // ======================================
-
+  // NAVIGATION
   const pageMap = {
     "Home": "page-home",
     "Learning Center": "page-learning",
@@ -214,79 +126,64 @@ document.addEventListener("DOMContentLoaded", () => {
   };
 
   function openPage(pageId) {
-
-    const pages = document.querySelectorAll(".dashboard-page");
-
-    pages.forEach(page => {
+    document.querySelectorAll(".page").forEach(page => {
       page.style.display = "none";
     });
 
-    const selectedPage = document.getElementById(pageId);
-
-    if (selectedPage) {
-      selectedPage.style.display = "block";
-    }
+    const selected = $(pageId);
+    if (selected) selected.style.display = "block";
 
     document.querySelectorAll("[data-open]").forEach(button => {
-      const target = pageMap[button.dataset.open];
-
       button.classList.toggle(
         "active",
-        target === pageId
+        pageMap[button.dataset.open] === pageId
       );
     });
   }
 
   document.querySelectorAll("[data-open]").forEach(button => {
-
     button.addEventListener("click", () => {
-
       const destination = pageMap[button.dataset.open];
-
-      if (destination) {
-        openPage(destination);
-      }
+      if (destination) openPage(destination);
     });
   });
 
-  // ======================================
   // DARK MODE
-  // ======================================
-
-  const themeToggle =
-    document.getElementById("theme-toggle");
+  const themeToggle = $("dark-mode-toggle");
 
   function applyTheme(theme) {
-
-    document.body.classList.toggle(
-      "dark-mode",
-      theme === "dark"
-    );
+    document.body.classList.toggle("dark-mode", theme === "dark");
 
     try {
       localStorage.setItem("peldraTheme", theme);
-    } catch (error) {
-      console.warn("Theme preference could not be saved.");
-    }
+    } catch (e) {}
   }
 
   let savedTheme = "light";
 
   try {
-    savedTheme =
-      localStorage.getItem("peldraTheme") || "light";
-  } catch (error) {}
+    savedTheme = localStorage.getItem("peldraTheme") || "light";
+  } catch (e) {}
 
   applyTheme(savedTheme);
 
-  if (themeToggle) {
-    themeToggle.addEventListener("click", () => {
+  themeToggle?.addEventListener("click", () => {
+    const dark = document.body.classList.contains("dark-mode");
+    applyTheme(dark ? "light" : "dark");
+  });
 
-      const isDark =
-        document.body.classList.contains("dark-mode");
+  // RESTORE PROFILE
+  try {
+    const saved = JSON.parse(localStorage.getItem("peldraProfile"));
 
-      applyTheme(isDark ? "light" : "dark");
-    });
+    if (saved?.name) {
+      const welcome = $("welcome-heading");
+      if (welcome) welcome.textContent = `Welcome, ${saved.name}!`;
+
+      const profileName = $("profile-name");
+      if (profileName) profileName.value = saved.name;
+    }
+  } catch (e) {
+    console.warn("Could not restore profile.", e);
   }
-
 });
