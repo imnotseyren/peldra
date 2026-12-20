@@ -1,1603 +1,995 @@
 
-/* =====================================================
+/* =========================================================
    PELDRA LEARNING CENTER
-   PART 1 — SETUP AND FIRST SIX SUBJECTS
-   ===================================================== */
+   Complete four-level learning catalogue
+   Subject → Core Topic → Topic → Individual Lesson
+   ========================================================= */
 
 (() => {
-  "use strict";
+"use strict";
 
-  // -----------------------------------------------------
-  // DOM ELEMENTS
-  // -----------------------------------------------------
+/* =========================================================
+   1. CATALOGUE DATA
+   ========================================================= */
 
-  const $ = (selector, parent = document) =>
-    parent.querySelector(selector);
+// Format:
+// Subject: [Core Topic, [Topics]]
 
-  const learningHome = $("#learning-home");
-  const learningDetail = $("#learning-detail");
-  const detailContent = $("#learning-detail-content");
-  const subjectGrid = $("#subject-grid");
-  const globalSearch = $("#global-search");
-  const globalResults = $("#global-search-results");
-  const backButton = $("#learning-back");
+const RAW_CATALOG = [
+{
+name:"Mathematics",
+icon:"∑",
+description:"The study of numbers, patterns, structures and problem-solving.",
+cores:[
+["Mathematical Foundations",["Numbers and Numerals","Number Systems","Basic Operations","Fractions","Decimals","Percentages","Ratios and Proportions","Exponents and Radicals","Order of Operations","Estimation and Rounding"]],
+["Arithmetic",["Whole Number Arithmetic","Integer Operations","Fraction Operations","Decimal Operations","Percentage Calculations","Ratio Problems","Proportional Reasoning","Measurement Calculations"]],
+["Algebra",["Variables and Constants","Algebraic Expressions","Linear Equations","Linear Inequalities","Polynomials","Factoring","Quadratic Equations","Rational Expressions","Radical Expressions","Systems of Equations","Functions and Relations","Sequences and Series","Exponential Equations","Logarithmic Equations"]],
+["Geometry",["Points Lines and Planes","Angles","Triangles","Quadrilaterals","Polygons","Circles","Perimeter and Area","Surface Area and Volume","Coordinate Geometry","Transformations","Congruence and Similarity","Geometric Proofs","Vectors in Geometry"]],
+["Trigonometry",["Angle Measurement","Right Triangle Trigonometry","Sine Cosine and Tangent","Trigonometric Identities","Unit Circle","Graphs of Trigonometric Functions","Inverse Trigonometric Functions","Trigonometric Equations","Laws of Sines and Cosines"]],
+["Calculus",["Limits","Continuity","Derivatives","Differentiation Rules","Applications of Derivatives","Integrals","Integration Techniques","Definite Integrals","Applications of Integration","Sequences and Series","Multivariable Calculus"]],
+["Statistics",["Data Collection","Data Classification","Frequency Distributions","Measures of Central Tendency","Measures of Variability","Data Visualization","Correlation","Regression","Sampling","Statistical Inference","Hypothesis Testing"]],
+["Probability",["Basic Probability","Sample Spaces","Counting Principles","Permutations","Combinations","Conditional Probability","Independent Events","Probability Distributions","Expected Value","Bayesian Probability"]],
+["Number Theory",["Divisibility","Prime Numbers","Factors and Multiples","Greatest Common Divisor","Least Common Multiple","Modular Arithmetic","Diophantine Equations","Congruences"]],
+["Discrete Mathematics",["Sets","Relations","Functions","Logic","Combinatorics","Graph Theory","Trees","Algorithms","Recurrence Relations","Boolean Algebra"]],
+["Linear Algebra",["Vectors","Matrices","Matrix Operations","Determinants","Systems of Linear Equations","Vector Spaces","Linear Transformations","Eigenvalues and Eigenvectors"]],
+["Mathematical Logic",["Propositional Logic","Predicate Logic","Logical Equivalence","Proof Techniques","Quantifiers","Set Theory","Formal Systems"]],
+["Mathematical Analysis",["Real Numbers","Sequences","Series","Limits of Functions","Continuity","Differentiability","Metric Spaces","Complex Analysis"]],
+["Differential Equations",["First-Order Equations","Second-Order Equations","Linear Differential Equations","Systems of Differential Equations","Partial Differential Equations","Numerical Solutions"]],
+["Applied Mathematics",["Mathematical Modeling","Optimization","Operations Research","Financial Mathematics","Mathematical Physics","Computational Mathematics"]],
+["Numerical Mathematics",["Numerical Approximation","Error Analysis","Numerical Integration","Numerical Differentiation","Numerical Linear Algebra","Computational Methods"]],
+["Topology",["Topological Spaces","Open and Closed Sets","Continuity in Topology","Compactness","Connectedness","Metric Topology"]]
+]},
+{
+name:"Science",
+icon:"⚛",
+description:"Understanding the natural world through observation and experimentation.",
+cores:[
+["Biology",["Cell Biology","Cell Structure","Cell Division","Genetics","Heredity","Evolution","Ecology","Human Biology","Plant Biology","Animal Biology","Microbiology","Biotechnology","Molecular Biology","Anatomy and Physiology"]],
+["Chemistry",["Atomic Structure","Elements and Compounds","Periodic Table","Chemical Bonding","Chemical Reactions","Chemical Equations","Stoichiometry","Acids and Bases","Solutions","Reaction Rates","Chemical Equilibrium","Organic Chemistry","Inorganic Chemistry","Electrochemistry"]],
+["Physics",["Measurement and Units","Motion","Forces","Newton's Laws","Work and Energy","Momentum","Gravity","Waves","Sound","Light","Optics","Electricity","Magnetism","Thermodynamics","Modern Physics","Nuclear Physics"]],
+["Earth Science",["Earth's Structure","Minerals and Rocks","Plate Tectonics","Earthquakes","Volcanoes","Weathering and Erosion","Soil","Atmosphere","Weather","Climate","Oceans","Water Cycle","Geologic Time"]],
+["Astronomy",["Solar System","Sun and Stars","Moon","Planets","Galaxies","Universe","Cosmology","Space Exploration","Telescopes","Black Holes"]],
+["Environmental Science",["Ecosystems","Biodiversity","Climate Change","Pollution","Conservation","Natural Resources","Sustainability","Waste Management","Environmental Chemistry"]],
+["Scientific Research",["Scientific Method","Observation","Hypothesis","Variables","Experimental Design","Data Analysis","Scientific Models","Research Ethics","Scientific Communication"]],
+["Microbiology",["Bacteria","Viruses","Fungi","Protozoa","Microbial Growth","Microbial Genetics","Immunology Foundations","Microbial Ecology"]],
+["Genetics and Genomics",["DNA","RNA","Genes","Chromosomes","Inheritance Patterns","Mutations","Gene Expression","Genetic Engineering","Genomics"]],
+["Neuroscience",["Nervous System","Neurons","Brain Structure","Brain Functions","Sensory Systems","Learning and Memory","Neurobiology"]],
+["Materials Science",["Properties of Materials","Metals","Polymers","Ceramics","Composites","Material Testing","Nanomaterials"]],
+["Ocean Science",["Ocean Zones","Marine Ecosystems","Ocean Currents","Marine Biodiversity","Ocean Chemistry","Ocean Conservation"]]
+]},
+{
+name:"Humanities",
+icon:"🏛",
+description:"Human experience, history, ideas, values and civilizations.",
+cores:[
+["History",["Ancient Civilizations","Classical Civilizations","Medieval History","Renaissance","Age of Exploration","Colonialism","Imperialism","Revolutions","Nationalism","World War I","World War II","Cold War","Modern History","Philippine History"]],
+["Geography",["Physical Geography","Human Geography","Population Geography","Economic Geography","Political Geography","Cultural Geography","Urban Geography","Cartography","Geographic Information Systems"]],
+["Philosophy",["Introduction to Philosophy","Epistemology","Metaphysics","Logic","Ethics","Political Philosophy","Philosophy of Science","Aesthetics","Eastern Philosophy","Western Philosophy"]],
+["Ethics",["Moral Principles","Moral Reasoning","Virtue Ethics","Consequentialism","Deontology","Applied Ethics","Professional Ethics","Environmental Ethics"]],
+["Culture and Civilization",["Cultural Identity","Traditions","Belief Systems","Social Customs","World Civilizations","Cultural Exchange","Cultural Heritage"]],
+["Religious Studies",["World Religions","Religious Texts","Religious Traditions","Comparative Religion","Religion and Society","Religion and Philosophy"]],
+["Archaeology",["Archaeological Methods","Ancient Artifacts","Excavation","Dating Methods","Prehistoric Societies","Cultural Archaeology"]],
+["Classical Studies",["Ancient Greece","Ancient Rome","Classical Mythology","Classical Literature","Ancient Philosophy"]],
+["Art History",["Prehistoric Art","Ancient Art","Medieval Art","Renaissance Art","Modern Art","Contemporary Art"]],
+["Linguistic History",["Language Origins","Language Families","Language Change","Historical Linguistics"]]
+]},
+{
+name:"Languages & Literature",
+icon:"文",
+description:"Language, communication, literature and expression.",
+cores:[
+["English Language",["Grammar","Parts of Speech","Sentence Structure","Punctuation","Vocabulary","Reading Comprehension","Speaking","Listening","Academic English"]],
+["Filipino Language",["Wika at Gramatika","Bahagi ng Pananalita","Pangungusap","Talasalitaan","Pagbasa","Pagsulat","Pagsasalita","Panitikan"]],
+["World Languages",["Spanish","Mandarin Chinese","Japanese","Korean","French","German","Arabic","Other Languages"]],
+["Linguistics",["Phonetics","Phonology","Morphology","Syntax","Semantics","Pragmatics","Sociolinguistics","Psycholinguistics"]],
+["Literature",["Poetry","Short Stories","Novels","Drama","Mythology","Folklore","Literary Genres","Literary Analysis","World Literature","Philippine Literature"]],
+["Writing",["Paragraph Writing","Essay Writing","Creative Writing","Technical Writing","Research Writing","Argumentative Writing","Narrative Writing","Editing and Revision"]],
+["Communication",["Verbal Communication","Nonverbal Communication","Public Speaking","Interpersonal Communication","Media Literacy","Digital Communication"]],
+["Translation Studies",["Translation Principles","Interpretation","Literary Translation","Technical Translation","Translation Ethics"]],
+["Rhetoric",["Persuasion","Argumentation","Rhetorical Devices","Speech Writing","Critical Reading"]],
+["Language Learning",["Pronunciation","Vocabulary Development","Grammar Practice","Language Acquisition","Conversation Skills"]]
+]},
+{
+name:"Arts & Culture",
+icon:"🎨",
+description:"Creative expression, performance, design and cultural heritage.",
+cores:[
+["Visual Arts",["Drawing","Painting","Sculpture","Printmaking","Illustration","Mixed Media","Color Theory","Composition"]],
+["Music",["Music Theory","Rhythm","Melody","Harmony","Musical Instruments","Music History","Composition","Music Performance"]],
+["Dance",["Dance Fundamentals","Ballet","Contemporary Dance","Folk Dance","Cultural Dance","Choreography","Dance History"]],
+["Theater",["Acting","Stagecraft","Playwriting","Directing","Stage Design","Theater History","Performance"]],
+["Film",["Film History","Cinematography","Screenwriting","Film Editing","Sound Design","Documentary Film","Film Analysis"]],
+["Photography",["Camera Basics","Exposure","Lighting","Composition","Portrait Photography","Landscape Photography","Photo Editing"]],
+["Graphic Design",["Design Principles","Typography","Layout","Brand Identity","Digital Illustration","Visual Communication"]],
+["Architecture and Design",["Design Fundamentals","Architectural History","Building Design","Interior Design","Landscape Design"]],
+["Art Appreciation",["Elements of Art","Principles of Design","Art Criticism","Art Interpretation","Cultural Art Forms"]],
+["Crafts and Heritage",["Traditional Crafts","Textile Arts","Ceramics","Wood Crafts","Cultural Heritage Preservation"]]
+]},
+{
+name:"Technology & Computing",
+icon:"💻",
+description:"Computers, digital systems, programming and emerging technologies.",
+cores:[
+["Computer Science",["Algorithms","Data Structures","Computational Thinking","Programming Concepts","Operating Systems","Computer Architecture","Theory of Computation"]],
+["Programming",["HTML","CSS","JavaScript","Python","Java","C Programming","Object-Oriented Programming","Web Development","Debugging","Software Testing"]],
+["Artificial Intelligence",["AI Fundamentals","Machine Learning","Neural Networks","Deep Learning","Natural Language Processing","Computer Vision","AI Ethics","Generative AI"]],
+["Cybersecurity",["Security Fundamentals","Network Security","Encryption","Authentication","Privacy","Threat Awareness","Digital Safety","Ethical Hacking Concepts"]],
+["Information Technology",["Computer Hardware","Software Systems","IT Support","Cloud Computing","Databases","IT Infrastructure","Technical Support"]],
+["Networking",["Network Fundamentals","IP Addressing","Routing","Switching","Wireless Networks","Network Protocols","Network Administration"]],
+["Data Science",["Data Collection","Data Cleaning","Data Visualization","Data Analysis","Statistical Learning","Big Data","Data Ethics"]],
+["Robotics",["Robot Components","Sensors","Actuators","Control Systems","Robot Programming","Autonomous Systems"]],
+["Electronics",["Electronic Components","Circuits","Digital Electronics","Analog Electronics","Microcontrollers","Sensors","Embedded Systems"]],
+["Human-Computer Interaction",["Interface Design","User Experience","Accessibility","Usability Testing","Interaction Design"]],
+["Digital Media",["Digital Content","Animation","Video Editing","Audio Editing","Interactive Media"]],
+["Information Systems",["Systems Analysis","Database Systems","Business Information Systems","Systems Design","Information Management"]]
+]},
+{
+name:"Engineering & Applied Sciences",
+icon:"⚙",
+description:"Applying scientific and mathematical principles to real-world systems.",
+cores:[
+["Civil Engineering",["Structural Engineering","Geotechnical Engineering","Transportation Engineering","Water Resources","Construction Materials","Surveying"]],
+["Mechanical Engineering",["Mechanics","Thermodynamics","Fluid Mechanics","Machine Design","Manufacturing","Heat Transfer"]],
+["Electrical Engineering",["Circuit Analysis","Power Systems","Electrical Machines","Control Systems","Signal Processing","Electrical Safety"]],
+["Electronics Engineering",["Electronic Circuits","Semiconductor Devices","Digital Systems","Communication Systems","Microelectronics"]],
+["Aerospace Engineering",["Aerodynamics","Aircraft Structures","Propulsion","Flight Mechanics","Spacecraft Systems"]],
+["Chemical Engineering",["Chemical Processes","Mass Transfer","Heat Transfer","Reaction Engineering","Process Control"]],
+["Industrial Engineering",["Operations Research","Quality Engineering","Production Systems","Ergonomics","Supply Chain Systems"]],
+["Computer Engineering",["Computer Hardware Design","Digital Logic","Embedded Systems","Computer Networks","Processor Architecture"]],
+["Environmental Engineering",["Water Treatment","Wastewater Treatment","Air Pollution Control","Solid Waste Systems","Environmental Impact"]],
+["Materials Engineering",["Material Properties","Metallurgy","Polymers","Ceramics","Composite Materials","Materials Testing"]],
+["Biomedical Engineering",["Medical Devices","Biomechanics","Biomaterials","Medical Imaging","Bioinstrumentation"]],
+["Engineering Mathematics",["Engineering Calculus","Numerical Methods","Engineering Statistics","Modeling and Simulation"]]
+]},
+{
+name:"Social Sciences",
+icon:"🌐",
+description:"People, societies, institutions and human behavior.",
+cores:[
+["Psychology",["Introduction to Psychology","Developmental Psychology","Cognitive Psychology","Social Psychology","Behavioral Psychology","Personality","Learning","Emotion"]],
+["Sociology",["Social Institutions","Social Groups","Social Stratification","Social Change","Family","Education and Society","Culture and Society"]],
+["Anthropology",["Cultural Anthropology","Biological Anthropology","Archaeology","Linguistic Anthropology","Human Evolution","Ethnography"]],
+["Political Science",["Political Systems","Government","Political Ideologies","Public Policy","Political Theory","Comparative Politics","Political Institutions"]],
+["Economics and Society",["Economic Behavior","Labor","Poverty","Inequality","Development","Globalization","Social Welfare"]],
+["International Relations",["Diplomacy","International Organizations","Foreign Policy","Conflict and Cooperation","International Law","Global Governance"]],
+["Communication Studies",["Mass Communication","Media Studies","Interpersonal Communication","Digital Media","Public Opinion"]],
+["Criminology",["Crime and Society","Criminal Justice","Law Enforcement","Corrections","Crime Prevention","Forensic Foundations"]],
+["Demography",["Population Studies","Birth and Death Rates","Migration","Population Growth","Population Policies"]],
+["Public Administration",["Public Organizations","Public Management","Governance","Public Services","Policy Implementation"]]
+]},
+{
+name:"Business & Economics",
+icon:"📊",
+description:"Organizations, markets, money, management and entrepreneurship.",
+cores:[
+["Economics",["Microeconomics","Macroeconomics","Supply and Demand","Market Structures","Economic Growth","Inflation","Unemployment","International Economics","Development Economics"]],
+["Accounting",["Accounting Principles","Financial Statements","Bookkeeping","Cost Accounting","Managerial Accounting","Auditing","Taxation"]],
+["Finance",["Financial Literacy","Personal Finance","Banking","Investments","Financial Markets","Corporate Finance","Risk Management"]],
+["Entrepreneurship",["Business Ideas","Business Models","Business Planning","Market Research","Startup Management","Business Ethics"]],
+["Management",["Management Principles","Leadership","Organizational Behavior","Strategic Management","Human Resources","Operations Management"]],
+["Marketing",["Marketing Principles","Consumer Behavior","Market Research","Branding","Digital Marketing","Advertising","Sales"]],
+["Business Law",["Legal Foundations","Contracts","Business Regulations","Consumer Protection","Employment Law","Intellectual Property"]],
+["Business Analytics",["Business Data","Forecasting","Performance Measurement","Decision Analysis","Data Visualization"]],
+["International Business",["Global Trade","International Markets","Cross-Cultural Management","Global Supply Chains"]],
+["Project Management",["Project Planning","Scheduling","Budgeting","Risk Management","Project Evaluation"]]
+]},
+{
+name:"Health & Physical Education",
+icon:"❤",
+description:"Health knowledge, human well-being, movement and physical activity.",
+cores:[
+["Health Education",["Personal Health","Mental Well-Being","Emotional Health","Social Health","Healthy Relationships","Health Literacy"]],
+["Human Anatomy",["Skeletal System","Muscular System","Nervous System","Circulatory System","Respiratory System","Digestive System","Urinary System","Endocrine System","Reproductive System"]],
+["Human Physiology",["Homeostasis","Body Systems","Muscle Function","Nerve Function","Blood Circulation","Respiration","Digestion"]],
+["Nutrition",["Nutrients","Balanced Diet","Macronutrients","Micronutrients","Food Safety","Nutrition Across Life Stages"]],
+["Medicine and Health Sciences",["Medical Terminology","Disease Prevention","Infectious Diseases","Noncommunicable Diseases","First Aid Awareness","Healthcare Systems"]],
+["Public Health",["Epidemiology","Community Health","Health Promotion","Disease Prevention","Environmental Health","Health Policy"]],
+["Physical Education",["Physical Fitness","Movement Skills","Exercise Principles","Sportsmanship","Physical Activity Planning"]],
+["Team Sports",["Basketball","Volleyball","Football","Baseball","Team Strategy","Sports Rules"]],
+["Individual Sports",["Badminton","Tennis","Athletics","Swimming","Gymnastics","Martial Arts"]],
+["Exercise Science",["Exercise Physiology","Biomechanics","Fitness Assessment","Training Principles","Recovery and Rest"]],
+["Sports Science",["Sports Psychology","Sports Nutrition","Sports Injuries","Performance Analysis","Sports Coaching"]],
+["Safety and Wellness",["Personal Safety","Injury Prevention","Stress Management","Sleep and Health","Healthy Lifestyle Choices"]]
+]},
+{
+name:"Agriculture & Environment",
+icon:"🌱",
+description:"Food systems, plants, animals, ecosystems and natural resources.",
+cores:[
+["Agriculture",["Crop Production","Soil Preparation","Planting Methods","Irrigation","Fertilization","Pest Management","Harvesting"]],
+["Animal Science",["Animal Anatomy","Animal Nutrition","Animal Breeding","Livestock Management","Animal Welfare","Animal Health"]],
+["Horticulture",["Gardening","Ornamental Plants","Fruit Production","Vegetable Production","Plant Propagation","Greenhouse Production"]],
+["Forestry",["Forest Ecology","Forest Management","Tree Identification","Reforestation","Forest Conservation"]],
+["Ecology",["Ecosystems","Food Chains","Food Webs","Population Ecology","Community Ecology","Biodiversity"]],
+["Environmental Management",["Resource Management","Environmental Planning","Conservation","Environmental Assessment","Sustainability"]],
+["Aquaculture and Fisheries",["Aquaculture Systems","Fish Biology","Fish Nutrition","Aquatic Ecosystems","Fisheries Management"]],
+["Soil Science",["Soil Formation","Soil Classification","Soil Fertility","Soil Conservation","Soil Microbiology"]],
+["Climate and Natural Resources",["Climate Systems","Water Resources","Mineral Resources","Renewable Resources","Climate Adaptation"]],
+["Food Systems",["Food Production","Food Processing","Food Preservation","Food Security","Sustainable Agriculture"]]
+]},
+{
+name:"Technical & Vocational Studies",
+icon:"🛠",
+description:"Practical skills, trades, workplace knowledge and technical occupations.",
+cores:[
+["Automotive Technology",["Vehicle Systems","Engine Fundamentals","Braking Systems","Electrical Systems","Vehicle Maintenance","Automotive Diagnostics"]],
+["Electrical Installation",["Electrical Safety","Wiring Fundamentals","Electrical Tools","Circuit Installation","Electrical Maintenance"]],
+["Electronics Servicing",["Electronic Components","Circuit Testing","Soldering Theory","Electronic Troubleshooting","Device Maintenance"]],
+["Plumbing",["Plumbing Tools","Pipe Materials","Water Supply Systems","Drainage Systems","Fixtures","Plumbing Maintenance"]],
+["Woodworking",["Wood Types","Measuring and Marking","Hand Tools","Power Tool Safety","Wood Joints","Finishing"]],
+["Construction",["Construction Materials","Building Methods","Technical Drawing","Site Safety","Masonry","Carpentry"]],
+["Welding and Fabrication",["Welding Safety","Welding Processes","Metal Preparation","Fabrication Basics","Quality Inspection"]],
+["Hospitality",["Food and Beverage Service","Housekeeping","Front Office","Guest Relations","Hospitality Operations"]],
+["Cookery",["Kitchen Safety","Food Preparation","Cooking Methods","Menu Planning","Food Hygiene","Food Presentation"]],
+["Information Technology Services",["Computer Setup","Operating System Support","Basic Networking","Hardware Troubleshooting","Technical Documentation"]],
+["Agricultural Technology",["Farm Tools","Farm Machinery","Crop Care","Animal Care","Postharvest Handling"]],
+["Entrepreneurial Skills",["Workplace Communication","Customer Service","Basic Business Planning","Financial Records","Professional Conduct"]]
+]}
+];
 
-  // -----------------------------------------------------
-  // CATALOGUE BUILDERS
-  // -----------------------------------------------------
+/* =========================================================
+   2. LESSON GENERATION
+   ========================================================= */
 
-  function makeTopic(name, lessonTitles) {
-    return {
-      name,
-      lessons: lessonTitles.map((title, index) => ({
-        id: `${name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}-${index + 1}`,
-        title,
-        status: "Needs content"
+const lessonPatterns = [
+  ["Introduction to {topic}","Understand the meaning, purpose and importance of {topic}."],
+  ["Fundamental Concepts of {topic}","Explore the essential ideas, terms and principles of {topic}."],
+  ["Key Principles of {topic}","Learn the main rules, relationships and processes involved in {topic}."],
+  ["Types and Classifications of {topic}","Identify and compare the major types and classifications of {topic}."],
+  ["Methods and Applications of {topic}","Explore common methods and practical applications of {topic}."],
+  ["Examples and Real-World Uses of {topic}","Connect {topic} to real situations, examples and everyday life."],
+  ["Problem-Solving in {topic}","Apply knowledge of {topic} to answer questions and solve problems."],
+  ["Advanced Concepts in {topic}","Explore deeper ideas and more complex applications of {topic}."]
+];
+
+const slug = value => value.toLowerCase()
+  .replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+
+const catalog = RAW_CATALOG.map((subject,si) => ({
+  id:"subject-"+slug(subject.name),
+  name:subject.name,
+  icon:subject.icon,
+  description:subject.description,
+  coreTopics:subject.cores.map((core,ci) => ({
+    id:`${si}-${ci}`,
+    name:core[0],
+    topics:core[1].map((topic,ti) => ({
+      id:`${si}-${ci}-${ti}`,
+      name:topic,
+      lessons:lessonPatterns.map((pattern,li) => ({
+        id:`${si}-${ci}-${ti}-${li}`,
+        title:pattern[0].replaceAll("{topic}",topic),
+        description:pattern[1].replaceAll("{topic}",topic),
+        keywords:[topic,core[0],subject.name,pattern[0].replaceAll("{topic}",topic)],
+        status:"outline",
+        level:li<2?"Beginner":li<5?"Intermediate":"Advanced"
       }))
-    };
-  }
+    }))
+  }))
+}));
 
-  function makeSubject(name, description, topics, sections = null) {
-    return {
-      id: name.toLowerCase().replace(/[^a-z0-9]+/g, "-"),
-      name,
-      description,
-      topics: topics.map(topic =>
-        typeof topic === "string"
-          ? makeTopic(topic, [])
-          : topic
-      ),
-      sections
-    };
-  }
+/* =========================================================
+   3. DOM HELPERS
+   ========================================================= */
 
-  // -----------------------------------------------------
-  // MAIN SUBJECT CATALOGUE
-  // -----------------------------------------------------
+const $ = selector => document.querySelector(selector);
 
-  const catalog = [
+const escapeHTML = value => String(value).replace(/[&<>"']/g,char => ({
+  "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
+}[char]));
 
-    // 1. MATHEMATICS
+const normalize = value => String(value || "")
+  .toLowerCase()
+  .normalize("NFD")
+  .replace(/[\u0300-\u036f]/g,"")
+  .replace(/[^a-z0-9\s]/g," ")
+  .replace(/\s+/g," ")
+  .trim();
 
-    makeSubject("Mathematics",
-      "The study of numbers, patterns, structures, and problem-solving.",
-      [
-        { name: "Arithmetic", lessons: [
-          "Introduction to Numbers", "Whole Numbers",
-          "Integers", "Fractions", "Decimals",
-          "Percentages", "Ratios and Proportions",
-          "Order of Operations", "Factors and Multiples",
-          "Prime Numbers", "Rounding and Estimation",
-          "Real Numbers"
-        ]},
-        { name: "Algebra", lessons: [
-          "Introduction to Algebra", "Variables and Constants",
-          "Algebraic Expressions", "Evaluating Expressions",
-          "Simplifying Expressions", "Linear Equations",
-          "Inequalities", "Polynomials", "Factoring",
-          "Systems of Equations", "Quadratic Equations",
-          "Exponents and Radicals", "Functions",
-          "Sequences and Series"
-        ]},
-        { name: "Geometry", lessons: [
-          "Introduction to Geometry", "Points, Lines, and Planes",
-          "Angles", "Triangles", "Quadrilaterals",
-          "Polygons", "Circles", "Perimeter and Circumference",
-          "Area", "Surface Area", "Volume",
-          "Congruence", "Similarity", "Coordinate Geometry",
-          "Geometric Proofs"
-        ]},
-        { name: "Trigonometry", lessons: [
-          "Introduction to Trigonometry", "Right Triangles",
-          "Sine, Cosine, and Tangent", "Trigonometric Ratios",
-          "Unit Circle", "Trigonometric Identities",
-          "Graphs of Trigonometric Functions",
-          "Inverse Trigonometric Functions",
-          "Applications of Trigonometry"
-        ]},
-        { name: "Calculus", lessons: [
-          "Introduction to Calculus", "Limits",
-          "Continuity", "Derivatives", "Differentiation Rules",
-          "Applications of Derivatives", "Integrals",
-          "Integration Rules", "Definite Integrals",
-          "Applications of Integration", "Differential Equations"
-        ]},
-        { name: "Statistics", lessons: [
-          "Introduction to Statistics", "Types of Data",
-          "Data Collection", "Sampling",
-          "Frequency Distributions", "Mean, Median, and Mode",
-          "Range and Variance", "Standard Deviation",
-          "Data Visualization", "Correlation",
-          "Regression", "Statistical Interpretation"
-        ]},
-        { name: "Probability", lessons: [
-          "Introduction to Probability", "Experiments and Outcomes",
-          "Sample Spaces", "Events",
-          "Theoretical Probability", "Experimental Probability",
-          "Compound Events", "Independent and Dependent Events",
-          "Conditional Probability", "Probability Distributions"
-        ]}
-      ]
-    ),
+const allTopics = () => catalog.flatMap(subject =>
+  subject.coreTopics.flatMap(core =>
+    core.topics.map(topic => ({subject,core,topic}))
+  )
+);
 
-    // 2. SCIENCE
+const allLessons = () => allTopics().flatMap(item =>
+  item.topic.lessons.map(lesson => ({...item,lesson}))
+);
 
-    makeSubject("Science",
-      "The systematic study of the natural and physical world.",
-      [
-        { name: "Biology", lessons: [
-          "Introduction to Biology", "Characteristics of Life",
-          "Cell Theory", "Cell Structure and Function",
-          "Plant and Animal Cells", "Cell Division",
-          "Genetics", "DNA and Heredity",
-          "Evolution", "Classification of Organisms",
-          "Microorganisms", "Human Body Systems",
-          "Plant Biology", "Ecology"
-        ]},
-        { name: "Chemistry", lessons: [
-          "Introduction to Chemistry", "Matter and Its Properties",
-          "States of Matter", "Atoms and Atomic Structure",
-          "Elements and Compounds", "The Periodic Table",
-          "Chemical Bonding", "Chemical Formulas",
-          "Chemical Reactions", "Balancing Equations",
-          "Acids and Bases", "Solutions",
-          "Mixtures and Separation", "Stoichiometry"
-        ]},
-        { name: "Physics", lessons: [
-          "Introduction to Physics", "Measurement and Units",
-          "Scalars and Vectors", "Distance and Displacement",
-          "Speed and Velocity", "Acceleration",
-          "Newton's Laws of Motion", "Forces",
-          "Work and Energy", "Momentum",
-          "Gravity", "Waves", "Sound",
-          "Light and Optics", "Electricity and Magnetism"
-        ]},
-        { name: "Earth Science", lessons: [
-          "Introduction to Earth Science", "Earth's Structure",
-          "Minerals and Rocks", "Rock Cycle",
-          "Plate Tectonics", "Earthquakes",
-          "Volcanoes", "Weathering and Erosion",
-          "Atmosphere", "Weather and Climate",
-          "Oceans", "Natural Hazards"
-        ]},
-        { name: "Astronomy", lessons: [
-          "Introduction to Astronomy", "The Solar System",
-          "The Sun", "The Moon", "Earth in Space",
-          "Planets", "Stars", "Galaxies",
-          "The Milky Way", "Black Holes",
-          "The Universe", "Cosmology"
-        ]},
-        { name: "Environmental Science", lessons: [
-          "Introduction to Environmental Science",
-          "Ecosystems", "Biodiversity",
-          "Food Chains and Food Webs", "Natural Resources",
-          "Pollution", "Climate Change",
-          "Conservation", "Waste Management",
-          "Environmental Sustainability"
-        ]}
-      ]
-    ),
+const countLessons = subject => subject.coreTopics.reduce(
+  (sum,core) => sum + core.topics.reduce(
+    (n,topic) => n + topic.lessons.length,0
+  ),0
+);
 
-    // 3. HUMANITIES
+/* =========================================================
+   4. LEARNING CENTER ELEMENTS
+   ========================================================= */
 
-    makeSubject("Humanities",
-      "The study of human history, ideas, cultures, and societies.",
-      [
-        { name: "History", lessons: [
-          "Introduction to History", "Historical Sources",
-          "Ancient Civilizations", "Classical Civilizations",
-          "Medieval History", "Renaissance",
-          "Age of Exploration", "Colonialism and Imperialism",
-          "Nationalism", "Revolutions",
-          "World War I", "World War II",
-          "Cold War", "Modern World History",
-          "Philippine History"
-        ]},
-        { name: "Geography", lessons: [
-          "Introduction to Geography", "Maps and Map Reading",
-          "Latitude and Longitude", "Continents and Oceans",
-          "Landforms", "Bodies of Water",
-          "Climate and Weather", "Population Geography",
-          "Human Geography", "Economic Geography",
-          "Natural Resources", "Geographic Information Systems"
-        ]},
-        { name: "Philosophy", lessons: [
-          "Introduction to Philosophy", "Branches of Philosophy",
-          "Logic and Reasoning", "Knowledge and Reality",
-          "Ethics", "Political Philosophy",
-          "Ancient Greek Philosophy", "Socrates",
-          "Plato", "Aristotle", "Thomas Hobbes",
-          "John Locke", "Montesquieu", "Jean-Jacques Rousseau"
-        ]},
-        { name: "Ethics", lessons: [
-          "Introduction to Ethics", "Moral Principles",
-          "Values and Responsibilities", "Moral Dilemmas",
-          "Consequentialism", "Deontology",
-          "Virtue Ethics", "Applied Ethics",
-          "Professional Ethics", "Digital Ethics"
-        ]},
-        { name: "Culture", lessons: [
-          "Introduction to Culture", "Cultural Identity",
-          "Cultural Diversity", "Traditions and Customs",
-          "Language and Culture", "Cultural Heritage",
-          "Cultural Diffusion", "Globalization and Culture",
-          "Cultural Preservation"
-        ]},
-        { name: "Religious Studies", lessons: [
-          "Introduction to Religious Studies",
-          "Religion and Society", "Major World Religions",
-          "Religious Traditions", "Sacred Texts",
-          "Rituals and Practices", "Religion and Culture",
-          "Religious Diversity", "Interfaith Understanding"
-        ]}
-      ]
-    ),
+let home = $("#learning-home");
+let detail = $("#learning-detail");
+let subjectGrid = $("#subject-grid");
+let detailContent = $("#learning-detail-content");
+let globalSearch = $("#global-search");
+let globalResults = $("#global-search-results");
+let backButton = $("#learning-back");
 
-    // 4. LANGUAGES & LITERATURE
+if (!subjectGrid || !detailContent) {
+  console.error("PELDRA Learning Center: Required HTML elements were not found.");
+  return;
+}
 
-    makeSubject("Languages & Literature",
-      "The study of languages, communication, reading, and writing.",
-      [
-        { name: "English", lessons: [
-          "English Language Fundamentals", "Parts of Speech",
-          "Nouns and Pronouns", "Verbs and Tenses",
-          "Adjectives and Adverbs", "Sentence Structure",
-          "Subject-Verb Agreement", "Punctuation",
-          "Vocabulary Development", "Reading Comprehension",
-          "Speaking Skills", "Listening Skills"
-        ]},
-        { name: "Filipino", lessons: [
-          "Wikang Filipino", "Bahagi ng Pananalita",
-          "Pangngalan at Panghalip", "Pandiwa at Pang-uri",
-          "Pagbuo ng Pangungusap", "Wastong Gamit ng Wika",
-          "Pagbasa at Pag-unawa", "Pagsulat",
-          "Panitikan ng Pilipinas", "Tula",
-          "Maikling Kuwento", "Dula",
-          "Sanaysay", "Pananaliksik"
-        ]},
-        { name: "Spanish", lessons: [
-          "Spanish Alphabet and Pronunciation",
-          "Basic Greetings", "Common Vocabulary",
-          "Nouns and Articles", "Pronouns",
-          "Present Tense", "Past Tense",
-          "Sentence Formation", "Everyday Conversations",
-          "Reading and Writing"
-        ]},
-        { name: "Mandarin Chinese", lessons: [
-          "Introduction to Mandarin", "Pinyin",
-          "Tones and Pronunciation", "Basic Characters",
-          "Greetings", "Numbers and Dates",
-          "Common Vocabulary", "Sentence Structure",
-          "Basic Conversations", "Reading and Writing"
-        ]},
-        { name: "Linguistics", lessons: [
-          "Introduction to Linguistics", "Phonetics",
-          "Phonology", "Morphology", "Syntax",
-          "Semantics", "Pragmatics", "Sociolinguistics",
-          "Language Acquisition", "Language Change"
-        ]},
-        { name: "Literature", lessons: [
-          "Introduction to Literature", "Literary Genres",
-          "Poetry", "Drama", "Fiction",
-          "Nonfiction", "Literary Devices",
-          "Figures of Speech", "Literary Analysis",
-          "World Literature", "Philippine Literature"
-        ]},
-        { name: "Writing and Communication", lessons: [
-          "Writing Fundamentals", "Paragraph Development",
-          "Essay Writing", "Narrative Writing",
-          "Descriptive Writing", "Expository Writing",
-          "Argumentative Writing", "Research Writing",
-          "Technical Writing", "Public Speaking",
-          "Interpersonal Communication"
-        ]}
-      ]
-    ),
+let currentSubject = null;
+let currentCore = null;
+let currentTopic = null;
+let currentLesson = null;
+let searchScope = "global";
 
-    // 5. ARTS & CULTURE
+/* =========================================================
+   5. UI HELPERS
+   ========================================================= */
 
-    makeSubject("Arts & Culture",
-      "The study and practice of creative expression and cultural works.",
-      [
-        { name: "Visual Arts", lessons: [
-          "Introduction to Visual Arts", "Elements of Art",
-          "Principles of Design", "Drawing Fundamentals",
-          "Painting", "Sculpture", "Printmaking",
-          "Color Theory", "Perspective",
-          "Composition", "Mixed Media"
-        ]},
-        { name: "Music", lessons: [
-          "Introduction to Music", "Elements of Music",
-          "Musical Notation", "Rhythm and Tempo",
-          "Melody and Harmony", "Musical Instruments",
-          "Music Theory", "Music History",
-          "World Music", "Music Appreciation"
-        ]},
-        { name: "Dance", lessons: [
-          "Introduction to Dance", "Elements of Dance",
-          "Movement and Rhythm", "Folk Dance",
-          "Classical Dance", "Modern Dance",
-          "Contemporary Dance", "Dance Composition",
-          "Dance History"
-        ]},
-        { name: "Theater", lessons: [
-          "Introduction to Theater", "Elements of Drama",
-          "Acting Fundamentals", "Stagecraft",
-          "Scriptwriting", "Directing",
-          "Theater Production", "World Theater",
-          "Philippine Theater"
-        ]},
-        { name: "Film", lessons: [
-          "Introduction to Film", "Film History",
-          "Film Genres", "Cinematography",
-          "Camera Techniques", "Film Editing",
-          "Screenwriting", "Sound Design",
-          "Film Analysis", "Documentary Film"
-        ]},
-        { name: "Photography", lessons: [
-          "Introduction to Photography", "Camera Fundamentals",
-          "Exposure", "Aperture", "Shutter Speed",
-          "ISO", "Composition", "Lighting",
-          "Portrait Photography", "Landscape Photography",
-          "Photo Editing"
-        ]},
-        { name: "Art History", lessons: [
-          "Introduction to Art History", "Ancient Art",
-          "Classical Art", "Medieval Art", "Renaissance Art",
-          "Baroque Art", "Modern Art",
-          "Contemporary Art", "Asian Art",
-          "Philippine Art History"
-        ]}
-      ]
-    ),
+function showHome() {
+  if(home) home.hidden = false;
+  if(detail) detail.hidden = true;
+  if(globalResults) globalResults.hidden = true;
+  currentSubject = currentCore = currentTopic = currentLesson = null;
+}
 
-    // 6. TECHNOLOGY & COMPUTING
+function showDetail() {
+  if(home) home.hidden = true;
+  if(detail) detail.hidden = false;
+  if(globalResults) globalResults.hidden = true;
+}
 
-    makeSubject("Technology & Computing",
-      "The study of computers, digital systems, and technological innovation.",
-      [
-        { name: "Computer Science", lessons: [
-          "Introduction to Computer Science",
-          "Computer Hardware", "Computer Software",
-          "Operating Systems", "Data Representation",
-          "Algorithms", "Data Structures",
-          "Computer Architecture", "Databases",
-          "Computer Networks", "Software Engineering"
-        ]},
-        { name: "Programming", lessons: [
-          "Introduction to Programming", "Programming Logic",
-          "Variables and Data Types", "Operators",
-          "Conditional Statements", "Loops",
-          "Functions", "Arrays and Objects",
-          "Debugging", "Object-Oriented Programming",
-          "Web Development", "HTML Fundamentals",
-          "CSS Fundamentals", "JavaScript Fundamentals"
-        ]},
-        { name: "Artificial Intelligence", lessons: [
-          "Introduction to Artificial Intelligence",
-          "AI Fundamentals", "Machine Learning",
-          "Neural Networks", "Deep Learning",
-          "Natural Language Processing", "Computer Vision",
-          "Generative AI", "AI Ethics",
-          "Responsible AI"
-        ]},
-        { name: "Cybersecurity", lessons: [
-          "Introduction to Cybersecurity", "Digital Safety",
-          "Common Cyber Threats", "Malware Awareness",
-          "Phishing Awareness", "Password Security",
-          "Network Security", "Data Privacy",
-          "Encryption Fundamentals", "Cyber Ethics"
-        ]},
-        { name: "Robotics", lessons: [
-          "Introduction to Robotics", "Robot Components",
-          "Sensors", "Actuators", "Microcontrollers",
-          "Robot Programming", "Automation",
-          "Control Systems", "Robotics Applications"
-        ]},
-        { name: "Information Technology", lessons: [
-          "Introduction to Information Technology",
-          "IT Systems", "Computer Maintenance",
-          "Technical Support", "Cloud Computing",
-          "Information Systems", "IT Infrastructure",
-          "Data Management", "Digital Transformation"
-        ]}
-      ]
-    )
+function setDetail(html) {
+  detailContent.innerHTML = html;
+  showDetail();
+  detailContent.scrollIntoView({behavior:"smooth",block:"start"});
+}
 
-  ];
+function card(title,description,meta,action) {
+  const button = document.createElement("button");
+  button.type = "button";
+  button.className = "learning-card";
+  button.innerHTML = `
+    <span class="learning-card-title">${escapeHTML(title)}</span>
+    <span class="learning-card-description">${escapeHTML(description || "")}</span>
+    <span class="learning-card-meta">${escapeHTML(meta || "")}</span>
+  `;
+  button.addEventListener("click",action);
+  return button;
+}
 
-  // PART 1 ENDS HERE.
-  // PART 2 CONTINUES DIRECTLY BELOW.
- 
-  /* =====================================================
-     REMAINING SUBJECTS
-     ===================================================== */
+function heading(title,description,backText,backAction) {
+  const wrapper = document.createElement("div");
+  wrapper.className = "learning-heading";
 
-  catalog.push(
+  const back = document.createElement("button");
+  back.className = "learning-back-link";
+  back.textContent = "← " + (backText || "Back");
+  back.addEventListener("click",backAction);
 
-    makeSubject("Engineering & Applied Sciences",
-      "Applying mathematics and science to design and improve systems.",
-      [
-        { name: "Civil Engineering", lessons: [
-          "Introduction to Civil Engineering", "Engineering Mathematics",
-          "Statics", "Mechanics of Materials", "Structural Analysis",
-          "Construction Materials", "Surveying",
-          "Geotechnical Engineering", "Transportation Engineering",
-          "Hydraulics", "Water Resources", "Construction Management"
-        ]},
-        { name: "Mechanical Engineering", lessons: [
-          "Introduction to Mechanical Engineering", "Engineering Mechanics",
-          "Thermodynamics", "Fluid Mechanics", "Heat Transfer",
-          "Mechanisms", "Machine Design", "Manufacturing Processes",
-          "Materials Science", "Mechanical Systems"
-        ]},
-        { name: "Electrical Engineering", lessons: [
-          "Electrical Fundamentals", "Voltage and Current",
-          "Resistance and Ohm's Law", "Circuit Analysis",
-          "Alternating Current", "Direct Current",
-          "Electrical Machines", "Power Systems",
-          "Electrical Safety", "Renewable Electrical Systems"
-        ]},
-        { name: "Electronics Engineering", lessons: [
-          "Electronic Components", "Semiconductors", "Diodes",
-          "Transistors", "Digital Electronics", "Analog Electronics",
-          "Logic Gates", "Microprocessors", "Microcontrollers",
-          "Sensors and Instrumentation"
-        ]},
-        { name: "Aerospace Engineering", lessons: [
-          "Introduction to Aerospace Engineering", "Aerodynamics",
-          "Aircraft Structures", "Aircraft Propulsion",
-          "Flight Mechanics", "Avionics", "Spacecraft Systems",
-          "Orbital Mechanics", "Aerospace Materials"
-        ]},
-        { name: "Materials Engineering", lessons: [
-          "Introduction to Materials Science", "Material Properties",
-          "Metals and Alloys", "Polymers", "Ceramics", "Composites",
-          "Material Testing", "Corrosion", "Nanomaterials",
-          "Sustainable Materials"
-        ]}
-      ]
-    ),
+  const h = document.createElement("h2");
+  h.textContent = title;
 
-    makeSubject("Social Sciences",
-      "The study of human behavior, societies, and institutions.",
-      [
-        { name: "Psychology", lessons: [
-          "Introduction to Psychology", "Branches of Psychology",
-          "Research Methods", "Biological Psychology",
-          "Cognitive Psychology", "Learning and Memory",
-          "Developmental Psychology", "Social Psychology",
-          "Personality", "Emotion and Motivation",
-          "Psychological Assessment", "Mental Health Literacy"
-        ]},
-        { name: "Sociology", lessons: [
-          "Introduction to Sociology", "Society and Culture",
-          "Social Institutions", "Socialization", "Social Groups",
-          "Social Stratification", "Social Inequality",
-          "Family and Society", "Education and Society",
-          "Social Change", "Globalization"
-        ]},
-        { name: "Anthropology", lessons: [
-          "Introduction to Anthropology", "Cultural Anthropology",
-          "Biological Anthropology", "Archaeology",
-          "Linguistic Anthropology", "Human Evolution",
-          "Cultural Relativism", "Kinship and Family",
-          "Material Culture", "Anthropological Research"
-        ]},
-        { name: "Political Science", lessons: [
-          "Introduction to Political Science", "Government Systems",
-          "Democracy", "Constitutionalism", "Political Ideologies",
-          "Political Institutions", "Elections and Representation",
-          "Public Policy", "Political Participation",
-          "Governance", "Comparative Politics"
-        ]},
-        { name: "International Relations", lessons: [
-          "Introduction to International Relations",
-          "States and Sovereignty", "Diplomacy",
-          "International Organizations", "United Nations",
-          "International Law", "Foreign Policy",
-          "International Conflict", "Global Cooperation",
-          "International Development"
-        ]}
-      ]
-    ),
+  const p = document.createElement("p");
+  p.textContent = description || "";
 
-    makeSubject("Business & Economics",
-      "The study of markets, organizations, money, and entrepreneurship.",
-      [
-        { name: "Economics", lessons: [
-          "Introduction to Economics", "Scarcity and Choice",
-          "Opportunity Cost", "Supply and Demand",
-          "Market Equilibrium", "Elasticity", "Production and Costs",
-          "Market Structures", "Macroeconomics",
-          "Gross Domestic Product", "Inflation", "Unemployment",
-          "Fiscal Policy", "Monetary Policy", "International Trade",
-          "Economic Development"
-        ]},
-        { name: "Accounting", lessons: [
-          "Introduction to Accounting", "Accounting Principles",
-          "Assets, Liabilities, and Equity",
-          "The Accounting Equation", "Debits and Credits",
-          "Journal Entries", "Ledgers", "Trial Balance",
-          "Financial Statements", "Income Statement",
-          "Balance Sheet", "Cash Flow Statement", "Budgeting"
-        ]},
-        { name: "Finance", lessons: [
-          "Introduction to Finance", "Personal Finance",
-          "Saving and Budgeting", "Banking Fundamentals",
-          "Interest", "Loans and Credit", "Financial Planning",
-          "Risk and Return", "Investing Fundamentals",
-          "Insurance", "Financial Literacy"
-        ]},
-        { name: "Entrepreneurship", lessons: [
-          "Introduction to Entrepreneurship",
-          "Identifying Opportunities", "Business Ideas",
-          "Market Research", "Business Models", "Business Plans",
-          "Product Development", "Pricing", "Startup Management",
-          "Business Ethics", "Social Entrepreneurship"
-        ]},
-        { name: "Management and Marketing", lessons: [
-          "Principles of Management", "Planning and Organizing",
-          "Leadership", "Decision Making",
-          "Human Resource Management", "Marketing Fundamentals",
-          "Market Segmentation", "Branding", "Digital Marketing",
-          "Customer Relationships", "Operations Management",
-          "Project Management"
-        ]}
-      ]
-    ),
+  wrapper.append(back,h,p);
+  return wrapper;
+}
 
-    makeSubject("Agriculture & Environment",
-      "The study of food production, natural resources, and sustainability.",
-      [
-        { name: "Agriculture", lessons: [
-          "Introduction to Agriculture", "Agricultural Systems",
-          "Crop Production", "Soil Science", "Plant Propagation",
-          "Irrigation", "Pest Management", "Sustainable Farming",
-          "Livestock Production", "Aquaculture",
-          "Agricultural Technology", "Food Security"
-        ]},
-        { name: "Forestry", lessons: [
-          "Introduction to Forestry", "Forest Ecosystems",
-          "Tree Biology", "Forest Management",
-          "Forest Conservation", "Deforestation",
-          "Reforestation", "Agroforestry", "Forest Resources"
-        ]},
-        { name: "Ecology", lessons: [
-          "Introduction to Ecology", "Levels of Ecological Organization",
-          "Population Ecology", "Community Ecology",
-          "Ecosystem Ecology", "Energy Flow",
-          "Biogeochemical Cycles", "Biodiversity",
-          "Ecological Succession", "Conservation Biology"
-        ]},
-        { name: "Sustainability", lessons: [
-          "Introduction to Sustainability",
-          "Sustainable Development Goals", "Renewable Resources",
-          "Circular Economy", "Sustainable Cities",
-          "Sustainable Consumption", "Climate Adaptation",
-          "Environmental Management", "Sustainability Assessment"
-        ]},
-        { name: "Natural Resources", lessons: [
-          "Types of Natural Resources", "Water Resources",
-          "Land Resources", "Mineral Resources", "Energy Resources",
-          "Resource Conservation", "Resource Management",
-          "Environmental Impact"
-        ]}
-      ]
-    ),
+function sectionTitle(title,description) {
+  const el = document.createElement("div");
+  el.className = "learning-section-title";
+  el.innerHTML = `<h3>${escapeHTML(title)}</h3><p>${escapeHTML(description || "")}</p>`;
+  return el;
+}
 
-    makeSubject("Technical & Vocational Studies",
-      "Practical and career-focused learning in skilled trades and services.",
-      [
-        { name: "Automotive", lessons: [
-          "Automotive Fundamentals", "Vehicle Systems",
-          "Engine Fundamentals", "Cooling Systems",
-          "Lubrication Systems", "Electrical Systems",
-          "Brake Systems", "Steering and Suspension",
-          "Vehicle Maintenance", "Automotive Diagnostics",
-          "Automotive Safety"
-        ]},
-        { name: "Plumbing", lessons: [
-          "Introduction to Plumbing", "Plumbing Tools and Materials",
-          "Water Supply Systems", "Drainage Systems",
-          "Pipe Types and Fittings", "Plumbing Fixtures",
-          "Plumbing Plans", "Maintenance and Troubleshooting",
-          "Plumbing Safety"
-        ]},
-        { name: "Woodworking", lessons: [
-          "Introduction to Woodworking", "Types of Wood",
-          "Wood Properties", "Woodworking Tools",
-          "Measuring and Marking", "Cutting and Shaping",
-          "Wood Joints", "Furniture Construction",
-          "Wood Finishing", "Workshop Safety"
-        ]},
-        { name: "Construction", lessons: [
-          "Construction Fundamentals", "Construction Materials",
-          "Technical Drawing", "Blueprint Reading",
-          "Building Components", "Basic Masonry",
-          "Concrete Fundamentals", "Construction Planning",
-          "Construction Safety", "Sustainable Construction"
-        ]},
-        { name: "Hospitality and Tourism", lessons: [
-          "Introduction to Hospitality", "Customer Service",
-          "Front Office Operations", "Housekeeping",
-          "Food Service Fundamentals", "Food Safety",
-          "Tourism Fundamentals", "Travel Operations",
-          "Event Management", "Hospitality Management"
-        ]},
-        { name: "Electrical Installation", lessons: [
-          "Electrical Safety", "Electrical Tools",
-          "Electrical Materials", "Basic Wiring Concepts",
-          "Electrical Plans", "Electrical Installation Principles",
-          "Circuit Protection", "Electrical Maintenance",
-          "Electrical Testing Fundamentals"
-        ]}
-      ]
-    )
+function renderGrid(items,container) {
+  const grid = document.createElement("div");
+  grid.className = "learning-grid";
+  items.forEach(item => grid.appendChild(item));
+  container.appendChild(grid);
+}
+
+/* =========================================================
+   6. HOME PAGE
+   ========================================================= */
+
+function renderHome() {
+  showHome();
+  subjectGrid.innerHTML = "";
+
+  const intro = document.createElement("div");
+  intro.className = "learning-intro";
+  intro.innerHTML = `
+    <h2>Explore Knowledge</h2>
+    <p>Discover subjects, core topics, topics and individual lessons.</p>
+    <div class="learning-stats">
+      <span><strong>${catalog.length}</strong> Subjects</span>
+      <span><strong>${catalog.reduce((n,s)=>n+s.coreTopics.length,0)}</strong> Core topics</span>
+      <span><strong>${allTopics().length}</strong> Topics</span>
+      <span><strong>${allLessons().length}</strong> Lesson outlines</span>
+    </div>
+  `;
+  subjectGrid.appendChild(intro);
+
+  subjectGrid.appendChild(sectionTitle("All Subjects","Choose a subject to explore its core topics."));
+
+  const cards = catalog.map(subject => card(
+    subject.icon+"  "+subject.name,
+    subject.description,
+    `${subject.coreTopics.length} core topics · ${countLessons(subject)} lesson outlines`,
+    () => renderSubject(subject)
+  ));
+
+  renderGrid(cards,subjectGrid);
+}
+
+/* =========================================================
+   7. SUBJECT PAGE
+   ========================================================= */
+
+function renderSubject(subject) {
+  currentSubject = subject;
+  currentCore = currentTopic = currentLesson = null;
+  showDetail();
+
+  const container = document.createElement("div");
+  container.appendChild(heading(
+    subject.name,
+    subject.description,
+    "All Subjects",
+    renderHome
+  ));
+
+  addScopedSearch(container,"Search core topics, topics or lessons...",subject);
+
+  container.appendChild(sectionTitle(
+    "Core Topics",
+    "Choose a core area to explore its topics and lessons."
+  ));
+
+  const cards = subject.coreTopics.map(core => card(
+    core.name,
+    `${core.topics.length} topics`,
+    `${core.topics.reduce((n,t)=>n+t.lessons.length,0)} lesson outlines`,
+    () => renderCore(subject,core)
+  ));
+
+  renderGrid(cards,container);
+  setDetail("");
+  detailContent.appendChild(container);
+}
+
+/* =========================================================
+   8. CORE TOPIC PAGE
+   ========================================================= */
+
+function renderCore(subject,core) {
+  currentSubject = subject;
+  currentCore = core;
+  currentTopic = currentLesson = null;
+
+  const container = document.createElement("div");
+  container.appendChild(heading(
+    core.name,
+    `Core topic in ${subject.name}`,
+    subject.name,
+    () => renderSubject(subject)
+  ));
+
+  addScopedSearch(container,"Search topics or individual lessons...",subject,core);
+
+  container.appendChild(sectionTitle(
+    "Topics",
+    "Explore the topics included in this core area."
+  ));
+
+  renderGrid(core.topics.map(topic => card(
+    topic.name,
+    `${topic.lessons.length} lessons`,
+    "Open topic",
+    () => renderTopic(subject,core,topic)
+  )),container);
+
+  setDetail("");
+  detailContent.appendChild(container);
+}
+
+/* =========================================================
+   9. TOPIC PAGE
+   ========================================================= */
+
+function renderTopic(subject,core,topic) {
+  currentSubject = subject;
+  currentCore = core;
+  currentTopic = topic;
+  currentLesson = null;
+
+  const container = document.createElement("div");
+  container.appendChild(heading(
+    topic.name,
+    `${subject.name} → ${core.name}`,
+    core.name,
+    () => renderCore(subject,core)
+  ));
+
+  addScopedSearch(container,"Search lessons or describe what you want to learn...",subject,core,topic);
+
+  container.appendChild(sectionTitle(
+    "Individual Lessons",
+    "Select a lesson to open its learning outline."
+  ));
+
+  renderGrid(topic.lessons.map(lesson => card(
+    lesson.title,
+    lesson.description,
+    `${lesson.level} · Outline`,
+    () => renderLesson(subject,core,topic,lesson)
+  )),container);
+
+  setDetail("");
+  detailContent.appendChild(container);
+}
+
+/* =========================================================
+   10. LESSON PAGE
+   ========================================================= */
+
+function renderLesson(subject,core,topic,lesson) {
+  currentSubject = subject;
+  currentCore = core;
+  currentTopic = topic;
+  currentLesson = lesson;
+
+  const container = document.createElement("div");
+  container.appendChild(heading(
+    lesson.title,
+    `${subject.name} → ${core.name} → ${topic.name}`,
+    topic.name,
+    () => renderTopic(subject,core,topic)
+  ));
+
+  const body = document.createElement("div");
+  body.className = "lesson-content";
+
+  body.innerHTML = `
+    <div class="lesson-meta">
+      <span>${escapeHTML(lesson.level)}</span>
+      <span>Content status: Outline</span>
+    </div>
+
+    <h3>About this lesson</h3>
+    <p>${escapeHTML(lesson.description)}</p>
+
+    <h3>What you will explore</h3>
+    <ul>
+      <li>The meaning and purpose of ${escapeHTML(topic.name)}.</li>
+      <li>Important concepts and terminology.</li>
+      <li>Key principles, methods and applications.</li>
+      <li>Examples and connections to real-world situations.</li>
+    </ul>
+
+    <h3>Learning objectives</h3>
+    <p>After completing this lesson, learners should be able to explain the main concepts, recognize relevant examples, and apply their understanding to appropriate questions.</p>
+
+    <h3>Continue researching</h3>
+    <p>Use the resource search below to discover educational explanations and references. External resources have not yet been individually reviewed by PELDRA.</p>
+
+    <div class="lesson-resource-buttons">
+      <a target="_blank" rel="noopener noreferrer"
+         href="${googleURL(lesson.title+" "+topic.name+" lesson")}">
+         Search Google
+      </a>
+      <a target="_blank" rel="noopener noreferrer"
+         href="${googleURL(lesson.title+" site:khanacademy.org OR site:openstax.org OR site:britannica.com")}">
+         Search trusted learning sources
+      </a>
+    </div>
+
+    <div class="lesson-status">
+      <strong>Catalogue status:</strong> Lesson outline generated.
+      Full researched teaching content still needs to be written and reviewed.
+    </div>
+  `;
+
+  container.appendChild(body);
+  setDetail("");
+  detailContent.appendChild(container);
+}
+
+/* =========================================================
+   11. GOOGLE RESOURCE SEARCH
+   ========================================================= */
+
+function googleURL(query) {
+  return "https://www.google.com/search?q="+encodeURIComponent(query);
+}
+
+function trustedGoogleURL(query) {
+  return googleURL(
+    query+" (site:khanacademy.org OR site:openstax.org OR site:britannica.com OR site:nasa.gov OR site:unesco.org OR site:nih.gov)"
   );
+}
 
-  /* =====================================================
-     HEALTH & PHYSICAL EDUCATION
-     Separate sections as requested.
-     ===================================================== */
+/* =========================================================
+   12. SEARCH ENGINE
+   ========================================================= */
 
-  const healthTopics = [
-    makeTopic("Human Anatomy", [
-      "Introduction to Human Anatomy", "Levels of Organization",
-      "Skeletal System", "Muscular System", "Nervous System",
-      "Circulatory System", "Respiratory System",
-      "Digestive System", "Urinary System", "Endocrine System",
-      "Immune System", "Integumentary System"
-    ]),
-    makeTopic("Nutrition", [
-      "Introduction to Nutrition", "Macronutrients",
-      "Micronutrients", "Carbohydrates", "Proteins", "Fats",
-      "Vitamins and Minerals", "Hydration", "Food Labels",
-      "Balanced Nutrition", "Food Safety"
-    ]),
-    makeTopic("Personal Health", [
-      "Personal Hygiene", "Sleep and Rest",
-      "Healthy Daily Habits", "Disease Prevention",
-      "Communicable Diseases", "Noncommunicable Diseases",
-      "First Aid Awareness", "Personal Safety"
-    ]),
-    makeTopic("Public Health", [
-      "Introduction to Public Health", "Community Health",
-      "Health Promotion", "Disease Prevention",
-      "Epidemiology Fundamentals", "Environmental Health",
-      "Health Systems", "Health Education"
-    ]),
-    makeTopic("Mental and Social Well-being", [
-      "Understanding Emotions", "Stress Management",
-      "Healthy Relationships", "Communication Skills",
-      "Decision Making", "Personal Boundaries",
-      "Social Support", "Digital Well-being"
-    ]),
-    makeTopic("Human Development", [
-      "Introduction to Human Development",
-      "Stages of Development", "Physical Development",
-      "Cognitive Development", "Emotional Development",
-      "Social Development", "Adolescent Development",
-      "Aging and Development"
-    ])
-  ];
+function searchCatalog(query,scope={}) {
+  const q = normalize(query);
+  if(!q) return [];
 
-  const peTopics = [
-    makeTopic("Physical Fitness", [
-      "Introduction to Physical Fitness", "Health-Related Fitness",
-      "Skill-Related Fitness", "Cardiorespiratory Endurance",
-      "Muscular Strength", "Muscular Endurance", "Flexibility",
-      "Body Composition", "Fitness Assessment",
-      "Physical Activity Planning"
-    ]),
-    makeTopic("Movement Fundamentals", [
-      "Fundamental Movement Skills", "Locomotor Movements",
-      "Non-Locomotor Movements", "Manipulative Skills",
-      "Balance and Coordination", "Agility",
-      "Spatial Awareness", "Movement Patterns"
-    ]),
-    makeTopic("Individual and Dual Sports", [
-      "Badminton", "Table Tennis", "Tennis", "Track and Field",
-      "Swimming", "Gymnastics", "Martial Arts"
-    ]),
-    makeTopic("Team Sports", [
-      "Volleyball", "Basketball", "Football", "Soccer",
-      "Baseball and Softball", "Teamwork and Sportsmanship",
-      "Game Strategies"
-    ]),
-    makeTopic("Dance and Rhythmic Activities", [
-      "Rhythm and Movement", "Folk Dance", "Traditional Dance",
-      "Aerobic Dance", "Creative Movement", "Dance Fitness"
-    ]),
-    makeTopic("Outdoor and Recreational Activities", [
-      "Outdoor Recreation", "Hiking Fundamentals",
-      "Camping Awareness", "Outdoor Safety",
-      "Recreational Games", "Active Leisure"
-    ])
-  ];
+  const words = q.split(" ");
+  const results = [];
 
-  const healthSubject = catalog.find(
-    s => s.name === "Health & Physical Education"
-  );
+  catalog.forEach(subject => {
+    if(scope.subject && subject.id !== scope.subject.id) return;
 
-  if (healthSubject) {
-    healthSubject.sections = ["Health", "Physical Education"];
-  }
+    const subjectMatch = normalize(subject.name).includes(q);
 
-  /* =====================================================
-     HEALTH SECTION TOPICS
-     ===================================================== */
+    subject.coreTopics.forEach(core => {
+      if(scope.core && core.id !== scope.core.id) return;
 
-  const sectionTopics = {
-    "Health": healthTopics,
-    "Physical Education": peTopics
-  };
+      const coreMatch = normalize(core.name).includes(q);
 
-  // PART 2 ENDS HERE.
-  // PART 3 CONTINUES INSIDE THE SAME FUNCTION.
+      core.topics.forEach(topic => {
+        if(scope.topic && topic.id !== scope.topic.id) return;
 
-  /* =====================================================
-     PELDRA LEARNING CENTER
-     PART 3 — CONTENT, SEARCH, NAVIGATION
-     ===================================================== */
+        const topicMatch = normalize(topic.name).includes(q);
 
-  // -----------------------------------------------------
-  // ADD HEALTH & PHYSICAL EDUCATION
-  // -----------------------------------------------------
-
-  const healthSubject = makeSubject(
-    "Health & Physical Education",
-    "Learning about personal health, physical activity, and well-being.",
-    [],
-    ["Health", "Physical Education"]
-  );
-
-  catalog.push(healthSubject);
-
-  // -----------------------------------------------------
-  // LESSON CONTENT LIBRARY
-  // These are the first authored lessons.
-  // Other catalogue lessons remain marked as needing content.
-  // -----------------------------------------------------
-
-  const contentLibrary = {
-
-    "Introduction to Algebra": {
-      introduction: "Algebra is a branch of mathematics that uses letters, symbols, and numbers to represent unknown values and relationships.",
-      explanation: "Letters are called variables. They represent values that may be unknown or may change. An algebraic expression combines numbers, variables, and mathematical operations.",
-      example: "If x + 5 = 12, subtract 5 from both sides. Therefore, x = 7.",
-      keyTerms: [
-        ["Variable", "A letter or symbol representing a value."],
-        ["Expression", "Numbers and variables combined using operations."],
-        ["Equation", "A mathematical statement showing two expressions are equal."]
-      ],
-      activity: "Solve these equations: x + 3 = 10, y - 4 = 8, and 2a = 16.",
-      references: [
-        ["Khan Academy — Algebra", "https://www.khanacademy.org/math/algebra"]
-      ]
-    },
-
-    "The Scientific Method": {
-      introduction: "The scientific method is a systematic approach to investigating questions and studying the natural world.",
-      explanation: "Scientific investigations commonly involve observations, questions, hypotheses, experiments, evidence, and conclusions. Scientists may repeat or adjust these steps as new evidence appears.",
-      example: "A student notices that a plant near a window grows differently from a plant in a darker area. The student forms a hypothesis about light and designs an investigation.",
-      keyTerms: [
-        ["Observation", "Information gathered using senses or instruments."],
-        ["Hypothesis", "A testable proposed explanation."],
-        ["Evidence", "Information used to support or challenge an explanation."]
-      ],
-      activity: "Think of a question about your surroundings. Write a testable hypothesis and identify the evidence you would collect.",
-      references: [
-        ["NASA Science", "https://science.nasa.gov/"]
-      ]
-    },
-
-    "Introduction to Biology": {
-      introduction: "Biology is the scientific study of living organisms and their interactions with the environment.",
-      explanation: "Biologists study life at different levels, including cells, organisms, populations, ecosystems, and the biosphere. Biology includes genetics, ecology, anatomy, and microbiology.",
-      example: "Studying how leaves capture sunlight helps explain how plants obtain energy.",
-      keyTerms: [
-        ["Organism", "An individual living thing."],
-        ["Cell", "The basic structural and functional unit of life."],
-        ["Ecosystem", "Organisms interacting with their environment."]
-      ],
-      activity: "Choose a living organism. Identify its basic needs and describe how it interacts with its environment.",
-      references: [
-        ["OpenStax — Biology 2e", "https://openstax.org/details/books/biology-2e"]
-      ]
-    },
-
-    "Introduction to Physics": {
-      introduction: "Physics studies matter, energy, motion, forces, and the fundamental rules of the natural world.",
-      explanation: "Physics helps explain everyday events such as objects falling, light traveling, sound moving, and electricity powering devices.",
-      example: "When a ball rolls across a floor, friction affects how its motion changes.",
-      keyTerms: [
-        ["Force", "A push or pull that can change an object's motion."],
-        ["Energy", "The capacity to cause change or do work."],
-        ["Motion", "A change in an object's position over time."]
-      ],
-      activity: "Observe a moving object. Describe its direction, speed, and what forces might affect its movement.",
-      references: [
-        ["OpenStax — Physics", "https://openstax.org/subjects/science"]
-      ]
-    },
-
-    "Introduction to Chemistry": {
-      introduction: "Chemistry is the study of matter, its properties, composition, and changes.",
-      explanation: "Chemists investigate atoms, elements, compounds, mixtures, and chemical reactions. Chemistry helps explain materials and processes in everyday life.",
-      example: "Iron can react with oxygen and moisture to form rust.",
-      keyTerms: [
-        ["Matter", "Anything that has mass and occupies space."],
-        ["Atom", "A basic unit of an element."],
-        ["Compound", "A substance made from elements chemically combined."]
-      ],
-      activity: "List five materials around you. Describe one observable physical property of each.",
-      references: [
-        ["OpenStax — Chemistry", "https://openstax.org/subjects/science"]
-      ]
-    },
-
-    "Introduction to Geometry": {
-      introduction: "Geometry is the branch of mathematics concerned with shapes, sizes, positions, and spatial relationships.",
-      explanation: "Geometry studies points, lines, angles, surfaces, and three-dimensional objects. It is used in construction, design, art, and many scientific fields.",
-      example: "A triangle has three sides and three interior angles. In Euclidean geometry, its interior angles add up to 180 degrees.",
-      keyTerms: [
-        ["Point", "An exact location in space."],
-        ["Line", "A straight path extending infinitely in both directions."],
-        ["Polygon", "A closed two-dimensional shape made of straight line segments."]
-      ],
-      activity: "Find three geometric shapes in your surroundings. Identify their properties.",
-      references: [
-        ["Khan Academy — Geometry", "https://www.khanacademy.org/math/geometry"]
-      ]
-    },
-
-    "Introduction to Programming": {
-      introduction: "Programming is the process of creating instructions that a computer can execute.",
-      explanation: "Programmers use programming languages to create software, websites, games, and automated systems. Programs often use variables, conditions, loops, and functions.",
-      example: "A simple instruction such as `console.log('Hello!')` tells JavaScript to display a message in the console.",
-      keyTerms: [
-        ["Program", "A set of instructions a computer can execute."],
-        ["Variable", "A named place to store information."],
-        ["Algorithm", "A sequence of steps for solving a problem."]
-      ],
-      activity: "Write down five ordered steps for completing an everyday task. Think of them as an algorithm.",
-      references: [
-        ["MDN — JavaScript Guide", "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide"]
-      ]
-    },
-
-    "Introduction to History": {
-      introduction: "History is the study of the past through evidence and interpretation.",
-      explanation: "Historians examine primary and secondary sources to understand events, people, societies, and changes over time. Historical interpretations may change when new evidence is discovered.",
-      example: "A historical letter written during a major event is a primary source. A textbook discussing that letter is a secondary source.",
-      keyTerms: [
-        ["Primary Source", "Evidence created during the period being studied."],
-        ["Secondary Source", "An account that interprets or discusses historical evidence."],
-        ["Chronology", "The arrangement of events in time order."]
-      ],
-      activity: "Choose a historical event. Identify one possible primary source and one secondary source.",
-      references: [
-        ["Library of Congress — Research Guides", "https://www.loc.gov/"]
-      ]
-    },
-
-    "Personal Hygiene": {
-      introduction: "Personal hygiene refers to everyday practices that help maintain cleanliness and support health.",
-      explanation: "Practices such as handwashing, dental care, bathing, and keeping clothes clean can help reduce the spread of germs and support personal well-being.",
-      example: "Washing hands with soap and clean running water is an important way to reduce the spread of many germs.",
-      keyTerms: [
-        ["Hygiene", "Practices that help maintain cleanliness and health."],
-        ["Germs", "Microorganisms that may include disease-causing organisms."],
-        ["Prevention", "Actions taken to reduce the chance of a problem."]
-      ],
-      activity: "Create a simple daily hygiene checklist that includes handwashing and dental care.",
-      references: [
-        ["World Health Organization", "https://www.who.int/health-topics"]
-      ]
-    }
-
-  };
-
-  // -----------------------------------------------------
-  // CONNECT CONTENT TO LESSON RECORDS
-  // -----------------------------------------------------
-
-  function connectLessonContent() {
-    catalog.forEach(subject => {
-      subject.topics.forEach(topic => {
         topic.lessons.forEach(lesson => {
-          const content = contentLibrary[lesson.title];
+          const fields = [
+            lesson.title,
+            lesson.description,
+            ...lesson.keywords,
+            topic.name,
+            core.name,
+            subject.name
+          ].map(normalize);
 
-          if (content) {
-            lesson.content = content;
-            lesson.status = "Available";
-          }
-        });
-      });
-    });
-
-    Object.entries(sectionTopics).forEach(([section, topics]) => {
-      topics.forEach(topic => {
-        topic.lessons.forEach(lesson => {
-          const content = contentLibrary[lesson.title];
-
-          if (content) {
-            lesson.content = content;
-            lesson.status = "Available";
-          }
-        });
-      });
-    });
-  }
-
-  connectLessonContent();
-
-  // -----------------------------------------------------
-  // APPLICATION STATE
-  // -----------------------------------------------------
-
-  let currentView = {
-    type: "home"
-  };
-
-  const historyStack = [];
-
-  function navigate(view) {
-    historyStack.push(currentView);
-    currentView = view;
-    render();
-  }
-
-  function goBack() {
-    if (historyStack.length > 0) {
-      currentView = historyStack.pop();
-      render();
-    } else {
-      currentView = { type: "home" };
-      render();
-    }
-  }
-
-  // -----------------------------------------------------
-  // SAFE ELEMENT HELPERS
-  // -----------------------------------------------------
-
-  function element(tag, className, text) {
-    const node = document.createElement(tag);
-
-    if (className) node.className = className;
-    if (text !== undefined) node.textContent = text;
-
-    return node;
-  }
-
-  function clear(node) {
-    if (node) node.replaceChildren();
-  }
-
-  function addText(parent, tag, className, text) {
-    const node = element(tag, className, text);
-    parent.appendChild(node);
-    return node;
-  }
-
-  function makeButton(text, className, callback) {
-    const button = element("button", className, text);
-    button.type = "button";
-    button.addEventListener("click", callback);
-    return button;
-  }
-
-  // -----------------------------------------------------
-  // VISIBILITY
-  // -----------------------------------------------------
-
-  function showHome() {
-    if (learningHome) learningHome.hidden = false;
-    if (learningDetail) learningDetail.hidden = true;
-    if (globalResults) globalResults.hidden = false;
-  }
-
-  function showDetail() {
-    if (learningHome) learningHome.hidden = true;
-    if (learningDetail) learningDetail.hidden = false;
-    if (globalResults) globalResults.hidden = true;
-  }
-
-  // -----------------------------------------------------
-  // COVERAGE INFORMATION
-  // -----------------------------------------------------
-
-  function getAllLessons() {
-    const lessons = [];
-
-    catalog.forEach(subject => {
-      subject.topics.forEach(topic => {
-        topic.lessons.forEach(lesson => {
-          lessons.push(lesson);
-        });
-      });
-    });
-
-    Object.values(sectionTopics).forEach(topics => {
-      topics.forEach(topic => {
-        topic.lessons.forEach(lesson => {
-          lessons.push(lesson);
-        });
-      });
-    });
-
-    return lessons;
-  }
-
-  function getCoverage() {
-    const lessons = getAllLessons();
-    const available = lessons.filter(
-      lesson => lesson.status === "Available"
-    ).length;
-
-    return {
-      total: lessons.length,
-      available,
-      planned: lessons.length - available
-    };
-  }
-
-  // -----------------------------------------------------
-  // HOME — SUBJECT LIST
-  // -----------------------------------------------------
-
-  function renderHome() {
-    showHome();
-
-    if (!subjectGrid) return;
-
-    clear(subjectGrid);
-
-    catalog.forEach(subject => {
-      const card = makeButton(
-        "",
-        "subject-card",
-        () => navigate({
-          type: "subject",
-          subject
-        })
-      );
-
-      addText(card, "h3", "", subject.name);
-      addText(card, "p", "", subject.description);
-
-      const topicCount = subject.name === "Health & Physical Education"
-        ? healthTopics.length + peTopics.length
-        : subject.topics.length;
-
-      const lessonCount = subject.name === "Health & Physical Education"
-        ? [...healthTopics, ...peTopics].reduce(
-            (sum, topic) => sum + topic.lessons.length, 0
-          )
-        : subject.topics.reduce(
-            (sum, topic) => sum + topic.lessons.length, 0
+          const exactMatch = fields.some(field => field.includes(q));
+          const wordMatch = words.every(word =>
+            fields.some(field => field.includes(word))
           );
 
-      addText(
-        card,
-        "small",
-        "",
-        `${topicCount} topics · ${lessonCount} lessons`
-      );
-
-      subjectGrid.appendChild(card);
-    });
-
-    if (detailContent) clear(detailContent);
-  }
-
-  // -----------------------------------------------------
-  // TOPIC LIST
-  // -----------------------------------------------------
-
-  function renderTopicList(subject, topics, section = null) {
-    showDetail();
-    if (!detailContent) return;
-
-    clear(detailContent);
-
-    addText(detailContent, "h2", "", section || subject.name);
-
-    addText(
-      detailContent,
-      "p",
-      "",
-      section
-        ? `Explore ${section} topics and their lessons.`
-        : subject.description
-    );
-
-    const search = element("input", "learning-scope-search");
-    search.type = "search";
-    search.placeholder = "Search topics and lessons...";
-    search.setAttribute("aria-label", "Search topics and lessons");
-
-    detailContent.appendChild(search);
-
-    const list = element("div", "topic-list");
-    detailContent.appendChild(list);
-
-    function drawTopics(query = "") {
-      clear(list);
-
-      const normalized = query.trim().toLowerCase();
-
-      const filtered = topics.filter(topic => {
-        const topicMatches = topic.name.toLowerCase().includes(normalized);
-        const lessonMatches = topic.lessons.some(lesson =>
-          lesson.title.toLowerCase().includes(normalized)
-        );
-
-        return !normalized || topicMatches || lessonMatches;
-      });
-
-      if (!filtered.length) {
-        addText(list, "p", "", "No matching topics or lessons found.");
-        return;
-      }
-
-      filtered.forEach(topic => {
-        const card = makeButton(
-          "",
-          "topic-card",
-          () => navigate({
-            type: "topic",
-            subject,
-            topic,
-            section
-          })
-        );
-
-        addText(card, "h3", "", topic.name);
-        addText(
-          card,
-          "p",
-          "",
-          `${topic.lessons.length} lessons`
-        );
-
-        list.appendChild(card);
-      });
-    }
-
-    search.addEventListener("input", () => {
-      drawTopics(search.value);
-    });
-
-    drawTopics();
-  }
-
-  // -----------------------------------------------------
-  // SUBJECT PAGE
-  // -----------------------------------------------------
-
-  function renderSubject(subject) {
-    if (subject.name === "Health & Physical Education") {
-      showDetail();
-      if (!detailContent) return;
-
-      clear(detailContent);
-
-      addText(detailContent, "h2", "", subject.name);
-      addText(
-        detailContent,
-        "p",
-        "",
-        "Choose a section to explore."
-      );
-
-      ["Health", "Physical Education"].forEach(section => {
-        const button = makeButton(
-          "",
-          "topic-card",
-          () => navigate({
-            type: "section",
-            subject,
-            section
-          })
-        );
-
-        addText(button, "h3", "", section);
-
-        addText(
-          button,
-          "p",
-          "",
-          section === "Health"
-            ? "Personal health, anatomy, nutrition, and well-being."
-            : "Physical fitness, sports, movement, and recreation."
-        );
-
-        detailContent.appendChild(button);
-      });
-
-      return;
-    }
-
-    renderTopicList(subject, subject.topics);
-  }
-
-  // -----------------------------------------------------
-  // TOPIC PAGE — INDIVIDUAL LESSONS
-  // -----------------------------------------------------
-
-  function renderTopic(subject, topic, section = null) {
-    showDetail();
-    if (!detailContent) return;
-
-    clear(detailContent);
-
-    addText(detailContent, "h2", "", topic.name);
-    addText(
-      detailContent,
-      "p",
-      "",
-      `Subject: ${subject.name}${section ? " · " + section : ""}`
-    );
-
-    const search = element("input", "learning-scope-search");
-    search.type = "search";
-    search.placeholder = "Search lessons in this topic...";
-    search.setAttribute("aria-label", "Search lessons in this topic");
-
-    detailContent.appendChild(search);
-
-    const list = element("div", "discipline-list");
-    detailContent.appendChild(list);
-
-    function drawLessons(query = "") {
-      clear(list);
-
-      const normalized = query.trim().toLowerCase();
-
-      const filtered = topic.lessons.filter(lesson =>
-        lesson.title.toLowerCase().includes(normalized)
-      );
-
-      if (!filtered.length) {
-        addText(list, "p", "", "No matching lessons found.");
-        return;
-      }
-
-      filtered.forEach(lesson => {
-        const button = makeButton(
-          "",
-          "lesson-item",
-          () => navigate({
-            type: "lesson",
-            subject,
-            topic,
-            lesson,
-            section
-          })
-        );
-
-        addText(button, "strong", "", lesson.title);
-
-        addText(
-          button,
-          "small",
-          "",
-          lesson.status === "Available"
-            ? "Lesson available"
-            : "Content planned"
-        );
-
-        list.appendChild(button);
-      });
-    }
-
-    search.addEventListener("input", () => {
-      drawLessons(search.value);
-    });
-
-    drawLessons();
-  }
-
-  // -----------------------------------------------------
-  // LESSON PAGE
-  // -----------------------------------------------------
-
-  function renderLesson(view) {
-    showDetail();
-    if (!detailContent) return;
-
-    clear(detailContent);
-
-    const { subject, topic, lesson } = view;
-
-    addText(detailContent, "h2", "", lesson.title);
-
-    addText(
-      detailContent,
-      "p",
-      "lesson-meta",
-      `${subject.name} · ${topic.name}`
-    );
-
-    if (!lesson.content) {
-      addText(
-        detailContent,
-        "p",
-        "lesson-meta",
-        "Content status: Needs content"
-      );
-
-      addText(
-        detailContent,
-        "p",
-        "",
-        "This lesson is included in the PELDRA catalogue, but its learning material has not been written and reviewed yet."
-      );
-
-      addText(
-        detailContent,
-        "p",
-        "",
-        "It will be developed with an introduction, explanation, examples, key terms, learning activities, and trusted references."
-      );
-
-      return;
-    }
-
-    const content = lesson.content;
-
-    addText(detailContent, "p", "lesson-meta", "Available lesson");
-
-    addText(detailContent, "h3", "", "Introduction");
-    addText(detailContent, "p", "lesson-content", content.introduction);
-
-    addText(detailContent, "h3", "", "Explanation");
-    addText(detailContent, "p", "lesson-content", content.explanation);
-
-    addText(detailContent, "h3", "", "Example");
-    addText(detailContent, "p", "lesson-example", content.example);
-
-    addText(detailContent, "h3", "", "Key Terms");
-
-    const terms = element("div", "lesson-terms");
-
-    content.keyTerms.forEach(([term, definition]) => {
-      const item = element("div", "lesson-term");
-
-      addText(item, "strong", "", term);
-      addText(item, "p", "", definition);
-
-      terms.appendChild(item);
-    });
-
-    detailContent.appendChild(terms);
-
-    addText(detailContent, "h3", "", "Practice Activity");
-    addText(detailContent, "p", "", content.activity);
-
-    addText(detailContent, "h3", "", "References");
-
-    content.references.forEach(([label, url]) => {
-      const link = element("a", "", label);
-      link.href = url;
-      link.target = "_blank";
-      link.rel = "noopener noreferrer";
-
-      detailContent.appendChild(link);
-      detailContent.appendChild(document.createElement("br"));
-    });
-  }
-
-  // -----------------------------------------------------
-  // GLOBAL SEARCH
-  // -----------------------------------------------------
-
-  function searchAll(query) {
-    const normalized = query.trim().toLowerCase();
-
-    if (!normalized) return [];
-
-    const results = [];
-
-    catalog.forEach(subject => {
-      const topics = subject.name === "Health & Physical Education"
-        ? []
-        : subject.topics;
-
-      topics.forEach(topic => {
-        topic.lessons.forEach(lesson => {
-          const searchable = [
-            subject.name,
-            topic.name,
-            lesson.title
-          ].join(" ").toLowerCase();
-
-          if (searchable.includes(normalized)) {
+          let score = 0;
+
+          if(normalize(lesson.title) === q) score += 100;
+          else if(normalize(lesson.title).includes(q)) score += 50;
+          if(topicMatch) score += 35;
+          if(coreMatch) score += 25;
+          if(subjectMatch) score += 20;
+          if(exactMatch) score += 15;
+          if(wordMatch) score += 10;
+
+          if(score > 0) {
             results.push({
-              subject,
-              topic,
-              lesson
+              subject,core,topic,lesson,score,
+              type:"Lesson"
             });
           }
         });
+
+        if(topicMatch) {
+          results.push({subject,core,topic,score:70,type:"Topic"});
+        }
       });
+
+      if(coreMatch) {
+        results.push({subject,core,score:65,type:"Core Topic"});
+      }
     });
 
-    Object.entries(sectionTopics).forEach(([section, topics]) => {
-      topics.forEach(topic => {
-        topic.lessons.forEach(lesson => {
-          const searchable = [
-            "Health & Physical Education",
-            section,
-            topic.name,
-            lesson.title
-          ].join(" ").toLowerCase();
+    if(subjectMatch) {
+      results.push({subject,score:60,type:"Subject"});
+    }
+  });
 
-          if (searchable.includes(normalized)) {
-            results.push({
-              subject: healthSubject,
-              topic,
-              lesson,
-              section
-            });
-          }
-        });
-      });
-    });
+  return results.sort((a,b)=>b.score-a.score);
+}
 
-    return results;
+/* =========================================================
+   13. SEARCH RESULT DISPLAY
+   ========================================================= */
+
+function showSearchResults(query,results,container,scope={}) {
+  container.innerHTML = "";
+
+  const title = document.createElement("h3");
+  title.textContent = `Search results for "${query}"`;
+  container.appendChild(title);
+
+  if(!results.length) {
+    const empty = document.createElement("div");
+    empty.className = "learning-empty";
+    empty.innerHTML = `
+      <h3>No exact matches found</h3>
+      <p>Try a broader term or describe what you want to learn in your own words.</p>
+      <a target="_blank" rel="noopener noreferrer"
+         href="${googleURL(query+" educational explanation")}">
+         Search Google for this question
+      </a>
+    `;
+    container.appendChild(empty);
+    return;
   }
 
-  function renderGlobalSearch(query) {
-    if (!globalResults) return;
+  const unique = [];
+  const seen = new Set();
 
-    clear(globalResults);
-
-    const normalized = query.trim();
-
-    if (!normalized) {
-      globalResults.hidden = true;
-      return;
+  results.forEach(result => {
+    const key = result.type+":"+(
+      result.lesson?.id || result.topic?.id ||
+      result.core?.id || result.subject?.id
+    );
+    if(!seen.has(key)) {
+      seen.add(key);
+      unique.push(result);
     }
+  });
 
-    globalResults.hidden = false;
+  const maxResults = unique.slice(0,60);
 
-    addText(globalResults, "h3", "", "Search Results");
+  maxResults.forEach(result => {
+    const titleText =
+      result.lesson?.title ||
+      result.topic?.name ||
+      result.core?.name ||
+      result.subject?.name;
 
-    const results = searchAll(normalized);
+    const path = [
+      result.subject?.name,
+      result.core?.name,
+      result.topic?.name
+    ].filter(Boolean).join(" → ");
 
-    if (!results.length) {
-      addText(globalResults, "p", "", "No matching lessons found.");
-      return;
-    }
-
-    addText(
-      globalResults,
-      "p",
-      "",
-      `${results.length} matching lessons`
+    const button = card(
+      titleText,
+      path,
+      result.type,
+      () => {
+        if(result.type==="Subject") renderSubject(result.subject);
+        else if(result.type==="Core Topic") renderCore(result.subject,result.core);
+        else if(result.type==="Topic") renderTopic(result.subject,result.core,result.topic);
+        else renderLesson(result.subject,result.core,result.topic,result.lesson);
+      }
     );
 
-    results.forEach(result => {
-      const button = makeButton(
-        "",
-        "lesson-item",
-        () => navigate({
-          type: "lesson",
-          ...result
-        })
+    container.appendChild(button);
+  });
+
+  const google = document.createElement("a");
+  google.className = "learning-google-link";
+  google.target = "_blank";
+  google.rel = "noopener noreferrer";
+  google.href = trustedGoogleURL(query);
+  google.textContent = "Find more educational resources on Google";
+  container.appendChild(google);
+}
+
+/* =========================================================
+   14. DISCOVERY SEARCH
+   ========================================================= */
+
+const discoveryMap = [
+  {terms:["how plants make food","plants make food","plant food","food from sunlight"],match:"Photosynthesis"},
+  {terms:["how the heart works","heart pumps blood","blood pumping"],match:"Circulatory System"},
+  {terms:["why things fall","things falling","gravity"],match:"Gravity"},
+  {terms:["how electricity works","electric current","electricity"],match:"Electricity"},
+  {terms:["how computers work","computer works"],match:"Computer Architecture"},
+  {terms:["how language works","language structure"],match:"Linguistics"},
+  {terms:["money management","manage money","saving money"],match:"Personal Finance"},
+  {terms:["how societies work","society works"],match:"Sociology"},
+  {terms:["how the earth moves","moving continents"],match:"Plate Tectonics"},
+  {terms:["how animals inherit traits","traits passed down"],match:"Inheritance Patterns"},
+  {terms:["how to write an essay","essay writing"],match:"Essay Writing"},
+  {terms:["how machines work","machine design"],match:"Machine Design"},
+  {terms:["how to stay healthy","healthy lifestyle"],match:"Healthy Lifestyle Choices"},
+  {terms:["how weather forms","weather formation"],match:"Weather"}
+];
+
+function discoverLessons(query) {
+  const q = normalize(query);
+  const suggestions = [];
+
+  discoveryMap.forEach(item => {
+    if(item.terms.some(term => q.includes(normalize(term)))) {
+      const found = allLessons().filter(entry =>
+        normalize(entry.topic.name).includes(normalize(item.match)) ||
+        normalize(entry.lesson.title).includes(normalize(item.match))
       );
+      suggestions.push(...found.slice(0,5));
+    }
+  });
 
-      addText(button, "strong", "", result.lesson.title);
+  // Search concepts and descriptions even if the exact lesson name is unknown.
+  const words = q.split(" ").filter(word=>word.length>2);
 
-      addText(
-        button,
-        "small",
-        "",
-        `${result.subject.name} · ${result.topic.name}`
-      );
+  allLessons().forEach(entry => {
+    const searchable = normalize([
+      entry.subject.name,
+      entry.core.name,
+      entry.topic.name,
+      entry.lesson.title,
+      entry.lesson.description
+    ].join(" "));
 
-      globalResults.appendChild(button);
+    const matches = words.filter(word=>searchable.includes(word)).length;
+    if(matches>0) {
+      suggestions.push({...entry,discoveryScore:matches});
+    }
+  });
+
+  const unique = new Map();
+  suggestions.forEach(entry=>unique.set(entry.lesson.id,entry));
+
+  return [...unique.values()].slice(0,30);
+}
+
+/* =========================================================
+   15. GLOBAL SEARCH
+   ========================================================= */
+
+function runGlobalSearch(query) {
+  if(!globalResults) return;
+
+  if(!query.trim()) {
+    globalResults.hidden = true;
+    globalResults.innerHTML = "";
+    return;
+  }
+
+  globalResults.hidden = false;
+
+  const exact = searchCatalog(query);
+  const discovery = discoverLessons(query);
+
+  globalResults.innerHTML = "";
+
+  const wrapper = document.createElement("div");
+  wrapper.className = "learning-search-panel";
+
+  showSearchResults(query,exact,wrapper);
+
+  if(discovery.length) {
+    wrapper.appendChild(sectionTitle(
+      "Possible Lessons",
+      "Suggested learning content based on what you described."
+    ));
+
+    discovery.forEach(entry => {
+      wrapper.appendChild(card(
+        entry.lesson.title,
+        `${entry.subject.name} → ${entry.core.name} → ${entry.topic.name}`,
+        "Suggested lesson",
+        () => renderLesson(entry.subject,entry.core,entry.topic,entry.lesson)
+      ));
     });
   }
 
-  // -----------------------------------------------------
-  // MAIN RENDER FUNCTION
-  // -----------------------------------------------------
+  globalResults.appendChild(wrapper);
+}
 
-  function render() {
-    if (backButton) {
-      backButton.hidden = currentView.type === "home";
-    }
+/* =========================================================
+   16. SCOPED SEARCH
+   ========================================================= */
 
-    if (currentView.type === "home") {
-      renderHome();
+function addScopedSearch(container,placeholder,subject,core,topic) {
+  const wrap = document.createElement("div");
+  wrap.className = "learning-scoped-search";
+
+  const input = document.createElement("input");
+  input.type = "search";
+  input.placeholder = placeholder;
+  input.setAttribute("aria-label",placeholder);
+
+  const results = document.createElement("div");
+  results.className = "learning-scoped-results";
+  results.hidden = true;
+
+  input.addEventListener("input",()=>{
+    const query = input.value.trim();
+    results.innerHTML = "";
+
+    if(!query) {
+      results.hidden = true;
       return;
     }
 
-    if (currentView.type === "subject") {
-      renderSubject(currentView.subject);
-      return;
+    results.hidden = false;
+
+    const exact = searchCatalog(query,{subject,core,topic});
+    const possible = discoverLessons(query).filter(entry =>
+      entry.subject.id === subject.id &&
+      (!core || entry.core.id===core.id) &&
+      (!topic || entry.topic.id===topic.id)
+    );
+
+    showSearchResults(query,exact,results,{subject,core,topic});
+
+    if(possible.length) {
+      results.appendChild(sectionTitle(
+        "Possible Lessons",
+        "Other lessons that may match your learning goal."
+      ));
+
+      possible.forEach(entry=>results.appendChild(card(
+        entry.lesson.title,
+        `${entry.core.name} → ${entry.topic.name}`,
+        "Suggested",
+        ()=>renderLesson(entry.subject,entry.core,entry.topic,entry.lesson)
+      )));
     }
+  });
 
-    if (currentView.type === "section") {
-      renderTopicList(
-        currentView.subject,
-        sectionTopics[currentView.section] || [],
-        currentView.section
-      );
-      return;
+  wrap.append(input,results);
+  container.appendChild(wrap);
+}
+
+/* =========================================================
+   17. GLOBAL SEARCH EVENTS
+   ========================================================= */
+
+if(globalSearch) {
+  globalSearch.addEventListener("input",()=>{
+    runGlobalSearch(globalSearch.value);
+  });
+
+  globalSearch.addEventListener("keydown",event=>{
+    if(event.key==="Escape") {
+      globalSearch.value="";
+      runGlobalSearch("");
     }
+  });
+}
 
-    if (currentView.type === "topic") {
-      renderTopic(
-        currentView.subject,
-        currentView.topic,
-        currentView.section
-      );
-      return;
-    }
+if(backButton) {
+  backButton.addEventListener("click",()=>{
+    if(currentTopic) renderTopic(currentSubject,currentCore,currentTopic);
+    else if(currentCore) renderCore(currentSubject,currentCore);
+    else if(currentSubject) renderSubject(currentSubject);
+    else renderHome();
+  });
+}
 
-    if (currentView.type === "lesson") {
-      renderLesson(currentView);
-    }
-  }
+/* =========================================================
+   18. PUBLIC API
+   ========================================================= */
 
-  // -----------------------------------------------------
-  // EVENT LISTENERS
-  // -----------------------------------------------------
+window.PELDRA_LearningCenter = {
+  catalog,
+  renderHome,
+  renderSubject,
+  renderCore,
+  renderTopic,
+  renderLesson,
+  search:searchCatalog,
+  discover:discoverLessons,
+  getAllTopics:allTopics,
+  getAllLessons:allLessons,
+  getCoverage() {
+    return {
+      subjects:catalog.length,
+      coreTopics:catalog.reduce((n,s)=>n+s.coreTopics.length,0),
+      topics:allTopics().length,
+      lessonOutlines:allLessons().length,
+      fullyReviewedLessons:0
+    };
+  },
+  onPageOpen:renderHome
+};
 
-  if (backButton) {
-    backButton.addEventListener("click", goBack);
-  }
+/* =========================================================
+   19. INITIALIZE
+   ========================================================= */
 
-  if (globalSearch) {
-    globalSearch.addEventListener("input", () => {
-      renderGlobalSearch(globalSearch.value);
-    });
-  }
+renderHome();
 
-  // -----------------------------------------------------
-  // PUBLIC CONNECTION TO script.js
-  // -----------------------------------------------------
-
-  window.PELDRA_LearningCenter = {
-    onPageOpen() {
-      historyStack.length = 0;
-      currentView = { type: "home" };
-
-      if (globalSearch) {
-        globalSearch.value = "";
-      }
-
-      if (globalResults) {
-        clear(globalResults);
-        globalResults.hidden = true;
-      }
-
-      render();
-    },
-
-    getCatalog() {
-      return catalog;
-    },
-
-    getCoverage() {
-      return getCoverage();
-    },
-
-    search(query) {
-      return searchAll(query);
-    }
-  };
-
-  // -----------------------------------------------------
-  // INITIALIZE
-  // -----------------------------------------------------
-
-  render();
+console.log("PELDRA Learning Center loaded.");
+console.log("Catalogue coverage:",window.PELDRA_LearningCenter.getCoverage());
 
 })();
