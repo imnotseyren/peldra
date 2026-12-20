@@ -5,24 +5,183 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#101827">
-    <title>PELDRA</title>
+    <title>PELDRA | Create Account</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <main class="container">
-        <h1 class="logo">PELDRA</h1>
 
-        <p class="description">
-            Platform for Education, Learning, Development,
-            Research & Achievement.
-        </p>
+    <main class="auth-container">
 
-        <p class="motto">
-            Learn. Develop. Discover. Achieve.
-        </p>
+        <header class="brand">
+            <h1>PELDRA</h1>
+            <p>LEARN. DEVELOP. DISCOVER. ACHIEVE.</p>
+        </header>
+
+        <section id="stage-one" class="auth-stage">
+
+            <h2>Create your account</h2>
+            <p class="subtitle">
+                Your learning journey starts here.
+            </p>
+
+            <button type="button" class="google-button">
+                Continue with Google
+            </button>
+
+            <div class="separator">
+                <span>OR</span>
+            </div>
+
+            <form id="account-form">
+
+                <label for="full-name">Full name</label>
+                <input
+                    type="text"
+                    id="full-name"
+                    placeholder="Enter your full name"
+                    required
+                >
+
+                <label for="email">Email address</label>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <label for="password">Password</label>
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Create a password"
+                    required
+                >
+
+                <label for="confirm-password">
+                    Confirm password
+                </label>
+                <input
+                    type="password"
+                    id="confirm-password"
+                    placeholder="Confirm your password"
+                    required
+                >
+
+                <button type="submit" class="primary-button">
+                    Continue
+                </button>
+
+            </form>
+
+            <p class="login-text">
+                Already have an account?
+                <a href="#">Sign in</a>
+            </p>
+
+        </section>
+
+        <section id="stage-two" class="auth-stage hidden">
+
+            <h2>Your learning profile</h2>
+            <p class="subtitle">
+                Tell us about your current learning journey.
+            </p>
+
+            <form id="profile-form">
+
+                <label for="education-level">
+                    Education level
+                </label>
+                <select id="education-level" required>
+                    <option value="">Select education level</option>
+                    <option>Early Childhood Education</option>
+                    <option>Elementary School</option>
+                    <option>Junior High School</option>
+                    <option>Senior High School</option>
+                    <option>Technical-Vocational Education (TVET)</option>
+                    <option>College / University</option>
+                    <option>Postgraduate Education</option>
+                    <option>Professional Development</option>
+                    <option>Independent Learner</option>
+                </select>
+
+                <div id="academic-fields">
+
+                    <label for="grade-level">
+                        Grade / Year / Program level
+                    </label>
+                    <select id="grade-level">
+                        <option value="">Select your level</option>
+                    </select>
+
+                    <label for="institution">
+                        School / Institution (Optional)
+                    </label>
+                    <input
+                        type="text"
+                        id="institution"
+                        placeholder="Enter institution name"
+                    >
+
+                    <label for="calendar">
+                        Academic calendar
+                    </label>
+                    <select id="calendar">
+                        <option value="">Select calendar</option>
+                        <option>Semester</option>
+                        <option>Trimester</option>
+                        <option>Quarter</option>
+                        <option>Term</option>
+                        <option>Annual</option>
+                        <option>Flexible / No fixed calendar</option>
+                    </select>
+
+                    <div id="period-container" class="hidden">
+                        <label for="academic-period">
+                            Academic period
+                        </label>
+                        <select id="academic-period">
+                            <option value="">Select period</option>
+                        </select>
+                    </div>
+
+                    <label for="academic-year">
+                        Academic year
+                    </label>
+                    <input
+                        type="text"
+                        id="academic-year"
+                        placeholder="Example: 2026–2027"
+                    >
+
+                </div>
+
+                <div id="independent-message" class="hidden">
+                    <h3>Independent learning</h3>
+                    <p>
+                        You can explore any subject and create
+                        your own learning goals. No grade level
+                        or academic calendar is required.
+                    </p>
+                </div>
+
+                <button type="submit" class="primary-button">
+                    Complete Registration
+                </button>
+
+            </form>
+
+            <p class="login-text">
+                You can update your learning profile later.
+            </p>
+
+        </section>
+
     </main>
 
     <script src="script.js"></script>
+
 </body>
 </html>
