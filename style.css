@@ -8,7 +8,6 @@
 :root {
     --background: #0F172A;
     --surface: #172338;
-    --surface-light: #1E2D45;
     --border: #30415B;
     --primary: #3978E8;
     --primary-hover: #2865D2;
@@ -48,6 +47,60 @@ body {
     margin-top: 9px;
 }
 
+/* PROGRESS TRACKER */
+
+.progress {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 28px;
+    max-width: 320px;
+}
+
+.progress-step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+    min-width: 85px;
+    color: var(--muted);
+}
+
+.progress-step span {
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    border: 1px solid var(--border);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.progress-step p {
+    font-size: 12px;
+}
+
+.progress-step.active {
+    color: var(--text);
+}
+
+.progress-step.active span {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: white;
+}
+
+.progress-line {
+    height: 2px;
+    flex: 1;
+    background: var(--border);
+    margin: 0 8px 21px;
+}
+
+/* REGISTRATION CARD */
+
 .auth-stage {
     background: var(--surface);
     border: 1px solid var(--border);
@@ -69,12 +122,20 @@ body {
     margin-bottom: 26px;
 }
 
+/* FORM ELEMENTS */
+
 label {
     display: block;
     color: #E2E8F0;
     font-size: 13px;
     font-weight: 600;
     margin: 19px 0 9px;
+}
+
+.optional {
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 400;
 }
 
 input,
@@ -104,6 +165,8 @@ select option {
     background: var(--surface);
     color: var(--text);
 }
+
+/* BUTTONS */
 
 button {
     width: 100%;
@@ -136,6 +199,32 @@ button {
     background: #E2E8F0;
 }
 
+.back-button {
+    background: transparent;
+    color: var(--muted);
+    border: 1px solid var(--border);
+}
+
+.back-button:active {
+    background: #1E2D45;
+}
+
+.form-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.form-actions button {
+    flex: 1;
+}
+
+.form-actions .primary-button {
+    margin-top: 0;
+}
+
+/* SEPARATOR */
+
 .separator {
     display: flex;
     align-items: center;
@@ -152,6 +241,8 @@ button {
     height: 1px;
     background: var(--border);
 }
+
+/* LINKS AND FOOTER */
 
 .login-text {
     text-align: center;
@@ -171,9 +262,14 @@ button {
     text-decoration: underline;
 }
 
-.hidden {
-    display: none;
+.footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 11px;
+    margin-top: 28px;
 }
+
+/* INDEPENDENT LEARNER */
 
 #independent-message {
     background: #111C2E;
@@ -193,6 +289,14 @@ button {
     font-size: 13px;
     line-height: 1.6;
 }
+
+/* UTILITIES */
+
+.hidden {
+    display: none;
+}
+
+/* MOBILE */
 
 @media (max-width: 480px) {
     body {
