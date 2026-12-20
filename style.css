@@ -9,7 +9,6 @@
     --text: #17243A;
     --muted: #718096;
     --border: #E4E9F1;
-    --soft-blue: #EAF0FF;
     --danger: #C43D4B;
 }
 
@@ -153,7 +152,9 @@ input:focus, select:focus {
     box-shadow: 0 0 0 3px rgba(49, 89, 184, 0.09);
 }
 
-.primary-button, .secondary-button, .google-button {
+.primary-button,
+.secondary-button,
+.google-button {
     width: 100%;
     min-height: 47px;
     border-radius: 9px;
@@ -195,7 +196,8 @@ input:focus, select:focus {
     font-weight: 700;
 }
 
-.or-divider::before, .or-divider::after {
+.or-divider::before,
+.or-divider::after {
     content: "";
     height: 1px;
     flex: 1;
@@ -252,7 +254,7 @@ input:focus, select:focus {
     max-width: 1050px;
     min-height: 100vh;
     margin: 0 auto;
-    padding: 25px 25px 105px;
+    padding: 25px 25px 115px;
 }
 
 .dashboard-header {
@@ -314,7 +316,8 @@ input:focus, select:focus {
     margin-bottom: 17px;
 }
 
-.section-heading h2, .daily-goal h2 {
+.section-heading h2,
+.daily-goal h2 {
     font-family: 'Manrope', sans-serif;
     font-size: 19px;
     font-weight: 800;
@@ -397,17 +400,120 @@ input:focus, select:focus {
     line-height: 1.6;
 }
 
+/* PROFILE PAGE */
+
+.profile-page {
+    padding-top: 30px;
+}
+
+.profile-heading {
+    margin-bottom: 24px;
+}
+
+.profile-heading h2 {
+    margin-top: 9px;
+    font-family: 'Manrope', sans-serif;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.profile-heading > p:last-child {
+    margin-top: 7px;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.profile-card {
+    margin-bottom: 15px;
+    padding: 21px;
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    background: var(--surface);
+}
+
+.profile-card h3 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 16px;
+    font-weight: 800;
+}
+
+.profile-card > p {
+    margin-top: 6px;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.profile-card input:not([type="checkbox"]),
+.profile-card select {
+    margin-bottom: 5px;
+}
+
+.profile-card input:disabled {
+    background: #F1F3F7;
+    color: var(--muted);
+}
+
+.setting-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 17px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.setting-row input[type="checkbox"] {
+    width: 19px;
+    height: 19px;
+    min-height: auto;
+    accent-color: var(--primary);
+}
+
+.setting-button {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 14px;
+    padding: 12px 0;
+    border: none;
+    border-top: 1px solid var(--border);
+    background: transparent;
+    color: var(--text);
+    text-align: left;
+    font-size: 13px;
+}
+
+.setting-button span {
+    color: var(--muted);
+    font-size: 19px;
+}
+
+.profile-message {
+    color: var(--primary) !important;
+    font-size: 12px;
+}
+
+/* BOTTOM NAVIGATION */
+
 .bottom-navigation {
     position: fixed;
-    z-index: 10;
-    right: 0;
+    z-index: 9999;
     bottom: 0;
     left: 0;
+    right: 0;
     display: flex;
     justify-content: space-around;
-    padding: 10px 5px calc(10px + env(safe-area-inset-bottom));
+    align-items: center;
+    width: 100%;
+    min-height: 68px;
+    padding: 10px 5px;
+    padding-bottom: calc(10px + env(safe-area-inset-bottom));
     border-top: 1px solid var(--border);
-    background: rgba(255, 255, 255, 0.97);
+    background: var(--surface);
+    box-shadow: 0 -4px 14px rgba(24, 43, 75, 0.05);
 }
 
 .nav-item {
@@ -415,6 +521,7 @@ input:focus, select:focus {
     min-width: 55px;
     flex-direction: column;
     align-items: center;
+    justify-content: center;
     gap: 4px;
     border: none;
     background: transparent;
@@ -431,6 +538,35 @@ input:focus, select:focus {
     color: var(--primary);
 }
 
+/* DARK MODE */
+
+body.dark-mode {
+    --background: #111827;
+    --surface: #1D293B;
+    --text: #F1F5F9;
+    --muted: #A5B2C5;
+    --border: #344258;
+}
+
+body.dark-mode input,
+body.dark-mode select,
+body.dark-mode .google-button,
+body.dark-mode .secondary-button,
+body.dark-mode .icon-button {
+    background: var(--surface);
+    color: var(--text);
+}
+
+body.dark-mode .profile-card input:disabled {
+    background: #29364A;
+}
+
+body.dark-mode .progress {
+    background: #344258;
+}
+
+/* MOBILE */
+
 @media (max-width: 420px) {
     .auth-container {
         padding: 30px 15px 20px;
@@ -441,7 +577,7 @@ input:focus, select:focus {
     }
 
     .dashboard {
-        padding: 20px 16px 100px;
+        padding: 20px 16px 120px;
     }
 
     .dashboard-grid {
@@ -455,5 +591,9 @@ input:focus, select:focus {
 
     .dashboard-card h3 {
         font-size: 14px;
+    }
+
+    .nav-item {
+        min-width: 50px;
     }
 }
