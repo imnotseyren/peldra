@@ -28,12 +28,13 @@ const academicSettings = document.getElementById("academic-settings");
 const calendar = document.getElementById("calendar");
 const periodGroup = document.getElementById("period-group");
 const academicPeriod = document.getElementById("academic-period");
-const academicYear = document.getElementById("academic-year");
 
 const learningError = document.getElementById("learning-error");
 
 const profilePage = document.getElementById("profile-page");
 const homePage = document.getElementById("home-page");
+
+const topNavigation = document.getElementById("top-navigation");
 
 // TEMPORARY PROTOTYPE ACCOUNT DATA
 
@@ -58,24 +59,16 @@ const educationOptions = {
     ],
 
     "Elementary School": [
-        "Grade 1",
-        "Grade 2",
-        "Grade 3",
-        "Grade 4",
-        "Grade 5",
-        "Grade 6"
+        "Grade 1", "Grade 2", "Grade 3",
+        "Grade 4", "Grade 5", "Grade 6"
     ],
 
     "Junior High School": [
-        "Grade 7",
-        "Grade 8",
-        "Grade 9",
-        "Grade 10"
+        "Grade 7", "Grade 8", "Grade 9", "Grade 10"
     ],
 
     "Senior High School": [
-        "Grade 11",
-        "Grade 12"
+        "Grade 11", "Grade 12"
     ],
 
     "Technical-Vocational Education (TVET)": [
@@ -85,59 +78,27 @@ const educationOptions = {
     ],
 
     "College / University": [
-        "1st Year",
-        "2nd Year",
-        "3rd Year",
-        "4th Year",
-        "5th Year or above"
+        "1st Year", "2nd Year", "3rd Year",
+        "4th Year", "5th Year or above"
     ],
 
     "Postgraduate Education": [
-        "Master's",
-        "Doctorate",
-        "Postdoctoral",
-        "Other"
+        "Master's", "Doctorate", "Postdoctoral", "Other"
     ],
 
     "Professional Development": [
-        "Training",
-        "Certification",
-        "Other"
+        "Training", "Certification", "Other"
     ]
 };
 
 // ACADEMIC PERIOD OPTIONS
 
 const periodOptions = {
-    "Semester": [
-        "Semester 1",
-        "Semester 2",
-        "Summer"
-    ],
-
-    "Trimester": [
-        "Trimester 1",
-        "Trimester 2",
-        "Trimester 3"
-    ],
-
-    "Quarter": [
-        "Quarter 1",
-        "Quarter 2",
-        "Quarter 3",
-        "Quarter 4"
-    ],
-
-    "Term": [
-        "Term 1",
-        "Term 2",
-        "Term 3",
-        "Other"
-    ],
-
-    "Annual": [
-        "Full academic year"
-    ]
+    "Semester": ["Semester 1", "Semester 2", "Summer"],
+    "Trimester": ["Trimester 1", "Trimester 2", "Trimester 3"],
+    "Quarter": ["Quarter 1", "Quarter 2", "Quarter 3", "Quarter 4"],
+    "Term": ["Term 1", "Term 2", "Term 3", "Other"],
+    "Annual": ["Full academic year"]
 };
 
 // ========================================
@@ -175,10 +136,7 @@ accountForm.addEventListener("submit", function(event) {
     progressFill.style.width = "100%";
     stepLabel.textContent = "STEP 2 OF 2 — LEARNING PROFILE";
 
-    window.scrollTo({
-        top: 0,
-        behavior: "smooth"
-    });
+    window.scrollTo({ top: 0, behavior: "smooth" });
 });
 
 // ========================================
@@ -196,10 +154,7 @@ document.getElementById("back-button")
 
         learningError.textContent = "";
 
-        window.scrollTo({
-            top: 0,
-            behavior: "smooth"
-        });
+        window.scrollTo({ top: 0, behavior: "smooth" });
     });
 
 // ========================================
@@ -239,8 +194,8 @@ educationLevel.addEventListener("change", function() {
 
         gradeLevel.required = false;
         calendar.required = false;
-        academicYear.required = false;
-        academicPeriod.required = false;
+        document.getElementById("academic-year").required = false;
+        document.getElementById("academic-period").required = false;
 
         learningError.textContent = "";
         return;
@@ -252,7 +207,7 @@ educationLevel.addEventListener("change", function() {
 
     gradeLevel.required = true;
     calendar.required = true;
-    academicYear.required = true;
+    document.getElementById("academic-year").required = true;
 
     fillGradeOptions(gradeLevel, selectedLevel);
 
@@ -335,28 +290,28 @@ learningForm.addEventListener("submit", function(event) {
             return;
         }
 
-        if (!calendar.value || !academicYear.value.trim()) {
+        if (!calendar.value || !document.getElementById("academic-year").value.trim()) {
             learningError.textContent =
                 "Please complete your academic information.";
             return;
         }
 
-        if (
-            calendar.value !== "Flexible" &&
-            !academicPeriod.value
-        ) {
+        if (calendar.value !== "Flexible" && !academicPeriod.value) {
             learningError.textContent =
                 "Please select your academic period.";
             return;
         }
 
         userProfile.grade = gradeLevel.value;
+
         userProfile.school =
             document.getElementById("school").value.trim();
 
         userProfile.calendar = calendar.value;
         userProfile.period = academicPeriod.value;
-        userProfile.year = academicYear.value.trim();
+
+        userProfile.year =
+            document.getElementById("academic-year").value.trim();
     }
 
     showDashboard();
@@ -378,10 +333,7 @@ function showDashboard() {
 
     openDashboardSection("Home");
 
-    window.scrollTo({
-        top: 0,
-        behavior: "smooth"
-    });
+    window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
 // ========================================
@@ -401,10 +353,10 @@ function openDashboardSection(section) {
         );
     });
 
-    window.scrollTo({
-        top: 0,
-        behavior: "smooth"
-    });
+    // Always reveal navigation after changing sections.
+    topNavigation.classList.remove("nav-hidden");
+
+    window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
 document.querySelectorAll(".nav-item").forEach(function(button) {
@@ -421,6 +373,36 @@ document.querySelectorAll(".nav-item").forEach(function(button) {
         }
     });
 });
+
+// ========================================
+// SMART NAVIGATION — SCROLL DIRECTION
+// ========================================
+
+let lastScrollPosition = window.scrollY;
+
+window.addEventListener("scroll", function() {
+    if (dashboard.classList.contains("hidden")) {
+        return;
+    }
+
+    const currentScrollPosition = window.scrollY;
+    const scrollDifference = currentScrollPosition - lastScrollPosition;
+
+    // Keep navigation visible at the very top.
+    if (currentScrollPosition <= 5) {
+        topNavigation.classList.remove("nav-hidden");
+    }
+    // Scrolling down hides navigation.
+    else if (scrollDifference > 0) {
+        topNavigation.classList.add("nav-hidden");
+    }
+    // Scrolling up reveals navigation immediately.
+    else if (scrollDifference < 0) {
+        topNavigation.classList.remove("nav-hidden");
+    }
+
+    lastScrollPosition = currentScrollPosition;
+}, { passive: true });
 
 // PROFILE SHORTCUT
 
@@ -462,10 +444,8 @@ function loadProfileFields() {
     document.getElementById("profile-school").value =
         userProfile.school;
 
-    const profileCalendar =
-        document.getElementById("profile-calendar");
-
-    profileCalendar.value = userProfile.calendar;
+    document.getElementById("profile-calendar").value =
+        userProfile.calendar;
 
     updateProfilePeriod(userProfile.period);
 
@@ -496,6 +476,8 @@ function updateProfileEducationFields() {
         document.getElementById("profile-period").disabled = true;
         document.getElementById("profile-year").disabled = true;
     } else {
+        const previousGrade = profileGrade.value;
+
         profileGrade.disabled = false;
         document.getElementById("profile-school").disabled = false;
         document.getElementById("profile-calendar").disabled = false;
@@ -504,7 +486,8 @@ function updateProfileEducationFields() {
 
         fillGradeOptions(
             profileGrade,
-            selectedEducation
+            selectedEducation,
+            previousGrade
         );
     }
 
@@ -607,10 +590,7 @@ document.getElementById("save-profile")
                 return;
             }
 
-            if (
-                selectedCalendar !== "Flexible" &&
-                !selectedPeriod
-            ) {
+            if (selectedCalendar !== "Flexible" && !selectedPeriod) {
                 message.textContent =
                     "Please select your academic period.";
                 return;
@@ -640,7 +620,6 @@ document.getElementById("save-profile")
 
 document.getElementById("dark-mode-toggle")
     .addEventListener("change", function() {
-
         document.body.classList.toggle(
             "dark-mode",
             this.checked
@@ -653,7 +632,6 @@ document.getElementById("dark-mode-toggle")
 
 document.getElementById("google-button")
     .addEventListener("click", function() {
-
         alert(
             "Google sign-in will be connected when PELDRA has its authentication system."
         );
@@ -665,7 +643,6 @@ document.getElementById("google-button")
 
 document.getElementById("signin-link")
     .addEventListener("click", function(event) {
-
         event.preventDefault();
 
         alert(
@@ -679,7 +656,6 @@ document.getElementById("signin-link")
 
 document.getElementById("privacy-button")
     .addEventListener("click", function() {
-
         alert(
             "Privacy settings will be developed in a future update."
         );
@@ -687,7 +663,6 @@ document.getElementById("privacy-button")
 
 document.getElementById("password-button")
     .addEventListener("click", function() {
-
         alert(
             "Password and security settings will be developed in a future update."
         );
@@ -699,9 +674,7 @@ document.getElementById("password-button")
 
 document.querySelectorAll(".dashboard-card")
     .forEach(function(card) {
-
         card.addEventListener("click", function() {
-
             alert(
                 card.dataset.section +
                 " will be developed in the next stage of PELDRA."
