@@ -5,625 +5,1034 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#F4F6FA">
+
   <title>PELDRA | Learn Without Limits</title>
+
+  <meta name="description" content="PELDRA — Platform for Education, Learning, Development, Research & Achievement. Learn. Develop. Discover. Achieve.">
+
   <link rel="stylesheet" href="style.css">
+
+  <script src="script.js" defer></script>
+  <script src="learning-center.js" defer></script>
 </head>
+
 <body>
 
-<!-- REGISTRATION -->
-<main id="registration" class="auth-container">
-  <header class="brand">
-    <h1>PELDRA</h1>
-    <p>Platform for Education, Learning, Development, Research & Achievement</p>
-    <span>LEARN. DEVELOP. DISCOVER. ACHIEVE.</span>
+<!-- =====================================================
+     PELDRA
+     Platform for Education, Learning, Development,
+     Research & Achievement
+     ===================================================== -->
+
+
+<!-- =====================================================
+     1. REGISTRATION
+     ===================================================== -->
+
+<main id="registration" class="registration-container">
+
+  <header class="registration-header">
+    <a href="#" class="brand-logo">
+      PELDRA
+    </a>
+
+    <p class="brand-motto">
+      Learn. Develop. Discover. Achieve.
+    </p>
   </header>
 
-  <section class="auth-card">
-    <div class="progress">
-      <div id="progress-fill"></div>
+
+  <!-- ACCOUNT CREATION -->
+
+  <section id="account-step" class="registration-card">
+
+    <div class="registration-heading">
+      <span class="eyebrow">GET STARTED</span>
+      <h1>Create your account</h1>
+      <p>Start your learning journey with PELDRA.</p>
     </div>
 
-    <p id="step-label" class="eyebrow">STEP 1 OF 2 — ACCOUNT</p>
-
-    <!-- STEP 1 -->
     <form id="account-form">
-      <div class="form-heading">
-        <h2>Create your account</h2>
-        <p>Start your learning journey with PELDRA.</p>
+
+      <div class="form-group">
+        <label for="full-name">Full name</label>
+        <input
+          type="text"
+          id="full-name"
+          name="fullName"
+          placeholder="Enter your full name"
+          autocomplete="name"
+          required
+        >
       </div>
 
-      <label for="full-name">Full name</label>
-      <input id="full-name" type="text" placeholder="Enter your full name" required>
+      <div class="form-group">
+        <label for="email">Email address</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="Enter your email"
+          autocomplete="email"
+          required
+        >
+      </div>
 
-      <label for="email">Email address</label>
-      <input id="email" type="email" placeholder="you@example.com" required>
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          placeholder="Create a password"
+          autocomplete="new-password"
+          minlength="8"
+          required
+        >
+        <small>At least 8 characters.</small>
+      </div>
 
-      <label for="password">Password</label>
-      <input id="password" type="password" minlength="8"
-        placeholder="At least 8 characters" required>
+      <div class="form-group">
+        <label for="confirm-password">Confirm password</label>
+        <input
+          type="password"
+          id="confirm-password"
+          name="confirmPassword"
+          placeholder="Confirm your password"
+          autocomplete="new-password"
+          required
+        >
+      </div>
 
-      <label for="confirm-password">Confirm password</label>
-      <input id="confirm-password" type="password"
-        placeholder="Enter your password again" required>
+      <p id="account-error" class="form-message" role="alert"></p>
 
-      <p id="password-error" class="error" aria-live="polite"></p>
+      <div class="terms-agreement">
+        <label class="checkbox-label">
+          <input
+            type="checkbox"
+            id="terms-acceptance"
+            required
+          >
+          <span>
+            I have read and agree to the
+            <a href="#terms" data-open="page-terms">Terms and Conditions</a>
+            and
+            <a href="#privacy" data-open="page-privacy">Privacy Policy</a>.
+          </span>
+        </label>
+      </div>
 
-      <button class="primary-button" type="submit">Continue</button>
-
-      <div class="or-divider">OR</div>
-
-      <button class="secondary-button" type="button">
-        Continue with Google
+      <button type="submit" class="primary-button">
+        Continue
       </button>
 
-      <p class="signin-text">
-        Already have an account? <a href="#">Sign in</a>
-      </p>
     </form>
 
-    <!-- STEP 2 -->
-    <form id="learning-form" class="hidden">
-      <div class="form-heading">
-        <h2>Your learning profile</h2>
-        <p>Help us personalize your experience.</p>
+    <p class="registration-note">
+      This is currently a demonstration account system.
+      Do not use a real password.
+    </p>
+
+  </section>
+
+
+  <!-- LEARNING SETUP -->
+
+  <section id="learning-step" class="registration-card hidden">
+
+    <div class="registration-heading">
+      <span class="eyebrow">PERSONALIZE YOUR EXPERIENCE</span>
+      <h1>Set up your learning profile</h1>
+      <p>Help us organize your educational experience.</p>
+    </div>
+
+    <form id="learning-form">
+
+      <div class="form-group">
+        <label for="education-level">Education level</label>
+
+        <select id="education-level" required>
+          <option value="">Select your education level</option>
+          <option value="Early Childhood Education">Early Childhood Education</option>
+          <option value="Elementary School">Elementary School</option>
+          <option value="Junior High School">Junior High School</option>
+          <option value="Senior High School">Senior High School</option>
+          <option value="Technical-Vocational Education (TVET)">Technical-Vocational Education (TVET)</option>
+          <option value="College / University">College / University</option>
+          <option value="Postgraduate Education">Postgraduate Education</option>
+          <option value="Professional Development">Professional Development</option>
+          <option value="Independent Learner">Independent Learner</option>
+        </select>
       </div>
 
-      <label for="education-level">Education level</label>
-      <select id="education-level" required>
-        <option value="">Select education level</option>
-        <option>Early Childhood Education</option>
-        <option>Elementary School</option>
-        <option>Junior High School</option>
-        <option>Senior High School</option>
-        <option>Technical-Vocational Education (TVET)</option>
-        <option>College / University</option>
-        <option>Postgraduate Education</option>
-        <option>Professional Development</option>
-        <option>Independent Learner</option>
-      </select>
+      <div class="form-group">
+        <label for="grade">Grade or learning level</label>
 
-      <div id="grade-group">
-        <label for="grade-level">Grade / Year / Program</label>
-        <select id="grade-level" required disabled>
+        <select id="grade">
           <option value="">Select your level</option>
         </select>
       </div>
 
-      <div id="school-group">
-        <label for="school">
-          School / Institution <span class="muted">(Optional)</span>
-        </label>
-        <input id="school" type="text" placeholder="Your school or institution">
+      <div class="form-group" id="school-group">
+        <label for="school">School or institution</label>
+        <input
+          type="text"
+          id="school"
+          placeholder="Enter your school (optional)"
+        >
       </div>
 
-      <div id="academic-settings">
+      <div class="form-group">
         <label for="calendar">Academic calendar</label>
+
         <select id="calendar">
-          <option value="">Select calendar</option>
-          <option>Semester</option>
-          <option>Trimester</option>
-          <option>Quarter</option>
-          <option>Term</option>
-          <option>Annual</option>
-          <option>Flexible</option>
+          <option value="">Select calendar system</option>
+          <option value="Semester">Semester</option>
+          <option value="Trimester">Trimester</option>
+          <option value="Quarter">Quarter</option>
+          <option value="Term">Term</option>
+          <option value="Annual">Annual</option>
+          <option value="Flexible">Flexible / Self-paced</option>
         </select>
-
-        <div id="period-group">
-          <label for="academic-period">Academic period</label>
-          <select id="academic-period">
-            <option value="">Select period</option>
-          </select>
-        </div>
-
-        <label for="academic-year">Academic year</label>
-        <input id="academic-year" type="text"
-          placeholder="Example: 2026–2027">
       </div>
 
-      <p id="learning-error" class="error" aria-live="polite"></p>
+      <div class="form-group">
+        <label for="academic-period">Current academic period</label>
 
-      <div class="button-row">
-        <button id="back-button" class="secondary-button" type="button">
+        <select id="academic-period">
+          <option value="">Select academic period</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="academic-year">Academic year</label>
+
+        <input
+          type="text"
+          id="academic-year"
+          placeholder="Example: 2026–2027"
+        >
+      </div>
+
+      <p id="learning-error" class="form-message" role="alert"></p>
+
+      <div class="form-actions">
+        <button
+          type="button"
+          id="back-button"
+          class="secondary-button"
+        >
           Back
         </button>
 
-        <button class="primary-button" type="submit">
-          Complete registration
+        <button type="submit" class="primary-button">
+          Complete setup
         </button>
       </div>
+
     </form>
+
   </section>
 
-  <footer>© 2026 PELDRA. Learn without limits.</footer>
 </main>
 
-<!-- APPLICATION -->
-<main id="dashboard" class="dashboard hidden">
 
-  <header class="app-header">
-    <div class="brand-small">PELDRA</div>
+<!-- =====================================================
+     2. MAIN DASHBOARD
+     ===================================================== -->
 
-    <div class="header-actions">
-      <button class="icon-button" type="button" aria-label="Notifications">♧</button>
-      <button class="icon-button" type="button"
-        data-open="Profile" aria-label="Profile">◉</button>
-    </div>
-  </header>
+<div id="dashboard" class="dashboard hidden">
 
-  <nav class="top-navigation" id="top-navigation">
-    <button class="nav-item active" data-open="Home">⌂<span>Home</span></button>
-    <button class="nav-item" data-open="Learning Center">▤<span>Learn</span></button>
-    <button class="nav-item" data-open="Quizzes">✓<span>Quizzes</span></button>
-    <button class="nav-item" data-open="Profile">◉<span>Profile</span></button>
-    <button class="nav-item" data-open="My Journey">↗<span>Journey</span></button>
-  </nav>
+  <!-- SIDEBAR -->
 
-  <!-- HOME -->
-  <section id="page-home" class="page">
-    <div class="welcome-section">
-      <p class="eyebrow">YOUR LEARNING SPACE</p>
-      <h1 id="welcome-heading">Welcome to PELDRA!</h1>
-      <p>Ready to continue learning?</p>
+  <aside id="sidebar" class="sidebar">
+
+    <div class="sidebar-brand">
+      <a href="#" class="brand-logo">PELDRA</a>
+      <span>Learning Platform</span>
     </div>
 
-    <div class="section-heading">
-      <h2>Explore PELDRA</h2>
-      <p>Everything you need to keep learning.</p>
-    </div>
+    <nav class="sidebar-navigation" aria-label="Main navigation">
 
-    <div class="dashboard-grid">
-      <button class="dashboard-card" data-open="Learning Center">
-        <span class="card-number">01</span>
-        <h3>Learning Center</h3>
-        <p>Explore subjects, lessons, and new topics.</p>
-        <span class="card-link">Explore learning →</span>
+      <p class="navigation-label">MAIN</p>
+
+      <button class="nav-item active" data-open="page-home">
+        <span class="nav-icon">⌂</span>
+        <span>Home</span>
       </button>
 
-      <button class="dashboard-card" data-open="Reviewers">
-        <span class="card-number">02</span>
-        <h3>Reviewers</h3>
-        <p>Access notes, summaries, and study materials.</p>
-        <span class="card-link">View materials →</span>
+      <button class="nav-item" data-open="page-learning-center">
+        <span class="nav-icon">▤</span>
+        <span>001 · Learning Center</span>
       </button>
 
-      <button class="dashboard-card" data-open="Quizzes">
-        <span class="card-number">03</span>
-        <h3>Quizzes</h3>
-        <p>Practice your knowledge and test yourself.</p>
-        <span class="card-link">Start practicing →</span>
+      <button class="nav-item" data-open="page-reviewers">
+        <span class="nav-icon">▣</span>
+        <span>002 · Reviewers</span>
       </button>
 
-      <button class="dashboard-card" data-open="My Progress">
-        <span class="card-number">04</span>
-        <h3>My Progress</h3>
-        <p>Review your scores and learning progress.</p>
-        <span class="card-link">View progress →</span>
+      <button class="nav-item" data-open="page-quizzes">
+        <span class="nav-icon">✓</span>
+        <span>003 · Quizzes</span>
       </button>
+
+      <button class="nav-item" data-open="page-progress">
+        <span class="nav-icon">▥</span>
+        <span>004 · My Progress</span>
+      </button>
+
+      <p class="navigation-label">PERSONAL</p>
+
+      <button class="nav-item" data-open="page-journey">
+        <span class="nav-icon">↗</span>
+        <span>My Journey</span>
+      </button>
+
+      <button class="nav-item" data-open="page-profile">
+        <span class="nav-icon">◉</span>
+        <span>Profile & Settings</span>
+      </button>
+
+      <p class="navigation-label">INFORMATION</p>
+
+      <button class="nav-item" data-open="page-terms">
+        <span class="nav-icon">§</span>
+        <span>Terms and Conditions</span>
+      </button>
+
+      <button class="nav-item" data-open="page-privacy">
+        <span class="nav-icon">◇</span>
+        <span>Privacy Policy</span>
+      </button>
+
+    </nav>
+
+    <div class="sidebar-footer">
+      <p>PELDRA</p>
+      <small>Learn. Develop. Discover. Achieve.</small>
+      <small>Demonstration Version</small>
     </div>
 
-    <section class="daily-goal">
-      <p class="eyebrow">BUILD YOUR ROUTINE</p>
-      <h2>Daily Learning Goal</h2>
-      <p>Make time for learning every day. Small steps lead to progress.</p>
-      <div class="goal-placeholder"><span></span></div>
-      <small>Your learning activity will appear here.</small>
-    </section>
-  </section>
+  </aside>
 
-  <!-- LEARNING CENTER -->
-  <section id="page-learning" class="page hidden">
-    <div class="page-heading">
-      <p class="eyebrow">001 · EXPLORE AND DISCOVER</p>
-      <h1>Learning Center</h1>
-      <p>Discover subjects, explore topics, and build your knowledge.</p>
-    </div>
 
-    <div id="learning-home">
-      <div class="search-box">
-        <span>⌕</span>
-        <input id="global-search" type="search"
-          placeholder="Search any subject, topic, or lesson..."
-          autocomplete="off">
+  <!-- MAIN CONTENT -->
+
+  <main class="dashboard-main">
+
+    <!-- TOP BAR -->
+
+    <header class="topbar">
+
+      <button
+        type="button"
+        id="menu-toggle"
+        class="icon-button"
+        aria-label="Toggle navigation"
+      >
+        ☰
+      </button>
+
+      <div class="topbar-title">
+        <span>PELDRA</span>
       </div>
 
-      <div id="global-search-results" class="learning-results hidden"></div>
+      <div class="topbar-actions">
+
+        <button
+          type="button"
+          id="home-button"
+          class="secondary-button"
+          data-open="page-home"
+        >
+          Home
+        </button>
+
+      </div>
+
+    </header>
+
+
+    <!-- ===============================================
+         HOME
+         =============================================== -->
+
+    <section id="page-home" class="page">
+
+      <div class="page-heading">
+        <span class="eyebrow">DASHBOARD</span>
+        <h1 id="welcome-heading">Welcome to PELDRA</h1>
+        <p>Continue learning, developing, and discovering.</p>
+      </div>
+
+      <div class="home-overview">
+
+        <article class="welcome-panel">
+          <span class="eyebrow">YOUR LEARNING SPACE</span>
+          <h2>Learn without limits.</h2>
+          <p>
+            Explore subjects, understand new concepts,
+            practice your knowledge, and track your progress.
+          </p>
+
+          <button
+            type="button"
+            class="primary-button"
+            data-open="page-learning-center"
+          >
+            Explore Learning Center
+          </button>
+        </article>
+
+      </div>
 
       <div class="section-heading">
-        <h2>Explore Subjects</h2>
-        <p>Choose a subject to explore its topics and lessons.</p>
+        <h2>Your learning tools</h2>
+        <p>Access the main PELDRA systems.</p>
       </div>
 
-      <div id="subject-grid" class="subject-grid"></div>
+      <div class="feature-grid">
 
-      <section class="learning-info">
-        <h2>Learn at your own pace</h2>
+        <article class="feature-card">
+          <span class="feature-number">001</span>
+          <h3>Learning Center</h3>
+          <p>Explore subjects, topics, and individual lessons.</p>
+          <button data-open="page-learning-center" class="text-button">
+            Open Learning Center →
+          </button>
+        </article>
+
+        <article class="feature-card">
+          <span class="feature-number">002</span>
+          <h3>Reviewers</h3>
+          <p>Organize notes and study materials.</p>
+          <button data-open="page-reviewers" class="text-button">
+            Open Reviewers →
+          </button>
+        </article>
+
+        <article class="feature-card">
+          <span class="feature-number">003</span>
+          <h3>Quizzes</h3>
+          <p>Practice and check your understanding.</p>
+          <button data-open="page-quizzes" class="text-button">
+            Open Quizzes →
+          </button>
+        </article>
+
+        <article class="feature-card">
+          <span class="feature-number">004</span>
+          <h3>My Progress</h3>
+          <p>Review your learning activity and achievements.</p>
+          <button data-open="page-progress" class="text-button">
+            View Progress →
+          </button>
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- ===============================================
+         001 · LEARNING CENTER
+         =============================================== -->
+
+    <section id="page-learning-center" class="page hidden">
+
+      <div class="page-heading">
+        <span class="eyebrow">001 · EDUCATIONAL LIBRARY</span>
+        <h1>Learning Center</h1>
         <p>
-          Explore different fields of knowledge, discover new topics,
-          and develop your understanding one lesson at a time.
+          Discover subjects, explore topics, and study individual lessons.
         </p>
-      </section>
-
-      <section class="ai-panel">
-        <div class="ai-header">
-          <div class="ai-avatar">S</div>
-          <div>
-            <strong>SERYEN AI</strong>
-            <small>Learning assistant</small>
-          </div>
-          <span class="online-dot"></span>
-        </div>
-
-        <h3>Need help understanding something?</h3>
-        <p>Ask SERYEN AI to explain a concept, simplify a topic, or guide your learning.</p>
-
-        <div class="ai-suggestions">
-          <span>Explain a topic</span>
-          <span>Give me an example</span>
-          <span>Help me understand</span>
-        </div>
-
-        <div class="ai-input">
-          <input placeholder="Ask SERYEN AI..." disabled>
-          <button disabled>↑</button>
-        </div>
-
-        <small class="prototype-note">AI interface preview · Responses not connected yet</small>
-      </section>
-    </div>
-
-    <div id="learning-detail" class="hidden">
-      <button id="learning-back" class="back-link" type="button">← Back</button>
-      <div id="learning-detail-content"></div>
-    </div>
-  </section>
-
-  <!-- REVIEWERS -->
-  <section id="page-reviewers" class="page hidden">
-    <div class="page-heading">
-      <p class="eyebrow">002 · STUDY AND REVIEW</p>
-      <h1>Reviewers</h1>
-      <p>Your organized space for notes, summaries, and study materials.</p>
-    </div>
-
-    <div class="search-box">
-      <span>⌕</span>
-      <input placeholder="Search reviewers and study materials...">
-    </div>
-
-    <div class="filter-row">
-      <span class="filter-active">All materials</span>
-      <span>My subjects</span>
-      <span>Saved</span>
-    </div>
-
-    <div class="section-heading">
-      <h2>Study Library</h2>
-      <p>Explore learning materials by subject.</p>
-    </div>
-
-    <div class="reviewer-grid">
-      <article class="material-card">
-        <div class="material-top"><span class="material-icon">∑</span><span class="material-type">STUDY NOTES</span></div>
-        <h3>Mathematics</h3>
-        <p>Equations, algebra, geometry, and problem-solving notes.</p>
-        <div class="material-meta">Subject collection <span>→</span></div>
-      </article>
-
-      <article class="material-card">
-        <div class="material-top"><span class="material-icon">⚛</span><span class="material-type">REVIEWER</span></div>
-        <h3>Science</h3>
-        <p>Key concepts, definitions, diagrams, and explanations.</p>
-        <div class="material-meta">Subject collection <span>→</span></div>
-      </article>
-
-      <article class="material-card">
-        <div class="material-top"><span class="material-icon">文</span><span class="material-type">SUMMARIES</span></div>
-        <h3>Languages</h3>
-        <p>Grammar, vocabulary, reading, and writing materials.</p>
-        <div class="material-meta">Subject collection <span>→</span></div>
-      </article>
-
-      <article class="material-card">
-        <div class="material-top"><span class="material-icon">⌂</span><span class="material-type">STUDY NOTES</span></div>
-        <h3>Humanities</h3>
-        <p>History, geography, society, and important events.</p>
-        <div class="material-meta">Subject collection <span>→</span></div>
-      </article>
-
-      <article class="material-card">
-        <div class="material-top"><span class="material-icon">⌘</span><span class="material-type">REFERENCE</span></div>
-        <h3>Technology</h3>
-        <p>Computing, programming, and digital technology.</p>
-        <div class="material-meta">Subject collection <span>→</span></div>
-      </article>
-
-      <article class="material-card">
-        <div class="material-top"><span class="material-icon">◇</span><span class="material-type">STUDY NOTES</span></div>
-        <h3>Arts & Culture</h3>
-        <p>Art forms, cultural traditions, and creative concepts.</p>
-        <div class="material-meta">Subject collection <span>→</span></div>
-      </article>
-    </div>
-
-    <div class="section-heading spaced">
-      <h2>Study tools</h2>
-      <p>Tools to help organize your learning.</p>
-    </div>
-
-    <div class="tool-grid">
-      <div class="tool-card"><strong>▤</strong><h3>Summaries</h3><p>Condensed explanations of important concepts.</p></div>
-      <div class="tool-card"><strong>▧</strong><h3>Key Terms</h3><p>Definitions and important vocabulary.</p></div>
-      <div class="tool-card"><strong>◇</strong><h3>Flashcards</h3><p>Quick study prompts and concept review.</p></div>
-    </div>
-
-    <section class="ai-panel">
-      <div class="ai-header">
-        <div class="ai-avatar">S</div>
-        <div><strong>SERYEN AI</strong><small>Study assistant</small></div>
-        <span class="online-dot"></span>
       </div>
-      <h3>Make studying easier.</h3>
-      <p>Ask SERYEN AI to summarize notes, explain terms, or help you prepare for an exam.</p>
-      <div class="ai-suggestions">
-        <span>Summarize my notes</span>
-        <span>Explain a term</span>
-        <span>Create flashcards</span>
+
+      <div class="learning-search-area">
+
+        <label for="learning-search">
+          Search the Learning Center
+        </label>
+
+        <input
+          type="search"
+          id="learning-search"
+          placeholder="Search subjects, topics, or lessons..."
+          autocomplete="off"
+        >
+
+        <p class="search-hint">
+          You can search even when you don't know the exact lesson title.
+        </p>
+
       </div>
-      <div class="ai-input">
-        <input placeholder="Ask SERYEN AI..." disabled>
-        <button disabled>↑</button>
+
+      <div id="learning-breadcrumb" class="learning-breadcrumb">
+        <button type="button" id="learning-home">
+          All Subjects
+        </button>
       </div>
-      <small class="prototype-note">AI interface preview · Responses not connected yet</small>
+
+      <div id="learning-results" class="learning-results">
+
+        <div id="learning-subjects"></div>
+
+        <div id="learning-topics"></div>
+
+        <div id="learning-lessons"></div>
+
+        <article id="learning-lesson-content" class="hidden"></article>
+
+      </div>
+
+      <div id="learning-empty" class="empty-state hidden">
+        <h3>No results found</h3>
+        <p>Try another search term.</p>
+      </div>
+
+      <div id="learning-status" class="learning-status"></div>
+
     </section>
-  </section>
 
-  <!-- QUIZZES -->
-  <section id="page-quizzes" class="page hidden">
-    <div class="page-heading">
-      <p class="eyebrow">003 · PRACTICE AND APPLY</p>
-      <h1>Quizzes</h1>
-      <p>Test your understanding and strengthen what you have learned.</p>
-    </div>
 
-    <div class="quiz-feature">
-      <div>
-        <p class="eyebrow">YOUR NEXT STEP</p>
-        <h2>Ready to challenge yourself?</h2>
-        <p>Choose a subject and practice at your own pace.</p>
+    <!-- ===============================================
+         002 · REVIEWERS
+         =============================================== -->
+
+    <section id="page-reviewers" class="page hidden">
+
+      <div class="page-heading">
+        <span class="eyebrow">002 · STUDY MATERIALS</span>
+        <h1>Reviewers</h1>
+        <p>Organize and review your educational materials.</p>
       </div>
-      <span class="feature-symbol">✓</span>
-    </div>
 
-    <div class="section-heading">
-      <h2>Explore Quizzes</h2>
-      <p>Choose a subject to see available practice sets.</p>
-    </div>
+      <div class="reviewer-toolbar">
+        <input
+          type="search"
+          id="reviewer-search"
+          placeholder="Search your reviewers..."
+        >
 
-    <div class="quiz-grid">
-      <article class="quiz-card">
-        <span class="quiz-subject">MATHEMATICS</span>
-        <h3>Algebra Basics</h3>
-        <p>Variables, expressions, and linear equations.</p>
-        <div class="quiz-meta"><span>Beginner</span><span>10 questions</span></div>
-        <button class="outline-button" disabled>View quiz →</button>
-      </article>
-
-      <article class="quiz-card">
-        <span class="quiz-subject">SCIENCE</span>
-        <h3>Cells and Organisms</h3>
-        <p>Cell structures and basic life science concepts.</p>
-        <div class="quiz-meta"><span>Beginner</span><span>10 questions</span></div>
-        <button class="outline-button" disabled>View quiz →</button>
-      </article>
-
-      <article class="quiz-card">
-        <span class="quiz-subject">HUMANITIES</span>
-        <h3>Historical Sources</h3>
-        <p>Primary sources, secondary sources, and evidence.</p>
-        <div class="quiz-meta"><span>Intermediate</span><span>10 questions</span></div>
-        <button class="outline-button" disabled>View quiz →</button>
-      </article>
-
-      <article class="quiz-card">
-        <span class="quiz-subject">TECHNOLOGY</span>
-        <h3>Programming Fundamentals</h3>
-        <p>Algorithms, variables, and basic programming.</p>
-        <div class="quiz-meta"><span>Beginner</span><span>10 questions</span></div>
-        <button class="outline-button" disabled>View quiz →</button>
-      </article>
-    </div>
-
-    <div class="section-heading spaced">
-      <h2>Quiz activity</h2>
-      <p>Your recent attempts and results will appear here.</p>
-    </div>
-
-    <div class="empty-panel">
-      <div class="empty-icon">▤</div>
-      <h3>No quiz attempts yet</h3>
-      <p>Once you complete quizzes, your results and history will be displayed here.</p>
-    </div>
-
-    <section class="ai-panel">
-      <div class="ai-header">
-        <div class="ai-avatar">S</div>
-        <div><strong>SERYEN AI</strong><small>Quiz assistant</small></div>
-        <span class="online-dot"></span>
+        <button type="button" id="add-reviewer" class="primary-button">
+          Create Reviewer
+        </button>
       </div>
-      <h3>Learn from every question.</h3>
-      <p>SERYEN AI can help explain concepts, clarify mistakes, and guide you through difficult questions.</p>
-      <div class="ai-suggestions">
-        <span>Give me a hint</span>
-        <span>Explain an answer</span>
-        <span>Review a topic</span>
-      </div>
-      <div class="ai-input">
-        <input placeholder="Ask SERYEN AI..." disabled>
-        <button disabled>↑</button>
-      </div>
-      <small class="prototype-note">AI interface preview · Responses not connected yet</small>
+
+      <form id="reviewer-form" class="content-form hidden">
+
+        <h2>Create a reviewer</h2>
+
+        <div class="form-group">
+          <label for="reviewer-title">Title</label>
+          <input
+            type="text"
+            id="reviewer-title"
+            placeholder="Reviewer title"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="reviewer-subject">Subject</label>
+          <input
+            type="text"
+            id="reviewer-subject"
+            placeholder="Subject"
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="reviewer-content">Content</label>
+          <textarea
+            id="reviewer-content"
+            rows="8"
+            placeholder="Write your notes..."
+            required
+          ></textarea>
+        </div>
+
+        <div class="form-actions">
+          <button type="button" id="cancel-reviewer" class="secondary-button">
+            Cancel
+          </button>
+          <button type="submit" class="primary-button">
+            Save Reviewer
+          </button>
+        </div>
+
+      </form>
+
+      <div id="reviewer-list" class="content-list"></div>
+
     </section>
-  </section>
 
-  <!-- MY PROGRESS -->
-  <section id="page-progress" class="page hidden">
-    <div class="page-heading">
-      <p class="eyebrow">004 · YOUR LEARNING RECORD</p>
-      <h1>My Progress</h1>
-      <p>See your learning activity, achievements, and development over time.</p>
-    </div>
 
-    <div class="progress-overview">
-      <div><span class="stat-label">LESSONS COMPLETED</span><strong>—</strong><small>Activity will appear here</small></div>
-      <div><span class="stat-label">QUIZZES COMPLETED</span><strong>—</strong><small>Attempts will appear here</small></div>
-      <div><span class="stat-label">AVERAGE SCORE</span><strong>—</strong><small>Results will appear here</small></div>
-    </div>
+    <!-- ===============================================
+         003 · QUIZZES
+         =============================================== -->
 
-    <div class="section-heading spaced">
-      <h2>Learning activity</h2>
-      <p>A view of your learning over time.</p>
-    </div>
+    <section id="page-quizzes" class="page hidden">
 
-    <div class="chart-panel">
-      <div class="chart-heading">
-        <div><h3>Activity overview</h3><p>Learning activity will be tracked here.</p></div>
-        <span class="chart-period">Overview</span>
+      <div class="page-heading">
+        <span class="eyebrow">003 · KNOWLEDGE CHECK</span>
+        <h1>Quizzes</h1>
+        <p>Practice what you have learned.</p>
       </div>
-      <div class="chart-placeholder">
-        <div class="chart-lines"><span></span><span></span><span></span><span></span></div>
-        <div class="chart-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+      <div class="quiz-setup">
+
+        <div class="form-group">
+          <label for="quiz-topic">Quiz topic</label>
+          <input
+            type="text"
+            id="quiz-topic"
+            placeholder="Enter a topic"
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="quiz-question-count">Number of questions</label>
+          <select id="quiz-question-count">
+            <option value="5">5 questions</option>
+            <option value="10">10 questions</option>
+            <option value="15">15 questions</option>
+            <option value="20">20 questions</option>
+          </select>
+        </div>
+
+        <button type="button" id="start-quiz" class="primary-button">
+          Start Quiz
+        </button>
+
       </div>
-      <div class="chart-labels">
-        <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+
+      <div id="quiz-area" class="quiz-area hidden">
+
+        <div class="quiz-progress">
+          <span id="quiz-question-number">Question 1</span>
+          <span id="quiz-score">Score: 0</span>
+        </div>
+
+        <h2 id="quiz-question"></h2>
+
+        <div id="quiz-options" class="quiz-options"></div>
+
+        <p id="quiz-feedback" class="quiz-feedback" role="status"></p>
+
+        <button type="button" id="next-question" class="primary-button hidden">
+          Next Question
+        </button>
+
       </div>
-    </div>
 
-    <div class="section-heading spaced">
-      <h2>Subject performance</h2>
-      <p>Track your learning across different subjects.</p>
-    </div>
+      <div id="quiz-results" class="quiz-results hidden">
+        <h2>Quiz completed</h2>
+        <p id="quiz-final-score"></p>
+        <button type="button" id="restart-quiz" class="primary-button">
+          Try Again
+        </button>
+      </div>
 
-    <div class="performance-panel">
-      <div class="performance-row"><span>Mathematics</span><div class="empty-track"></div><small>—</small></div>
-      <div class="performance-row"><span>Science</span><div class="empty-track"></div><small>—</small></div>
-      <div class="performance-row"><span>Languages</span><div class="empty-track"></div><small>—</small></div>
-      <div class="performance-row"><span>Humanities</span><div class="empty-track"></div><small>—</small></div>
-      <div class="performance-row"><span>Technology</span><div class="empty-track"></div><small>—</small></div>
-    </div>
+    </section>
 
-    <div class="two-panels">
-      <div class="mini-panel"><span class="panel-icon">◇</span><h3>Achievements</h3><p>Your learning milestones and achievements will appear here.</p></div>
-      <div class="mini-panel"><span class="panel-icon">↗</span><h3>Learning history</h3><p>Review completed lessons, activities, and past results.</p></div>
-    </div>
-  </section>
 
-  <!-- MY JOURNEY -->
-  <section id="page-journey" class="page hidden">
-    <div class="page-heading">
-      <p class="eyebrow">YOUR LONG-TERM LEARNING STORY</p>
-      <h1>My Journey</h1>
-      <p>Your education has milestones. Your learning has no finish line.</p>
-    </div>
+    <!-- ===============================================
+         004 · MY PROGRESS
+         =============================================== -->
 
-    <div class="journey-card">
-      <span class="journey-icon">↗</span>
-      <h2>Your journey starts here.</h2>
-      <p>Your academic milestones, learning history, and achievements will be collected in this space.</p>
-    </div>
+    <section id="page-progress" class="page hidden">
 
-    <div class="section-heading spaced">
-      <h2>Academic history</h2>
-      <p>Your previous learning stages will remain part of your journey.</p>
-    </div>
+      <div class="page-heading">
+        <span class="eyebrow">004 · LEARNING RECORD</span>
+        <h1>My Progress</h1>
+        <p>See your learning activity and development.</p>
+      </div>
 
-    <div class="empty-panel">
-      <h3>No academic history yet</h3>
-      <p>Your learning milestones will appear here as you progress.</p>
-    </div>
-  </section>
+      <div class="progress-grid">
 
-  <!-- PROFILE -->
-  <section id="page-profile" class="page hidden">
-    <div class="page-heading">
-      <p class="eyebrow">YOUR ACCOUNT</p>
-      <h1>Profile & Settings</h1>
-      <p>Manage your personal information and learning preferences.</p>
-    </div>
+        <article class="progress-card">
+          <span class="eyebrow">LESSONS COMPLETED</span>
+          <h2 id="lessons-completed">0</h2>
+        </article>
 
-    <div class="profile-card">
-      <h3>Personal Information</h3>
-      <p>Your basic account details.</p>
+        <article class="progress-card">
+          <span class="eyebrow">QUIZZES COMPLETED</span>
+          <h2 id="quizzes-completed">0</h2>
+        </article>
 
-      <label for="profile-name">Full name</label>
-      <input id="profile-name" placeholder="Your full name">
+        <article class="progress-card">
+          <span class="eyebrow">REVIEWERS CREATED</span>
+          <h2 id="reviewers-created">0</h2>
+        </article>
 
-      <label for="profile-email">Email address</label>
-      <input id="profile-email" disabled>
-    </div>
+      </div>
 
-    <div class="profile-card">
-      <h3>Learning Profile</h3>
-      <p>Your current education information.</p>
+      <div class="section-heading">
+        <h2>Learning activity</h2>
+      </div>
 
-      <label for="profile-education">Education level</label>
-      <select id="profile-education">
-        <option>Early Childhood Education</option>
-        <option>Elementary School</option>
-        <option>Junior High School</option>
-        <option>Senior High School</option>
-        <option>Technical-Vocational Education (TVET)</option>
-        <option>College / University</option>
-        <option>Postgraduate Education</option>
-        <option>Professional Development</option>
-        <option>Independent Learner</option>
-      </select>
+      <div id="progress-activity" class="content-list">
+        <p>No learning activity recorded yet.</p>
+      </div>
 
-      <label for="profile-grade">Grade / Year / Program</label>
-      <input id="profile-grade" placeholder="Your level">
+    </section>
 
-      <label for="profile-school">School / Institution</label>
-      <input id="profile-school" placeholder="Optional">
 
-      <label for="profile-year">Academic year</label>
-      <input id="profile-year" placeholder="Example: 2026–2027">
+    <!-- ===============================================
+         MY JOURNEY
+         =============================================== -->
 
-      <button class="primary-button" id="save-profile" type="button">
-        Save Changes
-      </button>
+    <section id="page-journey" class="page hidden">
 
-      <p id="profile-message" class="profile-message"></p>
-    </div>
+      <div class="page-heading">
+        <span class="eyebrow">PERSONAL DEVELOPMENT</span>
+        <h1>My Journey</h1>
+        <p>Keep track of your learning goals and milestones.</p>
+      </div>
 
-    <div class="profile-card">
-      <h3>Notifications</h3>
-      <p>Choose which reminders you want to receive.</p>
-      <label class="setting-row">Learning reminders <input type="checkbox" checked></label>
-      <label class="setting-row">Quiz and activity updates <input type="checkbox" checked></label>
-    </div>
+      <form id="goal-form" class="content-form">
 
-    <div class="profile-card">
-      <h3>Appearance</h3>
-      <label class="setting-row">
-        Dark mode
-        <input type="checkbox" id="dark-mode-toggle">
-      </label>
-    </div>
+        <h2>Create a learning goal</h2>
 
-    <div class="profile-card">
-      <h3>Privacy & Security</h3>
-      <p>Account security and privacy preferences.</p>
-      <button class="setting-button" type="button">Account privacy <span>›</span></button>
-      <button class="setting-button" type="button">Password & security <span>›</span></button>
-    </div>
-  </section>
+        <div class="form-group">
+          <label for="goal-title">Goal</label>
+          <input
+            type="text"
+            id="goal-title"
+            placeholder="What do you want to achieve?"
+            required
+          >
+        </div>
 
-  <footer class="app-footer">PELDRA · Learn. Develop. Discover. Achieve.</footer>
+        <div class="form-group">
+          <label for="goal-description">Description</label>
+          <textarea
+            id="goal-description"
+            rows="4"
+            placeholder="Describe your goal..."
+          ></textarea>
+        </div>
 
-</main>
+        <button type="submit" class="primary-button">
+          Add Goal
+        </button>
 
-<!-- APPLICATION SCRIPTS -->
-<script src="script.js"></script>
-<script src="learning-center.js"></script>
+      </form>
+
+      <div id="journey-goals" class="content-list"></div>
+
+    </section>
+
+
+    <!-- ===============================================
+         PROFILE & SETTINGS
+         =============================================== -->
+
+    <section id="page-profile" class="page hidden">
+
+      <div class="page-heading">
+        <span class="eyebrow">PERSONAL ACCOUNT</span>
+        <h1>Profile & Settings</h1>
+        <p>Manage your learning profile and preferences.</p>
+      </div>
+
+      <form id="profile-form" class="content-form">
+
+        <h2>Personal information</h2>
+
+        <div class="form-group">
+          <label for="profile-name">Full name</label>
+          <input type="text" id="profile-name">
+        </div>
+
+        <div class="form-group">
+          <label for="profile-email">Email address</label>
+          <input type="email" id="profile-email">
+        </div>
+
+        <div class="form-group">
+          <label for="profile-education">Education level</label>
+          <select id="profile-education">
+            <option value="">Select education level</option>
+            <option value="Early Childhood Education">Early Childhood Education</option>
+            <option value="Elementary School">Elementary School</option>
+            <option value="Junior High School">Junior High School</option>
+            <option value="Senior High School">Senior High School</option>
+            <option value="Technical-Vocational Education (TVET)">Technical-Vocational Education (TVET)</option>
+            <option value="College / University">College / University</option>
+            <option value="Postgraduate Education">Postgraduate Education</option>
+            <option value="Professional Development">Professional Development</option>
+            <option value="Independent Learner">Independent Learner</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="profile-grade">Grade or learning level</label>
+          <select id="profile-grade">
+            <option value="">Select your level</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="profile-school">School or institution</label>
+          <input type="text" id="profile-school">
+        </div>
+
+        <div class="form-group">
+          <label for="profile-year">Academic year</label>
+          <input type="text" id="profile-year">
+        </div>
+
+        <button type="submit" id="save-profile" class="primary-button">
+          Save Changes
+        </button>
+
+        <p id="profile-message" class="form-message" role="status"></p>
+
+      </form>
+
+
+      <div class="settings-card">
+
+        <h2>Appearance</h2>
+
+        <label class="checkbox-label">
+          <input type="checkbox" id="dark-mode-toggle">
+          <span>Enable dark mode</span>
+        </label>
+
+      </div>
+
+
+      <div class="settings-card">
+
+        <h2>Account</h2>
+
+        <p>
+          This demonstration version stores some settings and
+          learning information in this browser.
+        </p>
+
+        <button type="button" id="logout-button" class="secondary-button">
+          Log out
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- ===============================================
+         TERMS AND CONDITIONS
+         =============================================== -->
+
+    <section id="page-terms" class="page hidden">
+
+      <div class="page-heading">
+        <span class="eyebrow">LEGAL INFORMATION</span>
+        <h1>Terms and Conditions</h1>
+        <p>Rules and guidelines for using PELDRA.</p>
+      </div>
+
+      <article class="legal-content">
+
+        <p class="legal-updated">
+          Demonstration policy · Version 1.0
+        </p>
+
+        <h2>1. About PELDRA</h2>
+        <p>
+          PELDRA stands for Platform for Education, Learning,
+          Development, Research & Achievement. Its purpose is to
+          support learning, educational development, research,
+          and understanding.
+        </p>
+
+        <h2>2. Acceptance of these terms</h2>
+        <p>
+          By using the demonstration platform, you acknowledge
+          that you have read these guidelines. If you do not
+          agree with them, do not use the platform.
+        </p>
+
+        <h2>3. Educational purpose</h2>
+        <p>
+          PELDRA is designed as an educational platform.
+          Its materials are intended to support learning and
+          should not automatically be treated as a substitute
+          for official academic requirements or professional advice.
+        </p>
+
+        <h2>4. User responsibilities</h2>
+        <ul>
+          <li>Use the platform respectfully and responsibly.</li>
+          <li>Do not misuse, damage, or disrupt its features.</li>
+          <li>Respect the work and rights of content creators.</li>
+          <li>Do not submit information you are not authorized to share.</li>
+          <li>Check important educational information against reliable sources.</li>
+        </ul>
+
+        <h2>5. Accounts and security</h2>
+        <p>
+          The current demonstration does not provide secure
+          account authentication. Do not use real passwords
+          or confidential account information.
+        </p>
+
+        <h2>6. Educational content</h2>
+        <p>
+          Educational materials may be expanded, corrected,
+          updated, or reorganized. Users should report errors
+          and consult reliable references when necessary.
+        </p>
+
+        <h2>7. Intellectual property</h2>
+        <p>
+          PELDRA's original branding, design, and materials
+          should not be copied or redistributed in ways that
+          violate applicable rights. Third-party materials
+          remain subject to their respective licenses and rights.
+        </p>
+
+        <h2>8. Availability and changes</h2>
+        <p>
+          Features may change during development. The
+          demonstration may be interrupted, modified, or
+          unavailable without notice.
+        </p>
+
+        <h2>9. Limitations</h2>
+        <p>
+          This prototype is provided for demonstration and
+          educational development. It is not a production-ready
+          service and does not guarantee uninterrupted access
+          or error-free content.
+        </p>
+
+        <h2>10. Contact and feedback</h2>
+        <p>
+          Questions and suggestions may be submitted through
+          the project's designated feedback channels when available.
+        </p>
+
+      </article>
+
+    </section>
+
+
+    <!-- ===============================================
+         PRIVACY POLICY
+         =============================================== -->
+
+    <section id="page-privacy" class="page hidden">
+
+      <div class="page-heading">
+        <span class="eyebrow">LEGAL INFORMATION</span>
+        <h1>Privacy Policy</h1>
+        <p>How the current PELDRA demonstration handles information.</p>
+      </div>
+
+      <article class="legal-content">
+
+        <p class="legal-updated">
+          Demonstration policy · Version 1.0
+        </p>
+
+        <h2>1. Introduction</h2>
+        <p>
+          This policy explains how the current PELDRA
+          demonstration handles information entered into
+          the platform.
+        </p>
+
+        <h2>2. Information entered by users</h2>
+        <p>
+          The prototype may request information such as a
+          display name, email address, education level,
+          school information, and learning preferences.
+          Users should avoid entering sensitive or confidential
+          information.
+        </p>
+
+        <h2>3. Local browser storage</h2>
+        <p>
+          The current prototype may save profile details,
+          preferences, reviewers, goals, and learning activity
+          in browser storage on the device being used.
+        </p>
+
+        <h2>4. Passwords</h2>
+        <p>
+          The current demonstration does not provide secure
+          authentication or password protection. Do not enter
+          a real password. Password fields are only part of
+          the demonstration interface and should not be used
+          for actual account security.
+        </p>
+
+        <h2>5. Sharing and external services</h2>
+        <p>
+          This static prototype does not currently provide
+          a production account database or a complete
+          privacy-management system. Public hosting may make
+          the website's source code visible. Do not place
+          private information in the source code.
+        </p>
+
+        <h2>6. Children's and students' information</h2>
+        <p>
+          Students should avoid submitting personal or
+          confidential information. A production version
+          intended for younger users will require appropriate
+          privacy safeguards and applicable parent or guardian
+          involvement.
+        </p>
+
+        <h2>7. Data control</h2>
+        <p>
+          Browser-stored demonstration information may be
+          affected by clearing browser data, changing devices,
+          or using another browser. It is not guaranteed to
+          be backed up or synchronized.
+        </p>
+
+        <h2>8. Policy updates</h2>
+        <p>
+          This policy will need revision as PELDRA develops
+          new features, storage systems, and services.
+        </p>
+
+        <h2>9. Contact</h2>
+        <p>
+          Privacy questions may be directed through the
+          project's designated contact channel when available.
+        </p>
+
+      </article>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="dashboard-footer">
+      <p>PELDRA · Learn. Develop. Discover. Achieve.</p>
+      <p>
+        <button type="button" class="text-button" data-open="page-terms">
+          Terms
+        </button>
+        <span>·</span>
+        <button type="button" class="text-button" data-open="page-privacy">
+          Privacy
+        </button>
+      </p>
+      <small>Demonstration version — under development.</small>
+    </footer>
+
+  </main>
+
+</div>
 
 </body>
 </html>
