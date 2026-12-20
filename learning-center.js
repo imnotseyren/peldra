@@ -1,2665 +1,1366 @@
 
 /* =========================================================
-   PELDRA 001 — LEARNING CENTER
-   Version 2.0
-   Subject → Core Subject → Topic → Individual Lesson
+   PELDRA — MODULE 001: LEARNING CENTER
+   File: learning-center.js
+   Part 1 of 2
 
-   Features:
-   - Expandable educational catalogue
-   - Global search
-   - Subject browsing
-   - Core subject browsing
-   - Topic browsing
-   - Individual lesson pages
-   - Learning objectives
-   - Explanations and examples
-   - Key terms
-   - Practice questions
-   - Lesson completion tracking
-   - Catalogue coverage statistics
-   ========================================================= */
+   Subject → Core Subject → Topic → Individual Lessons
+   Prototype data is temporary and resets on refresh.
+========================================================= */
 
 (() => {
-"use strict";
+  "use strict";
 
-/* =========================================================
-   1. UTILITIES
-   ========================================================= */
+  /* =======================================================
+     1. LEARNING CATALOGUE
+  ======================================================= */
 
-const $ = id => document.getElementById(id);
-
-const create = (tag, className, text) => {
-  const element = document.createElement(tag);
-
-  if (className) element.className = className;
-  if (text !== undefined) element.textContent = text;
-
-  return element;
-};
-
-const button = (text, className, callback) => {
-  const element = create("button", className, text);
-  element.type = "button";
-  element.addEventListener("click", callback);
-  return element;
-};
-
-const section = (title, content) => {
-  const wrapper = create("section", "lesson-section");
-  wrapper.appendChild(create("h2", "", title));
-
-  if (Array.isArray(content)) {
-    content.forEach(item => {
-      wrapper.appendChild(create("p", "", item));
-    });
-  } else {
-    wrapper.appendChild(create("p", "", content));
-  }
-
-  return wrapper;
-};
-
-const escapeText = value => String(value ?? "");
-
-/* =========================================================
-   2. LESSON BUILDER
-   ========================================================= */
-
-function lesson(id, title, description, objectives, explanation, examples, terms, questions) {
-  return {
-    id,
-    title,
-    description,
-    objectives,
-    explanation,
-    examples,
-    terms,
-    questions
-  };
-}
-
-/* =========================================================
-   3. EDUCATIONAL CATALOGUE
-   ========================================================= */
-
-const CATALOGUE = [
-
-/* =========================================================
-   MATHEMATICS
-   ========================================================= */
-
-{
-  id: "mathematics",
-  name: "Mathematics",
-  description: "Develop mathematical understanding, logical reasoning, and problem-solving skills.",
-  cores: [
-
+  const catalogue = [
     {
-      id: "number-algebra",
-      name: "Number and Algebra",
-      description: "Numbers, operations, patterns, expressions, equations, and functions.",
-      topics: [
-
+      id: "mathematics",
+      name: "Mathematics",
+      icon: "∑",
+      description: "Develop mathematical understanding, reasoning, and problem-solving.",
+      cores: [
         {
-          id: "number-systems",
-          name: "Number Systems",
-          lessons: [
-
-            lesson(
-              "natural-numbers",
-              "Natural Numbers",
-              "Understand counting numbers and their properties.",
-              [
-                "Define natural numbers.",
-                "Distinguish natural numbers from other number sets.",
-                "Use natural numbers in everyday situations."
-              ],
-              [
-                "Natural numbers are numbers commonly used for counting. They begin at 1 in the convention used in this lesson.",
-                "Examples include 1, 2, 3, 4, and 5. Some mathematical conventions include zero in the natural numbers, so always check the definition being used.",
-                "Natural numbers can be used to count objects, people, pages, and other quantities."
-              ],
-              [
-                "If a classroom has 35 students, 35 is a natural number.",
-                "If you have 8 books, the number 8 represents a counting quantity."
-              ],
-              [
-                ["Natural number", "A number used for counting."],
-                ["Counting", "Finding how many objects are in a group."]
-              ],
-              [
+          id: "algebra",
+          name: "Algebra",
+          topics: [
+            {
+              id: "linear-equations",
+              name: "Linear Equations",
+              description: "Understand and solve equations involving variables.",
+              lessons: [
                 {
-                  question: "Which is a natural number under the convention used in this lesson?",
-                  options: ["-3", "0.5", "7", "-2"],
-                  answer: 2,
-                  explanation: "7 is a positive counting number."
+                  title: "Introduction to Linear Equations",
+                  objectives: [
+                    "Understand what an equation is.",
+                    "Identify variables, constants, and coefficients.",
+                    "Recognize linear equations."
+                  ],
+                  introduction: "An equation is a mathematical statement showing that two expressions have equal values.",
+                  explanation: "A linear equation is an equation in which the highest power of its variable is 1. It can contain numbers, variables, and mathematical operations. The equal sign shows that both sides have the same value.",
+                  examples: [
+                    {
+                      problem: "x + 3 = 7",
+                      solution: "Subtract 3 from both sides: x = 7 − 3.",
+                      answer: "x = 4"
+                    }
+                  ],
+                  terms: [
+                    ["Equation", "A mathematical statement showing equality."],
+                    ["Variable", "A symbol representing an unknown or changing value."],
+                    ["Constant", "A fixed numerical value."],
+                    ["Coefficient", "A number multiplied by a variable."]
+                  ],
+                  questions: [
+                    {
+                      question: "What does the equal sign represent?",
+                      choices: [
+                        "Both expressions have equal values",
+                        "The left side is always larger",
+                        "The right side is always larger",
+                        "The numbers must be multiplied",
+                        "A variable must be zero"
+                      ],
+                      answer: 0,
+                      explanation: "The equal sign indicates that both sides have the same value."
+                    }
+                  ],
+                  references: ["OpenStax Algebra and Trigonometry"]
+                },
+                {
+                  title: "Understanding Variables and Constants",
+                  objectives: [
+                    "Identify variables in expressions.",
+                    "Distinguish variables from constants.",
+                    "Recognize coefficients."
+                  ],
+                  introduction: "Variables and constants are important parts of algebraic expressions.",
+                  explanation: "A variable is a letter or symbol representing a value. A constant is a fixed number. In 5x + 8, x is the variable, 5 is its coefficient, and 8 is the constant.",
+                  examples: [
+                    {
+                      problem: "Identify the parts of 7y + 12.",
+                      solution: "The variable is y. Its coefficient is 7. The constant is 12.",
+                      answer: "Variable: y; coefficient: 7; constant: 12."
+                    }
+                  ],
+                  terms: [
+                    ["Variable", "A symbol representing a value."],
+                    ["Constant", "A fixed value."],
+                    ["Coefficient", "A number multiplying a variable."]
+                  ],
+                  questions: [
+                    {
+                      question: "In 9x + 4, what is the coefficient?",
+                      choices: ["4", "9", "x", "13", "0"],
+                      answer: 1,
+                      explanation: "9 is multiplied by x, so 9 is the coefficient."
+                    }
+                  ],
+                  references: ["OpenStax Algebra and Trigonometry"]
+                },
+                {
+                  title: "Properties of Equality",
+                  objectives: [
+                    "Identify properties of equality.",
+                    "Understand why operations must be applied to both sides.",
+                    "Use equality properties to solve equations."
+                  ],
+                  introduction: "Properties of equality help us maintain a balanced equation.",
+                  explanation: "Performing the same valid operation on both sides of an equation preserves equality. Important properties include addition, subtraction, multiplication, and division properties of equality.",
+                  examples: [
+                    {
+                      problem: "If x − 5 = 10, solve for x.",
+                      solution: "Add 5 to both sides.",
+                      answer: "x = 15"
+                    }
+                  ],
+                  terms: [
+                    ["Addition Property", "Adding the same value to both sides preserves equality."],
+                    ["Subtraction Property", "Subtracting the same value from both sides preserves equality."],
+                    ["Multiplication Property", "Multiplying both sides by the same value preserves equality."],
+                    ["Division Property", "Dividing both sides by the same nonzero value preserves equality."]
+                  ],
+                  questions: [
+                    {
+                      question: "What should you do to both sides of x − 8 = 3?",
+                      choices: ["Add 8", "Subtract 8", "Multiply by 8", "Divide by 8", "Add 3"],
+                      answer: 0,
+                      explanation: "Adding 8 to both sides isolates x."
+                    }
+                  ],
+                  references: ["OpenStax Algebra and Trigonometry"]
+                },
+                {
+                  title: "Solving One-Step Equations",
+                  objectives: [
+                    "Solve equations requiring one operation.",
+                    "Use inverse operations.",
+                    "Check solutions by substitution."
+                  ],
+                  introduction: "A one-step equation can be solved using one inverse operation.",
+                  explanation: "Inverse operations undo each other. Addition and subtraction are inverses. Multiplication and division are inverses. Apply the appropriate inverse operation to both sides.",
+                  examples: [
+                    {
+                      problem: "3x = 18",
+                      solution: "Divide both sides by 3.",
+                      answer: "x = 6"
+                    }
+                  ],
+                  terms: [
+                    ["Inverse Operation", "An operation that reverses another operation."],
+                    ["Substitution", "Replacing a variable with a known value."]
+                  ],
+                  questions: [
+                    {
+                      question: "Solve x + 9 = 14.",
+                      choices: ["3", "4", "5", "6", "7"],
+                      answer: 2,
+                      explanation: "Subtract 9 from both sides. x = 5."
+                    }
+                  ],
+                  references: ["OpenStax Algebra and Trigonometry"]
+                },
+                {
+                  title: "Solving Two-Step Equations",
+                  objectives: [
+                    "Recognize two-step equations.",
+                    "Apply inverse operations in the correct order.",
+                    "Verify answers."
+                  ],
+                  introduction: "Two-step equations require two operations to isolate the variable.",
+                  explanation: "Undo addition or subtraction first, then undo multiplication or division. Keep both sides balanced throughout the solution.",
+                  examples: [
+                    {
+                      problem: "2x + 3 = 11",
+                      solution: "Subtract 3: 2x = 8. Divide by 2.",
+                      answer: "x = 4"
+                    }
+                  ],
+                  terms: [
+                    ["Two-step equation", "An equation requiring two inverse operations."],
+                    ["Isolate", "To leave a variable alone on one side."]
+                  ],
+                  questions: [
+                    {
+                      question: "Solve 3x + 2 = 14.",
+                      choices: ["2", "3", "4", "5", "6"],
+                      answer: 2,
+                      explanation: "Subtract 2 to get 3x = 12. Divide by 3. x = 4."
+                    }
+                  ],
+                  references: ["OpenStax Algebra and Trigonometry"]
+                },
+                {
+                  title: "Solving Multi-Step Equations",
+                  objectives: [
+                    "Simplify expressions before solving.",
+                    "Use the distributive property.",
+                    "Solve equations requiring several operations."
+                  ],
+                  introduction: "Some equations require several steps before the variable can be isolated.",
+                  explanation: "Simplify each side by distributing and combining like terms. Then use inverse operations to isolate the variable.",
+                  examples: [
+                    {
+                      problem: "2(x + 3) = 14",
+                      solution: "Distribute: 2x + 6 = 14. Subtract 6: 2x = 8. Divide by 2.",
+                      answer: "x = 4"
+                    }
+                  ],
+                  terms: [
+                    ["Distributive Property", "Multiplying a factor by each term inside parentheses."],
+                    ["Like Terms", "Terms with the same variable and exponent."]
+                  ],
+                  questions: [
+                    {
+                      question: "What is the first step in solving 3(x + 2) = 15?",
+                      choices: ["Divide by 3", "Distribute 3", "Subtract 15", "Add 2", "Square x"],
+                      answer: 1,
+                      explanation: "Distribute 3 to both terms inside the parentheses."
+                    }
+                  ],
+                  references: ["OpenStax Algebra and Trigonometry"]
+                },
+                {
+                  title: "Equations with Variables on Both Sides",
+                  objectives: [
+                    "Collect variable terms on one side.",
+                    "Collect constants on the other side.",
+                    "Solve and verify the equation."
+                  ],
+                  introduction: "Some equations contain variables on both sides of the equal sign.",
+                  explanation: "Use addition or subtraction to collect variable terms on one side. Then simplify and isolate the variable.",
+                  examples: [
+                    {
+                      problem: "3x + 2 = x + 10",
+                      solution: "Subtract x: 2x + 2 = 10. Subtract 2: 2x = 8. Divide by 2.",
+                      answer: "x = 4"
+                    }
+                  ],
+                  terms: [
+                    ["Variable Term", "A term containing a variable."],
+                    ["Constant Term", "A term containing only a number."]
+                  ],
+                  questions: [
+                    {
+                      question: "Solve 5x = 3x + 8.",
+                      choices: ["2", "3", "4", "5", "8"],
+                      answer: 2,
+                      explanation: "Subtract 3x to get 2x = 8. Divide by 2."
+                    }
+                  ],
+                  references: ["OpenStax Algebra and Trigonometry"]
+                },
+                {
+                  title: "Equations with Fractions and Decimals",
+                  objectives: [
+                    "Solve equations containing fractions.",
+                    "Solve equations containing decimals.",
+                    "Use equivalent equations."
+                  ],
+                  introduction: "Fractions and decimals can make equations look more complicated, but the same equality principles apply.",
+                  explanation: "Multiply both sides by a common denominator to remove fractions. For decimals, use inverse operations or multiply by an appropriate power of ten when helpful.",
+                  examples: [
+                    {
+                      problem: "x / 2 = 6",
+                      solution: "Multiply both sides by 2.",
+                      answer: "x = 12"
+                    }
+                  ],
+                  terms: [
+                    ["Common Denominator", "A shared denominator used to combine or compare fractions."],
+                    ["Equivalent Equation", "An equation with the same solution as another equation."]
+                  ],
+                  questions: [
+                    {
+                      question: "Solve x / 4 = 5.",
+                      choices: ["9", "10", "15", "20", "25"],
+                      answer: 3,
+                      explanation: "Multiply both sides by 4. x = 20."
+                    }
+                  ],
+                  references: ["OpenStax Algebra and Trigonometry"]
+                },
+                {
+                  title: "Word Problems Involving Linear Equations",
+                  objectives: [
+                    "Translate verbal statements into equations.",
+                    "Identify unknown quantities.",
+                    "Solve and interpret answers."
+                  ],
+                  introduction: "Word problems use real situations to describe mathematical relationships.",
+                  explanation: "Identify what is unknown, assign a variable, translate the information into an equation, solve, and check whether the answer makes sense.",
+                  examples: [
+                    {
+                      problem: "A number increased by 7 is 15. Find the number.",
+                      solution: "Let x represent the number. x + 7 = 15. Subtract 7.",
+                      answer: "x = 8"
+                    }
+                  ],
+                  terms: [
+                    ["Unknown", "A quantity whose value must be found."],
+                    ["Mathematical Model", "A mathematical representation of a real situation."]
+                  ],
+                  questions: [
+                    {
+                      question: "Which equation represents 'a number decreased by 4 equals 10'?",
+                      choices: ["x + 4 = 10", "4x = 10", "x − 4 = 10", "x / 4 = 10", "10 − x = 4"],
+                      answer: 2,
+                      explanation: "Decreased by 4 means subtract 4 from the number."
+                    }
+                  ],
+                  references: ["OpenStax Algebra and Trigonometry"]
                 }
               ]
-            ),
-
-            lesson(
-              "integers",
-              "Integers",
-              "Understand positive numbers, negative numbers, and zero.",
-              [
-                "Define integers.",
-                "Identify positive and negative integers.",
-                "Represent integers on a number line."
-              ],
-              [
-                "Integers are whole numbers that include positive numbers, negative numbers, and zero.",
-                "Positive integers are greater than zero. Negative integers are less than zero. Zero is neither positive nor negative.",
-                "Integers are useful when describing temperatures, elevations, and changes in quantities."
-              ],
-              [
-                "The temperature -5°C is represented by a negative integer.",
-                "A bank balance change of +100 represents an increase of 100 units.",
-                "The number line places negative numbers to the left of zero and positive numbers to the right."
-              ],
-              [
-                ["Integer", "A whole number that can be positive, negative, or zero."],
-                ["Positive integer", "An integer greater than zero."],
-                ["Negative integer", "An integer less than zero."]
-              ],
-              [
-                {
-                  question: "Which number is an integer?",
-                  options: ["2.5", "1/3", "-8", "0.75"],
-                  answer: 2,
-                  explanation: "-8 is a whole number below zero."
-                }
-              ]
-            )
-
-          ]
-        },
-
-        {
-          id: "algebra-basics",
-          name: "Algebraic Expressions",
-          lessons: [
-
-            lesson(
-              "variables-and-constants",
-              "Variables and Constants",
-              "Understand the symbols used in algebra.",
-              [
-                "Identify variables.",
-                "Identify constants.",
-                "Distinguish variables from coefficients."
-              ],
-              [
-                "Algebra uses letters and symbols to represent numbers and mathematical relationships.",
-                "A variable is a symbol, usually a letter, that represents a number that may change or is unknown.",
-                "A constant is a fixed value. In the expression 4x + 7, x is the variable, 4 is the coefficient, and 7 is the constant term."
-              ],
-              [
-                "In 3y + 5, y is the variable.",
-                "In 8a + 2, the number 8 is the coefficient of a.",
-                "In x + 10, the number 10 is a constant term."
-              ],
-              [
-                ["Variable", "A symbol representing a number."],
-                ["Constant", "A fixed numerical value."],
-                ["Coefficient", "A number multiplying a variable."]
-              ],
-              [
-                {
-                  question: "In 6x + 9, what is the coefficient?",
-                  options: ["x", "6", "9", "15"],
-                  answer: 1,
-                  explanation: "6 multiplies the variable x."
-                }
-              ]
-            ),
-
-            lesson(
-              "algebraic-expressions",
-              "Algebraic Expressions",
-              "Learn how mathematical expressions are formed.",
-              [
-                "Identify parts of an algebraic expression.",
-                "Translate simple phrases into expressions.",
-                "Evaluate expressions using substitution."
-              ],
-              [
-                "An algebraic expression combines numbers, variables, and mathematical operations.",
-                "Unlike an equation, an expression does not contain an equality sign.",
-                "Substitution means replacing a variable with a given numerical value."
-              ],
-              [
-                "Twice a number: 2x.",
-                "Five more than a number: x + 5.",
-                "If x = 4, then 2x + 3 = 2(4) + 3 = 11."
-              ],
-              [
-                ["Expression", "A mathematical combination of numbers, variables, and operations."],
-                ["Substitution", "Replacing a variable with a known value."]
-              ],
-              [
-                {
-                  question: "Which expression means five more than x?",
-                  options: ["5x", "x - 5", "x + 5", "x / 5"],
-                  answer: 2,
-                  explanation: "Adding five to x gives x + 5."
-                }
-              ]
-            )
-
-          ]
-        },
-
-        {
-          id: "equations",
-          name: "Equations and Inequalities",
-          lessons: [
-
-            lesson(
-              "linear-equations",
-              "Linear Equations in One Variable",
-              "Solve equations using inverse operations.",
-              [
-                "Recognize a linear equation.",
-                "Apply inverse operations.",
-                "Check solutions by substitution."
-              ],
-              [
-                "An equation states that two mathematical expressions are equal.",
-                "A linear equation in one variable has a variable whose highest exponent is one.",
-                "To solve an equation, isolate the variable by applying inverse operations to both sides.",
-                "Addition and subtraction are inverse operations. Multiplication and division are also inverse operations."
-              ],
-              [
-                "Solve x + 5 = 12.",
-                "Subtract 5 from both sides: x = 12 - 5.",
-                "Therefore, x = 7.",
-                "Check: 7 + 5 = 12, so the answer is correct."
-              ],
-              [
-                ["Equation", "A mathematical statement showing equality."],
-                ["Inverse operations", "Operations that undo one another."],
-                ["Solution", "A value that makes an equation true."]
-              ],
-              [
-                {
-                  question: "Solve x + 8 = 15.",
-                  options: ["5", "6", "7", "8"],
-                  answer: 2,
-                  explanation: "Subtract 8 from both sides. x = 15 - 8 = 7."
-                }
-              ]
-            ),
-
-            lesson(
-              "linear-inequalities",
-              "Linear Inequalities",
-              "Understand and solve mathematical inequalities.",
-              [
-                "Identify inequality symbols.",
-                "Solve simple inequalities.",
-                "Interpret inequality solutions."
-              ],
-              [
-                "An inequality compares two quantities that may not be equal.",
-                "The symbols are less than (<), greater than (>), less than or equal to (≤), and greater than or equal to (≥).",
-                "When multiplying or dividing both sides by a negative number, reverse the inequality symbol."
-              ],
-              [
-                "x + 3 > 8.",
-                "Subtract 3 from both sides.",
-                "x > 5.",
-                "Every number greater than 5 is a solution."
-              ],
-              [
-                ["Inequality", "A comparison showing that quantities are not necessarily equal."],
-                ["Solution set", "All values that make an inequality true."]
-              ],
-              [
-                {
-                  question: "Which symbol means greater than or equal to?",
-                  options: ["<", ">", "≤", "≥"],
-                  answer: 3,
-                  explanation: "The symbol ≥ means greater than or equal to."
-                }
-              ]
-            )
-
-          ]
-        },
-
-        {
-          id: "functions",
-          name: "Functions and Graphs",
-          lessons: [
-
-            lesson(
-              "slope",
-              "Slope of a Line",
-              "Understand how steep a line is and calculate its slope.",
-              [
-                "Define slope.",
-                "Use the slope formula.",
-                "Identify positive, negative, zero, and undefined slopes."
-              ],
-              [
-                "Slope describes the steepness and direction of a line.",
-                "It measures the vertical change compared with the horizontal change.",
-                "The slope formula is m = (y₂ - y₁) / (x₂ - x₁), where the two points are (x₁, y₁) and (x₂, y₂).",
-                "A positive slope rises from left to right. A negative slope falls from left to right. A horizontal line has zero slope. A vertical line has an undefined slope."
-              ],
-              [
-                "Given points (2, 3) and (4, 7):",
-                "m = (7 - 3) / (4 - 2).",
-                "m = 4 / 2.",
-                "Therefore, m = 2."
-              ],
-              [
-                ["Slope", "The ratio of vertical change to horizontal change."],
-                ["Rise", "The vertical change between two points."],
-                ["Run", "The horizontal change between two points."]
-              ],
-              [
-                {
-                  question: "What is the slope between (1, 2) and (3, 6)?",
-                  options: ["1", "2", "3", "4"],
-                  answer: 1,
-                  explanation: "m = (6 - 2) / (3 - 1) = 4 / 2 = 2."
-                }
-              ]
-            ),
-
-            lesson(
-              "slope-intercept-form",
-              "Slope-Intercept Form",
-              "Understand equations written as y = mx + b.",
-              [
-                "Identify slope-intercept form.",
-                "Identify the slope and y-intercept.",
-                "Interpret a linear equation."
-              ],
-              [
-                "Slope-intercept form is a way of writing the equation of a straight line.",
-                "Its standard form is y = mx + b.",
-                "The letter m represents the slope. The letter b represents the y-intercept, the point where the line crosses the vertical axis."
-              ],
-              [
-                "In y = 3x + 4, the slope is 3 and the y-intercept is 4.",
-                "In y = -2x + 5, the slope is -2 and the y-intercept is 5."
-              ],
-              [
-                ["Slope-intercept form", "The linear equation y = mx + b."],
-                ["Y-intercept", "The point where a graph crosses the y-axis."]
-              ],
-              [
-                {
-                  question: "In y = 5x + 2, what is the y-intercept?",
-                  options: ["5", "2", "-5", "7"],
-                  answer: 1,
-                  explanation: "The constant b is 2."
-                }
-              ]
-            )
-
+            }
           ]
         }
-
       ]
     },
 
     {
-      id: "geometry-measurement",
-      name: "Geometry and Measurement",
-      description: "Study shapes, space, measurements, and geometric relationships.",
-      topics: [
-
+      id: "science",
+      name: "Science",
+      icon: "⚛",
+      description: "Explore the natural world through observation and evidence.",
+      cores: [
         {
-          id: "basic-geometry",
-          name: "Basic Geometry",
-          lessons: [
-            lesson(
-              "points-lines-planes",
-              "Points, Lines, and Planes",
-              "Learn the basic building blocks of geometry.",
-              [
-                "Define a point.",
-                "Distinguish lines from line segments.",
-                "Understand planes."
-              ],
-              [
-                "Geometry studies shapes, sizes, positions, and properties of space.",
-                "A point represents an exact location and has no dimensions.",
-                "A line extends endlessly in two opposite directions.",
-                "A line segment has two endpoints, while a ray has one endpoint and extends endlessly in one direction.",
-                "A plane is a flat surface extending without end in two dimensions."
-              ],
-              [
-                "A dot on paper can represent a point.",
-                "The edge of a ruler can model a line segment.",
-                "A flat tabletop can model part of a plane."
-              ],
-              [
-                ["Point", "An exact location."],
-                ["Line", "A straight path extending endlessly in both directions."],
-                ["Line segment", "Part of a line with two endpoints."],
-                ["Plane", "A flat two-dimensional surface."]
-              ],
-              [
+          id: "physical-science",
+          name: "Physical Science",
+          topics: [
+            {
+              id: "matter",
+              name: "Matter and Its Properties",
+              description: "Study matter, its characteristics, and changes.",
+              lessons: [
                 {
-                  question: "Which geometric object has two endpoints?",
-                  options: ["Line", "Ray", "Line segment", "Plane"],
-                  answer: 2,
-                  explanation: "A line segment has exactly two endpoints."
+                  title: "Introduction to Matter",
+                  objectives: ["Define matter.", "Identify mass and volume.", "Recognize states of matter."],
+                  introduction: "Matter makes up the physical materials around us.",
+                  explanation: "Matter is anything that has mass and occupies space. Common states include solid, liquid, and gas.",
+                  examples: [{ problem: "Is air matter?", solution: "Air has mass and occupies space.", answer: "Yes." }],
+                  terms: [
+                    ["Matter", "Anything that has mass and occupies space."],
+                    ["Mass", "The amount of matter in an object."],
+                    ["Volume", "The amount of space occupied."]
+                  ],
+                  questions: [{
+                    question: "Which property is shared by all matter?",
+                    choices: ["Color", "Mass", "Shape", "Smell", "Hardness"],
+                    answer: 1,
+                    explanation: "All matter has mass and occupies space."
+                  }],
+                  references: ["OpenStax Chemistry"]
+                },
+                {
+                  title: "States of Matter",
+                  objectives: ["Compare solids, liquids, and gases.", "Describe particle movement.", "Identify state changes."],
+                  introduction: "Matter exists in different physical states.",
+                  explanation: "Solids have a definite shape and volume. Liquids have a definite volume but take the shape of their container. Gases have neither a definite shape nor a definite volume.",
+                  examples: [{ problem: "Why does a gas fill its container?", solution: "Its particles move freely and spread out.", answer: "Gas particles spread throughout available space." }],
+                  terms: [
+                    ["Solid", "Matter with definite shape and volume."],
+                    ["Liquid", "Matter with definite volume but no fixed shape."],
+                    ["Gas", "Matter with no fixed shape or volume."]
+                  ],
+                  questions: [{
+                    question: "Which state has a definite volume but takes the shape of its container?",
+                    choices: ["Solid", "Liquid", "Gas", "Plasma", "None"],
+                    answer: 1,
+                    explanation: "A liquid keeps its volume but changes shape to fit its container."
+                  }],
+                  references: ["OpenStax Chemistry"]
                 }
               ]
-            )
+            }
           ]
         },
-
         {
-          id: "measurement",
-          name: "Measurement",
-          lessons: [
-            lesson(
-              "perimeter",
-              "Perimeter",
-              "Calculate the distance around a two-dimensional shape.",
-              [
-                "Define perimeter.",
-                "Calculate the perimeter of polygons.",
-                "Apply perimeter to everyday situations."
-              ],
-              [
-                "Perimeter is the total distance around a two-dimensional shape.",
-                "For a polygon, add the lengths of all its sides.",
-                "For a rectangle, the formula is P = 2l + 2w."
-              ],
-              [
-                "A rectangle has a length of 8 cm and a width of 3 cm.",
-                "P = 2(8) + 2(3).",
-                "P = 16 + 6 = 22 cm."
-              ],
-              [
-                ["Perimeter", "The total distance around a shape."],
-                ["Length", "A measurement of how long something is."],
-                ["Width", "A measurement across an object."]
-              ],
-              [
+          id: "earth-science",
+          name: "Earth Science",
+          topics: [
+            {
+              id: "plate-tectonics",
+              name: "Plate Tectonics",
+              description: "Understand Earth's moving lithospheric plates.",
+              lessons: [
                 {
-                  question: "What is the perimeter of a square with side length 5 cm?",
-                  options: ["10 cm", "15 cm", "20 cm", "25 cm"],
-                  answer: 2,
-                  explanation: "A square has four equal sides: 4 × 5 = 20 cm."
+                  title: "Structure of the Earth",
+                  objectives: ["Identify Earth's major layers.", "Describe their characteristics."],
+                  introduction: "Earth has several layers with different compositions and physical properties.",
+                  explanation: "Earth's major layers are the crust, mantle, outer core, and inner core. The crust is the thin outer layer. The mantle lies beneath it. The core is mainly metallic and is divided into outer and inner parts.",
+                  examples: [{ problem: "Which layer is Earth's outermost solid layer?", solution: "The crust is the outermost solid layer.", answer: "Crust" }],
+                  terms: [
+                    ["Crust", "Earth's outermost solid layer."],
+                    ["Mantle", "A thick layer beneath the crust."],
+                    ["Outer Core", "A liquid metallic layer."],
+                    ["Inner Core", "A solid metallic central layer."]
+                  ],
+                  questions: [{
+                    question: "Which layer is located directly beneath the crust?",
+                    choices: ["Inner core", "Outer core", "Mantle", "Atmosphere", "Hydrosphere"],
+                    answer: 2,
+                    explanation: "The mantle lies directly beneath Earth's crust."
+                  }],
+                  references: ["USGS — Earthquake and plate tectonics resources"]
+                },
+                {
+                  title: "Types of Plate Boundaries",
+                  objectives: ["Identify three main plate boundary types.", "Compare plate movement."],
+                  introduction: "Tectonic plates interact at their boundaries.",
+                  explanation: "Divergent boundaries occur when plates move apart. Convergent boundaries occur when plates move toward each other. Transform boundaries occur when plates slide past one another.",
+                  examples: [{ problem: "What boundary occurs when two plates move away from each other?", solution: "This is a divergent boundary.", answer: "Divergent boundary" }],
+                  terms: [
+                    ["Divergent", "A boundary where plates move apart."],
+                    ["Convergent", "A boundary where plates move toward one another."],
+                    ["Transform", "A boundary where plates slide past one another."]
+                  ],
+                  questions: [{
+                    question: "Which boundary involves plates moving toward each other?",
+                    choices: ["Divergent", "Convergent", "Transform", "Passive", "None"],
+                    answer: 1,
+                    explanation: "Convergent boundaries involve plates moving toward one another."
+                  }],
+                  references: ["USGS — Plate Tectonics"]
                 }
               ]
-            )
+            }
+          ]
+        },
+        {
+          id: "biology",
+          name: "Biology",
+          topics: [
+            {
+              id: "cells",
+              name: "Cell Structure and Function",
+              description: "Explore cells and their parts.",
+              lessons: [
+                {
+                  title: "Introduction to Cells",
+                  objectives: ["Define a cell.", "Compare unicellular and multicellular organisms.", "Understand cell theory."],
+                  introduction: "Cells are the basic structural and functional units of living organisms.",
+                  explanation: "Some organisms consist of one cell, while others consist of many cells working together. Cell theory explains that living things are made of cells, cells are basic units of life, and cells come from existing cells.",
+                  examples: [{ problem: "What is a unicellular organism?", solution: "An organism made of one cell.", answer: "A single-celled organism." }],
+                  terms: [
+                    ["Cell", "The basic structural and functional unit of life."],
+                    ["Unicellular", "Made of one cell."],
+                    ["Multicellular", "Made of many cells."]
+                  ],
+                  questions: [{
+                    question: "What is the basic unit of life?",
+                    choices: ["Organ", "Tissue", "Cell", "Organ system", "Molecule"],
+                    answer: 2,
+                    explanation: "The cell is the basic structural and functional unit of life."
+                  }],
+                  references: ["OpenStax Biology"]
+                }
+              ]
+            }
           ]
         }
-
       ]
     },
 
     {
-      id: "statistics-probability",
-      name: "Statistics and Probability",
-      description: "Collect, organize, interpret, and analyze data.",
-      topics: [
+      id: "english",
+      name: "English",
+      icon: "A",
+      description: "Build communication, reading, writing, and language skills.",
+      cores: [
         {
-          id: "descriptive-statistics",
-          name: "Descriptive Statistics",
-          lessons: [
-            lesson(
-              "mean-median-mode",
-              "Mean, Median, and Mode",
-              "Understand three common measures of central tendency.",
-              [
-                "Calculate the mean.",
-                "Find the median.",
-                "Identify the mode."
-              ],
-              [
-                "The mean is the sum of all values divided by the number of values.",
-                "The median is the middle value after arranging data in order.",
-                "The mode is the value that appears most frequently.",
-                "These measures help summarize a collection of data."
-              ],
-              [
-                "For 2, 4, and 6, the mean is (2 + 4 + 6) / 3 = 4.",
-                "The median is 4 because it is the middle value.",
-                "For 2, 2, 4, and 6, the mode is 2."
-              ],
-              [
-                ["Mean", "The arithmetic average."],
-                ["Median", "The middle value in ordered data."],
-                ["Mode", "The most frequently occurring value."]
-              ],
-              [
+          id: "grammar",
+          name: "Grammar",
+          topics: [
+            {
+              id: "parts-of-speech",
+              name: "Parts of Speech",
+              description: "Understand the roles of words in sentences.",
+              lessons: [
                 {
-                  question: "What is the mean of 2, 4, and 6?",
-                  options: ["2", "3", "4", "6"],
-                  answer: 2,
-                  explanation: "(2 + 4 + 6) / 3 = 4."
+                  title: "Introduction to Parts of Speech",
+                  objectives: ["Identify common parts of speech.", "Understand their functions."],
+                  introduction: "Words perform different jobs in sentences.",
+                  explanation: "Common parts of speech include nouns, pronouns, verbs, adjectives, adverbs, prepositions, conjunctions, and interjections.",
+                  examples: [{ problem: "Identify the noun in 'The student reads.'", solution: "Student names a person.", answer: "Student" }],
+                  terms: [
+                    ["Noun", "Names a person, place, thing, or idea."],
+                    ["Verb", "Expresses an action or state."],
+                    ["Adjective", "Describes a noun or pronoun."],
+                    ["Adverb", "Modifies a verb, adjective, or another adverb."]
+                  ],
+                  questions: [{
+                    question: "Which part of speech names a person, place, thing, or idea?",
+                    choices: ["Verb", "Noun", "Adverb", "Preposition", "Conjunction"],
+                    answer: 1,
+                    explanation: "A noun names a person, place, thing, or idea."
+                  }],
+                  references: ["Purdue OWL — Grammar"]
                 }
               ]
-            )
+            }
           ]
         }
       ]
     }
-
-  ]
-},
-
-/* =========================================================
-   SCIENCE
-   ========================================================= */
-
-{
-  id: "science",
-  name: "Science",
-  description: "Explore the natural world through observation, evidence, and scientific reasoning.",
-  cores: [
-
-    {
-      id: "life-science",
-      name: "Life Science",
-      description: "Study living organisms, cells, ecosystems, and biological processes.",
-      topics: [
-
-        {
-          id: "cell-biology",
-          name: "Cell Biology",
-          lessons: [
-
-            lesson(
-              "cell-theory",
-              "Cell Theory",
-              "Understand the foundations of modern cell biology.",
-              [
-                "Explain the three main principles of cell theory.",
-                "Recognize cells as the basic units of life.",
-                "Understand how new cells form."
-              ],
-              [
-                "Cell theory is a fundamental explanation of how living organisms are organized.",
-                "The three main principles are: all living organisms are made of one or more cells; the cell is the basic unit of structure and function; and all cells come from pre-existing cells.",
-                "Cells perform the processes needed for life, including obtaining energy, responding to their environment, and maintaining internal conditions."
-              ],
-              [
-                "Bacteria are single-celled organisms.",
-                "Humans are multicellular organisms made of many specialized cells."
-              ],
-              [
-                ["Cell", "The basic structural and functional unit of life."],
-                ["Unicellular", "Made of one cell."],
-                ["Multicellular", "Made of multiple cells."]
-              ],
-              [
-                {
-                  question: "According to cell theory, where do new cells come from?",
-                  options: [
-                    "Nonliving matter",
-                    "Pre-existing cells",
-                    "Sunlight",
-                    "Water alone"
-                  ],
-                  answer: 1,
-                  explanation: "Cell theory states that cells arise from pre-existing cells."
-                }
-              ]
-            ),
-
-            lesson(
-              "cell-organelles",
-              "Cell Organelles and Their Functions",
-              "Explore the structures inside cells.",
-              [
-                "Identify major cell organelles.",
-                "Explain their functions.",
-                "Compare plant and animal cells."
-              ],
-              [
-                "Organelles are specialized structures inside cells that perform particular functions.",
-                "The nucleus stores genetic information and helps control cell activities.",
-                "The cell membrane regulates what enters and leaves the cell.",
-                "Mitochondria release usable energy through cellular respiration.",
-                "Chloroplasts carry out photosynthesis in plants and some other organisms.",
-                "Plant cells usually have a cell wall and a large central vacuole, which are not found in the same form in animal cells."
-              ],
-              [
-                "The nucleus can be compared to a control center because it contains instructions for cell activities.",
-                "The cell membrane acts as a selective boundary.",
-                "Chloroplasts help plants convert light energy into chemical energy."
-              ],
-              [
-                ["Organelle", "A specialized structure inside a cell."],
-                ["Nucleus", "The structure containing most of a eukaryotic cell's DNA."],
-                ["Mitochondrion", "An organelle involved in cellular respiration."],
-                ["Chloroplast", "An organelle where photosynthesis occurs."]
-              ],
-              [
-                {
-                  question: "Which organelle is mainly responsible for photosynthesis?",
-                  options: ["Nucleus", "Mitochondrion", "Chloroplast", "Ribosome"],
-                  answer: 2,
-                  explanation: "Chloroplasts contain chlorophyll and are the main site of photosynthesis."
-                }
-              ]
-            )
-
-          ]
-        },
-
-        {
-          id: "human-biology",
-          name: "Human Biology",
-          lessons: [
-            lesson(
-              "human-organ-systems",
-              "Human Organ Systems",
-              "Understand how organ systems work together.",
-              [
-                "Identify major organ systems.",
-                "Describe their main functions.",
-                "Explain why systems depend on one another."
-              ],
-              [
-                "The human body contains organ systems made of organs working together.",
-                "The digestive system processes food and absorbs nutrients.",
-                "The respiratory system exchanges oxygen and carbon dioxide.",
-                "The circulatory system transports blood and materials around the body.",
-                "The nervous system receives information and coordinates responses.",
-                "The systems work together to maintain the body's internal balance."
-              ],
-              [
-                "The respiratory system brings oxygen into the body, while the circulatory system transports oxygen to cells.",
-                "The digestive system provides nutrients that cells can use for energy and growth."
-              ],
-              [
-                ["Organ", "A body structure made of tissues that performs specific functions."],
-                ["Organ system", "A group of organs working together."],
-                ["Homeostasis", "The maintenance of relatively stable internal conditions."]
-              ],
-              [
-                {
-                  question: "Which system transports blood throughout the body?",
-                  options: ["Digestive", "Circulatory", "Nervous", "Skeletal"],
-                  answer: 1,
-                  explanation: "The circulatory system transports blood and dissolved materials."
-                }
-              ]
-            )
-          ]
-        }
-
-      ]
-    },
-
-    {
-      id: "physical-science",
-      name: "Physical Science",
-      description: "Study matter, energy, forces, motion, and chemical processes.",
-      topics: [
-
-        {
-          id: "matter",
-          name: "Matter and Its Properties",
-          lessons: [
-
-            lesson(
-              "states-of-matter",
-              "States of Matter",
-              "Understand the common states of matter.",
-              [
-                "Identify solids, liquids, and gases.",
-                "Describe particle arrangement and movement.",
-                "Explain changes of state."
-              ],
-              [
-                "Matter is anything that has mass and occupies space.",
-                "Solids generally have a definite shape and volume. Their particles are closely packed and vibrate around fixed positions.",
-                "Liquids have a definite volume but take the shape of their container. Their particles can move past one another.",
-                "Gases have no fixed shape or volume and spread to fill their container.",
-                "Changes of state include melting, freezing, evaporation, condensation, and sublimation."
-              ],
-              [
-                "Ice is solid water.",
-                "Liquid water takes the shape of its container.",
-                "Water vapor is a gas."
-              ],
-              [
-                ["Matter", "Anything that has mass and occupies space."],
-                ["Melting", "The change from solid to liquid."],
-                ["Freezing", "The change from liquid to solid."],
-                ["Condensation", "The change from gas to liquid."]
-              ],
-              [
-                {
-                  question: "Which state of matter has a definite volume but no definite shape?",
-                  options: ["Solid", "Liquid", "Gas", "Plasma only"],
-                  answer: 1,
-                  explanation: "A liquid has a definite volume but takes the shape of its container."
-                }
-              ]
-            )
-
-          ]
-        },
-
-        {
-          id: "forces-motion",
-          name: "Forces and Motion",
-          lessons: [
-
-            lesson(
-              "newtons-first-law",
-              "Newton's First Law of Motion",
-              "Understand inertia and changes in motion.",
-              [
-                "State Newton's First Law.",
-                "Define inertia.",
-                "Identify balanced and unbalanced forces."
-              ],
-              [
-                "Newton's First Law states that an object remains at rest or continues moving at constant velocity unless acted upon by a net external force.",
-                "This tendency to resist changes in motion is called inertia.",
-                "Balanced forces produce zero net force. Unbalanced forces produce a nonzero net force and can change an object's motion."
-              ],
-              [
-                "A book resting on a table stays at rest because the forces acting on it balance.",
-                "A moving ball changes its motion when an unbalanced force acts on it."
-              ],
-              [
-                ["Inertia", "The tendency of an object to resist a change in its motion."],
-                ["Net force", "The combined effect of all forces acting on an object."],
-                ["Velocity", "Speed in a specified direction."]
-              ],
-              [
-                {
-                  question: "What does Newton's First Law describe?",
-                  options: [
-                    "Inertia",
-                    "Electric current",
-                    "Chemical reactions",
-                    "Heat transfer"
-                  ],
-                  answer: 0,
-                  explanation: "Newton's First Law explains inertia and how net force affects motion."
-                }
-              ]
-            )
-
-          ]
-        }
-
-      ]
-    },
-
-    {
-      id: "earth-space-science",
-      name: "Earth and Space Science",
-      description: "Explore Earth's systems, geology, weather, and the universe.",
-      topics: [
-
-        {
-          id: "plate-tectonics",
-          name: "Plate Tectonics",
-          lessons: [
-
-            lesson(
-              "plate-boundaries",
-              "Types of Plate Boundaries",
-              "Understand how tectonic plates interact.",
-              [
-                "Define tectonic plates.",
-                "Identify the three main boundary types.",
-                "Explain their geological effects."
-              ],
-              [
-                "Earth's outer rigid layer is divided into large sections called tectonic plates.",
-                "A divergent boundary occurs where plates move apart.",
-                "A convergent boundary occurs where plates move toward one another.",
-                "A transform boundary occurs where plates slide horizontally past one another.",
-                "These interactions can contribute to earthquakes, volcanic activity, mountain building, and seafloor spreading."
-              ],
-              [
-                "The Mid-Atlantic Ridge is associated with a divergent boundary.",
-                "The collision of continental plates can build mountain ranges.",
-                "Transform boundaries can produce earthquakes."
-              ],
-              [
-                ["Tectonic plate", "A large moving section of Earth's lithosphere."],
-                ["Divergent boundary", "A boundary where plates move apart."],
-                ["Convergent boundary", "A boundary where plates move toward one another."],
-                ["Transform boundary", "A boundary where plates slide past one another."]
-              ],
-              [
-                {
-                  question: "Which boundary occurs when two plates move apart?",
-                  options: ["Convergent", "Transform", "Divergent", "Collision"],
-                  answer: 2,
-                  explanation: "Divergent boundaries are where tectonic plates move apart."
-                }
-              ]
-            )
-
-          ]
-        },
-
-        {
-          id: "weather-climate",
-          name: "Weather and Climate",
-          lessons: [
-            lesson(
-              "weather-vs-climate",
-              "Weather and Climate",
-              "Distinguish short-term atmospheric conditions from long-term patterns.",
-              [
-                "Define weather.",
-                "Define climate.",
-                "Compare their time scales."
-              ],
-              [
-                "Weather describes the short-term condition of the atmosphere at a particular time and place.",
-                "Climate describes long-term patterns and averages of weather in a region, usually assessed over decades.",
-                "Temperature, precipitation, humidity, wind, and atmospheric pressure are important atmospheric measurements."
-              ],
-              [
-                "A rainy afternoon is an example of weather.",
-                "A region's typical seasonal rainfall patterns are part of its climate."
-              ],
-              [
-                ["Weather", "The short-term state of the atmosphere."],
-                ["Climate", "Long-term patterns of weather in a region."],
-                ["Precipitation", "Water falling from the atmosphere, such as rain or snow."]
-              ],
-              [
-                {
-                  question: "Which describes long-term atmospheric patterns?",
-                  options: ["Weather", "Climate", "Wind gust", "Daily forecast"],
-                  answer: 1,
-                  explanation: "Climate describes long-term patterns and averages."
-                }
-              ]
-            )
-          ]
-        }
-
-      ]
-    }
-
-  ]
-},
-
-/* =========================================================
-   ENGLISH
-   ========================================================= */
-
-{
-  id: "english",
-  name: "English",
-  description: "Develop communication, reading, writing, grammar, and literary understanding.",
-  cores: [
-
-    {
-      id: "grammar",
-      name: "Grammar and Language",
-      description: "Understand the rules and structures of English.",
-      topics: [
-
-        {
-          id: "parts-of-speech",
-          name: "Parts of Speech",
-          lessons: [
-
-            lesson(
-              "nouns",
-              "Nouns",
-              "Identify words that name people, places, things, and ideas.",
-              [
-                "Define a noun.",
-                "Identify common and proper nouns.",
-                "Use nouns correctly in sentences."
-              ],
-              [
-                "A noun is a word that names a person, place, thing, or idea.",
-                "Common nouns refer to general names, while proper nouns identify specific names and are usually capitalized.",
-                "Nouns can also be classified as concrete, abstract, countable, and uncountable."
-              ],
-              [
-                "Teacher is a common noun.",
-                "Maria is a proper noun.",
-                "Happiness is an abstract noun."
-              ],
-              [
-                ["Noun", "A word naming a person, place, thing, or idea."],
-                ["Common noun", "A general name."],
-                ["Proper noun", "A specific name."],
-                ["Abstract noun", "A noun naming an idea, feeling, or quality."]
-              ],
-              [
-                {
-                  question: "Which is a proper noun?",
-                  options: ["city", "teacher", "Manila", "school"],
-                  answer: 2,
-                  explanation: "Manila is the specific name of a city."
-                }
-              ]
-            ),
-
-            lesson(
-              "verbs",
-              "Verbs",
-              "Understand action verbs and linking verbs.",
-              [
-                "Define a verb.",
-                "Identify action verbs.",
-                "Recognize linking verbs."
-              ],
-              [
-                "A verb expresses an action, occurrence, or state of being.",
-                "Action verbs describe what a subject does. Linking verbs connect a subject to a description or identity.",
-                "Verbs also communicate tense, helping establish when an action occurs."
-              ],
-              [
-                "The student writes. Writes is an action verb.",
-                "She is happy. Is is a linking verb.",
-                "They played yesterday. Played is in the past tense."
-              ],
-              [
-                ["Verb", "A word expressing an action, occurrence, or state."],
-                ["Action verb", "A verb describing an action."],
-                ["Linking verb", "A verb connecting a subject to additional information."]
-              ],
-              [
-                {
-                  question: "Which word is the verb in 'The bird flies'?",
-                  options: ["The", "bird", "flies", "none"],
-                  answer: 2,
-                  explanation: "Flies describes the bird's action."
-                }
-              ]
-            )
-
-          ]
-        },
-
-        {
-          id: "modifiers",
-          name: "Modifiers",
-          lessons: [
-
-            lesson(
-              "adjectives",
-              "Adjectives",
-              "Understand words that describe nouns and pronouns.",
-              [
-                "Define an adjective.",
-                "Identify adjectives in sentences.",
-                "Use adjectives to add detail."
-              ],
-              [
-                "An adjective is a word that describes or modifies a noun or pronoun.",
-                "Adjectives can describe qualities, quantities, numbers, colors, sizes, and other characteristics.",
-                "They help make descriptions more specific."
-              ],
-              [
-                "The blue car is fast. Blue describes car.",
-                "Three students arrived. Three tells how many students.",
-                "She is careful. Careful describes she."
-              ],
-              [
-                ["Adjective", "A word that modifies a noun or pronoun."],
-                ["Modify", "To describe or provide additional information about a word."]
-              ],
-              [
-                {
-                  question: "Which word is the adjective in 'The tall building stands nearby'?",
-                  options: ["The", "tall", "building", "stands"],
-                  answer: 1,
-                  explanation: "Tall describes the building."
-                }
-              ]
-            ),
-
-            lesson(
-              "adverbs",
-              "Adverbs",
-              "Understand words that modify verbs, adjectives, and other adverbs.",
-              [
-                "Define an adverb.",
-                "Identify what an adverb modifies.",
-                "Recognize common types of adverbs."
-              ],
-              [
-                "An adverb is a word that modifies a verb, an adjective, or another adverb.",
-                "Adverbs can describe how, when, where, or how often something happens. Some also express degree.",
-                "Many adverbs end in -ly, but not all of them do."
-              ],
-              [
-                "She runs quickly. Quickly modifies the verb runs.",
-                "The room is very cold. Very modifies the adjective cold.",
-                "He spoke quite softly. Quite modifies the adverb softly."
-              ],
-              [
-                ["Adverb", "A word that modifies a verb, adjective, or another adverb."],
-                ["Manner", "How an action is performed."],
-                ["Frequency", "How often something occurs."]
-              ],
-              [
-                {
-                  question: "What does an adverb modify?",
-                  options: [
-                    "Only nouns",
-                    "Only pronouns",
-                    "Verbs, adjectives, and other adverbs",
-                    "Only articles"
-                  ],
-                  answer: 2,
-                  explanation: "Adverbs can modify verbs, adjectives, and other adverbs."
-                }
-              ]
-            )
-
-          ]
-        }
-
-      ]
-    },
-
-    {
-      id: "reading-writing",
-      name: "Reading and Writing",
-      description: "Build comprehension, communication, and written expression.",
-      topics: [
-
-        {
-          id: "reading-comprehension",
-          name: "Reading Comprehension",
-          lessons: [
-
-            lesson(
-              "main-idea",
-              "Main Idea and Supporting Details",
-              "Identify the central message of a passage.",
-              [
-                "Define the main idea.",
-                "Recognize supporting details.",
-                "Summarize a passage."
-              ],
-              [
-                "The main idea is the central point or message that a passage communicates.",
-                "Supporting details provide explanations, facts, examples, or evidence that develop the main idea.",
-                "A useful way to identify the main idea is to ask what the passage is mostly about and which details support that answer."
-              ],
-              [
-                "If a paragraph discusses how trees provide shade, absorb carbon dioxide, and provide habitats, its main idea may be the importance of trees.",
-                "The individual benefits are supporting details."
-              ],
-              [
-                ["Main idea", "The central point of a passage."],
-                ["Supporting detail", "Information that explains or supports the main idea."]
-              ],
-              [
-                {
-                  question: "What does a supporting detail do?",
-                  options: [
-                    "Changes the topic",
-                    "Supports the main idea",
-                    "Always introduces a new character",
-                    "Repeats the title"
-                  ],
-                  answer: 1,
-                  explanation: "Supporting details explain or provide evidence for the main idea."
-                }
-              ]
-            )
-
-          ]
-        },
-
-        {
-          id: "writing-skills",
-          name: "Writing Skills",
-          lessons: [
-            lesson(
-              "paragraph-writing",
-              "Paragraph Structure",
-              "Organize ideas into a clear paragraph.",
-              [
-                "Identify the parts of a paragraph.",
-                "Write a clear topic sentence.",
-                "Use supporting details and a concluding sentence."
-              ],
-              [
-                "A paragraph is a group of related sentences developing one main idea.",
-                "A topic sentence introduces the central idea.",
-                "Supporting sentences explain the idea through details, reasons, or examples.",
-                "A concluding sentence brings the paragraph to a logical close."
-              ],
-              [
-                "Topic sentence: Regular reading helps students develop their skills.",
-                "Supporting detail: Reading introduces new vocabulary and information.",
-                "Concluding sentence: For these reasons, reading is a valuable learning habit."
-              ],
-              [
-                ["Topic sentence", "A sentence introducing the paragraph's main idea."],
-                ["Supporting sentence", "A sentence explaining or developing the main idea."],
-                ["Concluding sentence", "A sentence bringing the paragraph to a close."]
-              ],
-              [
-                {
-                  question: "Which sentence usually introduces a paragraph's main idea?",
-                  options: [
-                    "Topic sentence",
-                    "Supporting sentence",
-                    "Transition only",
-                    "Quotation"
-                  ],
-                  answer: 0,
-                  explanation: "The topic sentence introduces the paragraph's main idea."
-                }
-              ]
-            )
-          ]
-        }
-
-      ]
-    }
-
-  ]
-},
-
-/* =========================================================
-   FILIPINO
-   ========================================================= */
-
-{
-  id: "filipino",
-  name: "Filipino",
-  description: "Pag-aralan ang wikang Filipino, panitikan, komunikasyon, at kultura.",
-  cores: [
-
-    {
-      id: "wika",
-      name: "Wika at Gramatika",
-      description: "Mga tuntunin at gamit ng wikang Filipino.",
-      topics: [
-
-        {
-          id: "bahagi-ng-pananalita",
-          name: "Mga Bahagi ng Pananalita",
-          lessons: [
-
-            lesson(
-              "pangngalan",
-              "Pangngalan",
-              "Pagkilala sa mga salitang ngalan ng tao, bagay, hayop, lugar, at ideya.",
-              [
-                "Maipaliwanag ang pangngalan.",
-                "Matukoy ang pangngalan sa pangungusap.",
-                "Makabuo ng mga pangungusap gamit ang pangngalan."
-              ],
-              [
-                "Ang pangngalan ay salitang tumutukoy sa ngalan ng tao, hayop, bagay, lugar, o pangyayari.",
-                "Maaaring pantangi o pambalana ang pangngalan.",
-                "Ang pangngalang pantangi ay tumutukoy sa tiyak na ngalan, samantalang ang pambalana ay pangkalahatang ngalan."
-              ],
-              [
-                "Seyren — pangngalang pantangi.",
-                "guro — pangngalang pambalana.",
-                "May dalang libro ang bata. Ang libro at bata ay mga pangngalan."
-              ],
-              [
-                ["Pangngalan", "Salitang tumutukoy sa ngalan ng tao, hayop, bagay, lugar, o pangyayari."],
-                ["Pantangi", "Tiyak na ngalan."],
-                ["Pambalana", "Pangkalahatang ngalan."]
-              ],
-              [
-                {
-                  question: "Alin ang pangngalang pantangi?",
-                  options: ["paaralan", "bata", "Maynila", "guro"],
-                  answer: 2,
-                  explanation: "Ang Maynila ay tiyak na pangalan ng isang lugar."
-                }
-              ]
-            )
-
-          ]
-        }
-
-      ]
-    },
-
-    {
-      id: "panitikan",
-      name: "Panitikan",
-      description: "Pag-aaral ng mga akdang pampanitikan at mga anyo nito.",
-      topics: [
-
-        {
-          id: "tula",
-          name: "Mga Uri ng Tula",
-          lessons: [
-
-            lesson(
-              "haiku",
-              "Haiku",
-              "Kilalanin ang maikling tulang nagmula sa Japan.",
-              [
-                "Maipaliwanag ang haiku.",
-                "Makilala ang karaniwang estruktura nito.",
-                "Makabuo ng sariling haiku."
-              ],
-              [
-                "Ang haiku ay isang maikling anyo ng tulang nagmula sa Japan.",
-                "Sa karaniwang tradisyonal na estruktura nito, may tatlong taludtod na may 5-7-5 na pantig.",
-                "Madalas na inilalarawan nito ang kalikasan, panahon, o isang sandali ng pagmamasid.",
-                "May mga makabagong haiku na hindi palaging sumusunod sa tradisyonal na bilang ng pantig."
-              ],
-              [
-                "Karaniwang pattern: 5 pantig, 7 pantig, 5 pantig.",
-                "Maaaring maging paksa ang ulan, mga halaman, bundok, o pagbabago ng panahon."
-              ],
-              [
-                ["Haiku", "Maikling tulang nagmula sa Japan."],
-                ["Taludtod", "Isang linya sa isang tula."],
-                ["Pantig", "Bahagi ng bigkas ng isang salita."]
-              ],
-              [
-                {
-                  question: "Ilang taludtod ang tradisyonal na haiku?",
-                  options: ["2", "3", "4", "5"],
-                  answer: 1,
-                  explanation: "Ang tradisyonal na haiku ay may tatlong taludtod."
-                }
-              ]
-            ),
-
-            lesson(
-              "tanaga",
-              "Tanaga",
-              "Pag-aralan ang tradisyonal na tulang Pilipino.",
-              [
-                "Maipaliwanag ang tanaga.",
-                "Makilala ang karaniwang estruktura nito.",
-                "Makabuo ng sariling tanaga."
-              ],
-              [
-                "Ang tanaga ay isang tradisyonal na tulang Pilipino.",
-                "Karaniwan itong may apat na taludtod na may tigpipitong pantig.",
-                "Madalas itong gumagamit ng matalinghagang pananalita at maaaring magpahayag ng aral o pagninilay.",
-                "May iba't ibang makabagong anyo at paraan ng pagsulat ng tanaga."
-              ],
-              [
-                "Karaniwang estruktura: 7-7-7-7 na pantig.",
-                "Maaaring tungkol sa buhay, kalikasan, pagkakaibigan, o karunungan ang paksa."
-              ],
-              [
-                ["Tanaga", "Tradisyonal na maikling tulang Pilipino."],
-                ["Matalinghaga", "Pahayag na may di-tuwiran o mas malalim na kahulugan."]
-              ],
-              [
-                {
-                  question: "Ilang taludtod ang karaniwang tanaga?",
-                  options: ["2", "3", "4", "6"],
-                  answer: 2,
-                  explanation: "Ang karaniwang tanaga ay may apat na taludtod."
-                }
-              ]
-            )
-
-          ]
-        }
-
-      ]
-    }
-
-  ]
-},
-
-/* =========================================================
-   SOCIAL STUDIES
-   ========================================================= */
-
-{
-  id: "social-studies",
-  name: "Social Studies",
-  description: "Understand societies, history, geography, economics, government, and citizenship.",
-  cores: [
-
-    {
-      id: "history",
-      name: "History",
-      description: "Study past events, people, societies, and historical change.",
-      topics: [
-
-        {
-          id: "historical-thinking",
-          name: "Historical Thinking",
-          lessons: [
-
-            lesson(
-              "historical-sources",
-              "Historical Sources",
-              "Understand how historians investigate the past.",
-              [
-                "Define historical sources.",
-                "Distinguish primary and secondary sources.",
-                "Explain why sources must be evaluated."
-              ],
-              [
-                "Historical sources are materials that provide information about the past.",
-                "Primary sources come directly from the time or event being studied. Examples include letters, photographs, official records, and artifacts.",
-                "Secondary sources interpret or analyze historical information. Examples include many textbooks and historical documentaries.",
-                "Historians examine the origin, purpose, context, and reliability of sources."
-              ],
-              [
-                "A letter written during a historical event can be a primary source.",
-                "A textbook written decades later about that event is generally a secondary source."
-              ],
-              [
-                ["Primary source", "Evidence originating from the period or event being studied."],
-                ["Secondary source", "A later interpretation or analysis of historical evidence."],
-                ["Historical context", "The conditions surrounding an event."]
-              ],
-              [
-                {
-                  question: "Which is generally a primary source?",
-                  options: [
-                    "A modern textbook",
-                    "A letter written during the event",
-                    "A recent encyclopedia",
-                    "A present-day summary"
-                  ],
-                  answer: 1,
-                  explanation: "A contemporary letter can provide direct evidence from the period."
-                }
-              ]
-            )
-
-          ]
-        },
-
-        {
-          id: "world-wars",
-          name: "World History",
-          lessons: [
-            lesson(
-              "causes-of-world-war-one",
-              "Causes of World War I",
-              "Examine major long-term causes of the First World War.",
-              [
-                "Identify major causes of World War I.",
-                "Explain the MAIN framework.",
-                "Distinguish long-term causes from triggering events."
-              ],
-              [
-                "World War I began in 1914 and involved many countries and empires.",
-                "A common framework for understanding its long-term causes is MAIN: militarism, alliances, imperialism, and nationalism.",
-                "Militarism involved the growth and importance of military power.",
-                "Alliances connected countries through agreements and commitments.",
-                "Imperialism involved competition for territory and influence.",
-                "Nationalism involved strong identification with and loyalty to one's nation.",
-                "The assassination of Archduke Franz Ferdinand was the immediate trigger, but the wider causes had developed over time."
-              ],
-              [
-                "An arms race can be connected to militarism.",
-                "Agreements between countries can be connected to alliances.",
-                "Competition for colonies can be connected to imperialism."
-              ],
-              [
-                ["Militarism", "The development and emphasis of military strength."],
-                ["Alliance", "An agreement between countries to cooperate."],
-                ["Imperialism", "Extending power or control over other territories."],
-                ["Nationalism", "Strong identification with and loyalty to one's nation."]
-              ],
-              [
-                {
-                  question: "Which word represents the M in MAIN?",
-                  options: ["Migration", "Militarism", "Monarchy", "Modernization"],
-                  answer: 1,
-                  explanation: "M stands for militarism."
-                }
-              ]
-            )
-          ]
-        }
-
-      ]
-    },
-
-    {
-      id: "geography",
-      name: "Geography",
-      description: "Study Earth's places, environments, landscapes, and human interactions.",
-      topics: [
-
-        {
-          id: "physical-geography",
-          name: "Physical Geography",
-          lessons: [
-
-            lesson(
-              "continents-and-oceans",
-              "Continents and Oceans",
-              "Identify Earth's major landmasses and oceans.",
-              [
-                "Identify the seven continents.",
-                "Identify the five commonly recognized oceans.",
-                "Understand the difference between continents and oceans."
-              ],
-              [
-                "A continent is a major continuous landmass.",
-                "The seven commonly recognized continents are Asia, Africa, North America, South America, Antarctica, Europe, and Australia.",
-                "The five commonly recognized oceans are the Pacific, Atlantic, Indian, Southern, and Arctic Oceans.",
-                "Continents and oceans are major features of Earth's physical geography."
-              ],
-              [
-                "Asia is the largest continent by area.",
-                "The Pacific is the largest ocean."
-              ],
-              [
-                ["Continent", "A major landmass."],
-                ["Ocean", "A vast body of salt water."]
-              ],
-              [
-                {
-                  question: "Which is the largest ocean?",
-                  options: ["Atlantic", "Indian", "Arctic", "Pacific"],
-                  answer: 3,
-                  explanation: "The Pacific Ocean is the largest ocean."
-                }
-              ]
-            )
-
-          ]
-        }
-
-      ]
-    }
-
-  ]
-},
-
-/* =========================================================
-   COMPUTER SCIENCE
-   ========================================================= */
-
-{
-  id: "computer-science",
-  name: "Computer Science",
-  description: "Understand computing systems, programming, algorithms, and digital technology.",
-  cores: [
-
-    {
-      id: "programming",
-      name: "Programming Fundamentals",
-      description: "Learn the basic concepts used to create software.",
-      topics: [
-
-        {
-          id: "programming-basics",
-          name: "Programming Basics",
-          lessons: [
-
-            lesson(
-              "what-is-programming",
-              "What Is Programming?",
-              "Understand how instructions are used to create software.",
-              [
-                "Define programming.",
-                "Explain what a program does.",
-                "Recognize the role of programming languages."
-              ],
-              [
-                "Programming is the process of creating instructions that a computer can execute.",
-                "A program is a set of instructions designed to perform a task.",
-                "Programming languages provide rules and structures for expressing these instructions.",
-                "Programs can be used to build websites, applications, games, scientific tools, and automated systems."
-              ],
-              [
-                "HTML describes the structure of a web page.",
-                "CSS controls visual presentation.",
-                "JavaScript can add interaction and behavior to a website."
-              ],
-              [
-                ["Program", "A set of instructions executed by a computer."],
-                ["Programming language", "A formal language used to express instructions."],
-                ["Source code", "Human-readable instructions written in a programming language."]
-              ],
-              [
-                {
-                  question: "Which language is commonly used to add interaction to websites?",
-                  options: ["JavaScript", "JPEG", "MP3", "PDF"],
-                  answer: 0,
-                  explanation: "JavaScript is widely used for interactive website behavior."
-                }
-              ]
-            ),
-
-            lesson(
-              "variables-programming",
-              "Variables in Programming",
-              "Understand how programs store and use information.",
-              [
-                "Define a programming variable.",
-                "Assign values to variables.",
-                "Recognize basic data types."
-              ],
-              [
-                "A variable is a named reference used to store or represent a value in a program.",
-                "A variable can hold information such as text, numbers, or true and false values.",
-                "The exact rules for declaring variables depend on the programming language."
-              ],
-              [
-                "JavaScript: let age = 13;",
-                "JavaScript: let name = 'Alex';",
-                "JavaScript: let isStudent = true;"
-              ],
-              [
-                ["Variable", "A named reference for a value."],
-                ["String", "A sequence of text characters."],
-                ["Number", "A numerical value."],
-                ["Boolean", "A true or false value."]
-              ],
-              [
-                {
-                  question: "Which data type represents true or false?",
-                  options: ["String", "Boolean", "Array", "Number"],
-                  answer: 1,
-                  explanation: "Boolean values represent true or false."
-                }
-              ]
-            )
-
-          ]
-        },
-
-        {
-          id: "web-development",
-          name: "Web Development",
-          lessons: [
-
-            lesson(
-              "html-fundamentals",
-              "HTML Fundamentals",
-              "Understand the structure of web pages.",
-              [
-                "Define HTML.",
-                "Recognize common HTML elements.",
-                "Understand opening and closing tags."
-              ],
-              [
-                "HTML stands for HyperText Markup Language.",
-                "It describes the structure and meaning of content on a web page.",
-                "HTML uses elements, usually written with opening and closing tags.",
-                "Common elements include headings, paragraphs, links, images, lists, and forms."
-              ],
-              [
-                "A heading can be written using h1.",
-                "A paragraph uses p.",
-                "A hyperlink uses a.",
-                "An input field uses input."
-              ],
-              [
-                ["HTML", "The markup language used to structure web content."],
-                ["Element", "A component of an HTML document."],
-                ["Attribute", "Additional information provided within an HTML tag."]
-              ],
-              [
-                {
-                  question: "What is HTML mainly responsible for?",
-                  options: [
-                    "Web page structure",
-                    "Computer hardware",
-                    "Internet cables",
-                    "Image compression"
-                  ],
-                  answer: 0,
-                  explanation: "HTML defines the structure and meaning of web page content."
-                }
-              ]
-            )
-
-          ]
-        }
-
-      ]
-    }
-
-  ]
-},
-
-/* =========================================================
-   ECONOMICS
-   ========================================================= */
-
-{
-  id: "economics",
-  name: "Economics",
-  description: "Study choices, resources, markets, production, and economic systems.",
-  cores: [
-
-    {
-      id: "economic-foundations",
-      name: "Economic Foundations",
-      description: "Understand scarcity, resources, choices, and opportunity cost.",
-      topics: [
-
-        {
-          id: "scarcity-choice",
-          name: "Scarcity and Choice",
-          lessons: [
-
-            lesson(
-              "scarcity",
-              "Scarcity",
-              "Understand why resources and choices matter.",
-              [
-                "Define scarcity.",
-                "Explain why people make choices.",
-                "Connect scarcity with opportunity cost."
-              ],
-              [
-                "Scarcity exists because resources are limited while human wants are numerous.",
-                "People, businesses, and governments must make choices about how to use available resources.",
-                "Every choice involves trade-offs. Opportunity cost is the value of the next-best alternative that is given up."
-              ],
-              [
-                "If you use your available study time to read one book instead of another, the alternative you give up represents an opportunity cost.",
-                "A limited budget requires decisions about which goods or services to purchase."
-              ],
-              [
-                ["Scarcity", "The condition of limited resources relative to wants."],
-                ["Opportunity cost", "The value of the next-best alternative given up."],
-                ["Trade-off", "A situation involving a choice between alternatives."]
-              ],
-              [
-                {
-                  question: "What is opportunity cost?",
-                  options: [
-                    "The total money available",
-                    "The next-best alternative given up",
-                    "A free resource",
-                    "The price of every item"
-                  ],
-                  answer: 1,
-                  explanation: "Opportunity cost is the value of the next-best alternative not chosen."
-                }
-              ]
-            )
-
-          ]
-        }
-
-      ]
-    }
-
-  ]
-},
-
-/* =========================================================
-   ARTS AND MUSIC
-   ========================================================= */
-
-{
-  id: "arts-music",
-  name: "Arts and Music",
-  description: "Explore visual arts, music, artistic traditions, and creative expression.",
-  cores: [
-
-    {
-      id: "visual-arts",
-      name: "Visual Arts",
-      description: "Understand visual elements, techniques, and art movements.",
-      topics: [
-
-        {
-          id: "elements-of-art",
-          name: "Elements of Art",
-          lessons: [
-
-            lesson(
-              "elements-of-art",
-              "The Elements of Art",
-              "Understand the basic visual elements used in artworks.",
-              [
-                "Identify the major elements of art.",
-                "Explain how artists use them.",
-                "Recognize them in visual compositions."
-              ],
-              [
-                "The elements of art are basic components artists use to create visual compositions.",
-                "Commonly taught elements include line, shape, form, space, color, value, and texture.",
-                "Artists combine these elements to communicate ideas, create emphasis, and organize compositions."
-              ],
-              [
-                "Lines can suggest direction or movement.",
-                "Color can communicate mood or create contrast.",
-                "Texture describes how a surface looks or feels."
-              ],
-              [
-                ["Line", "A mark with direction and length."],
-                ["Shape", "A two-dimensional enclosed area."],
-                ["Form", "A three-dimensional object or the appearance of volume."],
-                ["Texture", "The actual or implied surface quality of an artwork."],
-                ["Value", "The lightness or darkness of a color."]
-              ],
-              [
-                {
-                  question: "Which element of art refers to lightness and darkness?",
-                  options: ["Texture", "Value", "Line", "Shape"],
-                  answer: 1,
-                  explanation: "Value describes how light or dark a color appears."
-                }
-              ]
-            )
-
-          ]
-        }
-
-      ]
-    },
-
-    {
-      id: "music",
-      name: "Music",
-      description: "Study musical elements, traditions, instruments, and expression.",
-      topics: [
-
-        {
-          id: "music-elements",
-          name: "Elements of Music",
-          lessons: [
-
-            lesson(
-              "elements-of-music",
-              "The Elements of Music",
-              "Understand the components of musical sound.",
-              [
-                "Identify common musical elements.",
-                "Describe rhythm, melody, and harmony.",
-                "Explain how musical elements work together."
-              ],
-              [
-                "Music is organized sound and silence.",
-                "Common musical elements include rhythm, melody, harmony, tempo, dynamics, timbre, and texture.",
-                "Rhythm organizes sound in time. Melody is a sequence of pitches. Harmony involves pitches sounding together.",
-                "Tempo describes the speed of music, while dynamics describe loudness and softness."
-              ],
-              [
-                "A fast song has a quicker tempo.",
-                "A melody can be sung or played by an instrument.",
-                "A quiet musical passage uses soft dynamics."
-              ],
-              [
-                ["Rhythm", "The organization of sounds and silences in time."],
-                ["Melody", "A sequence of musical pitches."],
-                ["Harmony", "The combination of pitches sounding together."],
-                ["Tempo", "The speed of a musical piece."],
-                ["Dynamics", "The variation in loudness and softness."]
-              ],
-              [
-                {
-                  question: "Which musical element describes speed?",
-                  options: ["Tempo", "Timbre", "Harmony", "Texture"],
-                  answer: 0,
-                  explanation: "Tempo describes how fast or slow music is performed."
-                }
-              ]
-            )
-
-          ]
-        }
-
-      ]
-    }
-
-  ]
-}
-
-];
-
-/* =========================================================
-   4. CATALOGUE INDEX
-   ========================================================= */
-
-const INDEX = {
-  subjects: [],
-  cores: [],
-  topics: [],
-  lessons: []
-};
-
-function buildIndex() {
-  CATALOGUE.forEach(subject => {
-    INDEX.subjects.push(subject);
-
-    subject.cores.forEach(core => {
-      INDEX.cores.push({
-        ...core,
-        subjectId: subject.id,
-        subjectName: subject.name
-      });
-
-      core.topics.forEach(topic => {
-        INDEX.topics.push({
-          ...topic,
-          subjectId: subject.id,
-          subjectName: subject.name,
-          coreId: core.id,
-          coreName: core.name
-        });
-
-        topic.lessons.forEach(item => {
-          INDEX.lessons.push({
-            ...item,
-            subjectId: subject.id,
-            subjectName: subject.name,
-            coreId: core.id,
-            coreName: core.name,
-            topicId: topic.id,
-            topicName: topic.name
+  ];
+
+  /* =======================================================
+     2. IN-MEMORY STATE
+  ======================================================= */
+
+  const completedLessons = new Set();
+  const lessonAttempts = new Map();
+
+  let currentSubject = null;
+  let currentCore = null;
+  let currentTopic = null;
+  let currentLesson = null;
+  let currentQuestionIndex = 0;
+  let selectedAnswer = null;
+  let searchResults = [];
+
+  const $ = selector => document.querySelector(selector);
+
+  const $$ = (selector, root = document) =>
+    Array.from(root.querySelectorAll(selector));
+
+  const escapeHTML = value =>
+    String(value ?? "").replace(/[&<>"']/g, char => ({
+      "&": "&amp;",
+      "<": "&lt;",
+      ">": "&gt;",
+      '"': "&quot;",
+      "'": "&#39;"
+    })[char]);
+
+  /* =======================================================
+     3. CATALOGUE HELPERS
+  ======================================================= */
+
+  function getAllLessons() {
+    const lessons = [];
+
+    catalogue.forEach(subject => {
+      subject.cores.forEach(core => {
+        core.topics.forEach(topic => {
+          topic.lessons.forEach(lesson => {
+            lessons.push({
+              ...lesson,
+              subject,
+              core,
+              topic
+            });
           });
         });
       });
     });
-  });
-}
 
-buildIndex();
-
-/* =========================================================
-   5. LEARNING CENTER ELEMENTS
-   ========================================================= */
-
-const elements = {
-  search: $("learning-search"),
-  breadcrumb: $("learning-breadcrumb"),
-  subjects: $("learning-subjects"),
-  topics: $("learning-topics"),
-  lessons: $("learning-lessons"),
-  content: $("learning-lesson-content"),
-  empty: $("learning-empty"),
-  status: $("learning-status"),
-  home: $("learning-home")
-};
-
-if (
-  !elements.search ||
-  !elements.subjects ||
-  !elements.topics ||
-  !elements.lessons ||
-  !elements.content
-) {
-  console.error("PELDRA 001: Learning Center elements are missing.");
-  return;
-}
-
-/* =========================================================
-   6. CURRENT NAVIGATION STATE
-   ========================================================= */
-
-let current = {
-  subject: null,
-  core: null,
-  topic: null,
-  lesson: null
-};
-
-function resetContainers() {
-  elements.subjects.innerHTML = "";
-  elements.topics.innerHTML = "";
-  elements.lessons.innerHTML = "";
-  elements.content.innerHTML = "";
-
-  elements.content.classList.add("hidden");
-  elements.empty.classList.add("hidden");
-}
-
-/* =========================================================
-   7. CATALOGUE STATISTICS
-   ========================================================= */
-
-function getStatistics() {
-  return {
-    subjects: INDEX.subjects.length,
-    cores: INDEX.cores.length,
-    topics: INDEX.topics.length,
-    lessons: INDEX.lessons.length
-  };
-}
-
-function updateStatus() {
-  const stats = getStatistics();
-
-  if (elements.status) {
-    elements.status.textContent =
-      `${stats.subjects} subjects · ` +
-      `${stats.cores} core areas · ` +
-      `${stats.topics} topics · ` +
-      `${stats.lessons} lessons currently catalogued`;
-  }
-}
-
-/* =========================================================
-   8. BREADCRUMBS
-   ========================================================= */
-
-function renderBreadcrumb() {
-  elements.breadcrumb.innerHTML = "";
-
-  const home = button(
-    "All Subjects",
-    "",
-    () => {
-      current = {
-        subject: null,
-        core: null,
-        topic: null,
-        lesson: null
-      };
-
-      elements.search.value = "";
-      renderSubjects();
-    }
-  );
-
-  elements.breadcrumb.appendChild(home);
-
-  if (current.subject) {
-    elements.breadcrumb.appendChild(create("span", "", " / "));
-
-    elements.breadcrumb.appendChild(
-      button(
-        current.subject.name,
-        "",
-        () => openSubject(current.subject.id)
-      )
-    );
+    return lessons;
   }
 
-  if (current.core) {
-    elements.breadcrumb.appendChild(create("span", "", " / "));
-
-    elements.breadcrumb.appendChild(
-      button(
-        current.core.name,
-        "",
-        () => openCore(current.core.id)
-      )
-    );
+  function getTopicCount() {
+    return catalogue.reduce((total, subject) =>
+      total + subject.cores.reduce((coreTotal, core) =>
+        coreTotal + core.topics.length, 0), 0);
   }
 
-  if (current.topic) {
-    elements.breadcrumb.appendChild(create("span", "", " / "));
-
-    elements.breadcrumb.appendChild(
-      button(
-        current.topic.name,
-        "",
-        () => openTopic(current.topic.id)
-      )
-    );
-  }
-
-  if (current.lesson) {
-    elements.breadcrumb.appendChild(create("span", "", " / "));
-    elements.breadcrumb.appendChild(
-      create("span", "", current.lesson.title)
-    );
-  }
-}
-
-/* =========================================================
-   9. SUBJECT BROWSER
-   ========================================================= */
-
-function renderSubjects() {
-  resetContainers();
-
-  current = {
-    subject: null,
-    core: null,
-    topic: null,
-    lesson: null
-  };
-
-  renderBreadcrumb();
-
-  elements.subjects.appendChild(
-    create("h2", "", "Explore Subjects")
-  );
-
-  const grid = create("div", "subject-grid");
-
-  CATALOGUE.forEach(subject => {
-    const card = button(
-      "",
-      "subject-card",
-      () => openSubject(subject.id)
-    );
-
-    card.appendChild(create("h3", "", subject.name));
-    card.appendChild(create("p", "", subject.description));
-
-    const count = subject.cores.reduce(
-      (total, core) => total +
-        core.topics.reduce(
-          (sum, topic) => sum + topic.lessons.length,
-          0
-        ),
+  function getCoreCount() {
+    return catalogue.reduce(
+      (total, subject) => total + subject.cores.length,
       0
     );
-
-    card.appendChild(
-      create("span", "subject-meta", `${count} lessons catalogued`)
-    );
-
-    grid.appendChild(card);
-  });
-
-  elements.subjects.appendChild(grid);
-
-  elements.search.value = "";
-  updateStatus();
-}
-
-/* =========================================================
-   10. CORE SUBJECT BROWSER
-   ========================================================= */
-
-function openSubject(subjectId) {
-  const subject = CATALOGUE.find(item => item.id === subjectId);
-
-  if (!subject) return;
-
-  resetContainers();
-
-  current = {
-    subject,
-    core: null,
-    topic: null,
-    lesson: null
-  };
-
-  renderBreadcrumb();
-
-  elements.subjects.appendChild(
-    create("h2", "", subject.name)
-  );
-
-  elements.subjects.appendChild(
-    create("p", "", subject.description)
-  );
-
-  elements.topics.appendChild(
-    create("h2", "", "Core Subject Areas")
-  );
-
-  const grid = create("div", "topic-grid");
-
-  subject.cores.forEach(core => {
-    const card = button(
-      "",
-      "topic-card",
-      () => openCore(core.id)
-    );
-
-    card.appendChild(create("h3", "", core.name));
-    card.appendChild(create("p", "", core.description));
-
-    card.appendChild(
-      create(
-        "span",
-        "subject-meta",
-        `${core.topics.length} topics`
-      )
-    );
-
-    grid.appendChild(card);
-  });
-
-  elements.topics.appendChild(grid);
-}
-
-/* =========================================================
-   11. TOPIC BROWSER
-   ========================================================= */
-
-function openCore(coreId) {
-  const subject = current.subject || CATALOGUE.find(
-    item => item.cores.some(core => core.id === coreId)
-  );
-
-  if (!subject) return;
-
-  const core = subject.cores.find(item => item.id === coreId);
-  if (!core) return;
-
-  resetContainers();
-
-  current = {
-    subject,
-    core,
-    topic: null,
-    lesson: null
-  };
-
-  renderBreadcrumb();
-
-  elements.subjects.appendChild(
-    create("h2", "", core.name)
-  );
-
-  elements.subjects.appendChild(
-    create("p", "", core.description)
-  );
-
-  elements.topics.appendChild(
-    create("h2", "", "Topics")
-  );
-
-  const grid = create("div", "topic-grid");
-
-  core.topics.forEach(topic => {
-    const card = button(
-      "",
-      "topic-card",
-      () => openTopic(topic.id)
-    );
-
-    card.appendChild(create("h3", "", topic.name));
-
-    card.appendChild(
-      create(
-        "span",
-        "subject-meta",
-        `${topic.lessons.length} lessons`
-      )
-    );
-
-    grid.appendChild(card);
-  });
-
-  elements.topics.appendChild(grid);
-}
-
-/* =========================================================
-   12. LESSON LIST
-   ========================================================= */
-
-function openTopic(topicId) {
-  let subject = current.subject;
-  let core = current.core;
-
-  if (!subject || !core) {
-    for (const s of CATALOGUE) {
-      for (const c of s.cores) {
-        const match = c.topics.find(t => t.id === topicId);
-
-        if (match) {
-          subject = s;
-          core = c;
-          break;
-        }
-      }
-
-      if (core) break;
-    }
   }
 
-  if (!subject || !core) return;
+  function getLessonCount() {
+    return getAllLessons().length;
+  }
 
-  const topic = core.topics.find(item => item.id === topicId);
-  if (!topic) return;
+  function findLesson(title) {
+    return getAllLessons().find(item => item.title === title);
+  }
 
-  resetContainers();
+  function countSubjectLessons(subject) {
+    return subject.cores.reduce((total, core) =>
+      total + core.topics.reduce((topicTotal, topic) =>
+        topicTotal + topic.lessons.length, 0), 0);
+  }
 
-  current = {
-    subject,
-    core,
-    topic,
-    lesson: null
-  };
+  /* =======================================================
+     END OF PART 1
+     Continue with Part 2 below this code.
+  ======================================================= */
 
-  renderBreadcrumb();
+  /* =======================================================
+     4. CATALOGUE OVERVIEW
+  ======================================================= */
 
-  elements.subjects.appendChild(
-    create("h2", "", topic.name)
-  );
+  function renderSubjects() {
+    const container = $("#learning-subjects");
+    if (!container) return;
 
-  elements.subjects.appendChild(
-    create("p", "", "Select a lesson to begin learning.")
-  );
+    container.innerHTML = catalogue.map(subject => `
+      <button type="button"
+        class="subject-card learning-card"
+        data-subject="${escapeHTML(subject.id)}">
 
-  elements.lessons.appendChild(
-    create("h2", "", "Individual Lessons")
-  );
+        <span class="subject-icon">${escapeHTML(subject.icon)}</span>
 
-  const grid = create("div", "lesson-grid");
+        <div class="learning-info">
+          <h3>${escapeHTML(subject.name)}</h3>
+          <p>${escapeHTML(subject.description)}</p>
+        </div>
 
-  topic.lessons.forEach(item => {
-    const card = button(
-      "",
-      "lesson-card",
-      () => openLesson(item.id)
-    );
+        <div class="learning-results">
+          <span>${subject.cores.length} core areas</span>
+          <span>${countSubjectLessons(subject)} lessons</span>
+        </div>
+      </button>
+    `).join("");
 
-    card.appendChild(create("h3", "", item.title));
-    card.appendChild(create("p", "", item.description));
-
-    card.appendChild(
-      create("span", "lesson-meta", "Open lesson →")
-    );
-
-    grid.appendChild(card);
-  });
-
-  elements.lessons.appendChild(grid);
-}
-
-/* =========================================================
-   13. LESSON VIEWER
-   ========================================================= */
-
-function openLesson(lessonId) {
-  const item = INDEX.lessons.find(
-    lessonItem => lessonItem.id === lessonId
-  );
-
-  if (!item) return;
-
-  current = {
-    subject: CATALOGUE.find(s => s.id === item.subjectId),
-    core: null,
-    topic: null,
-    lesson: item
-  };
-
-  current.core = current.subject.cores.find(
-    c => c.id === item.coreId
-  );
-
-  current.topic = current.core.topics.find(
-    t => t.id === item.topicId
-  );
-
-  resetContainers();
-  renderBreadcrumb();
-
-  const article = elements.content;
-
-  article.appendChild(
-    create("span", "eyebrow", "PELDRA 001 · INDIVIDUAL LESSON")
-  );
-
-  article.appendChild(
-    create("h1", "", item.title)
-  );
-
-  article.appendChild(
-    create("p", "", item.description)
-  );
-
-  /* Objectives */
-
-  const objectives = create("section", "lesson-section");
-  objectives.appendChild(create("h2", "", "Learning Objectives"));
-
-  const objectiveList = create("ul");
-
-  item.objectives.forEach(objective => {
-    objectiveList.appendChild(create("li", "", objective));
-  });
-
-  objectives.appendChild(objectiveList);
-  article.appendChild(objectives);
-
-  /* Explanation */
-
-  article.appendChild(
-    section("Lesson Explanation", item.explanation)
-  );
-
-  /* Examples */
-
-  article.appendChild(
-    section("Examples", item.examples)
-  );
-
-  /* Key terms */
-
-  const termsSection = create("section", "lesson-section");
-
-  termsSection.appendChild(
-    create("h2", "", "Key Terms")
-  );
-
-  const termList = create("div", "lesson-terms");
-
-  item.terms.forEach(([term, definition]) => {
-    const entry = create("article", "content-item");
-
-    entry.appendChild(create("h3", "", term));
-    entry.appendChild(create("p", "", definition));
-
-    termList.appendChild(entry);
-  });
-
-  termsSection.appendChild(termList);
-  article.appendChild(termsSection);
-
-  /* Practice */
-
-  const practice = create("section", "lesson-section");
-  practice.appendChild(create("h2", "", "Knowledge Check"));
-
-  item.questions.forEach((question, index) => {
-    const questionBox = create("article", "content-item");
-
-    questionBox.appendChild(
-      create("h3", "", `${index + 1}. ${question.question}`)
-    );
-
-    const feedback = create("p", "quiz-feedback");
-
-    question.options.forEach((option, optionIndex) => {
-      const choice = button(
-        option,
-        "quiz-option",
-        () => {
-          questionBox.querySelectorAll(".quiz-option").forEach(
-            control => {
-              control.disabled = true;
-            }
-          );
-
-          const correct = optionIndex === question.answer;
-
-          if (correct) {
-            choice.classList.add("correct");
-            feedback.textContent =
-              "Correct! " + question.explanation;
-            feedback.classList.add("success");
-          } else {
-            choice.classList.add("incorrect");
-            questionBox.querySelectorAll(".quiz-option")[
-              question.answer
-            ]?.classList.add("correct");
-
-            feedback.textContent =
-              "Not quite. " + question.explanation;
-            feedback.classList.add("error");
-          }
-        }
-      );
-
-      questionBox.appendChild(choice);
+    $$("[data-subject]", container).forEach(button => {
+      button.addEventListener("click", () => {
+        openSubject(button.dataset.subject);
+      });
     });
 
-    questionBox.appendChild(feedback);
-    practice.appendChild(questionBox);
-  });
+    updateStatistics();
+  }
 
-  article.appendChild(practice);
+  function updateStatistics() {
+    const values = {
+      "learning-subject-count": catalogue.length,
+      "learning-core-count": getCoreCount(),
+      "learning-topic-count": getTopicCount(),
+      "learning-lesson-count": getLessonCount(),
+      "learning-completed-count": completedLessons.size
+    };
 
-  /* Completion */
+    Object.entries(values).forEach(([id, value]) => {
+      const element = $("#" + id);
+      if (element) element.textContent = value;
+    });
+  }
 
-  const completion = create("section", "lesson-section");
+  /* =======================================================
+     5. BROWSING SUBJECTS AND TOPICS
+  ======================================================= */
 
-  const completed = getCompletedLessons().includes(item.id);
+  function openSubject(subjectId) {
+    const subject = catalogue.find(item => item.id === subjectId);
+    if (!subject) return;
 
-  const completeButton = button(
-    completed ? "Lesson Completed ✓" : "Mark Lesson as Completed",
-    "primary-button",
-    () => {
-      if (window.PELDRA?.completeLesson) {
-        window.PELDRA.completeLesson(item.id, item.title);
+    currentSubject = subject;
+    currentCore = null;
+    currentTopic = null;
+    currentLesson = null;
+
+    const container = $("#learning-topics");
+    if (!container) return;
+
+    container.innerHTML = `
+      <div class="learning-section-title">
+        <h2>${escapeHTML(subject.name)}</h2>
+        <p>${escapeHTML(subject.description)}</p>
+      </div>
+
+      <div class="discipline-list">
+        ${subject.cores.map(core => `
+          <button class="subject-card" data-core="${escapeHTML(core.id)}">
+            <div class="learning-info">
+              <h3>${escapeHTML(core.name)}</h3>
+              <p>${core.topics.length} topics</p>
+            </div>
+          </button>
+        `).join("")}
+      </div>
+    `;
+
+    $$("[data-core]", container).forEach(button => {
+      button.addEventListener("click", () => openCore(button.dataset.core));
+    });
+
+    showBrowseLevel("topics");
+    updateBreadcrumb();
+  }
+
+  function openCore(coreId) {
+    if (!currentSubject) return;
+
+    const core = currentSubject.cores.find(item => item.id === coreId);
+    if (!core) return;
+
+    currentCore = core;
+    currentTopic = null;
+    currentLesson = null;
+
+    const container = $("#learning-topics");
+    if (!container) return;
+
+    container.innerHTML = `
+      <div class="learning-section-title">
+        <h2>${escapeHTML(core.name)}</h2>
+        <p>Choose a topic to explore.</p>
+      </div>
+
+      <div class="topic-list">
+        ${core.topics.map(topic => `
+          <button class="subject-card" data-topic="${escapeHTML(topic.id)}">
+            <div class="learning-info">
+              <h3>${escapeHTML(topic.name)}</h3>
+              <p>${escapeHTML(topic.description)}</p>
+              <span>${topic.lessons.length} individual lessons</span>
+            </div>
+          </button>
+        `).join("")}
+      </div>
+    `;
+
+    $$("[data-topic]", container).forEach(button => {
+      button.addEventListener("click", () => openTopic(button.dataset.topic));
+    });
+
+    showBrowseLevel("topics");
+    updateBreadcrumb();
+  }
+
+  function openTopic(topicId) {
+    if (!currentCore) return;
+
+    const topic = currentCore.topics.find(item => item.id === topicId);
+    if (!topic) return;
+
+    currentTopic = topic;
+    currentLesson = null;
+
+    const container = $("#learning-topics");
+    if (!container) return;
+
+    container.innerHTML = `
+      <div class="learning-section-title">
+        <h2>${escapeHTML(topic.name)}</h2>
+        <p>${escapeHTML(topic.description)}</p>
+        <p>${topic.lessons.length} individual lessons in this topic.</p>
+      </div>
+
+      <div class="lesson-list">
+        ${topic.lessons.map((lesson, index) => `
+          <button class="material-card" data-lesson-index="${index}">
+            <div class="material-top">
+              <div class="material-icon">${index + 1}</div>
+              <div>
+                <h3>${escapeHTML(lesson.title)}</h3>
+                <span class="material-type">
+                  ${completedLessons.has(lesson.title) ? "Completed" : "Not completed"}
+                </span>
+              </div>
+            </div>
+          </button>
+        `).join("")}
+      </div>
+    `;
+
+    $$("[data-lesson-index]", container).forEach(button => {
+      button.addEventListener("click", () => {
+        openLesson(Number(button.dataset.lessonIndex));
+      });
+    });
+
+    showBrowseLevel("topics");
+    updateBreadcrumb();
+  }
+
+  function showBrowseLevel(level) {
+    const sections = {
+      home: $("#learning-home"),
+      topics: $("#learning-topics"),
+      results: $("#learning-results"),
+      lesson: $("#learning-lesson-content")
+    };
+
+    Object.entries(sections).forEach(([key, element]) => {
+      if (element) element.hidden = key !== level;
+    });
+
+    const empty = $("#learning-empty");
+    if (empty) empty.hidden = true;
+  }
+
+  /* =======================================================
+     6. LESSON VIEW
+  ======================================================= */
+
+  function openLesson(index) {
+    if (!currentTopic) return;
+
+    const lesson = currentTopic.lessons[index];
+    if (!lesson) return;
+
+    currentLesson = lesson;
+    currentQuestionIndex = 0;
+    selectedAnswer = null;
+
+    const container = $("#learning-lesson-content");
+    if (!container) return;
+
+    const isComplete = completedLessons.has(lesson.title);
+
+    container.innerHTML = `
+      <button class="back-link" id="lesson-back-button">
+        ← Back to lessons
+      </button>
+
+      <div class="detail-title">
+        <span>${escapeHTML(currentSubject.name)} / ${escapeHTML(currentCore.name)}</span>
+        <h2>${escapeHTML(lesson.title)}</h2>
+        <p>${escapeHTML(currentTopic.description)}</p>
+      </div>
+
+      <section class="lesson-content">
+        <h3>Learning Objectives</h3>
+        <ul>
+          ${lesson.objectives.map(item => `<li>${escapeHTML(item)}</li>`).join("")}
+        </ul>
+      </section>
+
+      <section class="lesson-content">
+        <h3>Introduction</h3>
+        <p>${escapeHTML(lesson.introduction)}</p>
+      </section>
+
+      <section class="lesson-content">
+        <h3>Lesson Explanation</h3>
+        <p>${escapeHTML(lesson.explanation)}</p>
+      </section>
+
+      <section class="lesson-content">
+        <h3>Examples and Worked Solutions</h3>
+        ${lesson.examples.map(example => `
+          <div class="lesson-example">
+            <strong>Problem</strong>
+            <p>${escapeHTML(example.problem)}</p>
+            <strong>Solution</strong>
+            <p>${escapeHTML(example.solution)}</p>
+            <strong>Answer</strong>
+            <p>${escapeHTML(example.answer)}</p>
+          </div>
+        `).join("")}
+      </section>
+
+      <section class="lesson-content">
+        <h3>Key Terms</h3>
+        <div class="discipline-list">
+          ${lesson.terms.map(term => `
+            <div class="material-card">
+              <strong>${escapeHTML(term[0])}</strong>
+              <p>${escapeHTML(term[1])}</p>
+            </div>
+          `).join("")}
+        </div>
+      </section>
+
+      <section class="lesson-content">
+        <h3>Knowledge Check</h3>
+        <div id="lesson-knowledge-check"></div>
+      </section>
+
+      <section class="lesson-content">
+        <h3>References and Resources</h3>
+        <ul>
+          ${lesson.references.map(reference => `<li>${escapeHTML(reference)}</li>`).join("")}
+        </ul>
+        <p class="material-meta">
+          Reference names are starting points. Specific editions and links should be verified before publication.
+        </p>
+      </section>
+
+      <div class="lesson-status">
+        <span>${isComplete ? "Lesson completed" : "Lesson in progress"}</span>
+        <button class="primary-button" id="complete-lesson-button">
+          ${isComplete ? "Completed" : "Mark as completed"}
+        </button>
+      </div>
+
+      <div class="ai-panel">
+        <div class="ai-header">
+          <div class="ai-avatar">S</div>
+          <div>
+            <strong>SERYEN AI</strong>
+            <span class="online-dot"></span>
+          </div>
+        </div>
+
+        <p>Ask questions about this lesson or request a simpler explanation.</p>
+
+        <div class="ai-suggestions">
+          <button data-ai-question="Explain this lesson in simpler words.">Explain simply</button>
+          <button data-ai-question="Give me another example.">Another example</button>
+          <button data-ai-question="Help me understand the key terms.">Explain key terms</button>
+        </div>
+
+        <form id="lesson-ai-form">
+          <input id="lesson-ai-input" class="ai-input"
+            placeholder="Ask about this lesson...">
+          <button class="primary-button" type="submit">Ask</button>
+        </form>
+
+        <p id="lesson-ai-response" class="prototype-note">
+          AI connection is not active in this prototype.
+        </p>
+      </div>
+    `;
+
+    $("#lesson-back-button").addEventListener("click", () => {
+      openTopic(currentTopic.id);
+    });
+
+    $("#complete-lesson-button").addEventListener("click", () => {
+      completeLesson(lesson.title);
+    });
+
+    renderKnowledgeCheck();
+    setupLessonAI();
+
+    showBrowseLevel("lesson");
+    updateBreadcrumb();
+  }
+
+  /* =======================================================
+     7. KNOWLEDGE CHECK
+  ======================================================= */
+
+  function renderKnowledgeCheck() {
+    if (!currentLesson) return;
+
+    const container = $("#lesson-knowledge-check");
+    if (!container) return;
+
+    const question = currentLesson.questions[currentQuestionIndex];
+
+    if (!question) {
+      container.innerHTML = `
+        <p>You have finished this lesson's knowledge check.</p>
+        <button class="secondary-button" id="retry-lesson-check">Try again</button>
+      `;
+
+      $("#retry-lesson-check").addEventListener("click", () => {
+        currentQuestionIndex = 0;
+        renderKnowledgeCheck();
+      });
+
+      return;
+    }
+
+    selectedAnswer = null;
+
+    container.innerHTML = `
+      <p>Question ${currentQuestionIndex + 1} of ${currentLesson.questions.length}</p>
+      <h4>${escapeHTML(question.question)}</h4>
+
+      <div class="quiz-options">
+        ${question.choices.map((choice, index) => `
+          <label class="quiz-option">
+            <input type="radio" name="lesson-answer" value="${index}">
+            <span>${escapeHTML(choice)}</span>
+          </label>
+        `).join("")}
+      </div>
+
+      <button class="primary-button" id="check-lesson-answer">Check answer</button>
+      <p id="lesson-answer-feedback"></p>
+    `;
+
+    $$("input[name='lesson-answer']", container).forEach(input => {
+      input.addEventListener("change", () => {
+        selectedAnswer = Number(input.value);
+      });
+    });
+
+    $("#check-lesson-answer").addEventListener("click", () => {
+      const button = $("#check-lesson-answer");
+
+      if (button.dataset.answered === "true") {
+        currentQuestionIndex++;
+        renderKnowledgeCheck();
+        return;
       }
 
-      completeButton.textContent = "Lesson Completed ✓";
-      completeButton.disabled = true;
+      if (selectedAnswer === null) {
+        alert("Choose an answer first.");
+        return;
+      }
+
+      const correct = selectedAnswer === question.answer;
+      const feedback = $("#lesson-answer-feedback");
+
+      feedback.textContent =
+        (correct ? "Correct! " : "Not quite. ") + question.explanation;
+
+      feedback.className = correct ? "correct" : "incorrect";
+
+      const attempt = lessonAttempts.get(currentLesson.title) || {
+        correct: 0,
+        total: 0
+      };
+
+      attempt.total++;
+      if (correct) attempt.correct++;
+
+      lessonAttempts.set(currentLesson.title, attempt);
+
+      button.dataset.answered = "true";
+      button.textContent =
+        currentQuestionIndex + 1 < currentLesson.questions.length
+          ? "Next question"
+          : "Finish";
+    });
+  }
+
+  /* =======================================================
+     8. COMPLETION TRACKING
+  ======================================================= */
+
+  function completeLesson(title) {
+    if (completedLessons.has(title)) return;
+
+    completedLessons.add(title);
+
+    updateStatistics();
+    updateLearningProgress();
+
+    const button = $("#complete-lesson-button");
+    if (button) {
+      button.textContent = "Completed";
+      button.disabled = true;
     }
-  );
 
-  if (completed) completeButton.disabled = true;
+    const status = $(".lesson-status span");
+    if (status) status.textContent = "Lesson completed";
 
-  completion.appendChild(completeButton);
-  article.appendChild(completion);
-
-  article.classList.remove("hidden");
-}
-
-/* =========================================================
-   14. COMPLETION TRACKING
-   ========================================================= */
-
-function getCompletedLessons() {
-  try {
-    const progress = JSON.parse(
-      localStorage.getItem("peldra_progress")
-    );
-
-    return progress?.lessonsCompleted || [];
-  } catch {
-    return [];
-  }
-}
-
-/* =========================================================
-   15. GLOBAL SEARCH
-   ========================================================= */
-
-function searchCatalogue(query) {
-  const normalized = query.trim().toLowerCase();
-
-  if (!normalized) {
-    renderSubjects();
-    return;
+    if (window.PELDRA?.addActivity) {
+      window.PELDRA.addActivity("Completed lesson: " + title);
+    }
   }
 
-  resetContainers();
+  function updateLearningProgress() {
+    const progress = $("#learning-progress-summary");
 
-  current = {
-    subject: null,
-    core: null,
-    topic: null,
-    lesson: null
+    if (progress) {
+      progress.textContent =
+        `${completedLessons.size} of ${getLessonCount()} available lessons completed.`;
+    }
+  }
+
+  /* =======================================================
+     9. SEARCH
+  ======================================================= */
+
+  function searchCatalogue(query) {
+    const term = query.trim().toLowerCase();
+    if (!term) return [];
+
+    return getAllLessons().filter(item => {
+      const searchable = [
+        item.subject.name,
+        item.core.name,
+        item.topic.name,
+        item.title,
+        item.introduction,
+        item.explanation,
+        item.topic.description,
+        ...item.objectives,
+        ...item.terms.flat()
+      ].join(" ").toLowerCase();
+
+      return searchable.includes(term);
+    });
+  }
+
+  function setupSearch() {
+    const input = $("#learning-search");
+    if (!input) return;
+
+    input.addEventListener("input", () => {
+      const results = searchCatalogue(input.value);
+
+      if (!input.value.trim()) {
+        showBrowseLevel("home");
+        return;
+      }
+
+      renderSearchResults(results);
+    });
+
+    $("#learning-search-clear")?.addEventListener("click", () => {
+      input.value = "";
+      showBrowseLevel("home");
+      input.focus();
+    });
+  }
+
+  function renderSearchResults(results) {
+    const container = $("#learning-results");
+    if (!container) return;
+
+    searchResults = results;
+
+    if (!results.length) {
+      container.innerHTML = `
+        <div class="learning-empty">
+          <h3>No matching lessons found</h3>
+          <p>Try a subject, topic, keyword, or another search term.</p>
+        </div>
+      `;
+
+      showBrowseLevel("results");
+      return;
+    }
+
+    container.innerHTML = `
+      <div class="learning-section-title">
+        <h2>Search Results</h2>
+        <p>${results.length} matching lessons</p>
+      </div>
+
+      <div class="learning-grid">
+        ${results.map((item, index) => `
+          <button class="learning-card material-card" data-search-result="${index}">
+            <span class="material-type">${escapeHTML(item.subject.name)}</span>
+            <h3>${escapeHTML(item.title)}</h3>
+            <p>${escapeHTML(item.topic.name)} · ${escapeHTML(item.core.name)}</p>
+            <p>${escapeHTML(item.topic.description)}</p>
+          </button>
+        `).join("")}
+      </div>
+    `;
+
+    $$("[data-search-result]", container).forEach(button => {
+      button.addEventListener("click", () => {
+        const item = searchResults[Number(button.dataset.searchResult)];
+
+        currentSubject = item.subject;
+        currentCore = item.core;
+        currentTopic = item.topic;
+
+        const index = item.topic.lessons.findIndex(
+          lesson => lesson.title === item.title
+        );
+
+        openLesson(index);
+      });
+    });
+
+    showBrowseLevel("results");
+  }
+
+  /* =======================================================
+     10. BREADCRUMBS
+  ======================================================= */
+
+  function updateBreadcrumb() {
+    const breadcrumb = $("#learning-breadcrumb");
+    if (!breadcrumb) return;
+
+    const parts = [
+      "Learning Center",
+      currentSubject?.name,
+      currentCore?.name,
+      currentTopic?.name,
+      currentLesson?.title
+    ].filter(Boolean);
+
+    breadcrumb.textContent = parts.join(" / ");
+  }
+
+  /* =======================================================
+     11. RECOMMENDATIONS
+  ======================================================= */
+
+  function renderRecommendations() {
+    const container = $("#learning-recommendations");
+    if (!container) return;
+
+    const lessons = getAllLessons()
+      .filter(item => !completedLessons.has(item.title))
+      .slice(0, 4);
+
+    container.innerHTML = lessons.map(item => `
+      <button class="material-card" data-recommended="${escapeHTML(item.title)}">
+        <h3>${escapeHTML(item.title)}</h3>
+        <p>${escapeHTML(item.subject.name)} · ${escapeHTML(item.topic.name)}</p>
+      </button>
+    `).join("");
+
+    $$("[data-recommended]", container).forEach(button => {
+      button.addEventListener("click", () => {
+        const item = findLesson(button.dataset.recommended);
+        if (!item) return;
+
+        currentSubject = item.subject;
+        currentCore = item.core;
+        currentTopic = item.topic;
+
+        const index = item.topic.lessons.findIndex(
+          lesson => lesson.title === item.title
+        );
+
+        openLesson(index);
+      });
+    });
+  }
+
+  /* =======================================================
+     12. SERYEN AI PLACEHOLDER
+  ======================================================= */
+
+  function setupLessonAI() {
+    const form = $("#lesson-ai-form");
+
+    form?.addEventListener("submit", event => {
+      event.preventDefault();
+
+      const input = $("#lesson-ai-input");
+      const response = $("#lesson-ai-response");
+
+      if (!input || !response || !input.value.trim()) return;
+
+      response.textContent =
+        "SERYEN AI is not connected yet. Your question was not sent or stored. " +
+        "The lesson content remains available above.";
+
+      input.value = "";
+    });
+
+    $$("[data-ai-question]").forEach(button => {
+      button.addEventListener("click", () => {
+        const input = $("#lesson-ai-input");
+        if (!input) return;
+
+        input.value = button.dataset.aiQuestion;
+        input.focus();
+      });
+    });
+  }
+
+  /* =======================================================
+     13. NAVIGATION
+  ======================================================= */
+
+  function setupLearningNavigation() {
+    $("#learning-home-button")?.addEventListener("click", () => {
+      currentSubject = null;
+      currentCore = null;
+      currentTopic = null;
+      currentLesson = null;
+
+      showBrowseLevel("home");
+      updateBreadcrumb();
+    });
+
+    $("#learning-back-button")?.addEventListener("click", () => {
+      if (currentLesson && currentTopic) {
+        currentLesson = null;
+        openTopic(currentTopic.id);
+      } else if (currentTopic && currentCore) {
+        currentTopic = null;
+        openCore(currentCore.id);
+      } else if (currentSubject) {
+        currentCore = null;
+        openSubject(currentSubject.id);
+      } else {
+        showBrowseLevel("home");
+      }
+    });
+  }
+
+  /* =======================================================
+     14. PUBLIC API
+  ======================================================= */
+
+  window.PELDRA_LEARNING = {
+    getCatalogue() {
+      return catalogue;
+    },
+
+    getAllLessons,
+
+    search: searchCatalogue,
+
+    getProgress() {
+      const total = getLessonCount();
+
+      return {
+        completed: completedLessons.size,
+        total,
+        percentage: total
+          ? Math.round(completedLessons.size / total * 100)
+          : 0
+      };
+    },
+
+    getStatistics() {
+      return {
+        subjects: catalogue.length,
+        coreSubjects: getCoreCount(),
+        topics: getTopicCount(),
+        lessons: getLessonCount()
+      };
+    },
+
+    resetProgress() {
+      completedLessons.clear();
+      lessonAttempts.clear();
+
+      updateStatistics();
+      updateLearningProgress();
+      renderSubjects();
+      renderRecommendations();
+    },
+
+    addSubject(subject) {
+      if (
+        !subject ||
+        !subject.id ||
+        !subject.name ||
+        !Array.isArray(subject.cores)
+      ) {
+        throw new Error("Invalid subject structure.");
+      }
+
+      if (catalogue.some(item => item.id === subject.id)) {
+        throw new Error("A subject with this ID already exists.");
+      }
+
+      catalogue.push(subject);
+      renderSubjects();
+
+      return subject;
+    }
   };
 
-  renderBreadcrumb();
+  /* =======================================================
+     15. INITIALIZATION
+  ======================================================= */
 
-  const results = [];
+  function initialize() {
+    renderSubjects();
+    renderRecommendations();
+    updateStatistics();
+    updateLearningProgress();
 
-  /* Subjects */
+    setupSearch();
+    setupLearningNavigation();
 
-  INDEX.subjects.forEach(subject => {
-    if (
-      subject.name.toLowerCase().includes(normalized) ||
-      subject.description.toLowerCase().includes(normalized)
-    ) {
-      results.push({
-        type: "Subject",
-        title: subject.name,
-        description: subject.description,
-        action: () => openSubject(subject.id)
-      });
-    }
-  });
-
-  /* Core areas */
-
-  INDEX.cores.forEach(core => {
-    if (
-      core.name.toLowerCase().includes(normalized) ||
-      core.description.toLowerCase().includes(normalized)
-    ) {
-      results.push({
-        type: "Core Subject",
-        title: core.name,
-        description: `Subject: ${core.subjectName}`,
-        action: () => openSubject(core.subjectId)
-      });
-    }
-  });
-
-  /* Topics */
-
-  INDEX.topics.forEach(topic => {
-    if (
-      topic.name.toLowerCase().includes(normalized) ||
-      topic.coreName.toLowerCase().includes(normalized) ||
-      topic.subjectName.toLowerCase().includes(normalized)
-    ) {
-      results.push({
-        type: "Topic",
-        title: topic.name,
-        description: `${topic.subjectName} → ${topic.coreName}`,
-        action: () => {
-          openSubject(topic.subjectId);
-          openCore(topic.coreId);
-          openTopic(topic.id);
-        }
-      });
-    }
-  });
-
-  /* Lessons */
-
-  INDEX.lessons.forEach(item => {
-    const searchable = [
-      item.title,
-      item.description,
-      item.subjectName,
-      item.coreName,
-      item.topicName,
-      ...item.objectives,
-      ...item.explanation,
-      ...item.examples,
-      ...item.terms.flat()
-    ].join(" ").toLowerCase();
-
-    if (searchable.includes(normalized)) {
-      results.push({
-        type: "Lesson",
-        title: item.title,
-        description:
-          `${item.subjectName} → ${item.coreName} → ${item.topicName}`,
-        action: () => openLesson(item.id)
-      });
-    }
-  });
-
-  elements.subjects.appendChild(
-    create("h2", "", `Search Results (${results.length})`)
-  );
-
-  if (!results.length) {
-    elements.empty.classList.remove("hidden");
-    return;
+    console.info("PELDRA Module 001 initialized.");
+    console.info("Catalogue lessons:", getLessonCount());
+    console.info("Prototype progress resets on refresh.");
   }
 
-  const grid = create("div", "lesson-grid");
-
-  results.forEach(result => {
-    const card = button(
-      "",
-      "lesson-card",
-      result.action
-    );
-
-    card.appendChild(
-      create("span", "lesson-meta", result.type)
-    );
-
-    card.appendChild(
-      create("h3", "", result.title)
-    );
-
-    card.appendChild(
-      create("p", "", result.description)
-    );
-
-    grid.appendChild(card);
-  });
-
-  elements.subjects.appendChild(grid);
-}
-
-/* =========================================================
-   16. EVENT LISTENERS
-   ========================================================= */
-
-elements.search.addEventListener("input", () => {
-  searchCatalogue(elements.search.value);
-});
-
-elements.home?.addEventListener("click", () => {
-  renderSubjects();
-});
-
-elements.breadcrumb.addEventListener("click", event => {
-  const target = event.target;
-
-  if (target.tagName === "BUTTON") {
-    // Navigation is handled by the individual button callback.
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initialize);
+  } else {
+    initialize();
   }
-});
-
-/* =========================================================
-   17. PUBLIC LEARNING CENTER API
-   ========================================================= */
-
-window.PELDRA_LEARNING = {
-
-  catalogue: CATALOGUE,
-
-  statistics: getStatistics,
-
-  search: searchCatalogue,
-
-  openSubject,
-
-  openCore,
-
-  openTopic,
-
-  openLesson,
-
-  getLesson(id) {
-    return INDEX.lessons.find(item => item.id === id) || null;
-  },
-
-  getSubjects() {
-    return CATALOGUE;
-  },
-
-  getAllLessons() {
-    return INDEX.lessons;
-  },
-
-  getCoverage() {
-    const stats = getStatistics();
-
-    return {
-      ...stats,
-      status: "Expandable starter catalogue",
-      note: "Coverage must be expanded and verified against defined curricula and subject scopes."
-    };
-  }
-
-};
-
-/* =========================================================
-   18. INITIALIZATION
-   ========================================================= */
-
-renderSubjects();
-
-console.log(
-  "PELDRA 001 initialized:",
-  getStatistics()
-);
 
 })();
