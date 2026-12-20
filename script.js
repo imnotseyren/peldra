@@ -1,31 +1,38 @@
 
+// PELDRA — REGISTRATION AND DASHBOARD
+
+const registration = document.getElementById("registration");
+const dashboard = document.getElementById("dashboard");
+
 const accountForm = document.getElementById("account-form");
-const profileForm = document.getElementById("profile-form");
+const learningForm = document.getElementById("learning-form");
 
-const stageOne = document.getElementById("stage-one");
-const stageTwo = document.getElementById("stage-two");
+const progressFill = document.getElementById("progress-fill");
+const stepLabel = document.getElementById("step-label");
 
-const progressOne = document.getElementById("progress-one");
-const progressTwo = document.getElementById("progress-two");
-
-const backButton = document.getElementById("back-button");
-
-const password = document.getElementById("password");
+const passwordInput = document.getElementById("password");
 const confirmPassword = document.getElementById("confirm-password");
+const passwordError = document.getElementById("password-error");
 
 const educationLevel = document.getElementById("education-level");
 const gradeLevel = document.getElementById("grade-level");
+
+const gradeGroup = document.getElementById("grade-group");
+const schoolGroup = document.getElementById("school-group");
+const academicSettings = document.getElementById("academic-settings");
+
 const calendar = document.getElementById("calendar");
+const periodGroup = document.getElementById("period-group");
 const academicPeriod = document.getElementById("academic-period");
 const academicYear = document.getElementById("academic-year");
 
-const academicFields = document.getElementById("academic-fields");
-const periodContainer = document.getElementById("period-container");
-const independentMessage = document.getElementById("independent-message");
+const learningError = document.getElementById("learning-error");
+
+let registeredFirstName = "";
 
 // EDUCATION LEVEL OPTIONS
 
-const levels = {
+const educationOptions = {
     "Early Childhood Education": [
         "Nursery",
         "Pre-Kindergarten",
@@ -33,16 +40,24 @@ const levels = {
     ],
 
     "Elementary School": [
-        "Grade 1", "Grade 2", "Grade 3",
-        "Grade 4", "Grade 5", "Grade 6"
+        "Grade 1",
+        "Grade 2",
+        "Grade 3",
+        "Grade 4",
+        "Grade 5",
+        "Grade 6"
     ],
 
     "Junior High School": [
-        "Grade 7", "Grade 8", "Grade 9", "Grade 10"
+        "Grade 7",
+        "Grade 8",
+        "Grade 9",
+        "Grade 10"
     ],
 
     "Senior High School": [
-        "Grade 11", "Grade 12"
+        "Grade 11",
+        "Grade 12"
     ],
 
     "Technical-Vocational Education (TVET)": [
@@ -52,12 +67,15 @@ const levels = {
     ],
 
     "College / University": [
-        "1st Year", "2nd Year", "3rd Year",
-        "4th Year", "5th Year or above"
+        "1st Year",
+        "2nd Year",
+        "3rd Year",
+        "4th Year",
+        "5th Year or above"
     ],
 
     "Postgraduate Education": [
-        "Master's Degree",
+        "Master's",
         "Doctorate",
         "Postdoctoral",
         "Other"
@@ -72,7 +90,7 @@ const levels = {
 
 // ACADEMIC PERIOD OPTIONS
 
-const periods = {
+const periodOptions = {
     "Semester": [
         "Semester 1",
         "Semester 2",
@@ -100,154 +118,214 @@ const periods = {
     ],
 
     "Annual": [
-        "Full Academic Year"
+        "Full academic year"
     ]
 };
 
-// STAGE 1: ACCOUNT FORM
+// MOVE TO STEP 2
 
 accountForm.addEventListener("submit", function(event) {
     event.preventDefault();
 
-    if (!accountForm.reportValidity()) {
+    passwordError.textContent = "";
+
+    if (passwordInput.value !== confirmPassword.value) {
+        passwordError.textContent = "Your passwords do not match.";
+        confirmPassword.focus();
         return;
     }
 
-    if (password.value !== confirmPassword.value) {
-        alert("Your passwords do not match.");
+    if (passwordInput.value.length < 8) {
+        passwordError.textContent = "Your password must have at least 8 characters.";
+        passwordInput.focus();
         return;
     }
 
-    stageOne.classList.add("hidden");
-    stageTwo.classList.remove("hidden");
+    const fullName = document.getElementById("full-name").value.trim();
+    registeredFirstName = fullName.split(/\s+/)[0];
 
-    progressOne.classList.remove("active");
-    progressTwo.classList.add("active");
+    accountForm.classList.add("hidden");
+    learningForm.classList.remove("hidden");
 
-    window.scrollTo(0, 0);
+    progressFill.style.width = "100%";
+    stepLabel.textContent = "STEP 2 OF 2 — LEARNING PROFILE";
+
+    window.scrollTo({ top: 0, behavior: "smooth" });
 });
 
-// BACK BUTTON
+// BACK TO STEP 1
 
-backButton.addEventListener("click", function() {
-    stageTwo.classList.add("hidden");
-    stageOne.classList.remove("hidden");
+document.getElementById("back-button").addEventListener("click", function() {
+    learningForm.classList.add("hidden");
+    accountForm.classList.remove("hidden");
 
-    progressTwo.classList.remove("active");
-    progressOne.classList.add("active");
+    progressFill.style.width = "50%";
+    stepLabel.textContent = "STEP 1 OF 2 — ACCOUNT";
 
-    window.scrollTo(0, 0);
+    learningError.textContent = "";
+
+    window.scrollTo({ top: 0, behavior: "smooth" });
 });
 
-// UPDATE EDUCATION LEVEL
+// UPDATE GRADE / PROGRAM OPTIONS
 
 educationLevel.addEventListener("change", function() {
     const selectedLevel = educationLevel.value;
 
-    gradeLevel.innerHTML =
-        '<option value="">Select your level</option>';
+    gradeLevel.innerHTML = '<option value="">Select your level</option>';
 
-    calendar.value = "";
-    academicPeriod.innerHTML =
-        '<option value="">Select period</option>';
+    if (selectedLevel === "Independent Learner") {
+        gradeGroup.classList.add("hidden");
+        schoolGroup.classList.add("hidden");
+        academicSettings.classList.add("hidden");
 
-    academicYear.value = "";
-
-    periodContainer.classList.add("hidden");
-
-    const isIndependent =
-        selectedLevel === "Independent Learner";
-
-    academicFields.classList.toggle("hidden", isIndependent);
-    independentMessage.classList.toggle("hidden", !isIndependent);
-
-    if (isIndependent) {
         gradeLevel.required = false;
         calendar.required = false;
-        academicPeriod.required = false;
         academicYear.required = false;
+        academicPeriod.required = false;
+
+        learningError.textContent = "";
         return;
     }
+
+    gradeGroup.classList.remove("hidden");
+    schoolGroup.classList.remove("hidden");
+    academicSettings.classList.remove("hidden");
 
     gradeLevel.required = true;
     calendar.required = true;
     academicYear.required = true;
 
-    const options = levels[selectedLevel] || [];
+    const options = educationOptions[selectedLevel] || [];
 
-    options.forEach(function(level) {
-        const option = document.createElement("option");
-        option.value = level;
-        option.textContent = level;
-        gradeLevel.appendChild(option);
+    options.forEach(function(option) {
+        const newOption = document.createElement("option");
+        newOption.value = option;
+        newOption.textContent = option;
+        gradeLevel.appendChild(newOption);
     });
+
+    updateAcademicPeriod();
 });
 
-// UPDATE ACADEMIC CALENDAR
+// UPDATE ACADEMIC PERIOD
 
-calendar.addEventListener("change", function() {
+function updateAcademicPeriod() {
     const selectedCalendar = calendar.value;
 
-    academicPeriod.innerHTML =
-        '<option value="">Select period</option>';
+    academicPeriod.innerHTML = '<option value="">Select academic period</option>';
 
-    const hasFixedPeriod =
-        selectedCalendar !== "" &&
-        selectedCalendar !== "Flexible / No fixed calendar";
-
-    periodContainer.classList.toggle("hidden", !hasFixedPeriod);
-
-    academicPeriod.required = hasFixedPeriod;
-
-    if (!hasFixedPeriod) {
+    if (selectedCalendar === "Flexible" || selectedCalendar === "") {
+        periodGroup.classList.add("hidden");
+        academicPeriod.required = false;
         return;
     }
 
-    const options = periods[selectedCalendar] || [];
+    periodGroup.classList.remove("hidden");
+    academicPeriod.required = true;
 
-    options.forEach(function(period) {
-        const option = document.createElement("option");
-        option.value = period;
-        option.textContent = period;
-        academicPeriod.appendChild(option);
+    const options = periodOptions[selectedCalendar] || [];
+
+    options.forEach(function(option) {
+        const newOption = document.createElement("option");
+        newOption.value = option;
+        newOption.textContent = option;
+        academicPeriod.appendChild(newOption);
+    });
+}
+
+calendar.addEventListener("change", updateAcademicPeriod);
+
+// COMPLETE REGISTRATION
+
+learningForm.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    learningError.textContent = "";
+
+    if (!educationLevel.value) {
+        learningError.textContent = "Please select your education level.";
+        return;
+    }
+
+    if (educationLevel.value !== "Independent Learner") {
+        if (!gradeLevel.value) {
+            learningError.textContent = "Please select your grade, year, or program.";
+            return;
+        }
+
+        if (!calendar.value || !academicYear.value.trim()) {
+            learningError.textContent = "Please complete your academic information.";
+            return;
+        }
+
+        if (calendar.value !== "Flexible" && !academicPeriod.value) {
+            learningError.textContent = "Please select your academic period.";
+            return;
+        }
+    }
+
+    showDashboard();
+});
+
+// SHOW DASHBOARD
+
+function showDashboard() {
+    registration.classList.add("hidden");
+    dashboard.classList.remove("hidden");
+
+    const welcomeHeading = document.getElementById("welcome-heading");
+
+    if (registeredFirstName) {
+        welcomeHeading.textContent = "Welcome to PELDRA, " + registeredFirstName + "!";
+    } else {
+        welcomeHeading.textContent = "Welcome to PELDRA!";
+    }
+
+    window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+// GOOGLE SIGN-IN PLACEHOLDER
+
+document.getElementById("google-button").addEventListener("click", function() {
+    alert("Google sign-in will be connected when PELDRA has its authentication system.");
+});
+
+// SIGN-IN PLACEHOLDER
+
+document.getElementById("signin-link").addEventListener("click", function(event) {
+    event.preventDefault();
+    alert("The sign-in system will be added when account authentication is connected.");
+});
+
+// DASHBOARD NAVIGATION PLACEHOLDER
+
+document.querySelectorAll(".nav-item").forEach(function(button) {
+    button.addEventListener("click", function() {
+        document.querySelectorAll(".nav-item").forEach(function(item) {
+            item.classList.remove("active");
+        });
+
+        button.classList.add("active");
+
+        const section = button.dataset.section;
+
+        if (section !== "Home") {
+            alert(section + " will be developed in the next stage of PELDRA.");
+        }
     });
 });
 
-// STAGE 2: COMPLETE REGISTRATION
+// DASHBOARD CARDS PLACEHOLDER
 
-profileForm.addEventListener("submit", function(event) {
-    event.preventDefault();
+document.querySelectorAll(".dashboard-card").forEach(function(card) {
+    card.addEventListener("click", function() {
+        alert(card.dataset.section + " will be developed in the next stage of PELDRA.");
+    });
+});
 
-    if (!profileForm.reportValidity()) {
-        return;
-    }
+// PROFILE SHORTCUT PLACEHOLDER
 
-    const selectedLevel = educationLevel.value;
-
-    if (!selectedLevel) {
-        alert("Please select your education level.");
-        return;
-    }
-
-    if (selectedLevel !== "Independent Learner") {
-        if (!gradeLevel.value || !calendar.value || !academicYear.value) {
-            alert("Please complete your learning profile.");
-            return;
-        }
-
-        if (
-            calendar.value !== "Flexible / No fixed calendar" &&
-            !academicPeriod.value
-        ) {
-            alert("Please select your academic period.");
-            return;
-        }
-    }
-
-    alert(
-        "Registration prototype completed!\n\n" +
-        "Your information has not been saved to a database yet."
-    );
-
-    console.log("Registration prototype completed.");
+document.getElementById("profile-shortcut").addEventListener("click", function() {
+    alert("Your profile section will be developed in the next stage of PELDRA.");
 });
