@@ -1,0 +1,43 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101827;
+    color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+}
+
+.logo {
+    font-size: 42px;
+    font-weight: 800;
+    letter-spacing: 4px;
+    color: #ffffff;
+    margin-bottom: 16px;
+}
+
+.description {
+    color: #b8c4d6;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+.motto {
+    color: #60a5fa;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
