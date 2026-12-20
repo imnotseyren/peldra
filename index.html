@@ -4,229 +4,209 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#101827">
-    <title>PELDRA | Create Account</title>
+    <meta name="theme-color" content="#F4F6FA">
+    <title>PELDRA | Learn Without Limits</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<main class="auth-container">
+    <!-- REGISTRATION -->
+    <main id="registration" class="auth-container">
 
-    <header class="brand">
-        <h1>PELDRA</h1>
-        <p>LEARN. DEVELOP. DISCOVER. ACHIEVE.</p>
-    </header>
+        <header class="brand">
+            <h1>PELDRA</h1>
+            <p class="brand-meaning">
+                Platform for Education, Learning,
+                Development, Research & Achievement
+            </p>
+            <p class="brand-motto">
+                LEARN. DEVELOP. DISCOVER. ACHIEVE.
+            </p>
+        </header>
 
-    <div class="progress">
-        <div class="progress-step active" id="progress-one">
-            <span>1</span>
-            <p>Account</p>
-        </div>
+        <section class="auth-card">
 
-        <div class="progress-line" id="progress-line"></div>
+            <div class="progress">
+                <div id="progress-fill" class="progress-fill"></div>
+            </div>
+            <p id="step-label" class="step-label">STEP 1 OF 2 — ACCOUNT</p>
 
-        <div class="progress-step" id="progress-two">
-            <span>2</span>
-            <p>Learning profile</p>
-        </div>
-    </div>
-
-    <!-- STAGE 1 -->
-
-    <section id="stage-one" class="auth-stage">
-
-        <h2>Create your account</h2>
-        <p class="subtitle">
-            Start your learning journey with PELDRA.
-        </p>
-
-        <button type="button" class="google-button">
-            Continue with Google
-        </button>
-
-        <div class="separator">
-            <span>OR CONTINUE WITH EMAIL</span>
-        </div>
-
-        <form id="account-form">
-
-            <label for="full-name">Full name</label>
-            <input
-                type="text"
-                id="full-name"
-                placeholder="Enter your full name"
-                required
-            >
-
-            <label for="email">Email address</label>
-            <input
-                type="email"
-                id="email"
-                placeholder="name@example.com"
-                required
-            >
-
-            <label for="password">Password</label>
-            <input
-                type="password"
-                id="password"
-                placeholder="Create a password"
-                required
-            >
-
-            <label for="confirm-password">Confirm password</label>
-            <input
-                type="password"
-                id="confirm-password"
-                placeholder="Enter your password again"
-                required
-            >
-
-            <button type="submit" class="primary-button">
-                Continue
-            </button>
-
-        </form>
-
-        <p class="login-text">
-            Already have an account?
-            <a href="#">Sign in</a>
-        </p>
-
-    </section>
-
-    <!-- STAGE 2 -->
-
-    <section id="stage-two" class="auth-stage hidden">
-
-        <h2>Your learning profile</h2>
-        <p class="subtitle">
-            Help us organize your learning experience.
-        </p>
-
-        <form id="profile-form">
-
-            <label for="education-level">
-                Education level
-            </label>
-
-            <select id="education-level" required>
-                <option value="">Select education level</option>
-                <option>Early Childhood Education</option>
-                <option>Elementary School</option>
-                <option>Junior High School</option>
-                <option>Senior High School</option>
-                <option>Technical-Vocational Education (TVET)</option>
-                <option>College / University</option>
-                <option>Postgraduate Education</option>
-                <option>Professional Development</option>
-                <option>Independent Learner</option>
-            </select>
-
-            <div id="academic-fields">
-
-                <label for="grade-level">
-                    Grade / Year / Program level
-                </label>
-
-                <select id="grade-level">
-                    <option value="">Select your level</option>
-                </select>
-
-                <label for="institution">
-                    School / Institution
-                    <span class="optional">(Optional)</span>
-                </label>
-
-                <input
-                    type="text"
-                    id="institution"
-                    placeholder="Enter institution name"
-                >
-
-                <label for="calendar">
-                    Academic calendar
-                </label>
-
-                <select id="calendar">
-                    <option value="">Select academic calendar</option>
-                    <option>Semester</option>
-                    <option>Trimester</option>
-                    <option>Quarter</option>
-                    <option>Term</option>
-                    <option>Annual</option>
-                    <option>Flexible / No fixed calendar</option>
-                </select>
-
-                <div id="period-container" class="hidden">
-
-                    <label for="academic-period">
-                        Academic period
-                    </label>
-
-                    <select id="academic-period">
-                        <option value="">Select period</option>
-                    </select>
-
+            <!-- STEP 1 -->
+            <form id="account-form">
+                <div class="form-heading">
+                    <h2>Create your account</h2>
+                    <p>Start your learning journey with PELDRA.</p>
                 </div>
 
-                <label for="academic-year">
-                    Academic year
-                </label>
+                <label for="full-name">Full name</label>
+                <input id="full-name" type="text" placeholder="Enter your full name" required>
 
-                <input
-                    type="text"
-                    id="academic-year"
-                    placeholder="Example: 2026–2027"
-                >
+                <label for="email">Email address</label>
+                <input id="email" type="email" placeholder="you@example.com" required>
 
-            </div>
+                <label for="password">Password</label>
+                <input id="password" type="password" placeholder="Create a password" minlength="8" required>
 
-            <div id="independent-message" class="hidden">
+                <label for="confirm-password">Confirm password</label>
+                <input id="confirm-password" type="password" placeholder="Enter your password again" minlength="8" required>
 
-                <h3>Independent learning</h3>
+                <p id="password-error" class="error-message"></p>
 
-                <p>
-                    Learn at your own pace. Explore subjects,
-                    develop skills, and create your own goals.
-                    No academic grade or calendar is required.
+                <button type="submit" class="primary-button">Continue</button>
+
+                <div class="or-divider"><span>OR</span></div>
+
+                <button type="button" id="google-button" class="google-button">
+                    Continue with Google
+                </button>
+
+                <p class="signin-text">
+                    Already have an account?
+                    <a href="#" id="signin-link">Sign in</a>
                 </p>
+            </form>
 
+            <!-- STEP 2 -->
+            <form id="learning-form" class="hidden">
+                <div class="form-heading">
+                    <h2>Your learning profile</h2>
+                    <p>Help us personalize your PELDRA experience.</p>
+                </div>
+
+                <label for="education-level">Education level</label>
+                <select id="education-level" required>
+                    <option value="">Select education level</option>
+                    <option>Early Childhood Education</option>
+                    <option>Elementary School</option>
+                    <option>Junior High School</option>
+                    <option>Senior High School</option>
+                    <option>Technical-Vocational Education (TVET)</option>
+                    <option>College / University</option>
+                    <option>Postgraduate Education</option>
+                    <option>Professional Development</option>
+                    <option>Independent Learner</option>
+                </select>
+
+                <div id="grade-group">
+                    <label for="grade-level">Grade / Year / Program</label>
+                    <select id="grade-level" required>
+                        <option value="">Select your level first</option>
+                    </select>
+                </div>
+
+                <div id="school-group">
+                    <label for="school">School / Institution <span class="optional">(Optional)</span></label>
+                    <input id="school" type="text" placeholder="Enter your school or institution">
+                </div>
+
+                <div id="academic-settings">
+                    <label for="calendar">Academic calendar</label>
+                    <select id="calendar">
+                        <option value="">Select academic calendar</option>
+                        <option value="Semester">Semester</option>
+                        <option value="Trimester">Trimester</option>
+                        <option value="Quarter">Quarter</option>
+                        <option value="Term">Term</option>
+                        <option value="Annual">Annual</option>
+                        <option value="Flexible">Flexible / No fixed calendar</option>
+                    </select>
+
+                    <div id="period-group" class="hidden">
+                        <label for="academic-period">Academic period</label>
+                        <select id="academic-period">
+                            <option value="">Select academic period</option>
+                        </select>
+                    </div>
+
+                    <label for="academic-year">Academic year</label>
+                    <input id="academic-year" type="text" placeholder="Example: 2026–2027">
+                </div>
+
+                <p id="learning-error" class="error-message"></p>
+
+                <div class="button-row">
+                    <button type="button" id="back-button" class="secondary-button">Back</button>
+                    <button type="submit" class="primary-button">Complete registration</button>
+                </div>
+            </form>
+
+        </section>
+
+        <footer class="footer">
+            <p>© 2026 PELDRA. Learn without limits.</p>
+        </footer>
+    </main>
+
+    <!-- HOME DASHBOARD -->
+    <main id="dashboard" class="dashboard hidden">
+
+        <header class="dashboard-header">
+            <h1>PELDRA</h1>
+            <div class="header-actions">
+                <button class="icon-button" aria-label="Notifications">♧</button>
+                <button class="icon-button" id="profile-shortcut" aria-label="Profile">◉</button>
+            </div>
+        </header>
+
+        <section class="welcome-section">
+            <p class="eyebrow">YOUR LEARNING SPACE</p>
+            <h2 id="welcome-heading">Welcome to PELDRA!</h2>
+            <p id="welcome-subtitle">Ready to continue learning?</p>
+        </section>
+
+        <section class="explore-section">
+            <div class="section-heading">
+                <h2>Explore PELDRA</h2>
+                <p>Everything you need to keep learning.</p>
             </div>
 
-            <div class="form-actions">
-
-                <button
-                    type="button"
-                    class="back-button"
-                    id="back-button"
-                >
-                    Back
+            <div class="dashboard-grid">
+                <button class="dashboard-card" data-section="Learning Center">
+                    <span class="card-number">01</span>
+                    <h3>Learning Center</h3>
+                    <p>Explore lessons, subjects, and new topics.</p>
+                    <span class="card-link">Explore learning →</span>
                 </button>
 
-                <button type="submit" class="primary-button">
-                    Complete Registration
+                <button class="dashboard-card" data-section="Reviewers">
+                    <span class="card-number">02</span>
+                    <h3>Reviewers</h3>
+                    <p>Access notes, summaries, and study materials.</p>
+                    <span class="card-link">View materials →</span>
                 </button>
 
+                <button class="dashboard-card" data-section="Quizzes">
+                    <span class="card-number">03</span>
+                    <h3>Quizzes</h3>
+                    <p>Practice your knowledge and test yourself.</p>
+                    <span class="card-link">Start practicing →</span>
+                </button>
+
+                <button class="dashboard-card" data-section="My Progress">
+                    <span class="card-number">04</span>
+                    <h3>My Progress</h3>
+                    <p>Review your scores and learning progress.</p>
+                    <span class="card-link">View progress →</span>
+                </button>
             </div>
+        </section>
 
-        </form>
+        <section class="daily-goal">
+            <p class="eyebrow">BUILD YOUR ROUTINE</p>
+            <h2>Daily Learning Goal</h2>
+            <p>Make time for learning every day. Small steps lead to progress.</p>
+        </section>
 
-        <p class="login-text">
-            You can update your learning profile anytime
-            in your account settings.
-        </p>
+        <nav class="bottom-navigation">
+            <button class="nav-item active" data-section="Home">⌂<span>Home</span></button>
+            <button class="nav-item" data-section="Learn">▤<span>Learn</span></button>
+            <button class="nav-item" data-section="Quizzes">✓<span>Quizzes</span></button>
+            <button class="nav-item" data-section="Profile">◉<span>Profile</span></button>
+            <button class="nav-item" data-section="My Journey">↗<span>My Journey</span></button>
+        </nav>
 
-    </section>
+    </main>
 
-    <footer class="footer">
-        <p>© 2026 PELDRA. Learn without limits.</p>
-    </footer>
-
-</main>
-
-<script src="script.js"></script>
-
+    <script src="script.js"></script>
 </body>
 </html>
