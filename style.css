@@ -5,123 +5,144 @@
     box-sizing: border-box;
 }
 
+:root {
+    --background: #0F172A;
+    --surface: #172338;
+    --surface-light: #1E2D45;
+    --border: #30415B;
+    --primary: #3978E8;
+    --primary-hover: #2865D2;
+    --text: #F8FAFC;
+    --muted: #A3B1C5;
+}
+
 body {
-    font-family: Arial, sans-serif;
-    background: #101827;
-    color: #F8FAFC;
+    font-family: Inter, Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
     min-height: 100vh;
-    padding: 30px 20px;
+    padding: 36px 20px;
 }
 
 .auth-container {
     width: 100%;
-    max-width: 460px;
+    max-width: 440px;
     margin: 0 auto;
 }
 
 .brand {
     text-align: center;
-    margin: 25px 0 35px;
+    margin: 12px 0 32px;
 }
 
 .brand h1 {
-    font-size: 36px;
+    font-size: 34px;
     font-weight: 800;
-    letter-spacing: 5px;
+    letter-spacing: 4px;
 }
 
 .brand p {
-    color: #60A5FA;
-    font-size: 10px;
-    letter-spacing: 1.5px;
-    margin-top: 8px;
+    color: var(--muted);
+    font-size: 11px;
+    letter-spacing: 1.2px;
+    margin-top: 9px;
 }
 
 .auth-stage {
-    background: #17243A;
-    padding: 28px 22px;
-    border: 1px solid #26364D;
-    border-radius: 18px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 30px 25px;
 }
 
 .auth-stage h2 {
-    font-size: 24px;
-    margin-bottom: 8px;
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    margin-bottom: 9px;
 }
 
 .subtitle {
-    color: #94A3B8;
+    color: var(--muted);
     font-size: 14px;
     line-height: 1.6;
-    margin-bottom: 25px;
+    margin-bottom: 26px;
 }
 
 label {
     display: block;
-    font-size: 14px;
-    font-weight: bold;
-    margin: 18px 0 8px;
+    color: #E2E8F0;
+    font-size: 13px;
+    font-weight: 600;
+    margin: 19px 0 9px;
 }
 
 input,
 select {
     width: 100%;
-    padding: 14px;
-    background: #101827;
-    border: 1px solid #34465D;
-    border-radius: 9px;
-    color: #FFFFFF;
+    min-height: 48px;
+    padding: 13px 14px;
+    background: #111C2E;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    color: var(--text);
     font-size: 14px;
     outline: none;
+    transition: border-color 0.2s;
 }
 
 input:focus,
 select:focus {
-    border-color: #60A5FA;
+    border-color: var(--primary);
 }
 
 input::placeholder {
-    color: #8496AD;
+    color: #8291A8;
 }
 
 select option {
-    background: #17243A;
-    color: #FFFFFF;
+    background: var(--surface);
+    color: var(--text);
 }
 
 button {
     width: 100%;
-    padding: 15px;
+    min-height: 49px;
     border: none;
-    border-radius: 9px;
-    font-size: 15px;
-    font-weight: bold;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
     cursor: pointer;
+    transition: background 0.2s;
 }
 
 .primary-button {
-    background: #2563EB;
-    color: #FFFFFF;
+    background: var(--primary);
+    color: white;
     margin-top: 25px;
 }
 
 .primary-button:active {
-    background: #1D4ED8;
+    background: var(--primary-hover);
 }
 
 .google-button {
-    background: #FFFFFF;
-    color: #202124;
+    background: #F8FAFC;
+    color: #172338;
     margin: 5px 0 20px;
+}
+
+.google-button:active {
+    background: #E2E8F0;
 }
 
 .separator {
     display: flex;
     align-items: center;
-    gap: 12px;
-    color: #94A3B8;
+    gap: 13px;
+    color: var(--muted);
     font-size: 12px;
-    margin: 15px 0;
+    margin: 18px 0;
 }
 
 .separator::before,
@@ -129,20 +150,25 @@ button {
     content: "";
     flex: 1;
     height: 1px;
-    background: #34465D;
+    background: var(--border);
 }
 
 .login-text {
     text-align: center;
-    color: #94A3B8;
+    color: var(--muted);
     font-size: 13px;
+    line-height: 1.6;
     margin-top: 25px;
 }
 
 .login-text a {
-    color: #60A5FA;
+    color: #78A8FF;
     text-decoration: none;
-    font-weight: bold;
+    font-weight: 600;
+}
+
+.login-text a:hover {
+    text-decoration: underline;
 }
 
 .hidden {
@@ -150,30 +176,38 @@ button {
 }
 
 #independent-message {
-    background: #101827;
-    border: 1px solid #34465D;
-    border-radius: 10px;
-    padding: 16px;
+    background: #111C2E;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 17px;
     margin-top: 20px;
 }
 
 #independent-message h3 {
-    font-size: 16px;
+    font-size: 15px;
     margin-bottom: 8px;
 }
 
 #independent-message p {
-    color: #94A3B8;
+    color: var(--muted);
     font-size: 13px;
     line-height: 1.6;
 }
 
-@media (max-width: 380px) {
+@media (max-width: 480px) {
+    body {
+        padding: 24px 16px;
+    }
+
     .auth-stage {
-        padding: 22px 16px;
+        padding: 25px 19px;
+    }
+
+    .brand {
+        margin-bottom: 27px;
     }
 
     .brand h1 {
-        font-size: 32px;
+        font-size: 31px;
     }
 }
