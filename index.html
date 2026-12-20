@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,6 +10,7 @@
 </head>
 <body>
 
+<!-- REGISTRATION -->
 <main id="registration" class="auth-container">
   <header class="brand">
     <h1>PELDRA</h1>
@@ -25,15 +27,23 @@
         <h2>Create your account</h2>
         <p>Start your learning journey with PELDRA.</p>
       </div>
+
       <label>Full name</label>
-      <input id="full-name" required placeholder="Enter your full name">
+      <input id="full-name" placeholder="Enter your full name" required>
+
       <label>Email address</label>
-      <input id="email" type="email" required placeholder="you@example.com">
+      <input id="email" type="email" placeholder="you@example.com" required>
+
       <label>Password</label>
-      <input id="password" type="password" minlength="8" required placeholder="At least 8 characters">
+      <input id="password" type="password" minlength="8"
+        placeholder="At least 8 characters" required>
+
       <label>Confirm password</label>
-      <input id="confirm-password" type="password" required placeholder="Enter your password again">
+      <input id="confirm-password" type="password"
+        placeholder="Enter your password again" required>
+
       <p id="password-error" class="error"></p>
+
       <button class="primary-button" type="submit">Continue</button>
       <div class="or-divider">OR</div>
       <button class="secondary-button" type="button">Continue with Google</button>
@@ -45,6 +55,7 @@
         <h2>Your learning profile</h2>
         <p>Help us personalize your experience.</p>
       </div>
+
       <label>Education level</label>
       <select id="education-level" required>
         <option value="">Select education level</option>
@@ -58,40 +69,57 @@
         <option>Professional Development</option>
         <option>Independent Learner</option>
       </select>
+
       <div id="grade-group">
         <label>Grade / Year / Program</label>
-        <select id="grade-level"><option value="">Select your level</option></select>
+        <select id="grade-level">
+          <option value="">Select your level</option>
+        </select>
       </div>
+
       <div id="school-group">
         <label>School / Institution <span class="muted">(Optional)</span></label>
         <input id="school" placeholder="Your school or institution">
       </div>
+
       <div id="academic-settings">
         <label>Academic calendar</label>
         <select id="calendar">
           <option value="">Select calendar</option>
-          <option>Semester</option><option>Trimester</option>
-          <option>Quarter</option><option>Term</option>
-          <option>Annual</option><option>Flexible</option>
+          <option>Semester</option>
+          <option>Trimester</option>
+          <option>Quarter</option>
+          <option>Term</option>
+          <option>Annual</option>
+          <option>Flexible</option>
         </select>
+
         <div id="period-group">
           <label>Academic period</label>
-          <select id="academic-period"><option value="">Select period</option></select>
+          <select id="academic-period">
+            <option value="">Select period</option>
+          </select>
         </div>
+
         <label>Academic year</label>
         <input id="academic-year" placeholder="Example: 2026–2027">
       </div>
+
       <p id="learning-error" class="error"></p>
+
       <div class="button-row">
         <button id="back-button" class="secondary-button" type="button">Back</button>
         <button class="primary-button" type="submit">Complete registration</button>
       </div>
     </form>
   </section>
+
   <footer>© 2026 PELDRA. Learn without limits.</footer>
 </main>
 
+<!-- APPLICATION -->
 <main id="dashboard" class="dashboard hidden">
+
   <header class="app-header">
     <div class="brand-small">PELDRA</div>
     <div class="header-actions">
@@ -108,92 +136,134 @@
     <button class="nav-item" data-open="My Journey">↗<span>Journey</span></button>
   </nav>
 
+  <!-- HOME -->
   <section id="page-home" class="page">
     <div class="welcome-section">
       <p class="eyebrow">YOUR LEARNING SPACE</p>
       <h1 id="welcome-heading">Welcome to PELDRA!</h1>
       <p>Ready to continue learning?</p>
     </div>
+
     <div class="section-heading">
       <h2>Explore PELDRA</h2>
       <p>Everything you need to keep learning.</p>
     </div>
+
     <div class="dashboard-grid">
       <button class="dashboard-card" data-open="Learning Center">
-        <span class="card-number">01</span><h3>Learning Center</h3>
-        <p>Explore subjects, lessons, and new topics.</p><span class="card-link">Explore learning →</span>
+        <span class="card-number">01</span>
+        <h3>Learning Center</h3>
+        <p>Explore subjects, lessons, and new topics.</p>
+        <span class="card-link">Explore learning →</span>
       </button>
+
       <button class="dashboard-card" data-open="Reviewers">
-        <span class="card-number">02</span><h3>Reviewers</h3>
-        <p>Access notes, summaries, and study materials.</p><span class="card-link">View materials →</span>
+        <span class="card-number">02</span>
+        <h3>Reviewers</h3>
+        <p>Access notes, summaries, and study materials.</p>
+        <span class="card-link">View materials →</span>
       </button>
+
       <button class="dashboard-card" data-open="Quizzes">
-        <span class="card-number">03</span><h3>Quizzes</h3>
-        <p>Practice your knowledge and test yourself.</p><span class="card-link">Start practicing →</span>
+        <span class="card-number">03</span>
+        <h3>Quizzes</h3>
+        <p>Practice your knowledge and test yourself.</p>
+        <span class="card-link">Start practicing →</span>
       </button>
+
       <button class="dashboard-card" data-open="My Progress">
-        <span class="card-number">04</span><h3>My Progress</h3>
-        <p>Review your scores and learning progress.</p><span class="card-link">View progress →</span>
+        <span class="card-number">04</span>
+        <h3>My Progress</h3>
+        <p>Review your scores and learning progress.</p>
+        <span class="card-link">View progress →</span>
       </button>
     </div>
+
     <section class="daily-goal">
       <p class="eyebrow">BUILD YOUR ROUTINE</p>
       <h2>Daily Learning Goal</h2>
       <p>Make time for learning every day. Small steps lead to progress.</p>
-      <div class="goal-placeholder"></div>
+      <div class="goal-placeholder"><span></span></div>
       <small>Your learning activity will appear here.</small>
     </section>
   </section>
 
   <!-- 001 LEARNING CENTER -->
   <section id="page-learning" class="page hidden">
+
     <div class="page-heading">
       <p class="eyebrow">001 · EXPLORE AND DISCOVER</p>
       <h1>Learning Center</h1>
       <p>Discover subjects, explore topics, and build your knowledge.</p>
     </div>
 
+    <!-- GLOBAL SEARCH -->
     <div id="learning-home">
+
       <div class="search-box">
         <span>⌕</span>
-        <input id="global-search" placeholder="Search any subject, topic, or lesson...">
+        <input
+          id="global-search"
+          type="search"
+          placeholder="Search any subject, topic, or lesson..."
+          autocomplete="off"
+        >
       </div>
+
       <div id="global-search-results" class="learning-results hidden"></div>
 
       <div class="section-heading">
         <h2>Explore Subjects</h2>
-        <p>Choose a subject to explore its disciplines and topics.</p>
+        <p>Choose a subject to explore its topics and lessons.</p>
       </div>
+
       <div id="subject-grid" class="subject-grid"></div>
 
       <section class="learning-info">
-        <h3>One library. Many ways to learn.</h3>
-        <p>Explore a subject, find a topic, and study lessons at your own pace. You can also search the entire PELDRA library.</p>
+        <h2>Learn at your own pace</h2>
+        <p>
+          Explore different fields of knowledge, discover new topics,
+          and develop your understanding one lesson at a time.
+        </p>
       </section>
 
+      <!-- SERYEN AI PREVIEW -->
       <section class="ai-panel">
         <div class="ai-header">
           <div class="ai-avatar">S</div>
-          <div><strong>SERYEN AI</strong><small>Learning assistant</small></div>
+          <div>
+            <strong>SERYEN AI</strong>
+            <small>Learning assistant</small>
+          </div>
           <span class="online-dot"></span>
         </div>
+
         <h3>Need help understanding something?</h3>
         <p>Ask SERYEN AI to explain a concept, simplify a topic, or guide your learning.</p>
+
         <div class="ai-suggestions">
-          <span>Explain a topic</span><span>Give me an example</span><span>Help me understand</span>
+          <span>Explain a topic</span>
+          <span>Give me an example</span>
+          <span>Help me understand</span>
         </div>
+
         <div class="ai-input">
           <input placeholder="Ask SERYEN AI..." disabled>
           <button disabled>↑</button>
         </div>
+
         <small class="prototype-note">AI interface preview · Responses not connected yet</small>
       </section>
     </div>
 
+    <!-- SUBJECT / TOPIC / LESSON DETAILS -->
     <div id="learning-detail" class="hidden">
-      <button id="learning-back" class="back-link">← Back to subjects</button>
+      <button id="learning-back" class="back-link" type="button">
+        ← Back
+      </button>
       <div id="learning-detail-content"></div>
     </div>
+
   </section>
 
   <!-- 002 REVIEWERS -->
@@ -203,23 +273,97 @@
       <h1>Reviewers</h1>
       <p>Your organized space for notes, summaries, and study materials.</p>
     </div>
-    <div class="search-box"><span>⌕</span><input placeholder="Search reviewers and study materials..."></div>
-    <div class="filter-row"><span class="filter-active">All materials</span><span>My subjects</span><span>Saved</span></div>
-    <div class="section-heading"><h2>Study Library</h2><p>Explore learning materials by subject.</p></div>
-    <div class="reviewer-grid">
-      <article class="material-card"><div class="material-top"><span class="material-icon">∑</span><span class="material-type">STUDY NOTES</span></div><h3>Mathematics</h3><p>Equations, algebra, geometry, and problem-solving notes.</p><div class="material-meta">Subject collection <span>→</span></div></article>
-      <article class="material-card"><div class="material-top"><span class="material-icon">⚛</span><span class="material-type">REVIEWER</span></div><h3>Science</h3><p>Key concepts, definitions, diagrams, and explanations.</p><div class="material-meta">Subject collection <span>→</span></div></article>
-      <article class="material-card"><div class="material-top"><span class="material-icon">文</span><span class="material-type">SUMMARIES</span></div><h3>Languages</h3><p>Grammar, vocabulary, reading, and writing materials.</p><div class="material-meta">Subject collection <span>→</span></div></article>
-      <article class="material-card"><div class="material-top"><span class="material-icon">⌂</span><span class="material-type">STUDY NOTES</span></div><h3>Humanities</h3><p>History, geography, society, and important events.</p><div class="material-meta">Subject collection <span>→</span></div></article>
-      <article class="material-card"><div class="material-top"><span class="material-icon">⌘</span><span class="material-type">REFERENCE</span></div><h3>Technology</h3><p>Computing, programming, and digital technology.</p><div class="material-meta">Subject collection <span>→</span></div></article>
-      <article class="material-card"><div class="material-top"><span class="material-icon">◇</span><span class="material-type">STUDY NOTES</span></div><h3>Arts & Culture</h3><p>Art forms, cultural traditions, and creative concepts.</p><div class="material-meta">Subject collection <span>→</span></div></article>
+
+    <div class="search-box">
+      <span>⌕</span>
+      <input placeholder="Search reviewers and study materials...">
     </div>
-    <div class="section-heading spaced"><h2>Study tools</h2><p>Tools to help organize your learning.</p></div>
+
+    <div class="filter-row">
+      <span class="filter-active">All materials</span>
+      <span>My subjects</span>
+      <span>Saved</span>
+    </div>
+
+    <div class="section-heading">
+      <h2>Study Library</h2>
+      <p>Explore learning materials by subject.</p>
+    </div>
+
+    <div class="reviewer-grid">
+      <article class="material-card">
+        <div class="material-top"><span class="material-icon">∑</span><span class="material-type">STUDY NOTES</span></div>
+        <h3>Mathematics</h3>
+        <p>Equations, algebra, geometry, and problem-solving notes.</p>
+        <div class="material-meta">Subject collection <span>→</span></div>
+      </article>
+
+      <article class="material-card">
+        <div class="material-top"><span class="material-icon">⚛</span><span class="material-type">REVIEWER</span></div>
+        <h3>Science</h3>
+        <p>Key concepts, definitions, diagrams, and explanations.</p>
+        <div class="material-meta">Subject collection <span>→</span></div>
+      </article>
+
+      <article class="material-card">
+        <div class="material-top"><span class="material-icon">文</span><span class="material-type">SUMMARIES</span></div>
+        <h3>Languages</h3>
+        <p>Grammar, vocabulary, reading, and writing materials.</p>
+        <div class="material-meta">Subject collection <span>→</span></div>
+      </article>
+
+      <article class="material-card">
+        <div class="material-top"><span class="material-icon">⌂</span><span class="material-type">STUDY NOTES</span></div>
+        <h3>Humanities</h3>
+        <p>History, geography, society, and important events.</p>
+        <div class="material-meta">Subject collection <span>→</span></div>
+      </article>
+
+      <article class="material-card">
+        <div class="material-top"><span class="material-icon">⌘</span><span class="material-type">REFERENCE</span></div>
+        <h3>Technology</h3>
+        <p>Computing, programming, and digital technology.</p>
+        <div class="material-meta">Subject collection <span>→</span></div>
+      </article>
+
+      <article class="material-card">
+        <div class="material-top"><span class="material-icon">◇</span><span class="material-type">STUDY NOTES</span></div>
+        <h3>Arts & Culture</h3>
+        <p>Art forms, cultural traditions, and creative concepts.</p>
+        <div class="material-meta">Subject collection <span>→</span></div>
+      </article>
+    </div>
+
+    <div class="section-heading spaced">
+      <h2>Study tools</h2>
+      <p>Tools to help organize your learning.</p>
+    </div>
+
     <div class="tool-grid">
       <div class="tool-card"><strong>▤</strong><h3>Summaries</h3><p>Condensed explanations of important concepts.</p></div>
       <div class="tool-card"><strong>▧</strong><h3>Key Terms</h3><p>Definitions and important vocabulary.</p></div>
       <div class="tool-card"><strong>◇</strong><h3>Flashcards</h3><p>Quick study prompts and concept review.</p></div>
     </div>
+
+    <section class="ai-panel">
+      <div class="ai-header">
+        <div class="ai-avatar">S</div>
+        <div><strong>SERYEN AI</strong><small>Study assistant</small></div>
+        <span class="online-dot"></span>
+      </div>
+      <h3>Make studying easier.</h3>
+      <p>Ask SERYEN AI to summarize notes, explain terms, or help you prepare for an exam.</p>
+      <div class="ai-suggestions">
+        <span>Summarize my notes</span>
+        <span>Explain a term</span>
+        <span>Create flashcards</span>
+      </div>
+      <div class="ai-input">
+        <input placeholder="Ask SERYEN AI..." disabled>
+        <button disabled>↑</button>
+      </div>
+      <small class="prototype-note">AI interface preview · Responses not connected yet</small>
+    </section>
   </section>
 
   <!-- 003 QUIZZES -->
@@ -229,19 +373,85 @@
       <h1>Quizzes</h1>
       <p>Test your understanding and strengthen what you have learned.</p>
     </div>
+
     <div class="quiz-feature">
-      <div><p class="eyebrow">YOUR NEXT STEP</p><h2>Ready to challenge yourself?</h2><p>Choose a subject and practice at your own pace.</p></div>
+      <div>
+        <p class="eyebrow">YOUR NEXT STEP</p>
+        <h2>Ready to challenge yourself?</h2>
+        <p>Choose a subject and practice at your own pace.</p>
+      </div>
       <span class="feature-symbol">✓</span>
     </div>
-    <div class="section-heading"><h2>Explore Quizzes</h2><p>Choose a subject to see available practice sets.</p></div>
-    <div class="quiz-grid">
-      <article class="quiz-card"><span class="quiz-subject">MATHEMATICS</span><h3>Algebra Basics</h3><p>Variables, expressions, and linear equations.</p><div class="quiz-meta"><span>Beginner</span><span>10 questions</span></div><button class="outline-button" disabled>View quiz →</button></article>
-      <article class="quiz-card"><span class="quiz-subject">SCIENCE</span><h3>Cells and Organisms</h3><p>Cell structures and basic life science concepts.</p><div class="quiz-meta"><span>Beginner</span><span>10 questions</span></div><button class="outline-button" disabled>View quiz →</button></article>
-      <article class="quiz-card"><span class="quiz-subject">HUMANITIES</span><h3>Historical Sources</h3><p>Primary sources, secondary sources, and evidence.</p><div class="quiz-meta"><span>Intermediate</span><span>10 questions</span></div><button class="outline-button" disabled>View quiz →</button></article>
-      <article class="quiz-card"><span class="quiz-subject">TECHNOLOGY</span><h3>Programming Fundamentals</h3><p>Algorithms, variables, and basic programming.</p><div class="quiz-meta"><span>Beginner</span><span>10 questions</span></div><button class="outline-button" disabled>View quiz →</button></article>
+
+    <div class="section-heading">
+      <h2>Explore Quizzes</h2>
+      <p>Choose a subject to see available practice sets.</p>
     </div>
-    <div class="section-heading spaced"><h2>Quiz activity</h2><p>Your recent attempts and results will appear here.</p></div>
-    <div class="empty-panel"><h3>No quiz attempts yet</h3><p>Once you complete quizzes, your results and history will be displayed here.</p></div>
+
+    <div class="quiz-grid">
+      <article class="quiz-card">
+        <span class="quiz-subject">MATHEMATICS</span>
+        <h3>Algebra Basics</h3>
+        <p>Variables, expressions, and linear equations.</p>
+        <div class="quiz-meta"><span>Beginner</span><span>10 questions</span></div>
+        <button class="outline-button" disabled>View quiz →</button>
+      </article>
+
+      <article class="quiz-card">
+        <span class="quiz-subject">SCIENCE</span>
+        <h3>Cells and Organisms</h3>
+        <p>Cell structures and basic life science concepts.</p>
+        <div class="quiz-meta"><span>Beginner</span><span>10 questions</span></div>
+        <button class="outline-button" disabled>View quiz →</button>
+      </article>
+
+      <article class="quiz-card">
+        <span class="quiz-subject">HUMANITIES</span>
+        <h3>Historical Sources</h3>
+        <p>Primary sources, secondary sources, and evidence.</p>
+        <div class="quiz-meta"><span>Intermediate</span><span>10 questions</span></div>
+        <button class="outline-button" disabled>View quiz →</button>
+      </article>
+
+      <article class="quiz-card">
+        <span class="quiz-subject">TECHNOLOGY</span>
+        <h3>Programming Fundamentals</h3>
+        <p>Algorithms, variables, and basic programming.</p>
+        <div class="quiz-meta"><span>Beginner</span><span>10 questions</span></div>
+        <button class="outline-button" disabled>View quiz →</button>
+      </article>
+    </div>
+
+    <div class="section-heading spaced">
+      <h2>Quiz activity</h2>
+      <p>Your recent attempts and results will appear here.</p>
+    </div>
+
+    <div class="empty-panel">
+      <div class="empty-icon">▤</div>
+      <h3>No quiz attempts yet</h3>
+      <p>Once you complete quizzes, your results and history will be displayed here.</p>
+    </div>
+
+    <section class="ai-panel">
+      <div class="ai-header">
+        <div class="ai-avatar">S</div>
+        <div><strong>SERYEN AI</strong><small>Quiz assistant</small></div>
+        <span class="online-dot"></span>
+      </div>
+      <h3>Learn from every question.</h3>
+      <p>SERYEN AI can help explain concepts, clarify mistakes, and guide you through difficult questions.</p>
+      <div class="ai-suggestions">
+        <span>Give me a hint</span>
+        <span>Explain an answer</span>
+        <span>Review a topic</span>
+      </div>
+      <div class="ai-input">
+        <input placeholder="Ask SERYEN AI..." disabled>
+        <button disabled>↑</button>
+      </div>
+      <small class="prototype-note">AI interface preview · Responses not connected yet</small>
+    </section>
   </section>
 
   <!-- 004 MY PROGRESS -->
@@ -251,18 +461,37 @@
       <h1>My Progress</h1>
       <p>See your learning activity, achievements, and development over time.</p>
     </div>
+
     <div class="progress-overview">
       <div><span class="stat-label">LESSONS COMPLETED</span><strong>—</strong><small>Activity will appear here</small></div>
       <div><span class="stat-label">QUIZZES COMPLETED</span><strong>—</strong><small>Attempts will appear here</small></div>
       <div><span class="stat-label">AVERAGE SCORE</span><strong>—</strong><small>Results will appear here</small></div>
     </div>
-    <div class="section-heading spaced"><h2>Learning activity</h2><p>A view of your learning over time.</p></div>
-    <div class="chart-panel">
-      <div class="chart-heading"><div><h3>Activity overview</h3><p>Learning activity will be tracked here.</p></div><span class="chart-period">Overview</span></div>
-      <div class="chart-placeholder"><div class="chart-lines"><span></span><span></span><span></span><span></span></div><div class="chart-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
-      <div class="chart-labels"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div>
+
+    <div class="section-heading spaced">
+      <h2>Learning activity</h2>
+      <p>A view of your learning over time.</p>
     </div>
-    <div class="section-heading spaced"><h2>Subject performance</h2><p>Track your learning across different subjects.</p></div>
+
+    <div class="chart-panel">
+      <div class="chart-heading">
+        <div><h3>Activity overview</h3><p>Learning activity will be tracked here.</p></div>
+        <span class="chart-period">Overview</span>
+      </div>
+      <div class="chart-placeholder">
+        <div class="chart-lines"><span></span><span></span><span></span><span></span></div>
+        <div class="chart-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+      <div class="chart-labels">
+        <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+      </div>
+    </div>
+
+    <div class="section-heading spaced">
+      <h2>Subject performance</h2>
+      <p>Track your learning across different subjects.</p>
+    </div>
+
     <div class="performance-panel">
       <div class="performance-row"><span>Mathematics</span><div class="empty-track"></div><small>—</small></div>
       <div class="performance-row"><span>Science</span><div class="empty-track"></div><small>—</small></div>
@@ -270,55 +499,112 @@
       <div class="performance-row"><span>Humanities</span><div class="empty-track"></div><small>—</small></div>
       <div class="performance-row"><span>Technology</span><div class="empty-track"></div><small>—</small></div>
     </div>
+
+    <div class="two-panels">
+      <div class="mini-panel"><span class="panel-icon">◇</span><h3>Achievements</h3><p>Your learning milestones and achievements will appear here.</p></div>
+      <div class="mini-panel"><span class="panel-icon">↗</span><h3>Learning history</h3><p>Review completed lessons, activities, and past results.</p></div>
+    </div>
   </section>
 
   <!-- MY JOURNEY -->
   <section id="page-journey" class="page hidden">
-    <div class="page-heading"><p class="eyebrow">YOUR LONG-TERM LEARNING STORY</p><h1>My Journey</h1><p>Your education has milestones. Your learning has no finish line.</p></div>
-    <div class="journey-card"><span class="journey-icon">↗</span><h2>Your journey starts here.</h2><p>Your academic milestones, learning history, and achievements will be collected in this space.</p></div>
-    <div class="section-heading spaced"><h2>Academic history</h2><p>Your previous learning stages will remain part of your journey.</p></div>
-    <div class="empty-panel"><h3>No academic history yet</h3><p>Your learning milestones will appear here as you progress.</p></div>
+    <div class="page-heading">
+      <p class="eyebrow">YOUR LONG-TERM LEARNING STORY</p>
+      <h1>My Journey</h1>
+      <p>Your education has milestones. Your learning has no finish line.</p>
+    </div>
+
+    <div class="journey-card">
+      <span class="journey-icon">↗</span>
+      <h2>Your journey starts here.</h2>
+      <p>Your academic milestones, learning history, and achievements will be collected in this space.</p>
+    </div>
+
+    <div class="section-heading spaced">
+      <h2>Academic history</h2>
+      <p>Your previous learning stages will remain part of your journey.</p>
+    </div>
+
+    <div class="empty-panel">
+      <h3>No academic history yet</h3>
+      <p>Your learning milestones will appear here as you progress.</p>
+    </div>
   </section>
 
   <!-- PROFILE -->
   <section id="page-profile" class="page hidden">
-    <div class="page-heading"><p class="eyebrow">YOUR ACCOUNT</p><h1>Profile & Settings</h1><p>Manage your personal information and learning preferences.</p></div>
-    <div class="profile-card">
-      <h3>Personal Information</h3><p>Your basic account details.</p>
-      <label>Full name</label><input id="profile-name" placeholder="Your full name">
-      <label>Email address</label><input id="profile-email" disabled>
+    <div class="page-heading">
+      <p class="eyebrow">YOUR ACCOUNT</p>
+      <h1>Profile & Settings</h1>
+      <p>Manage your personal information and learning preferences.</p>
     </div>
+
     <div class="profile-card">
-      <h3>Learning Profile</h3><p>Your current education information.</p>
+      <h3>Personal Information</h3>
+      <p>Your basic account details.</p>
+      <label>Full name</label>
+      <input id="profile-name" placeholder="Your full name">
+      <label>Email address</label>
+      <input id="profile-email" disabled>
+    </div>
+
+    <div class="profile-card">
+      <h3>Learning Profile</h3>
+      <p>Your current education information.</p>
+
       <label>Education level</label>
       <select id="profile-education">
-        <option>Early Childhood Education</option><option>Elementary School</option><option>Junior High School</option><option>Senior High School</option><option>Technical-Vocational Education (TVET)</option><option>College / University</option><option>Postgraduate Education</option><option>Professional Development</option><option>Independent Learner</option>
+        <option>Early Childhood Education</option>
+        <option>Elementary School</option>
+        <option>Junior High School</option>
+        <option>Senior High School</option>
+        <option>Technical-Vocational Education (TVET)</option>
+        <option>College / University</option>
+        <option>Postgraduate Education</option>
+        <option>Professional Development</option>
+        <option>Independent Learner</option>
       </select>
-      <label>Grade / Year / Program</label><input id="profile-grade" placeholder="Your level">
-      <label>School / Institution</label><input id="profile-school" placeholder="Optional">
-      <label>Academic year</label><input id="profile-year" placeholder="Example: 2026–2027">
+
+      <label>Grade / Year / Program</label>
+      <input id="profile-grade" placeholder="Your level">
+
+      <label>School / Institution</label>
+      <input id="profile-school" placeholder="Optional">
+
+      <label>Academic year</label>
+      <input id="profile-year" placeholder="Example: 2026–2027">
+
       <button class="primary-button" id="save-profile">Save Changes</button>
       <p id="profile-message" class="profile-message"></p>
     </div>
+
     <div class="profile-card">
-      <h3>Notifications</h3><p>Choose which reminders you want to receive.</p>
+      <h3>Notifications</h3>
+      <p>Choose which reminders you want to receive.</p>
       <label class="setting-row">Learning reminders <input type="checkbox" checked></label>
       <label class="setting-row">Quiz and activity updates <input type="checkbox" checked></label>
     </div>
+
     <div class="profile-card">
       <h3>Appearance</h3>
       <label class="setting-row">Dark mode <input type="checkbox" id="dark-mode-toggle"></label>
     </div>
+
     <div class="profile-card">
-      <h3>Privacy & Security</h3><p>Account security and privacy preferences.</p>
+      <h3>Privacy & Security</h3>
+      <p>Account security and privacy preferences.</p>
       <button class="setting-button" type="button">Account privacy <span>›</span></button>
       <button class="setting-button" type="button">Password & security <span>›</span></button>
     </div>
   </section>
 
   <footer class="app-footer">PELDRA · Learn. Develop. Discover. Achieve.</footer>
+
 </main>
 
+<!-- APPLICATION SCRIPTS -->
 <script src="script.js"></script>
+<script src="learning-center.js"></script>
+
 </body>
 </html>
