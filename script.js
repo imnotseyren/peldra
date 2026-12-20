@@ -1,14 +1,13 @@
 
 /* ========================================
-   PELDRA — GUI PROTOTYPE
-   Registration + Dashboard + 001–004
+   PELDRA — COMPLETE APPLICATION
+   Registration + Dashboard + Learning Center
    ======================================== */
 
-const $ = (id) => document.getElementById(id);
+const $ = id => document.getElementById(id);
 
 const registration = $("registration");
 const dashboard = $("dashboard");
-
 const accountForm = $("account-form");
 const learningForm = $("learning-form");
 
@@ -28,7 +27,9 @@ let userProfile = {
   year: ""
 };
 
-/* EDUCATION OPTIONS */
+/* ========================================
+   EDUCATION OPTIONS
+   ======================================== */
 
 const educationOptions = {
   "Early Childhood Education": [
@@ -68,9 +69,11 @@ const periodOptions = {
   Annual: ["Full academic year"]
 };
 
-/* REGISTRATION — STEP 1 */
+/* ========================================
+   REGISTRATION — STEP 1
+   ======================================== */
 
-accountForm.addEventListener("submit", function(event) {
+accountForm.addEventListener("submit", event => {
   event.preventDefault();
 
   $("password-error").textContent = "";
@@ -100,9 +103,9 @@ accountForm.addEventListener("submit", function(event) {
   window.scrollTo(0, 0);
 });
 
-/* REGISTRATION — BACK */
+/* BACK BUTTON */
 
-$("back-button").addEventListener("click", function() {
+$("back-button").addEventListener("click", () => {
   learningForm.classList.add("hidden");
   accountForm.classList.remove("hidden");
 
@@ -113,7 +116,9 @@ $("back-button").addEventListener("click", function() {
   window.scrollTo(0, 0);
 });
 
-/* DYNAMIC EDUCATION FIELDS */
+/* ========================================
+   DYNAMIC EDUCATION FIELDS
+   ======================================== */
 
 function fillOptions(select, options, placeholder) {
   select.innerHTML = "";
@@ -123,7 +128,7 @@ function fillOptions(select, options, placeholder) {
   first.textContent = placeholder;
   select.appendChild(first);
 
-  options.forEach(function(value) {
+  options.forEach(value => {
     const option = document.createElement("option");
     option.value = value;
     option.textContent = value;
@@ -131,7 +136,7 @@ function fillOptions(select, options, placeholder) {
   });
 }
 
-educationLevel.addEventListener("change", function() {
+educationLevel.addEventListener("change", () => {
   const level = educationLevel.value;
 
   fillOptions(
@@ -162,11 +167,10 @@ educationLevel.addEventListener("change", function() {
 
 function updateAcademicPeriod() {
   const selectedCalendar = calendar.value;
-  const options = periodOptions[selectedCalendar] || [];
 
   fillOptions(
     academicPeriod,
-    options,
+    periodOptions[selectedCalendar] || [],
     "Select academic period"
   );
 
@@ -179,9 +183,11 @@ function updateAcademicPeriod() {
 
 calendar.addEventListener("change", updateAcademicPeriod);
 
-/* COMPLETE REGISTRATION */
+/* ========================================
+   COMPLETE REGISTRATION
+   ======================================== */
 
-learningForm.addEventListener("submit", function(event) {
+learningForm.addEventListener("submit", event => {
   event.preventDefault();
 
   $("learning-error").textContent = "";
@@ -215,7 +221,10 @@ learningForm.addEventListener("submit", function(event) {
       return;
     }
 
-    if (calendar.value !== "Flexible" && !academicPeriod.value) {
+    if (
+      calendar.value !== "Flexible" &&
+      !academicPeriod.value
+    ) {
       $("learning-error").textContent =
         "Please select your academic period.";
       return;
@@ -231,7 +240,9 @@ learningForm.addEventListener("submit", function(event) {
   showDashboard();
 });
 
-/* SHOW DASHBOARD */
+/* ========================================
+   DASHBOARD
+   ======================================== */
 
 function showDashboard() {
   registration.classList.add("hidden");
@@ -247,7 +258,9 @@ function showDashboard() {
   window.scrollTo(0, 0);
 }
 
-/* PAGE NAVIGATION */
+/* ========================================
+   PAGE NAVIGATION
+   ======================================== */
 
 const pages = {
   "Home": "page-home",
@@ -260,35 +273,451 @@ const pages = {
 };
 
 function openPage(name) {
-  Object.values(pages).forEach(function(id) {
+  Object.values(pages).forEach(id => {
     $(id).classList.add("hidden");
   });
 
-  const target = pages[name];
+  if (!pages[name]) return;
 
-  if (!target) return;
+  $(pages[name]).classList.remove("hidden");
 
-  $(target).classList.remove("hidden");
-
-  document.querySelectorAll(".nav-item").forEach(function(item) {
+  document.querySelectorAll(".nav-item").forEach(item => {
     item.classList.toggle(
       "active",
-      item.dataset.open === name ||
-      (name === "Learning Center" &&
-       item.dataset.open === "Learning Center")
+      item.dataset.open === name
     );
   });
 
   window.scrollTo(0, 0);
 }
 
-document.querySelectorAll("[data-open]").forEach(function(button) {
-  button.addEventListener("click", function() {
+document.querySelectorAll("[data-open]").forEach(button => {
+  button.addEventListener("click", () => {
     openPage(button.dataset.open);
   });
 });
 
-/* PROFILE */
+/* ========================================
+   001 — LEARNING CENTER
+   SUBJECT LIBRARY
+   ======================================== */
+
+const subjectData = [
+  {
+    name: "Mathematics",
+    icon: "∑",
+    description: "Numbers, patterns, equations, and problem-solving.",
+    topics: [
+      "Arithmetic",
+      "Algebra",
+      "Geometry",
+      "Trigonometry",
+      "Calculus",
+      "Statistics",
+      "Probability"
+    ]
+  },
+  {
+    name: "Science",
+    icon: "⚛",
+    description: "Explore the natural world and how it works.",
+    topics: [
+      "Biology",
+      "Chemistry",
+      "Physics",
+      "Earth Science",
+      "Astronomy",
+      "Environmental Science"
+    ]
+  },
+  {
+    name: "Humanities",
+    icon: "⌂",
+    description: "Understand human history, ideas, and cultures.",
+    topics: [
+      "History",
+      "Geography",
+      "Philosophy",
+      "Ethics",
+      "Culture",
+      "Religious Studies"
+    ]
+  },
+  {
+    name: "Languages & Literature",
+    icon: "文",
+    description: "Develop communication and language skills.",
+    topics: [
+      "English",
+      "Filipino",
+      "Spanish",
+      "Mandarin",
+      "Grammar",
+      "Linguistics",
+      "Literature",
+      "Writing"
+    ]
+  },
+  {
+    name: "Arts & Culture",
+    icon: "◇",
+    description: "Discover creativity and cultural expression.",
+    topics: [
+      "Visual Arts",
+      "Music",
+      "Dance",
+      "Theater",
+      "Film",
+      "Photography",
+      "Art History"
+    ]
+  },
+  {
+    name: "Technology & Computing",
+    icon: "⌘",
+    description: "Explore computing and digital innovation.",
+    topics: [
+      "Computer Science",
+      "Programming",
+      "Artificial Intelligence",
+      "Cybersecurity",
+      "Robotics",
+      "Information Technology"
+    ]
+  },
+  {
+    name: "Engineering & Applied Sciences",
+    icon: "⚙",
+    description: "Apply science and mathematics to real problems.",
+    topics: [
+      "Civil Engineering",
+      "Mechanical Engineering",
+      "Electrical Engineering",
+      "Aerospace Engineering",
+      "Electronics",
+      "Materials Engineering"
+    ]
+  },
+  {
+    name: "Social Sciences",
+    icon: "◎",
+    description: "Study people, societies, and relationships.",
+    topics: [
+      "Psychology",
+      "Sociology",
+      "Anthropology",
+      "Political Science",
+      "International Relations"
+    ]
+  },
+  {
+    name: "Business & Economics",
+    icon: "¤",
+    description: "Understand business, money, and economies.",
+    topics: [
+      "Economics",
+      "Accounting",
+      "Finance",
+      "Entrepreneurship",
+      "Management",
+      "Marketing"
+    ]
+  },
+  {
+    name: "Health & Physical Education",
+    icon: "✚",
+    description: "Learn about health, wellbeing, and movement.",
+    topics: [
+      "Medicine",
+      "Anatomy",
+      "Nutrition",
+      "Public Health",
+      "Sports",
+      "Physical Education"
+    ]
+  },
+  {
+    name: "Agriculture & Environment",
+    icon: "♧",
+    description: "Explore natural resources and sustainability.",
+    topics: [
+      "Agriculture",
+      "Farming",
+      "Forestry",
+      "Ecology",
+      "Sustainability",
+      "Natural Resources"
+    ]
+  },
+  {
+    name: "Technical & Vocational Studies",
+    icon: "⚒",
+    description: "Develop practical and professional skills.",
+    topics: [
+      "Automotive",
+      "Plumbing",
+      "Woodworking",
+      "Hospitality",
+      "Construction",
+      "Skilled Trades"
+    ]
+  }
+];
+
+/* LEARNING CENTER ELEMENTS */
+
+const subjectGrid = document.querySelector(".subject-grid");
+const learningSearch = document.querySelector(
+  "#page-learning .search-box input"
+);
+
+const learningHeading = document.querySelector(
+  "#page-learning .section-heading h2"
+);
+
+const learningDescription = document.querySelector(
+  "#page-learning .section-heading p"
+);
+
+let currentSubject = null;
+
+/* DISPLAY SUBJECTS */
+
+function renderSubjects() {
+  if (!subjectGrid) return;
+
+  currentSubject = null;
+
+  learningHeading.textContent = "Explore Subjects";
+  learningDescription.textContent =
+    "Choose a subject to get started.";
+
+  subjectGrid.innerHTML = "";
+
+  subjectData.forEach(subject => {
+    const card = document.createElement("button");
+
+    card.className = "subject-card";
+
+    card.innerHTML = `
+      <span class="subject-icon">${subject.icon}</span>
+      <h3>${subject.name}</h3>
+      <p>${subject.description}</p>
+      <span>Explore subject →</span>
+    `;
+
+    card.addEventListener("click", () => {
+      renderTopics(subject);
+    });
+
+    subjectGrid.appendChild(card);
+  });
+}
+
+/* DISPLAY TOPICS */
+
+function renderTopics(subject) {
+  currentSubject = subject;
+
+  learningHeading.textContent = subject.name;
+  learningDescription.textContent =
+    "Explore the topics available in this subject.";
+
+  subjectGrid.innerHTML = "";
+
+  subject.topics.forEach(topic => {
+    const card = document.createElement("button");
+
+    card.className = "subject-card";
+
+    card.innerHTML = `
+      <span class="subject-icon">${subject.icon}</span>
+      <h3>${topic}</h3>
+      <p>Explore lessons, concepts, and learning materials.</p>
+      <span>Explore topic →</span>
+    `;
+
+    card.addEventListener("click", () => {
+      renderTopicLessons(subject, topic);
+    });
+
+    subjectGrid.appendChild(card);
+  });
+
+  addBackButton("All subjects", renderSubjects);
+}
+
+/* TOPIC LESSONS */
+
+function renderTopicLessons(subject, topic) {
+  learningHeading.textContent = topic;
+  learningDescription.textContent =
+    "Choose a lesson to begin exploring.";
+
+  subjectGrid.innerHTML = "";
+
+  const lessonTitles = [
+    "Introduction to " + topic,
+    "Key Concepts and Definitions",
+    "Examples and Applications",
+    "Practice and Review"
+  ];
+
+  lessonTitles.forEach((title, index) => {
+    const card = document.createElement("button");
+
+    card.className = "subject-card";
+
+    card.innerHTML = `
+      <span class="subject-icon">${index + 1}</span>
+      <h3>${title}</h3>
+      <p>Explore this lesson and build your understanding.</p>
+      <span>Open lesson →</span>
+    `;
+
+    card.addEventListener("click", () => {
+      renderLesson(subject, topic, title);
+    });
+
+    subjectGrid.appendChild(card);
+  });
+
+  addBackButton("Back to " + subject.name, () => {
+    renderTopics(subject);
+  });
+}
+
+/* LESSON VIEW */
+
+function renderLesson(subject, topic, title) {
+  learningHeading.textContent = title;
+  learningDescription.textContent =
+    subject.name + " / " + topic;
+
+  subjectGrid.innerHTML = `
+    <article class="material-card">
+      <span class="material-type">LESSON</span>
+      <h3>${title}</h3>
+      <p>
+        This is the lesson page structure for PELDRA.
+        Verified educational content will be added here.
+      </p>
+      <p>
+        Each published lesson will contain an introduction,
+        explanations, examples, activities, key terms,
+        and reliable references.
+      </p>
+      <div class="material-meta">
+        <span>Content preview</span>
+      </div>
+    </article>
+  `;
+
+  addBackButton("Back to " + topic, () => {
+    renderTopicLessons(subject, topic);
+  });
+}
+
+/* BACK BUTTON FOR LEARNING CENTER */
+
+function addBackButton(label, callback) {
+  const back = document.createElement("button");
+
+  back.className = "outline-button";
+  back.textContent = "← " + label;
+
+  back.addEventListener("click", callback);
+
+  subjectGrid.appendChild(back);
+}
+
+/* GLOBAL SEARCH */
+
+function searchLearningCenter(query) {
+  const term = query.trim().toLowerCase();
+
+  if (!term) {
+    renderSubjects();
+    return;
+  }
+
+  currentSubject = null;
+
+  learningHeading.textContent = "Search Results";
+  learningDescription.textContent =
+    "Results across all PELDRA subjects.";
+
+  subjectGrid.innerHTML = "";
+
+  const results = [];
+
+  subjectData.forEach(subject => {
+    if (subject.name.toLowerCase().includes(term)) {
+      results.push({
+        subject,
+        title: subject.name,
+        type: "Subject"
+      });
+    }
+
+    subject.topics.forEach(topic => {
+      if (topic.toLowerCase().includes(term)) {
+        results.push({
+          subject,
+          title: topic,
+          type: "Topic"
+        });
+      }
+    });
+  });
+
+  if (results.length === 0) {
+    subjectGrid.innerHTML = `
+      <div class="empty-panel">
+        <h3>No results found</h3>
+        <p>Try another subject or topic name.</p>
+      </div>
+    `;
+    return;
+  }
+
+  results.forEach(result => {
+    const card = document.createElement("button");
+
+    card.className = "subject-card";
+
+    card.innerHTML = `
+      <span class="subject-icon">${result.subject.icon}</span>
+      <h3>${result.title}</h3>
+      <p>${result.type} · ${result.subject.name}</p>
+      <span>Open result →</span>
+    `;
+
+    card.addEventListener("click", () => {
+      if (result.type === "Subject") {
+        renderTopics(result.subject);
+      } else {
+        renderTopicLessons(result.subject, result.title);
+      }
+    });
+
+    subjectGrid.appendChild(card);
+  });
+}
+
+if (learningSearch) {
+  learningSearch.addEventListener("input", () => {
+    searchLearningCenter(learningSearch.value);
+  });
+}
+
+/* INITIALIZE LEARNING CENTER */
+
+renderSubjects();
+
+/* ========================================
+   PROFILE
+   ======================================== */
 
 function loadProfile() {
   $("profile-name").value = userProfile.name;
@@ -306,7 +735,7 @@ function loadProfile() {
   $("profile-school").disabled = independent;
 }
 
-$("save-profile").addEventListener("click", function() {
+$("save-profile").addEventListener("click", () => {
   const name = $("profile-name").value.trim();
 
   if (!name) {
@@ -330,17 +759,13 @@ $("save-profile").addEventListener("click", function() {
     "Your changes are updated in this preview.";
 });
 
-/* PROFILE EDUCATION CHANGE */
-
 $("profile-education").addEventListener("change", function() {
   const independent =
     this.value === "Independent Learner";
 
-  const options = educationOptions[this.value] || [];
-
   fillOptions(
     $("profile-grade"),
-    options,
+    educationOptions[this.value] || [],
     independent ? "Not applicable" : "Select your level"
   );
 
@@ -349,17 +774,24 @@ $("profile-education").addEventListener("change", function() {
   $("profile-year").disabled = independent;
 });
 
-/* DARK MODE */
+/* ========================================
+   DARK MODE
+   ======================================== */
 
 $("dark-mode-toggle").addEventListener("change", function() {
-  document.body.classList.toggle("dark-mode", this.checked);
+  document.body.classList.toggle(
+    "dark-mode",
+    this.checked
+  );
 });
 
-/* SMART NAVIGATION */
+/* ========================================
+   SMART NAVIGATION
+   ======================================== */
 
 let lastScrollPosition = window.scrollY;
 
-window.addEventListener("scroll", function() {
+window.addEventListener("scroll", () => {
   if (dashboard.classList.contains("hidden")) return;
 
   const current = window.scrollY;
@@ -375,10 +807,11 @@ window.addEventListener("scroll", function() {
   lastScrollPosition = current;
 }, { passive: true });
 
-/* VISUAL PROTOTYPE NOTICE */
+/* ========================================
+   INITIALIZATION
+   ======================================== */
 
 console.log(
-  "PELDRA GUI prototype loaded. " +
-  "Sections 001–004 are visual previews. " +
-  "SERYEN AI and learning tools are not connected yet."
+  "PELDRA loaded successfully. " +
+  "Registration, dashboard, and Learning Center initialized."
 );
