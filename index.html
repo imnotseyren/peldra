@@ -5,6 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#090b14">
+
 <title>PELDRA — Learn. Develop. Discover. Achieve.</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,11 +22,9 @@
   --text: #f4f3fa;
   --muted: #9295aa;
   --blue: #648bff;
-  --blue2: #3f62d9;
   --purple: #a47aff;
   --orange: #ff9c63;
   --green: #69d6ad;
-  --radius: 18px;
   --sidebar: 255px;
 }
 
@@ -94,11 +93,9 @@ input:focus-visible {
   opacity: .07;
 }
 
-/* APP LAYOUT */
-
-.app {
-  min-height: 100vh;
-}
+/* =================================
+   MAIN WEBSITE
+================================= */
 
 .sidebar {
   width: var(--sidebar);
@@ -113,6 +110,7 @@ input:focus-visible {
   flex-direction: column;
   z-index: 20;
   backdrop-filter: blur(20px);
+  transition: transform .3s ease;
 }
 
 .brand {
@@ -133,6 +131,7 @@ input:focus-visible {
   font-weight: 800;
   background: linear-gradient(140deg, var(--blue), var(--purple));
   box-shadow: 0 5px 25px rgba(100,139,255,.25);
+  flex-shrink: 0;
 }
 
 .brand-name {
@@ -198,10 +197,6 @@ input:focus-visible {
   font-size: 17px;
 }
 
-.nav-item.active .nav-icon {
-  color: #a99aff;
-}
-
 .sidebar-bottom {
   margin-top: auto;
 }
@@ -225,8 +220,6 @@ input:focus-visible {
   line-height: 1.6;
   color: var(--muted);
 }
-
-/* MAIN AREA */
 
 .main {
   margin-left: var(--sidebar);
@@ -305,8 +298,6 @@ input:focus-visible {
   }
 }
 
-/* TYPOGRAPHY */
-
 .eyebrow {
   font-size: 10px;
   font-weight: 800;
@@ -342,7 +333,7 @@ h1, h2, h3 {
   color: transparent;
 }
 
-/* OVERVIEW HERO */
+/* OVERVIEW */
 
 .hero {
   position: relative;
@@ -366,7 +357,6 @@ h1, h2, h3 {
   font-family: 'Playfair Display', serif;
   font-size: 310px;
   font-weight: 700;
-  line-height: 1;
   color: rgba(255,255,255,.035);
   pointer-events: none;
 }
@@ -420,7 +410,6 @@ h1, h2, h3 {
 
 .primary-button:hover {
   transform: translateY(-2px);
-  box-shadow: 0 10px 28px rgba(100,139,255,.32);
 }
 
 .secondary-button {
@@ -433,8 +422,6 @@ h1, h2, h3 {
   background: rgba(255,255,255,.1);
 }
 
-/* SECTION HEADINGS */
-
 .section-heading {
   display: flex;
   align-items: center;
@@ -445,15 +432,12 @@ h1, h2, h3 {
 
 .section-heading h2 {
   font-size: 17px;
-  letter-spacing: -.4px;
 }
 
 .section-heading span {
   color: var(--muted);
   font-size: 11px;
 }
-
-/* CARDS */
 
 .foundation-grid {
   display: grid;
@@ -467,8 +451,9 @@ h1, h2, h3 {
   min-height: 174px;
   background: linear-gradient(145deg, rgba(25,29,48,.95), rgba(16,19,33,.95));
   border: 1px solid var(--border);
-  border-radius: var(--radius);
+  border-radius: 18px;
   transition: .25s ease;
+  cursor: pointer;
 }
 
 .foundation-card:hover {
@@ -502,6 +487,13 @@ h1, h2, h3 {
   color: #ffb182;
 }
 
+.card-arrow {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  color: #777b94;
+}
+
 .foundation-card h3 {
   font-size: 13px;
   margin-bottom: 7px;
@@ -512,16 +504,6 @@ h1, h2, h3 {
   font-size: 11px;
   line-height: 1.7;
 }
-
-.card-arrow {
-  position: absolute;
-  top: 20px;
-  right: 20px;
-  color: #777b94;
-  font-size: 15px;
-}
-
-/* BRAND STRIP */
 
 .brand-strip {
   margin-top: 29px;
@@ -538,7 +520,6 @@ h1, h2, h3 {
 .brand-strip strong {
   font-family: 'Playfair Display', serif;
   font-size: 18px;
-  font-weight: 600;
 }
 
 .brand-strip p {
@@ -555,15 +536,13 @@ h1, h2, h3 {
   white-space: nowrap;
 }
 
-/* EMPTY MODULE PAGES */
+/* MODULE PLACEHOLDERS */
 
 .module-header {
   margin-bottom: 30px;
 }
 
 .module-banner {
-  position: relative;
-  overflow: hidden;
   border: 1px solid var(--border);
   border-radius: 20px;
   background:
@@ -631,8 +610,6 @@ h1, h2, h3 {
   line-height: 1.8;
 }
 
-/* ABOUT */
-
 .about-panel {
   padding: 30px;
   border: 1px solid var(--border);
@@ -662,8 +639,6 @@ h1, h2, h3 {
   letter-spacing: 1.5px;
 }
 
-/* FOOTER */
-
 .footer {
   margin-top: 55px;
   border-top: 1px solid var(--border);
@@ -673,6 +648,294 @@ h1, h2, h3 {
   gap: 12px;
   color: #666b82;
   font-size: 10px;
+}
+
+/* =================================
+   AUTHENTICATION DESIGN
+================================= */
+
+.auth-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-y: auto;
+  padding: 30px 16px;
+  background: #090b14;
+}
+
+.auth-screen.hidden {
+  display: none;
+}
+
+.auth-container {
+  width: 100%;
+  max-width: 430px;
+  position: relative;
+  z-index: 2;
+  animation: pageIn .5s ease both;
+}
+
+.auth-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 27px;
+  font-family: 'Manrope', sans-serif;
+  font-weight: 800;
+  font-size: 23px;
+  letter-spacing: 3px;
+}
+
+.auth-card {
+  background: linear-gradient(145deg, #171b2c, #101321);
+  border: 1px solid rgba(164,122,255,.16);
+  border-radius: 23px;
+  padding: 34px;
+  box-shadow: 0 25px 90px rgba(0,0,0,.4);
+}
+
+.auth-heading {
+  margin-bottom: 28px;
+}
+
+.auth-heading .eyebrow {
+  font-size: 9px;
+  line-height: 1.7;
+}
+
+.auth-heading h1 {
+  font-size: 32px;
+  letter-spacing: -1.5px;
+  margin-bottom: 9px;
+}
+
+.auth-heading p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.auth-field {
+  margin-bottom: 19px;
+}
+
+.auth-field label {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  margin-bottom: 9px;
+  color: #d8d7e5;
+}
+
+.auth-field input {
+  width: 100%;
+  height: 48px;
+  background: #0c0f1c;
+  border: 1px solid rgba(255,255,255,.1);
+  border-radius: 11px;
+  padding: 0 14px;
+  color: white;
+  font-size: 12px;
+  outline: none;
+  transition: .2s;
+}
+
+.auth-field input:focus {
+  border-color: var(--purple);
+  box-shadow: 0 0 0 3px rgba(164,122,255,.1);
+}
+
+.auth-field input::placeholder {
+  color: #62667c;
+}
+
+.password-wrapper {
+  position: relative;
+}
+
+.password-wrapper input {
+  padding-right: 65px;
+}
+
+.password-wrapper button {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: transparent;
+  color: #a997ff;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.auth-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin: 3px 0 21px;
+  font-size: 10px;
+  color: var(--muted);
+}
+
+.auth-options button,
+.auth-switch button {
+  border: none;
+  background: none;
+  color: #b99bff;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.auth-submit {
+  width: 100%;
+  height: 48px;
+  border: none;
+  border-radius: 11px;
+  background: linear-gradient(110deg, #638aff, #9875ed);
+  color: white;
+  font-weight: 800;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  box-shadow: 0 8px 25px rgba(100,139,255,.2);
+  transition: .2s;
+}
+
+.auth-submit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(100,139,255,.3);
+}
+
+.auth-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 23px 0;
+  color: #74788d;
+  font-size: 9px;
+}
+
+.auth-divider::before,
+.auth-divider::after {
+  content: "";
+  height: 1px;
+  background: var(--border);
+  flex: 1;
+}
+
+.google-preview {
+  width: 100%;
+  height: 46px;
+  border-radius: 11px;
+  border: 1px solid rgba(255,255,255,.1);
+  background: rgba(255,255,255,.035);
+  color: #e5e4ed;
+  font-size: 11px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  transition: .2s;
+}
+
+.google-preview:hover {
+  background: rgba(255,255,255,.075);
+}
+
+.google-preview span {
+  font-size: 17px;
+  font-weight: 800;
+  color: #8caaff;
+}
+
+.auth-switch {
+  text-align: center;
+  margin-top: 24px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.auth-switch button {
+  margin-left: 4px;
+}
+
+.auth-demo {
+  margin-top: 24px;
+  padding: 13px;
+  background: rgba(100,139,255,.07);
+  border: 1px solid rgba(100,139,255,.12);
+  border-radius: 11px;
+  text-align: center;
+  color: #aeb5d2;
+  font-size: 10px;
+  line-height: 1.8;
+}
+
+.auth-demo span {
+  color: var(--orange);
+  margin-right: 4px;
+}
+
+.auth-demo button {
+  display: block;
+  margin: 7px auto 0;
+  border: none;
+  background: none;
+  color: #b99bff;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.auth-message {
+  min-height: 16px;
+  text-align: center;
+  margin-top: 13px;
+  font-size: 10px;
+  color: var(--orange);
+  line-height: 1.6;
+}
+
+.auth-footer {
+  text-align: center;
+  margin-top: 24px;
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #777b91;
+}
+
+.auth-glow {
+  position: fixed;
+  width: 330px;
+  height: 330px;
+  filter: blur(110px);
+  border-radius: 50%;
+  opacity: .16;
+  pointer-events: none;
+}
+
+.auth-glow-blue {
+  background: var(--blue);
+  top: -170px;
+  left: -100px;
+}
+
+.auth-glow-purple {
+  background: var(--purple);
+  bottom: -170px;
+  right: -100px;
+}
+
+.hidden {
+  display: none !important;
 }
 
 /* RESPONSIVE */
@@ -699,7 +962,6 @@ h1, h2, h3 {
   .sidebar {
     width: 265px;
     transform: translateX(-100%);
-    transition: transform .3s ease;
     box-shadow: 15px 0 50px rgba(0,0,0,.3);
   }
 
@@ -759,6 +1021,16 @@ h1, h2, h3 {
   }
 }
 
+@media(max-width: 480px) {
+  .auth-card {
+    padding: 25px 21px;
+  }
+
+  .auth-heading h1 {
+    font-size: 29px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: .01ms !important;
@@ -771,113 +1043,192 @@ h1, h2, h3 {
 
 <body>
 
+<!-- BACKGROUND -->
+
 <div class="background-glow">
   <div class="glow one"></div>
   <div class="glow two"></div>
   <div class="glow three"></div>
 </div>
 
-<div class="app">
+<!-- =================================
+     MAIN WEBSITE
+================================= -->
 
-  <!-- SIDEBAR -->
+<aside class="sidebar" id="sidebar">
 
-  <aside class="sidebar" id="sidebar">
+  <div class="brand">
+    <div class="brand-symbol">P</div>
+    <div>
+      <div class="brand-name">PELDRA</div>
+      <div class="brand-subtitle">LEARNING PLATFORM</div>
+    </div>
+  </div>
 
-    <div class="brand">
+  <div class="nav-label">Workspace</div>
+
+  <nav class="navigation" aria-label="Main navigation">
+
+    <button class="nav-item active" data-page="overview">
+      <span class="nav-icon">⌂</span>
+      Overview
+    </button>
+
+    <button class="nav-item" data-page="learning">
+      <span class="nav-icon">◈</span>
+      Learning Center
+    </button>
+
+    <button class="nav-item" data-page="reviewers">
+      <span class="nav-icon">▤</span>
+      Reviewers
+    </button>
+
+    <button class="nav-item" data-page="quizzes">
+      <span class="nav-icon">✳</span>
+      Quizzes
+    </button>
+
+    <div class="nav-label">Personal</div>
+
+    <button class="nav-item" data-page="progress">
+      <span class="nav-icon">◷</span>
+      My Progress
+    </button>
+
+    <button class="nav-item" data-page="notes">
+      <span class="nav-icon">✎</span>
+      My Notes
+    </button>
+
+    <div class="nav-label">Information</div>
+
+    <button class="nav-item" data-page="about">
+      <span class="nav-icon">ⓘ</span>
+      About PELDRA
+    </button>
+
+  </nav>
+
+  <div class="sidebar-bottom">
+    <div class="sidebar-note">
+      <div class="sidebar-note-title">A space to grow.</div>
+      <p>Learning is more than remembering. It's about understanding, developing, and discovering.</p>
+    </div>
+  </div>
+
+</aside>
+
+<main class="main">
+
+  <header class="topbar">
+
+    <div class="topbar-left">
+      <button class="menu-button" id="menuButton" aria-label="Open navigation">☰</button>
+      <div class="breadcrumb" id="breadcrumb">
+        Workspace / <strong>Overview</strong>
+      </div>
+    </div>
+
+    <div class="topbar-right">
+      <div class="status-pill">● FOUNDATION</div>
+      <button class="secondary-button" id="logoutButton" style="display:none" onclick="logout()">Log out</button>
+    </div>
+
+  </header>
+
+  <div class="content" id="pageContent"></div>
+
+</main>
+
+<!-- =================================
+     AUTHENTICATION SCREEN
+================================= -->
+
+<div class="auth-screen" id="authScreen">
+
+  <div class="auth-glow auth-glow-blue"></div>
+  <div class="auth-glow auth-glow-purple"></div>
+
+  <div class="auth-container">
+
+    <div class="auth-brand">
       <div class="brand-symbol">P</div>
-      <div>
-        <div class="brand-name">PELDRA</div>
-        <div class="brand-subtitle">LEARNING PLATFORM</div>
-      </div>
+      <span>PELDRA</span>
     </div>
 
-    <div class="nav-label">Workspace</div>
+    <div class="auth-card">
 
-    <nav class="navigation" aria-label="Main navigation">
-
-      <button class="nav-item active" data-page="overview">
-        <span class="nav-icon">⌂</span>
-        Overview
-      </button>
-
-      <button class="nav-item" data-page="learning">
-        <span class="nav-icon">◈</span>
-        Learning Center
-      </button>
-
-      <button class="nav-item" data-page="reviewers">
-        <span class="nav-icon">▤</span>
-        Reviewers
-      </button>
-
-      <button class="nav-item" data-page="quizzes">
-        <span class="nav-icon">✳</span>
-        Quizzes
-      </button>
-
-      <div class="nav-label">Personal</div>
-
-      <button class="nav-item" data-page="progress">
-        <span class="nav-icon">◷</span>
-        My Progress
-      </button>
-
-      <button class="nav-item" data-page="notes">
-        <span class="nav-icon">✎</span>
-        My Notes
-      </button>
-
-      <div class="nav-label">Information</div>
-
-      <button class="nav-item" data-page="about">
-        <span class="nav-icon">ⓘ</span>
-        About PELDRA
-      </button>
-
-    </nav>
-
-    <div class="sidebar-bottom">
-      <div class="sidebar-note">
-        <div class="sidebar-note-title">A space to grow.</div>
-        <p>Learning is more than remembering. It's about understanding, developing, and discovering.</p>
+      <div class="auth-heading">
+        <div class="eyebrow">YOUR LEARNING JOURNEY STARTS HERE</div>
+        <h1 id="authTitle">Welcome <span class="gradient-text">back.</span></h1>
+        <p id="authDescription">Sign in to enter your learning space.</p>
       </div>
-    </div>
 
-  </aside>
+      <form id="authForm">
 
-  <!-- MAIN -->
-
-  <main class="main">
-
-    <header class="topbar">
-
-      <div class="topbar-left">
-        <button class="menu-button" id="menuButton" aria-label="Open navigation">☰</button>
-        <div class="breadcrumb" id="breadcrumb">
-          Workspace / <strong>Overview</strong>
+        <div id="nameField" class="auth-field hidden">
+          <label for="authName">Full name</label>
+          <input id="authName" type="text" placeholder="Your full name" autocomplete="off">
         </div>
+
+        <div class="auth-field">
+          <label for="authEmail">Email address</label>
+          <input id="authEmail" type="email" placeholder="you@example.com" autocomplete="off" required>
+        </div>
+
+        <div class="auth-field" id="passwordField">
+          <label for="authPassword">Password</label>
+          <div class="password-wrapper">
+            <input id="authPassword" type="password" placeholder="Enter your password" autocomplete="off" required>
+            <button type="button" id="togglePassword">Show</button>
+          </div>
+        </div>
+
+        <div class="auth-options" id="authOptions">
+          <span>Preview authentication</span>
+          <button type="button" onclick="showAuthPage('forgot')">Forgot password?</button>
+        </div>
+
+        <button type="submit" class="auth-submit" id="authSubmit">
+          Sign In <span>→</span>
+        </button>
+
+      </form>
+
+      <div class="auth-divider" id="authDivider">
+        <span>OR</span>
       </div>
 
-      <div class="topbar-right">
-        <div class="status-pill">● FOUNDATION</div>
+      <button class="google-preview" id="googlePreview" type="button" onclick="previewNotice()">
+        <span>G</span> Continue with Google
+      </button>
+
+      <p class="auth-switch" id="authSwitch">
+        Don't have an account?
+        <button type="button" onclick="showAuthPage('register')">Create one</button>
+      </p>
+
+      <div class="auth-demo">
+        <span>✦</span>
+        Preview version — no real account required.
+        <button type="button" onclick="enterPreview()">Explore PELDRA →</button>
       </div>
 
-    </header>
-
-    <div class="content" id="pageContent">
-
-      <!-- CONTENT RENDERED BY JAVASCRIPT -->
+      <p class="auth-message" id="authMessage" aria-live="polite"></p>
 
     </div>
 
-  </main>
+    <p class="auth-footer">LEARN. DEVELOP. DISCOVER. ACHIEVE.</p>
+
+  </div>
 
 </div>
 
 <script>
+
 /* ==========================================
    PELDRA FOUNDATION
-   Main navigation and page rendering
 ========================================== */
 
 const pageContent = document.getElementById("pageContent");
@@ -905,6 +1256,7 @@ const pages = {
 
       <div class="hero">
         <div class="hero-content">
+
           <div class="eyebrow">WELCOME TO PELDRA</div>
 
           <h1>
@@ -927,6 +1279,7 @@ const pages = {
               Discover PELDRA
             </button>
           </div>
+
         </div>
       </div>
 
@@ -937,21 +1290,21 @@ const pages = {
 
       <div class="foundation-grid">
 
-        <article class="foundation-card" onclick="navigate('learning')" role="button" tabindex="0" onkeydown="if(event.key==='Enter')navigate('learning')">
+        <article class="foundation-card" onclick="navigate('learning')">
           <div class="card-icon icon-blue">◈</div>
           <span class="card-arrow">↗</span>
           <h3>Learning Center</h3>
           <p>A dedicated space for structured educational content and learning materials.</p>
         </article>
 
-        <article class="foundation-card" onclick="navigate('reviewers')" role="button" tabindex="0" onkeydown="if(event.key==='Enter')navigate('reviewers')">
+        <article class="foundation-card" onclick="navigate('reviewers')">
           <div class="card-icon icon-purple">▤</div>
           <span class="card-arrow">↗</span>
           <h3>Reviewers</h3>
           <p>A future workspace for organizing, creating, and managing study reviewers.</p>
         </article>
 
-        <article class="foundation-card" onclick="navigate('quizzes')" role="button" tabindex="0" onkeydown="if(event.key==='Enter')navigate('quizzes')">
+        <article class="foundation-card" onclick="navigate('quizzes')">
           <div class="card-icon icon-orange">✳</div>
           <span class="card-arrow">↗</span>
           <h3>Quizzes</h3>
@@ -1035,10 +1388,7 @@ const pages = {
       <div class="empty-state">
         <div class="empty-symbol">▤</div>
         <h2>Reviewer workspace coming later.</h2>
-        <p>
-          No example reviewers or documents are included in this
-          foundation version.
-        </p>
+        <p>No example reviewers or documents are included in this foundation version.</p>
       </div>
 
     </section>
@@ -1068,10 +1418,7 @@ const pages = {
       <div class="empty-state">
         <div class="empty-symbol">✳</div>
         <h2>Quiz system not available yet.</h2>
-        <p>
-          The foundation does not contain sample quizzes.
-          The complete assessment system will be implemented separately.
-        </p>
+        <p>The complete assessment system will be implemented separately.</p>
       </div>
 
     </section>
@@ -1092,10 +1439,7 @@ const pages = {
       <div class="empty-state">
         <div class="empty-symbol">◷</div>
         <h2>Progress tracking is not available yet.</h2>
-        <p>
-          No progress data is being collected or stored in this
-          foundation version.
-        </p>
+        <p>No progress data is being collected or stored in this foundation version.</p>
       </div>
 
     </section>
@@ -1116,10 +1460,7 @@ const pages = {
       <div class="empty-state">
         <div class="empty-symbol">✎</div>
         <h2>Your notes workspace is coming later.</h2>
-        <p>
-          The document editor and note management features
-          have not been implemented in this foundation.
-        </p>
+        <p>The document editor and note management features have not been implemented.</p>
       </div>
 
     </section>
@@ -1169,7 +1510,6 @@ function navigate(page) {
 
   if (!pages[page]) return;
 
-  // Update navigation appearance
   document.querySelectorAll(".nav-item").forEach(item => {
     item.classList.toggle(
       "active",
@@ -1177,17 +1517,13 @@ function navigate(page) {
     );
   });
 
-  // Update breadcrumb
   breadcrumb.innerHTML =
     `Workspace / <strong>${pageNames[page]}</strong>`;
 
-  // Render selected page
   pageContent.innerHTML = pages[page]();
 
-  // Close mobile navigation
   sidebar.classList.remove("open");
 
-  // Return to top
   window.scrollTo({
     top: 0,
     behavior: "smooth"
@@ -1195,7 +1531,7 @@ function navigate(page) {
 }
 
 /* ==========================================
-   NAVIGATION EVENT LISTENERS
+   NAVIGATION EVENTS
 ========================================== */
 
 document.querySelectorAll(".nav-item").forEach(item => {
@@ -1205,10 +1541,6 @@ document.querySelectorAll(".nav-item").forEach(item => {
   });
 
 });
-
-/* ==========================================
-   MOBILE SIDEBAR
-========================================== */
 
 document.getElementById("menuButton").addEventListener("click", () => {
   sidebar.classList.toggle("open");
@@ -1226,10 +1558,192 @@ document.addEventListener("click", event => {
 });
 
 /* ==========================================
+   AUTHENTICATION PREVIEW
+========================================== */
+
+let authMode = "login";
+
+const authScreen = document.getElementById("authScreen");
+const authForm = document.getElementById("authForm");
+const authMessage = document.getElementById("authMessage");
+
+const logoutButton = document.getElementById("logoutButton");
+
+function showAuthPage(mode) {
+
+  authMode = mode;
+  authMessage.textContent = "";
+
+  const title = document.getElementById("authTitle");
+  const description = document.getElementById("authDescription");
+  const submit = document.getElementById("authSubmit");
+  const nameField = document.getElementById("nameField");
+  const passwordField = document.getElementById("passwordField");
+  const options = document.getElementById("authOptions");
+  const divider = document.getElementById("authDivider");
+  const google = document.getElementById("googlePreview");
+  const switchText = document.getElementById("authSwitch");
+  const password = document.getElementById("authPassword");
+  const name = document.getElementById("authName");
+
+  authForm.reset();
+
+  password.type = "password";
+  document.getElementById("togglePassword").textContent = "Show";
+
+  if (mode === "login") {
+
+    title.innerHTML = 'Welcome <span class="gradient-text">back.</span>';
+    description.textContent = "Sign in to enter your learning space.";
+    submit.innerHTML = 'Sign In <span>→</span>';
+
+    nameField.classList.add("hidden");
+    passwordField.classList.remove("hidden");
+    options.classList.remove("hidden");
+    divider.classList.remove("hidden");
+    google.classList.remove("hidden");
+
+    switchText.innerHTML =
+      `Don't have an account?
+       <button type="button" onclick="showAuthPage('register')">Create one</button>`;
+
+    password.required = true;
+    name.required = false;
+
+  } else if (mode === "register") {
+
+    title.innerHTML = 'Create your <span class="gradient-text">account.</span>';
+    description.textContent = "Start your PELDRA learning journey.";
+    submit.innerHTML = 'Create Account <span>→</span>';
+
+    nameField.classList.remove("hidden");
+    passwordField.classList.remove("hidden");
+    options.classList.add("hidden");
+    divider.classList.add("hidden");
+    google.classList.add("hidden");
+
+    switchText.innerHTML =
+      `Already have an account?
+       <button type="button" onclick="showAuthPage('login')">Sign in</button>`;
+
+    password.required = true;
+    name.required = true;
+
+  } else if (mode === "forgot") {
+
+    title.innerHTML = 'Reset your <span class="gradient-text">password.</span>';
+    description.textContent =
+      "Password recovery will be available after backend integration.";
+
+    submit.innerHTML = 'Continue <span>→</span>';
+
+    nameField.classList.add("hidden");
+    passwordField.classList.add("hidden");
+    options.classList.add("hidden");
+    divider.classList.add("hidden");
+    google.classList.add("hidden");
+
+    switchText.innerHTML =
+      `<button type="button" onclick="showAuthPage('login')">← Back to sign in</button>`;
+
+    password.required = false;
+    name.required = false;
+  }
+}
+
+/* ==========================================
+   FORM SUBMISSION
+========================================== */
+
+authForm.addEventListener("submit", function(event) {
+
+  event.preventDefault();
+
+  if (authMode === "forgot") {
+
+    authMessage.textContent =
+      "Password recovery requires the future PELDRA backend.";
+
+    return;
+  }
+
+  const email = document.getElementById("authEmail").value.trim();
+  const password = document.getElementById("authPassword").value;
+  const name = document.getElementById("authName").value.trim();
+
+  if (!email || !password) {
+    authMessage.textContent = "Please complete the required fields.";
+    return;
+  }
+
+  if (authMode === "register" && !name) {
+    authMessage.textContent = "Please enter your name.";
+    return;
+  }
+
+  authMessage.textContent =
+    "Preview only: no account was created or authenticated. Use Explore PELDRA instead.";
+
+});
+
+/* ==========================================
+   PASSWORD VISIBILITY
+========================================== */
+
+document.getElementById("togglePassword").addEventListener("click", function() {
+
+  const password = document.getElementById("authPassword");
+
+  if (password.type === "password") {
+    password.type = "text";
+    this.textContent = "Hide";
+  } else {
+    password.type = "password";
+    this.textContent = "Show";
+  }
+
+});
+
+/* ==========================================
+   PREVIEW ACCESS
+========================================== */
+
+function enterPreview() {
+
+  authScreen.classList.add("hidden");
+
+  logoutButton.style.display = "inline-block";
+
+  navigate("overview");
+}
+
+function logout() {
+
+  authScreen.classList.remove("hidden");
+
+  logoutButton.style.display = "none";
+
+  showAuthPage("login");
+
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+  });
+}
+
+function previewNotice() {
+
+  authMessage.textContent =
+    "Google sign-in will be connected when real authentication is implemented.";
+
+}
+
+/* ==========================================
    INITIALIZE
 ========================================== */
 
 navigate("overview");
+showAuthPage("login");
 
 </script>
 
