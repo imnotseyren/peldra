@@ -1,8 +1,7 @@
-
 /*
 =========================================================
  PELDRA CLASSIFICATION FRAMEWORK REGISTRY
- Version: 1.0.0
+ Version: 1.0.1
 
  Purpose:
  Organize international knowledge classification systems
@@ -18,24 +17,35 @@
 
   const registry = {
     name: "PELDRA Classification Framework Registry",
-    version: "1.0.0",
+    version: "1.0.1",
     frameworks: [],
     crossReferences: [],
     reviewStatus: "initial-development"
   };
+
+  const allowedStatuses = [
+    "not-reviewed",
+    "researching",
+    "under-review",
+    "verified",
+    "needs-expansion"
+  ];
 
   function validateFramework(data) {
     if (!data || typeof data !== "object") {
       throw new Error("Framework information is required.");
     }
 
-    if (!data.id || !data.name) {
+    if (
+      typeof data.id !== "string" ||
+      !data.id.trim() ||
+      typeof data.name !== "string" ||
+      !data.name.trim()
+    ) {
       throw new Error("Framework requires an ID and name.");
     }
 
-    if (
-      registry.frameworks.some(item => item.id === data.id)
-    ) {
+    if (registry.frameworks.some(item => item.id === data.id)) {
       throw new Error("Duplicate framework ID: " + data.id);
     }
   }
@@ -53,9 +63,13 @@
       version: data.version || "",
       geographicScope: data.geographicScope || "international",
       classificationType: data.classificationType || "",
-      sourceReferences: data.sourceReferences || [],
+      sourceReferences: Array.isArray(data.sourceReferences)
+        ? [...data.sourceReferences]
+        : [],
       coverageNotes: data.coverageNotes || "",
-      reviewStatus: "not-reviewed",
+      reviewStatus: allowedStatuses.includes(data.reviewStatus)
+        ? data.reviewStatus
+        : "not-reviewed",
       classifications: []
     };
 
@@ -77,7 +91,13 @@
       throw new Error("Framework not found: " + frameworkId);
     }
 
-    if (!data || !data.id || !data.name) {
+    if (
+      !data ||
+      typeof data.id !== "string" ||
+      !data.id.trim() ||
+      typeof data.name !== "string" ||
+      !data.name.trim()
+    ) {
       throw new Error("Classification requires an ID and name.");
     }
 
@@ -96,9 +116,13 @@
       name: data.name,
       description: data.description || "",
       level: data.level || "",
-      aliases: data.aliases || [],
+      aliases: Array.isArray(data.aliases)
+        ? [...data.aliases]
+        : [],
       sourceReference: data.sourceReference || "",
-      reviewStatus: "not-reviewed"
+      reviewStatus: allowedStatuses.includes(data.reviewStatus)
+        ? data.reviewStatus
+        : "not-reviewed"
     };
 
     if (entry.parentId) {
@@ -159,7 +183,9 @@
       targetClassificationId: data.targetClassificationId,
       relationship: data.relationship || "related",
       explanation: data.explanation || "",
-      reviewStatus: "not-reviewed"
+      reviewStatus: allowedStatuses.includes(data.reviewStatus)
+        ? data.reviewStatus
+        : "not-reviewed"
     };
 
     if (
@@ -176,15 +202,7 @@
   }
 
   function updateFrameworkStatus(id, status) {
-    const allowed = [
-      "not-reviewed",
-      "researching",
-      "under-review",
-      "verified",
-      "needs-expansion"
-    ];
-
-    if (!allowed.includes(status)) {
+    if (!allowedStatuses.includes(status)) {
       throw new Error("Invalid review status.");
     }
 
@@ -202,12 +220,15 @@
   function getSummary() {
     return {
       totalFrameworks: registry.frameworks.length,
+
       totalClassifications: registry.frameworks.reduce(
         (total, framework) =>
           total + framework.classifications.length,
         0
       ),
+
       totalCrossReferences: registry.crossReferences.length,
+
       frameworks: registry.frameworks.map(framework => ({
         id: framework.id,
         name: framework.name,
