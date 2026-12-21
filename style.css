@@ -692,6 +692,7 @@ input[type="radio"] {
   justify-content: center;
   width: 43px;
   height: 43px;
+  flex-shrink: 0;
   border-radius: 12px;
   background: var(--primary);
   color: white;
@@ -734,6 +735,153 @@ input[type="radio"] {
 
 .ai-panel form button {
   flex-shrink: 0;
+}
+
+/* =========================================================
+   6A. FLOATING SERYEN AI ASSISTANT
+========================================================= */
+
+.sery-en-widget {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+/* Collapsed floating button */
+
+.sery-en-toggle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 54px;
+  padding: 8px 17px 8px 9px;
+  border: 0;
+  border-radius: 30px;
+  background: var(--primary);
+  color: white;
+  font-weight: 700;
+  font-size: 14px;
+  box-shadow: 0 5px 22px rgba(23, 36, 58, 0.22);
+  transition: var(--transition);
+}
+
+.sery-en-toggle:hover {
+  background: var(--primary-dark);
+  transform: translateY(-2px);
+}
+
+.sery-en-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 37px;
+  height: 37px;
+  border-radius: 50%;
+  background: white;
+  color: var(--primary);
+  font-family: 'Manrope', sans-serif;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+/* Expanded chat window */
+
+.sery-en-panel {
+  width: min(380px, calc(100vw - 32px));
+  max-height: min(540px, calc(100dvh - 110px));
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 17px;
+  box-shadow: 0 10px 40px rgba(23, 36, 58, 0.18);
+  animation: seryen-open 0.2s ease;
+}
+
+.sery-en-panel:not([hidden]) {
+  display: flex;
+}
+
+@keyframes seryen-open {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.sery-en-panel .ai-header {
+  flex-shrink: 0;
+  padding: 17px;
+  margin: 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.sery-en-panel .ai-header > div:nth-child(2) {
+  flex: 1;
+}
+
+.sery-en-panel .ai-header .icon-button {
+  flex-shrink: 0;
+  font-size: 22px;
+}
+
+.sery-en-chat-content {
+  flex: 1;
+  min-height: 100px;
+  padding: 18px;
+  overflow-y: auto;
+}
+
+.sery-en-chat-content > p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.sery-en-panel .ai-suggestions {
+  margin: 13px 0;
+}
+
+.sery-en-panel .ai-suggestions button {
+  text-align: left;
+}
+
+#learning-ai-response {
+  min-height: 25px;
+  margin-top: 12px;
+  overflow-wrap: anywhere;
+  font-size: 14px;
+}
+
+.sery-en-panel #learning-ai-form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 13px;
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.sery-en-panel #learning-ai-input {
+  min-width: 0;
+  min-height: 42px;
+  flex: 1;
+  padding: 9px 11px;
+}
+
+.sery-en-panel #learning-ai-form button {
+  min-height: 42px;
+  padding: 9px 14px;
 }
 
 /* =========================================================
@@ -1453,6 +1601,29 @@ input[type="radio"] {
   .footer-links {
     flex-direction: column;
   }
+
+  /* Floating SERYEN AI on mobile */
+
+  .sery-en-widget {
+    right: 14px;
+    bottom: 14px;
+    gap: 10px;
+  }
+
+  .sery-en-toggle {
+    min-height: 50px;
+    padding: 7px 14px 7px 8px;
+  }
+
+  .sery-en-avatar {
+    width: 35px;
+    height: 35px;
+  }
+
+  .sery-en-panel {
+    width: min(370px, calc(100vw - 28px));
+    max-height: min(500px, calc(100dvh - 90px));
+  }
 }
 
 @media (max-width: 370px) {
@@ -1477,6 +1648,14 @@ input[type="radio"] {
   }
 
   .button-row button {
+    width: 100%;
+  }
+
+  .sery-en-panel #learning-ai-form {
+    flex-direction: column;
+  }
+
+  .sery-en-panel #learning-ai-form button {
     width: 100%;
   }
 }
