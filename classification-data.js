@@ -1,9 +1,8 @@
-
 /*
 =========================================================
  PELDRA UNIVERSAL KNOWLEDGE MASTER CATALOG
  INTERNATIONAL CLASSIFICATION DATA
- Version: 1.0.0
+ Version: 1.0.1
 
  Initial sources:
  - UNESCO ISCED-F 2013
@@ -19,6 +18,13 @@
 
 (function () {
   "use strict";
+
+  if (window.PELDRA_CLASSIFICATION_DATA) {
+    console.warn(
+      "PELDRA classification data is already registered."
+    );
+    return;
+  }
 
   const api = window.PELDRA_CLASSIFICATION;
 
@@ -237,7 +243,7 @@
   // ================================================
 
   window.PELDRA_CLASSIFICATION_DATA = Object.freeze({
-    version: "1.0.0",
+    version: "1.0.1",
     registeredFrameworks,
     registeredClassifications,
     status: "initial-top-level-data",
