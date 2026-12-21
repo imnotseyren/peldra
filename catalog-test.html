@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PELDRA Catalog Engine Test</title>
+  <style>
+    body {
+      background: #10121b;
+      color: #f1f2f8;
+      font-family: Arial, sans-serif;
+      padding: 24px;
+    }
+
+    h1 { color: #a78bfa; }
+
+    .result {
+      background: #1b1e2b;
+      border: 1px solid #34384b;
+      border-radius: 10px;
+      padding: 14px;
+      margin: 10px 0;
+    }
+
+    .pass { color: #65e6a5; }
+    .fail { color: #ff7777; }
+
+    pre {
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>PELDRA Catalog Engine Test</h1>
+  <p>Testing the five-level knowledge hierarchy.</p>
+
+  <div id="results"></div>
+
+  <script src="catalog.js"></script>
+
+  <script>
+    const results = document.getElementById("results");
+    const catalog = window.PELDRA_CATALOG;
+
+    function report(name, passed, details = "") {
+      const item = document.createElement("div");
+      item.className = "result";
+
+      const heading = document.createElement("strong");
+      heading.className = passed ? "pass" : "fail";
+      heading.textContent =
+        (passed ? "PASS: " : "FAIL: ") + name;
+
+      const description = document.createElement("p");
+      description.textContent = details;
+
+      item.append(heading, description);
+      results.appendChild(item);
+    }
+
+    try {
+      report(
+        "Catalog loaded",
+        Boolean(catalog),
+        "PELDRA catalog API is available."
+      );
+
+      catalog.addCoreSubject({
+        id: "test-science",
+        name: "Test Science"
+      });
+
+      catalog.addSubject("test-science", {
+        id: "test-biology",
+        name: "Test Biology"
+      });
+
+      catalog.addCoreTopic("test-biology", {
+        id: "test-life",
+        name: "Test Life Science"
+      });
+
+      catalog.addTopic("test-life", {
+        id: "test-cells",
+        name: "Test Cells"
+      });
+
+      catalog.addLesson("test-cells", {
+        id: "test-cell-structure",
+        name: "Test Cell Structure",
+        learningObjectives: ["Identify cell structures"],
+        explanation: "A temporary test lesson."
+      });
+
+      report(
+        "Five-level hierarchy",
+        catalog.getSummary().coreSubjects === 1 &&
+        catalog.getSummary().subjects === 1 &&
+        catalog.getSummary().coreTopics === 1 &&
+        catalog.getSummary().topics === 1 &&
+        catalog.getSummary().lessons === 1,
+        JSON.stringify(catalog.getSummary(), null, 2)
+      );
+
+      report(
+        "Find lesson",
+        catalog.findById("test-cell-structure")?.type === "lesson",
+        "The engine can locate a lesson at the fifth level."
+      );
+
+      report(
+        "Find parent",
+        catalog.findById("test-biology")?.type === "subject",
+        "The engine can locate a subject."
+      );
+
+      report(
+        "Retrieve children",
+        catalog.getChildren("test-cells")?.length === 1,
+        "The topic correctly returns its lesson."
+      );
+
+      report(
+        "Search catalog",
+        catalog.search("Cells").length === 1,
+        "Search can find matching entries."
+      );
+
+      let duplicateBlocked = false;
+
+      try {
+        catalog.addCoreSubject({
+          id: "test-science",
+          name: "Duplicate"
+        });
+      } catch (error) {
+        duplicateBlocked = true;
+      }
+
+      report(
+        "Duplicate ID protection",
+        duplicateBlocked,
+        "The engine blocks repeated IDs."
+      );
+
+      report(
+        "Export catalog",
+        catalog.export().coreSubjects.length === 1,
+        "The engine can produce a catalog export."
+      );
+
+    } catch (error) {
+      report("Unexpected error", false, error.message);
+    }
+  </script>
+
+</body>
+</html>
