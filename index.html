@@ -4,1486 +4,1234 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#090B12">
+<meta name="theme-color" content="#090b14">
 <title>PELDRA — Learn. Develop. Discover. Achieve.</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 
 <style>
 :root {
-  --bg:#090B12;
-  --surface:#111522;
-  --surface2:#171D2D;
-  --surface3:#222B40;
-  --line:rgba(255,255,255,.09);
-  --text:#F5F6FC;
-  --muted:#929CB2;
-  --blue:#397BFF;
-  --blue-light:#72A8FF;
-  --purple:#9255F7;
-  --purple-light:#C09AFF;
-  --orange:#FF873D;
-  --green:#48D6A0;
-  --font-heading:'Space Grotesk',sans-serif;
-  --font-body:'Inter',sans-serif;
-  --font-editorial:'DM Serif Display',serif;
-  --radius:20px;
+  --bg: #090b14;
+  --surface: #101321;
+  --surface2: #15192a;
+  --surface3: #1c2135;
+  --border: rgba(255,255,255,.075);
+  --text: #f4f3fa;
+  --muted: #9295aa;
+  --blue: #648bff;
+  --blue2: #3f62d9;
+  --purple: #a47aff;
+  --orange: #ff9c63;
+  --green: #69d6ad;
+  --radius: 18px;
+  --sidebar: 255px;
 }
 
-* {box-sizing:border-box}
-html {scroll-behavior:smooth}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
 body {
-  margin:0;
-  background:var(--bg);
-  color:var(--text);
-  font-family:var(--font-body);
-  font-size:14px;
-  line-height:1.65;
-  overflow-x:hidden;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  overflow-x: hidden;
 }
-button,input,textarea,select {font:inherit}
-button {cursor:pointer}
-a {color:inherit;text-decoration:none}
-::selection {background:rgba(146,85,247,.4)}
 
-.ambient {
-  position:fixed;
-  inset:0;
-  pointer-events:none;
-  overflow:hidden;
-  z-index:-1;
+button, input {
+  font: inherit;
 }
-.orb {
-  position:absolute;
-  width:420px;
-  height:420px;
-  border-radius:50%;
-  filter:blur(110px);
-  opacity:.12;
-  animation:float 14s ease-in-out infinite alternate;
-}
-.orb.one {background:var(--blue);top:-240px;left:12%}
-.orb.two {background:var(--purple);top:38%;right:-280px;animation-delay:-5s}
-.orb.three {background:var(--orange);bottom:-330px;left:30%;animation-delay:-9s}
 
-@keyframes float {
-  from {transform:translate(0,0) scale(1)}
-  to {transform:translate(70px,50px) scale(1.18)}
+button {
+  cursor: pointer;
+  color: inherit;
 }
-@keyframes rise {
-  from {opacity:0;transform:translateY(18px)}
-  to {opacity:1;transform:translateY(0)}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--purple);
+  outline-offset: 3px;
 }
-@keyframes fade {
-  from {opacity:0}
-  to {opacity:1}
+
+.background-glow {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  overflow: hidden;
 }
-@keyframes rotate {
-  to {transform:rotate(360deg)}
+
+.glow {
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  filter: blur(120px);
+  opacity: .12;
+}
+
+.glow.one {
+  background: var(--blue);
+  top: -220px;
+  left: 20%;
+}
+
+.glow.two {
+  background: var(--purple);
+  top: 35%;
+  right: -260px;
+}
+
+.glow.three {
+  background: var(--orange);
+  bottom: -300px;
+  left: 25%;
+  opacity: .07;
+}
+
+/* APP LAYOUT */
+
+.app {
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: var(--sidebar);
+  height: 100vh;
+  position: fixed;
+  left: 0;
+  top: 0;
+  padding: 27px 17px;
+  background: rgba(12,14,25,.91);
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  z-index: 20;
+  backdrop-filter: blur(20px);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 2px 10px 32px;
+}
+
+.brand-symbol {
+  width: 39px;
+  height: 39px;
+  border-radius: 13px;
+  display: grid;
+  place-items: center;
+  font-family: 'Manrope', sans-serif;
+  font-size: 20px;
+  font-weight: 800;
+  background: linear-gradient(140deg, var(--blue), var(--purple));
+  box-shadow: 0 5px 25px rgba(100,139,255,.25);
+}
+
+.brand-name {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 800;
+  font-size: 21px;
+  letter-spacing: 2px;
+}
+
+.brand-subtitle {
+  font-size: 9px;
+  color: var(--muted);
+  letter-spacing: 1.4px;
+  margin-top: 3px;
+}
+
+.nav-label {
+  color: #696d83;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  padding: 12px 12px 10px;
+  text-transform: uppercase;
+}
+
+.navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.nav-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 12px 13px;
+  border: 1px solid transparent;
+  background: transparent;
+  border-radius: 12px;
+  color: #a5a7b9;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: left;
+  transition: .22s ease;
+}
+
+.nav-item:hover {
+  background: rgba(255,255,255,.045);
+  color: white;
+  transform: translateX(3px);
+}
+
+.nav-item.active {
+  color: white;
+  background: linear-gradient(110deg, rgba(100,139,255,.18), rgba(164,122,255,.10));
+  border-color: rgba(135,139,255,.16);
+}
+
+.nav-icon {
+  width: 23px;
+  text-align: center;
+  font-size: 17px;
+}
+
+.nav-item.active .nav-icon {
+  color: #a99aff;
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+}
+
+.sidebar-note {
+  margin: 15px 3px;
+  padding: 15px;
+  border-radius: 14px;
+  background: linear-gradient(145deg, rgba(100,139,255,.12), rgba(164,122,255,.08));
+  border: 1px solid rgba(164,122,255,.13);
+}
+
+.sidebar-note-title {
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.sidebar-note p {
+  font-size: 11px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+/* MAIN AREA */
+
+.main {
+  margin-left: var(--sidebar);
+  min-height: 100vh;
 }
 
 .topbar {
-  height:76px;
-  position:sticky;
-  top:0;
-  z-index:100;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  padding:0 5%;
-  background:rgba(9,11,18,.88);
-  backdrop-filter:blur(22px);
-  border-bottom:1px solid var(--line);
+  height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 42px;
+  border-bottom: 1px solid var(--border);
+  background: rgba(9,11,20,.5);
+  backdrop-filter: blur(16px);
+  position: sticky;
+  top: 0;
+  z-index: 10;
 }
-.brand {
-  display:flex;
-  align-items:center;
-  gap:12px;
-  font-family:var(--font-heading);
-  font-size:23px;
-  font-weight:700;
-  letter-spacing:-1.5px;
-}
-.brand-mark {
-  width:37px;
-  height:37px;
-  display:grid;
-  place-items:center;
-  border-radius:12px;
-  background:linear-gradient(135deg,var(--blue),var(--purple),var(--orange));
-  box-shadow:0 5px 25px rgba(105,89,255,.3);
-  color:white;
-  font-size:20px;
-}
-.brand span {color:var(--purple-light)}
-.top-actions {display:flex;align-items:center;gap:10px}
-.icon-btn {
-  border:1px solid var(--line);
-  background:var(--surface);
-  color:white;
-  width:40px;
-  height:40px;
-  border-radius:12px;
-}
-.icon-btn:hover {background:var(--surface3)}
-.mobile-menu {display:none}
-
-.layout {
-  max-width:1550px;
-  margin:auto;
-  display:grid;
-  grid-template-columns:235px minmax(0,1fr);
-}
-.sidebar {
-  position:sticky;
-  top:76px;
-  height:calc(100vh - 76px);
-  overflow:auto;
-  padding:28px 17px;
-  border-right:1px solid var(--line);
-}
-.side-label {
-  color:#65718B;
-  font-size:10px;
-  font-weight:800;
-  letter-spacing:1.7px;
-  padding:0 12px;
-  margin:24px 0 10px;
-}
-.side-link {
-  width:100%;
-  display:flex;
-  align-items:center;
-  gap:12px;
-  padding:12px;
-  border:1px solid transparent;
-  background:transparent;
-  color:var(--muted);
-  text-align:left;
-  border-radius:11px;
-  margin-bottom:4px;
-  transition:.2s;
-  font-size:13px;
-}
-.side-link:hover {background:var(--surface2);color:white}
-.side-link.active {
-  color:white;
-  background:linear-gradient(100deg,rgba(57,123,255,.17),rgba(146,85,247,.14));
-  border-color:rgba(146,85,247,.18);
-}
-.side-icon {width:20px;text-align:center;font-size:16px}
-.sidebar-bottom {
-  margin-top:35px;
-  border:1px solid var(--line);
-  border-radius:15px;
-  padding:15px;
-  background:linear-gradient(140deg,rgba(57,123,255,.09),rgba(146,85,247,.12));
-}
-.sidebar-bottom p {color:var(--muted);font-size:11px;margin:6px 0 12px}
-
-main {
-  min-width:0;
-  padding:38px 5%;
-}
-.page {display:none}
-.page.active {display:block;animation:rise .4s ease both}
-.page-header {margin-bottom:30px}
-.eyebrow {
-  display:flex;
-  align-items:center;
-  gap:9px;
-  color:var(--purple-light);
-  text-transform:uppercase;
-  font-weight:800;
-  letter-spacing:2px;
-  font-size:10px;
-}
-.eyebrow:before {
-  content:"";
-  width:20px;
-  height:2px;
-  background:linear-gradient(90deg,var(--blue),var(--purple));
-}
-h1,h2,h3,h4 {font-family:var(--font-heading);letter-spacing:-1px}
-h1 {font-size:clamp(35px,5vw,65px);line-height:1.08;margin:15px 0}
-h2 {font-size:clamp(24px,3vw,35px);line-height:1.2}
-h3 {font-size:19px}
-p {line-height:1.75}
-.muted {color:var(--muted)}
-.small {font-size:12px}
-.gradient-text {
-  background:linear-gradient(105deg,#72A8FF 5%,#B18AFF 53%,#FF9A59 100%);
-  -webkit-background-clip:text;
-  background-clip:text;
-  color:transparent;
-}
-.editorial {font-family:var(--font-editorial);font-weight:400}
-
-.btn {
-  border:0;
-  border-radius:12px;
-  padding:12px 18px;
-  color:white;
-  font-weight:700;
-  font-size:13px;
-  transition:transform .2s,filter .2s;
-}
-.btn:hover {transform:translateY(-2px);filter:brightness(1.12)}
-.btn-primary {
-  background:linear-gradient(110deg,#397BFF,#7957F5);
-  box-shadow:0 8px 26px rgba(65,104,255,.2);
-}
-.btn-secondary {
-  background:var(--surface2);
-  border:1px solid var(--line);
-}
-.btn-orange {background:linear-gradient(110deg,#FF873D,#F15D77)}
-.btn-small {padding:9px 13px;font-size:12px}
-
-.grid {display:grid;gap:17px}
-.grid-2 {grid-template-columns:repeat(2,minmax(0,1fr))}
-.grid-3 {grid-template-columns:repeat(3,minmax(0,1fr))}
-.grid-4 {grid-template-columns:repeat(4,minmax(0,1fr))}
-.card {
-  background:linear-gradient(145deg,rgba(24,30,47,.95),rgba(15,19,31,.97));
-  border:1px solid var(--line);
-  border-radius:var(--radius);
-  padding:22px;
-  transition:transform .25s,border-color .25s,box-shadow .25s;
-  min-width:0;
-}
-.card:hover {
-  transform:translateY(-4px);
-  border-color:rgba(146,85,247,.32);
-  box-shadow:0 20px 60px rgba(0,0,0,.25);
-}
-.card h3 {margin-bottom:8px}
-.card p {color:var(--muted);font-size:12px}
-.stat-number {
-  font-family:var(--font-heading);
-  font-size:33px;
-  font-weight:700;
-  letter-spacing:-2px;
-  margin:8px 0;
-}
-.stat-icon {
-  width:39px;
-  height:39px;
-  display:grid;
-  place-items:center;
-  border-radius:12px;
-  background:rgba(146,85,247,.14);
-  font-size:18px;
-}
-.progress-track {
-  width:100%;
-  height:7px;
-  background:#272E40;
-  border-radius:20px;
-  overflow:hidden;
-}
-.progress-fill {
-  height:100%;
-  width:0;
-  border-radius:20px;
-  background:linear-gradient(90deg,var(--blue),var(--purple),var(--orange));
-  transition:width .5s;
-}
-.hero {
-  position:relative;
-  overflow:hidden;
-  padding:clamp(28px,5vw,65px);
-  border-radius:28px;
-  border:1px solid rgba(146,85,247,.18);
-  background:
-    radial-gradient(ellipse at 90% 15%,rgba(146,85,247,.23),transparent 40%),
-    radial-gradient(ellipse at 65% 100%,rgba(57,123,255,.15),transparent 45%),
-    linear-gradient(130deg,#12192A,#10111D 60%,#21162A);
-  min-height:350px;
-  display:flex;
-  align-items:center;
-}
-.hero-content {position:relative;z-index:2;max-width:620px}
-.hero h1 {font-size:clamp(43px,6vw,75px);letter-spacing:-4px}
-.hero p {max-width:470px;color:#A8B2C7;font-size:14px}
-.hero-orbit {
-  position:absolute;
-  right:7%;
-  top:50%;
-  transform:translateY(-50%);
-  width:250px;
-  height:250px;
-  border:1px solid rgba(146,85,247,.24);
-  border-radius:50%;
-  box-shadow:0 0 75px rgba(146,85,247,.09),inset 0 0 60px rgba(57,123,255,.08);
-  animation:float 9s ease-in-out infinite alternate;
-}
-.hero-orbit:before,.hero-orbit:after {
-  content:"";
-  position:absolute;
-  border:1px solid rgba(57,123,255,.25);
-  border-radius:50%;
-}
-.hero-orbit:before {inset:30px}
-.hero-orbit:after {inset:65px;border-color:rgba(255,135,61,.3)}
-.hero-core {
-  position:absolute;
-  inset:0;
-  display:grid;
-  place-items:center;
-  font-family:var(--font-heading);
-  font-size:65px;
-  font-weight:700;
-  color:white;
-  text-shadow:0 0 35px rgba(146,85,247,.7);
-}
-.section-row {
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:15px;
-  margin:35px 0 17px;
-}
-.section-row h2 {font-size:23px;margin:0}
-
-.subject-card {
-  position:relative;
-  overflow:hidden;
-  min-height:170px;
-  cursor:pointer;
-}
-.subject-card:after {
-  content:"";
-  position:absolute;
-  width:130px;
-  height:130px;
-  right:-38px;
-  bottom:-55px;
-  border-radius:50%;
-  background:var(--glow);
-  filter:blur(35px);
-  opacity:.3;
-}
-.subject-symbol {font-size:27px;margin-bottom:12px}
-.subject-tag {
-  display:inline-block;
-  font-size:10px;
-  color:var(--accent);
-  background:color-mix(in srgb,var(--accent) 12%,transparent);
-  border-radius:30px;
-  padding:5px 9px;
-  margin-bottom:10px;
-}
-.subject-card h3 {font-size:20px}
-.subject-card p {max-width:240px}
-
-.search-wrap {position:relative;max-width:540px}
-.search-input {
-  width:100%;
-  background:var(--surface);
-  color:white;
-  border:1px solid var(--line);
-  border-radius:13px;
-  padding:14px 16px 14px 43px;
-  outline:none;
-  transition:.2s;
-}
-.search-input:focus {border-color:var(--purple)}
-.search-symbol {position:absolute;left:15px;top:12px;color:var(--muted);font-size:17px}
-.filter-row {display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}
-.filter {
-  border:1px solid var(--line);
-  color:var(--muted);
-  background:var(--surface);
-  padding:8px 13px;
-  border-radius:30px;
-  font-size:11px;
-  transition:.2s;
-}
-.filter.active,.filter:hover {
-  color:white;
-  border-color:rgba(146,85,247,.5);
-  background:rgba(146,85,247,.14);
-}
-
-.list-item {
-  display:flex;
-  align-items:center;
-  gap:15px;
-  padding:16px 0;
-  border-bottom:1px solid var(--line);
-}
-.list-item:last-child {border:0}
-.list-icon {
-  width:43px;
-  height:43px;
-  flex-shrink:0;
-  display:grid;
-  place-items:center;
-  border-radius:13px;
-  background:var(--surface3);
-  font-size:18px;
-}
-.list-info {flex:1;min-width:0}
-.list-info strong {display:block;font-size:13px}
-.list-info span {font-size:11px;color:var(--muted)}
-
-.lesson-row {
-  display:flex;
-  gap:13px;
-  align-items:center;
-  padding:15px;
-  border:1px solid var(--line);
-  border-radius:13px;
-  margin-bottom:9px;
-  cursor:pointer;
-  transition:.2s;
-  background:rgba(255,255,255,.015);
-}
-.lesson-row:hover {
-  border-color:rgba(57,123,255,.45);
-  background:rgba(57,123,255,.06);
-}
-.lesson-index {
-  width:34px;
-  height:34px;
-  border-radius:9px;
-  background:var(--surface3);
-  display:grid;
-  place-items:center;
-  color:var(--blue-light);
-  font-size:11px;
-  font-weight:800;
-  flex-shrink:0;
-}
-.lesson-row.done .lesson-index {background:rgba(72,214,160,.15);color:var(--green)}
-.lesson-meta {flex:1;min-width:0}
-.lesson-meta strong {display:block;font-size:13px}
-.lesson-meta span {font-size:11px;color:var(--muted)}
-.lesson-arrow {color:var(--muted);font-size:18px}
 
 .breadcrumb {
-  display:flex;
-  flex-wrap:wrap;
-  gap:9px;
-  color:var(--muted);
-  font-size:12px;
-  margin-bottom:25px;
+  color: var(--muted);
+  font-size: 12px;
 }
-.breadcrumb button {
-  background:none;
-  border:0;
-  color:var(--blue-light);
-  padding:0;
-}
-.lesson-content {
-  max-width:850px;
-  line-height:1.9;
-}
-.lesson-content h2 {margin-top:30px}
-.lesson-content h3 {margin-top:25px}
-.lesson-content p {color:#BBC4D5;font-size:14px}
-.lesson-content li {color:#BBC4D5;margin:9px 0}
-.callout {
-  border-left:3px solid var(--purple);
-  background:rgba(146,85,247,.09);
-  padding:17px 20px;
-  border-radius:0 12px 12px 0;
-  margin:20px 0;
-}
-.callout p {margin:0}
-.example {
-  border:1px solid var(--line);
-  background:var(--surface);
-  padding:20px;
-  border-radius:14px;
-  margin:18px 0;
-}
-.example strong {color:var(--orange)}
-.topic-card {cursor:pointer}
-.topic-card:hover {border-color:rgba(57,123,255,.4)}
 
-.quiz-option {
-  display:block;
-  width:100%;
-  text-align:left;
-  padding:15px;
-  border:1px solid var(--line);
-  background:var(--surface);
-  color:white;
-  border-radius:12px;
-  margin:10px 0;
-  transition:.2s;
+.breadcrumb strong {
+  color: white;
+  font-weight: 600;
 }
-.quiz-option:hover {border-color:var(--purple)}
-.quiz-option.selected {border-color:var(--blue);background:rgba(57,123,255,.13)}
-.quiz-option.correct {border-color:var(--green);background:rgba(72,214,160,.1)}
-.quiz-option.wrong {border-color:var(--orange);background:rgba(255,135,61,.1)}
 
-.editor-toolbar {
-  display:flex;
-  flex-wrap:wrap;
-  gap:7px;
-  padding:12px;
-  background:var(--surface2);
-  border:1px solid var(--line);
-  border-radius:12px 12px 0 0;
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 13px;
 }
-.editor-toolbar button {
-  border:1px solid var(--line);
-  background:var(--surface);
-  color:white;
-  border-radius:7px;
-  padding:7px 11px;
+
+.status-pill {
+  border: 1px solid rgba(105,214,173,.2);
+  background: rgba(105,214,173,.07);
+  color: var(--green);
+  border-radius: 30px;
+  padding: 7px 12px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .5px;
 }
-.editor {
-  width:100%;
-  min-height:350px;
-  resize:vertical;
-  background:var(--surface);
-  color:var(--text);
-  border:1px solid var(--line);
-  border-top:0;
-  border-radius:0 0 12px 12px;
-  padding:20px;
-  outline:none;
-  line-height:1.8;
+
+.menu-button {
+  display: none;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
+  font-size: 18px;
+}
+
+.content {
+  width: min(1250px, 100%);
+  margin: auto;
+  padding: 43px 42px 65px;
+}
+
+.page {
+  animation: pageIn .38s ease both;
+}
+
+@keyframes pageIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* TYPOGRAPHY */
+
+.eyebrow {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2.3px;
+  color: var(--purple);
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+h1, h2, h3 {
+  font-family: 'Manrope', sans-serif;
+}
+
+.page-title {
+  font-size: clamp(28px, 4vw, 39px);
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: -1.5px;
+}
+
+.page-description {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+  margin-top: 11px;
+  max-width: 620px;
+}
+
+.gradient-text {
+  background: linear-gradient(100deg, #80a4ff, #b48bff 55%, #ffad78);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* OVERVIEW HERO */
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  min-height: 285px;
+  padding: 43px;
+  border: 1px solid rgba(155,151,255,.15);
+  border-radius: 23px;
+  background:
+    radial-gradient(ellipse at 88% 20%, rgba(164,122,255,.23), transparent 40%),
+    radial-gradient(ellipse at 65% 100%, rgba(255,156,99,.10), transparent 45%),
+    linear-gradient(115deg, #171d37, #151529 65%, #211b35);
+  margin-bottom: 32px;
+}
+
+.hero::after {
+  content: "P";
+  position: absolute;
+  right: 55px;
+  top: -60px;
+  font-family: 'Playfair Display', serif;
+  font-size: 310px;
+  font-weight: 700;
+  line-height: 1;
+  color: rgba(255,255,255,.035);
+  pointer-events: none;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 600px;
+}
+
+.hero .eyebrow {
+  color: #b5a1ff;
+}
+
+.hero h1 {
+  font-size: clamp(33px, 5vw, 51px);
+  letter-spacing: -2.5px;
+  line-height: 1.12;
+  margin-bottom: 16px;
+}
+
+.hero p {
+  color: #b9bad0;
+  font-size: 13px;
+  line-height: 1.9;
+  max-width: 440px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 11px;
+  margin-top: 26px;
+}
+
+.primary-button,
+.secondary-button {
+  border: none;
+  border-radius: 11px;
+  padding: 12px 18px;
+  font-size: 12px;
+  font-weight: 700;
+  transition: .2s ease;
+}
+
+.primary-button {
+  color: white;
+  background: linear-gradient(110deg, #638aff, #9476f4);
+  box-shadow: 0 7px 23px rgba(100,139,255,.22);
+}
+
+.primary-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(100,139,255,.32);
+}
+
+.secondary-button {
+  background: rgba(255,255,255,.055);
+  border: 1px solid rgba(255,255,255,.12);
+  color: #e2e2ef;
+}
+
+.secondary-button:hover {
+  background: rgba(255,255,255,.1);
+}
+
+/* SECTION HEADINGS */
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin: 35px 0 17px;
+}
+
+.section-heading h2 {
+  font-size: 17px;
+  letter-spacing: -.4px;
+}
+
+.section-heading span {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+/* CARDS */
+
+.foundation-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0,1fr));
+  gap: 15px;
+}
+
+.foundation-card {
+  position: relative;
+  padding: 21px;
+  min-height: 174px;
+  background: linear-gradient(145deg, rgba(25,29,48,.95), rgba(16,19,33,.95));
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: .25s ease;
+}
+
+.foundation-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(150,143,255,.28);
+  background: linear-gradient(145deg, #202640, #171a2d);
+}
+
+.card-icon {
+  width: 39px;
+  height: 39px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  margin-bottom: 17px;
+  font-size: 17px;
+}
+
+.icon-blue {
+  background: rgba(100,139,255,.14);
+  color: #8caaff;
+}
+
+.icon-purple {
+  background: rgba(164,122,255,.14);
+  color: #b99bff;
+}
+
+.icon-orange {
+  background: rgba(255,156,99,.13);
+  color: #ffb182;
+}
+
+.foundation-card h3 {
+  font-size: 13px;
+  margin-bottom: 7px;
+}
+
+.foundation-card p {
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.card-arrow {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  color: #777b94;
+  font-size: 15px;
+}
+
+/* BRAND STRIP */
+
+.brand-strip {
+  margin-top: 29px;
+  padding: 21px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  background: rgba(255,255,255,.018);
+}
+
+.brand-strip strong {
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.brand-strip p {
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: 5px;
+}
+
+.brand-strip-mark {
+  font-size: 10px;
+  color: var(--orange);
+  font-weight: 800;
+  letter-spacing: 2px;
+  white-space: nowrap;
+}
+
+/* EMPTY MODULE PAGES */
+
+.module-header {
+  margin-bottom: 30px;
+}
+
+.module-banner {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  background:
+    radial-gradient(ellipse at 95% 10%, rgba(164,122,255,.13), transparent 45%),
+    linear-gradient(120deg, #151a2c, #111321);
+  padding: 29px;
+  margin-bottom: 24px;
+}
+
+.module-banner p {
+  max-width: 650px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+  margin-top: 10px;
+}
+
+.module-tag {
+  display: inline-flex;
+  border: 1px solid rgba(164,122,255,.22);
+  background: rgba(164,122,255,.08);
+  color: #c0a7ff;
+  border-radius: 30px;
+  padding: 6px 11px;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
 }
 
 .empty-state {
-  padding:40px 20px;
-  text-align:center;
-  color:var(--muted);
+  min-height: 275px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 35px;
+  border: 1px dashed rgba(255,255,255,.13);
+  border-radius: 20px;
+  background: rgba(255,255,255,.012);
 }
-.hidden {display:none!important}
-footer {
-  border-top:1px solid var(--line);
-  margin-top:60px;
-  padding:25px 0;
-  color:var(--muted);
-  font-size:11px;
-  display:flex;
-  justify-content:space-between;
-  gap:15px;
-  flex-wrap:wrap;
-}
-.toast {
-  position:fixed;
-  bottom:25px;
-  right:25px;
-  z-index:200;
-  background:var(--surface3);
-  color:white;
-  border:1px solid var(--line);
-  border-radius:12px;
-  padding:13px 18px;
-  box-shadow:0 10px 40px #0008;
-  opacity:0;
-  transform:translateY(15px);
-  pointer-events:none;
-  transition:.25s;
-}
-.toast.show {opacity:1;transform:translateY(0)}
 
-@media(max-width:1050px) {
-  .grid-4 {grid-template-columns:repeat(2,minmax(0,1fr))}
-  .hero-orbit {opacity:.4;right:-80px}
+.empty-symbol {
+  width: 59px;
+  height: 59px;
+  display: grid;
+  place-items: center;
+  border-radius: 18px;
+  font-size: 24px;
+  margin-bottom: 18px;
+  color: #b49bff;
+  background: linear-gradient(135deg, rgba(100,139,255,.15), rgba(164,122,255,.16));
 }
-@media(max-width:760px) {
-  .topbar {padding:0 18px}
-  .mobile-menu {display:block}
-  .layout {display:block}
-  .sidebar {
-    position:fixed;
-    z-index:90;
-    top:76px;
-    left:0;
-    width:260px;
-    height:calc(100vh - 76px);
-    background:#0D111D;
-    transform:translateX(-105%);
-    transition:transform .3s;
-    box-shadow:20px 0 60px #0005;
+
+.empty-state h2 {
+  font-size: 17px;
+  margin-bottom: 9px;
+}
+
+.empty-state p {
+  max-width: 410px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* ABOUT */
+
+.about-panel {
+  padding: 30px;
+  border: 1px solid var(--border);
+  border-radius: 19px;
+  background: linear-gradient(145deg, #171c31, #111421);
+  margin-top: 25px;
+}
+
+.about-panel h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  margin-bottom: 12px;
+}
+
+.about-panel p {
+  color: #a8aabd;
+  font-size: 13px;
+  line-height: 2;
+  max-width: 750px;
+}
+
+.about-motto {
+  margin-top: 22px;
+  color: #b9a3ff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+/* FOOTER */
+
+.footer {
+  margin-top: 55px;
+  border-top: 1px solid var(--border);
+  padding-top: 21px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  color: #666b82;
+  font-size: 10px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1050px) {
+  .foundation-grid {
+    grid-template-columns: repeat(2, minmax(0,1fr));
   }
-  .sidebar.open {transform:translateX(0)}
-  main {padding:28px 19px}
-  .grid-3,.grid-2 {grid-template-columns:1fr}
-  .grid-4 {grid-template-columns:repeat(2,minmax(0,1fr))}
-  .hero {min-height:390px}
-  .hero-orbit {width:170px;height:170px;top:80%;right:-35px;opacity:.28}
-  .hero h1 {letter-spacing:-2.5px}
-  .section-row {align-items:flex-start}
+
+  .content {
+    padding: 34px 27px 50px;
+  }
+
+  .topbar {
+    padding: 0 27px;
+  }
 }
-@media(max-width:420px) {
-  .grid-4 {grid-template-columns:1fr 1fr;gap:9px}
-  .card {padding:16px}
-  .stat-number {font-size:27px}
-  .brand {font-size:20px}
+
+@media (max-width: 760px) {
+  :root {
+    --sidebar: 0px;
+  }
+
+  .sidebar {
+    width: 265px;
+    transform: translateX(-100%);
+    transition: transform .3s ease;
+    box-shadow: 15px 0 50px rgba(0,0,0,.3);
+  }
+
+  .sidebar.open {
+    transform: translateX(0);
+  }
+
+  .main {
+    margin-left: 0;
+  }
+
+  .topbar {
+    height: 66px;
+    padding: 0 18px;
+  }
+
+  .menu-button {
+    display: block;
+  }
+
+  .topbar-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .content {
+    padding: 26px 17px 40px;
+  }
+
+  .hero {
+    padding: 29px 23px;
+    min-height: 300px;
+  }
+
+  .hero::after {
+    right: -20px;
+    top: 50px;
+    font-size: 210px;
+  }
+
+  .foundation-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .brand-strip {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .status-pill {
+    display: none;
+  }
+
+  .footer {
+    flex-direction: column;
+  }
 }
-@media(prefers-reduced-motion:reduce) {
-  *,*::before,*::after {
-    animation-duration:.01ms!important;
-    transition-duration:.01ms!important;
-    scroll-behavior:auto!important;
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
   }
 }
 </style>
 </head>
 
 <body>
-<div class="ambient">
-  <div class="orb one"></div>
-  <div class="orb two"></div>
-  <div class="orb three"></div>
+
+<div class="background-glow">
+  <div class="glow one"></div>
+  <div class="glow two"></div>
+  <div class="glow three"></div>
 </div>
 
-<header class="topbar">
-  <div class="brand">
-    <div class="brand-mark">P</div>
-    PELDRA<span>.</span>
-  </div>
+<div class="app">
 
-  <div class="top-actions">
-    <button class="icon-btn mobile-menu" onclick="toggleSidebar()" aria-label="Open menu">☰</button>
-    <button class="icon-btn" onclick="showToast('Search is available in the Learning Center.')" aria-label="Search">⌕</button>
-    <button class="icon-btn" onclick="showToast('Notifications will be available in a future update.')" aria-label="Notifications">♧</button>
-    <button class="icon-btn" onclick="showToast('Your profile will be available when accounts are connected.')" aria-label="Profile">◉</button>
-  </div>
-</header>
+  <!-- SIDEBAR -->
 
-<div class="layout">
-<aside class="sidebar" id="sidebar">
-  <div class="side-label">WORKSPACE</div>
-  <button class="side-link active" data-page="dashboard" onclick="navigate('dashboard')"><span class="side-icon">◈</span> Overview</button>
-  <button class="side-link" data-page="learning" onclick="navigate('learning')"><span class="side-icon">▤</span> Learning Center</button>
-  <button class="side-link" data-page="quizzes" onclick="navigate('quizzes')"><span class="side-icon">✳</span> Quizzes</button>
+  <aside class="sidebar" id="sidebar">
 
-  <div class="side-label">YOUR SPACE</div>
-  <button class="side-link" data-page="progress" onclick="navigate('progress')"><span class="side-icon">◷</span> My Progress</button>
-  <button class="side-link" data-page="notes" onclick="navigate('notes')"><span class="side-icon">▧</span> My Notes</button>
-
-  <div class="side-label">DISCOVER</div>
-  <button class="side-link" data-page="about" onclick="navigate('about')"><span class="side-icon">✧</span> About PELDRA</button>
-
-  <div class="sidebar-bottom">
-    <div class="label">A PLACE TO GROW</div>
-    <h3 style="font-size:17px;margin:8px 0">Knowledge has no limits.</h3>
-    <p>Explore ideas, build skills, and keep discovering.</p>
-    <button class="btn btn-small btn-secondary" onclick="navigate('learning')">Start exploring →</button>
-  </div>
-</aside>
-
-<main>
-
-<!-- DASHBOARD -->
-<section class="page active" id="page-dashboard">
-  <div class="hero">
-    <div class="hero-content">
-      <div class="eyebrow">YOUR LEARNING JOURNEY STARTS HERE</div>
-      <h1>Think beyond.<br><span class="gradient-text">Learn without limits.</span></h1>
-      <p>A learning space designed to help you understand more, develop your abilities, explore new ideas, and achieve your goals.</p>
-      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:25px">
-        <button class="btn btn-primary" onclick="navigate('learning')">Explore Learning Center →</button>
-        <button class="btn btn-secondary" onclick="navigate('about')">Discover PELDRA</button>
+    <div class="brand">
+      <div class="brand-symbol">P</div>
+      <div>
+        <div class="brand-name">PELDRA</div>
+        <div class="brand-subtitle">LEARNING PLATFORM</div>
       </div>
     </div>
-    <div class="hero-orbit"><div class="hero-core">P</div></div>
-  </div>
 
-  <div class="section-row">
-    <div><div class="eyebrow">YOUR WORKSPACE</div><h2>Learning at a glance</h2></div>
-  </div>
+    <div class="nav-label">Workspace</div>
 
-  <div class="grid grid-4">
-    <div class="card">
-      <div class="stat-icon">▤</div>
-      <div class="label" style="margin-top:15px">Subjects available</div>
-      <div class="stat-number" id="statSubjects">6</div>
-      <div class="muted small">Explore different fields</div>
+    <nav class="navigation" aria-label="Main navigation">
+
+      <button class="nav-item active" data-page="overview">
+        <span class="nav-icon">⌂</span>
+        Overview
+      </button>
+
+      <button class="nav-item" data-page="learning">
+        <span class="nav-icon">◈</span>
+        Learning Center
+      </button>
+
+      <button class="nav-item" data-page="reviewers">
+        <span class="nav-icon">▤</span>
+        Reviewers
+      </button>
+
+      <button class="nav-item" data-page="quizzes">
+        <span class="nav-icon">✳</span>
+        Quizzes
+      </button>
+
+      <div class="nav-label">Personal</div>
+
+      <button class="nav-item" data-page="progress">
+        <span class="nav-icon">◷</span>
+        My Progress
+      </button>
+
+      <button class="nav-item" data-page="notes">
+        <span class="nav-icon">✎</span>
+        My Notes
+      </button>
+
+      <div class="nav-label">Information</div>
+
+      <button class="nav-item" data-page="about">
+        <span class="nav-icon">ⓘ</span>
+        About PELDRA
+      </button>
+
+    </nav>
+
+    <div class="sidebar-bottom">
+      <div class="sidebar-note">
+        <div class="sidebar-note-title">A space to grow.</div>
+        <p>Learning is more than remembering. It's about understanding, developing, and discovering.</p>
+      </div>
     </div>
-    <div class="card">
-      <div class="stat-icon">◈</div>
-      <div class="label" style="margin-top:15px">Lessons completed</div>
-      <div class="stat-number" id="statLessons">0</div>
-      <div class="muted small">Keep building your knowledge</div>
+
+  </aside>
+
+  <!-- MAIN -->
+
+  <main class="main">
+
+    <header class="topbar">
+
+      <div class="topbar-left">
+        <button class="menu-button" id="menuButton" aria-label="Open navigation">☰</button>
+        <div class="breadcrumb" id="breadcrumb">
+          Workspace / <strong>Overview</strong>
+        </div>
+      </div>
+
+      <div class="topbar-right">
+        <div class="status-pill">● FOUNDATION</div>
+      </div>
+
+    </header>
+
+    <div class="content" id="pageContent">
+
+      <!-- CONTENT RENDERED BY JAVASCRIPT -->
+
     </div>
-    <div class="card">
-      <div class="stat-icon">✳</div>
-      <div class="label" style="margin-top:15px">Quiz attempts</div>
-      <div class="stat-number" id="statQuizzes">0</div>
-      <div class="muted small">Test your understanding</div>
-    </div>
-    <div class="card">
-      <div class="stat-icon">✧</div>
-      <div class="label" style="margin-top:15px">Learning progress</div>
-      <div class="stat-number" id="statProgress">0%</div>
-      <div class="progress-track"><div class="progress-fill" id="dashboardProgress"></div></div>
-    </div>
-  </div>
 
-  <div class="section-row">
-    <h2>Explore your world</h2>
-    <button class="btn btn-secondary btn-small" onclick="navigate('learning')">View all subjects →</button>
-  </div>
-  <div class="grid grid-3" id="dashboardSubjects"></div>
+  </main>
 
-  <div class="section-row"><h2>Continue discovering</h2></div>
-  <div class="card">
-    <div class="list-item">
-      <div class="list-icon">🧭</div>
-      <div class="list-info"><strong>Start with a subject</strong><span>Choose something you want to understand.</span></div>
-      <button class="btn btn-small btn-primary" onclick="navigate('learning')">Explore</button>
-    </div>
-    <div class="list-item">
-      <div class="list-icon">📝</div>
-      <div class="list-info"><strong>Write down your ideas</strong><span>Use your personal notes workspace.</span></div>
-      <button class="btn btn-small btn-secondary" onclick="navigate('notes')">Open notes</button>
-    </div>
-  </div>
-</section>
-
-<!-- LEARNING CENTER -->
-<section class="page" id="page-learning">
-  <div class="page-header">
-    <div class="eyebrow">EXPLORE KNOWLEDGE</div>
-    <h1>Learning <span class="gradient-text">Center.</span></h1>
-    <p class="muted">Discover subjects, explore topics, and learn through individual lessons.</p>
-  </div>
-
-  <div class="search-wrap">
-    <span class="search-symbol">⌕</span>
-    <input class="search-input" id="learningSearch" placeholder="Search subjects, topics, or lessons..." oninput="renderLearning()">
-  </div>
-  <div class="filter-row" id="subjectFilters"></div>
-  <div class="grid grid-3" id="subjectGrid"></div>
-</section>
-
-<!-- SUBJECT VIEW -->
-<section class="page" id="page-subject">
-  <div class="breadcrumb">
-    <button onclick="navigate('learning')">Learning Center</button>
-    <span> / </span><span id="subjectBreadcrumb"></span>
-  </div>
-  <div class="page-header">
-    <div class="eyebrow">SUBJECT OVERVIEW</div>
-    <h1 id="subjectTitle"></h1>
-    <p class="muted" id="subjectDescription"></p>
-  </div>
-  <div class="section-row"><h2>Topics in this subject</h2></div>
-  <div class="grid grid-2" id="topicGrid"></div>
-</section>
-
-<!-- TOPIC VIEW -->
-<section class="page" id="page-topic">
-  <div class="breadcrumb">
-    <button onclick="navigate('learning')">Learning Center</button>
-    <span>/</span><button id="topicSubjectLink"></button>
-    <span>/</span><span id="topicBreadcrumb"></span>
-  </div>
-  <div class="page-header">
-    <div class="eyebrow">TOPIC COLLECTION</div>
-    <h1 id="topicTitle"></h1>
-    <p class="muted" id="topicDescription"></p>
-  </div>
-  <div class="section-row"><h2>Individual lessons</h2></div>
-  <div id="lessonList"></div>
-</section>
-
-<!-- LESSON VIEW -->
-<section class="page" id="page-lesson">
-  <div class="breadcrumb">
-    <button onclick="navigate('learning')">Learning Center</button>
-    <span>/</span><button id="lessonSubjectLink"></button>
-    <span>/</span><button id="lessonTopicLink"></button>
-    <span>/</span><span>Lesson</span>
-  </div>
-  <div class="page-header">
-    <div class="eyebrow">YOUR LEARNING EXPERIENCE</div>
-    <h1 id="lessonTitle"></h1>
-    <p class="muted" id="lessonSubtitle"></p>
-  </div>
-  <div class="card lesson-content" id="lessonContent"></div>
-  <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:20px">
-    <button class="btn btn-primary" onclick="completeLesson()">Mark lesson complete ✓</button>
-    <button class="btn btn-secondary" onclick="navigate('quizzes')">Take a quiz →</button>
-  </div>
-</section>
-
-<!-- QUIZZES -->
-<section class="page" id="page-quizzes">
-  <div class="page-header">
-    <div class="eyebrow">CHECK YOUR UNDERSTANDING</div>
-    <h1>Knowledge <span class="gradient-text">Check.</span></h1>
-    <p class="muted">Answer one question at a time and learn from your results.</p>
-  </div>
-  <div class="card" id="quizContainer">
-    <div class="label">SAMPLE QUIZ · GENERAL SCIENCE</div>
-    <div style="display:flex;justify-content:space-between;margin:18px 0 8px">
-      <strong id="quizCounter">Question 1 of 5</strong>
-      <span class="muted small" id="quizScore">Score: 0</span>
-    </div>
-    <div class="progress-track"><div class="progress-fill" id="quizProgress" style="width:20%"></div></div>
-    <h2 id="quizQuestion" style="margin-top:25px"></h2>
-    <div id="quizOptions"></div>
-    <div id="quizFeedback" class="callout hidden"></div>
-    <div style="display:flex;justify-content:space-between;gap:10px;margin-top:20px">
-      <span class="muted small" id="quizHint">Choose the best answer.</span>
-      <button class="btn btn-primary" id="quizNext" onclick="nextQuestion()" disabled>Next question →</button>
-    </div>
-  </div>
-  <div class="card hidden" id="quizResult">
-    <div class="eyebrow">QUIZ COMPLETED</div>
-    <h2>Your results</h2>
-    <div class="stat-number gradient-text" id="finalScore">0/5</div>
-    <p class="muted" id="finalMessage"></p>
-    <button class="btn btn-primary" onclick="restartQuiz()">Try again</button>
-  </div>
-</section>
-
-<!-- PROGRESS -->
-<section class="page" id="page-progress">
-  <div class="page-header">
-    <div class="eyebrow">YOUR DEVELOPMENT</div>
-    <h1>My <span class="gradient-text">Progress.</span></h1>
-    <p class="muted">See what you have completed during this session.</p>
-  </div>
-  <div class="grid grid-3">
-    <div class="card"><div class="label">Completed lessons</div><div class="stat-number" id="progressLessons">0</div></div>
-    <div class="card"><div class="label">Quiz attempts</div><div class="stat-number" id="progressQuizzes">0</div></div>
-    <div class="card"><div class="label">Overall completion</div><div class="stat-number" id="progressPercent">0%</div></div>
-  </div>
-  <div class="section-row"><h2>Learning activity</h2></div>
-  <div class="card">
-    <div class="progress-track"><div class="progress-fill" id="progressBar"></div></div>
-    <p class="muted small" style="margin-top:12px">Your progress is temporary in this prototype and resets when the page is refreshed.</p>
-    <div id="completedList"></div>
-  </div>
-</section>
-
-<!-- NOTES -->
-<section class="page" id="page-notes">
-  <div class="page-header">
-    <div class="eyebrow">YOUR PERSONAL WORKSPACE</div>
-    <h1>My <span class="gradient-text">Notes.</span></h1>
-    <p class="muted">Capture ideas, organize your thoughts, and write what you discover.</p>
-  </div>
-  <div class="card">
-    <input class="search-input" id="noteTitle" placeholder="Give your notes a title..." style="margin-bottom:12px">
-    <div class="editor-toolbar">
-      <button onclick="formatText('bold')"><b>B</b></button>
-      <button onclick="formatText('italic')"><i>I</i></button>
-      <button onclick="formatText('underline')"><u>U</u></button>
-      <button onclick="insertText('## Heading\n')">Heading</button>
-      <button onclick="insertText('\n• ')">Bullet</button>
-    </div>
-    <textarea class="editor" id="noteEditor" placeholder="Start writing your ideas here..."></textarea>
-    <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:15px">
-      <span class="muted small">Temporary workspace · Not saved after refresh</span>
-      <button class="btn btn-primary" onclick="saveNote()">Save note for this session</button>
-    </div>
-  </div>
-  <div class="section-row"><h2>Session notes</h2></div>
-  <div id="notesList" class="card"><div class="empty-state">Your saved session notes will appear here.</div></div>
-</section>
-
-<!-- ABOUT -->
-<section class="page" id="page-about">
-  <div class="hero">
-    <div class="hero-content">
-      <div class="eyebrow">A DIFFERENT WAY TO LEARN</div>
-      <h1 class="editorial">Knowledge should be <span class="gradient-text">accessible.</span></h1>
-      <p>PELDRA is built around the idea that learning should be organized, understandable, discoverable, and empowering.</p>
-    </div>
-    <div class="hero-orbit"><div class="hero-core">P</div></div>
-  </div>
-  <div class="section-row"><h2>What PELDRA stands for</h2></div>
-  <div class="grid grid-2">
-    <div class="card"><div class="stat-icon">P</div><h3>Platform</h3><p>A connected space for learning and development.</p></div>
-    <div class="card"><div class="stat-icon">E</div><h3>Education</h3><p>Making meaningful educational resources easier to access.</p></div>
-    <div class="card"><div class="stat-icon">L</div><h3>Learning</h3><p>Building understanding through structured lessons.</p></div>
-    <div class="card"><div class="stat-icon">D</div><h3>Development</h3><p>Helping learners strengthen their knowledge and abilities.</p></div>
-    <div class="card"><div class="stat-icon">R</div><h3>Research</h3><p>Encouraging curiosity, investigation, and discovery.</p></div>
-    <div class="card"><div class="stat-icon">A</div><h3>Achievement</h3><p>Recognizing progress and supporting meaningful goals.</p></div>
-  </div>
-  <div class="card" style="margin-top:20px;text-align:center;padding:35px">
-    <div class="eyebrow" style="justify-content:center">OUR MOTTO</div>
-    <h2 class="editorial" style="font-size:32px;margin:15px 0">Learn. Develop. Discover. Achieve.</h2>
-    <p class="muted">PELDRA — Platform for Education, Learning, Development, Research & Achievement.</p>
-  </div>
-</section>
-
-<footer>
-  <div><strong>PELDRA.</strong> Learn. Develop. Discover. Achieve.</div>
-  <div>Learning has no limits.</div>
-</footer>
-
-</main>
 </div>
-
-<div class="toast" id="toast"></div>
 
 <script>
 /* ==========================================
-   PELDRA 2.0 — STARTER APPLICATION
-   Sample data only. No backend or account system.
+   PELDRA FOUNDATION
+   Main navigation and page rendering
 ========================================== */
 
-const subjects = [
-  {
-    id:"science",name:"Science",icon:"⚛️",color:"#72A8FF",
-    description:"Explore the natural world, scientific principles, and discoveries.",
-    topics:[
-      {
-        id:"biology",name:"Biology",description:"The study of living organisms.",
-        lessons:[
-          {
-            title:"Introduction to Biology",
-            subtitle:"Understanding life and living organisms",
-            objectives:["Define biology.","Identify the characteristics of living things.","Explain why biology matters."],
-            sections:[
-              ["What is Biology?","Biology is the scientific study of life and living organisms. It explores how living things are structured, how they function, how they grow, and how they interact with their environment."],
-              ["Characteristics of Living Things","Living organisms generally show several characteristics: they are made of cells, use energy, grow and develop, respond to their surroundings, maintain internal balance, reproduce, and contain genetic information."],
-              ["Why Study Biology?","Biology helps us understand our bodies, ecosystems, agriculture, diseases, and the diversity of life. It also supports fields such as medicine, environmental science, and biotechnology."]
-            ],
-            terms:[["Biology","The scientific study of life."],["Organism","An individual living thing."],["Cell","The basic structural and functional unit of life."]],
-            practice:"Give three examples of living organisms and identify one characteristic of life that each demonstrates."
-          },
-          {
-            title:"The Cell: Basic Unit of Life",
-            subtitle:"Exploring the building blocks of organisms",
-            objectives:["Explain what a cell is.","Distinguish basic cell structures.","Describe the importance of cells."],
-            sections:[
-              ["What is a Cell?","A cell is the smallest basic unit of life. All living organisms are made of one or more cells."],
-              ["Cell Structures","Many cells contain a cell membrane, cytoplasm, and genetic material. Plant cells also have structures such as a cell wall and chloroplasts."],
-              ["Why Cells Matter","Cells perform essential life processes. Different cells may specialize in different functions, allowing organisms to survive and function."]
-            ],
-            terms:[["Cell membrane","Controls what enters and leaves the cell."],["Cytoplasm","Material inside the cell where many processes occur."],["Nucleus","A structure containing most of a eukaryotic cell's DNA."]],
-            practice:"Explain why the cell is called the basic unit of life."
-          }
-        ]
-      },
-      {
-        id:"physics",name:"Physics",description:"Understand matter, energy, forces, and motion.",
-        lessons:[
-          {
-            title:"Introduction to Physics",
-            subtitle:"The science of matter and energy",
-            objectives:["Define physics.","Identify common areas of physics."],
-            sections:[
-              ["What is Physics?","Physics is the branch of science that studies matter, energy, motion, forces, and how they interact."],
-              ["Physics in Everyday Life","Physics helps explain why objects fall, how sound travels, how electricity works, and how light behaves."]
-            ],
-            terms:[["Matter","Anything that has mass and occupies space."],["Energy","The capacity to cause change or do work."],["Force","A push or pull that can affect an object's motion."]],
-            practice:"Identify three everyday situations that involve physics."
-          }
-        ]
-      }
-    ]
-  },
-  {
-    id:"mathematics",name:"Mathematics",icon:"∑",color:"#B18AFF",
-    description:"Develop mathematical reasoning, problem-solving, and logical thinking.",
-    topics:[
-      {
-        id:"algebra",name:"Algebra",description:"Expressions, equations, and mathematical relationships.",
-        lessons:[
-          {
-            title:"Introduction to Algebra",
-            subtitle:"Understanding variables and expressions",
-            objectives:["Explain what a variable is.","Identify algebraic expressions.","Evaluate simple expressions."],
-            sections:[
-              ["What is Algebra?","Algebra is a branch of mathematics that uses symbols and letters to represent numbers and relationships."],
-              ["Variables","A variable is a symbol, usually a letter, that represents an unknown or changing value. For example, in x + 5 = 12, x represents an unknown number."],
-              ["Expressions","An algebraic expression combines numbers, variables, and mathematical operations. For example, 3x + 4."]
-            ],
-            terms:[["Variable","A symbol representing a number."],["Coefficient","A number multiplying a variable."],["Expression","A combination of numbers, variables, and operations."]],
-            practice:"Identify the variable and coefficient in 7x + 3."
-          },
-          {
-            title:"Linear Equations",
-            subtitle:"Solving equations with one variable",
-            objectives:["Identify a linear equation.","Solve simple one-variable equations."],
-            sections:[
-              ["What is a Linear Equation?","A linear equation is an equation whose graph forms a straight line. A simple example is x + 4 = 10."],
-              ["Solving an Equation","To solve an equation, use inverse operations to isolate the variable while keeping both sides balanced."],
-              ["Worked Example","For x + 4 = 10, subtract 4 from both sides. This gives x = 6."]
-            ],
-            terms:[["Equation","A mathematical statement showing that two expressions are equal."],["Inverse operation","An operation that reverses another operation."],["Solution","A value that makes an equation true."]],
-            practice:"Solve: x + 7 = 15."
-          }
-        ]
-      },
-      {
-        id:"geometry",name:"Geometry",description:"Explore shapes, measurements, and spatial relationships.",
-        lessons:[
-          {
-            title:"Introduction to Geometry",
-            subtitle:"The mathematics of shapes and space",
-            objectives:["Define geometry.","Identify basic geometric figures."],
-            sections:[
-              ["What is Geometry?","Geometry is the branch of mathematics that studies shapes, sizes, positions, angles, and dimensions."],
-              ["Basic Figures","Common geometric figures include points, lines, line segments, angles, triangles, circles, and polygons."]
-            ],
-            terms:[["Point","An exact location in space."],["Line","A straight path extending infinitely in both directions."],["Angle","A figure formed by two rays sharing an endpoint."]],
-            practice:"Name five geometric figures you can find in your surroundings."
-          }
-        ]
-      }
-    ]
-  },
-  {
-    id:"english",name:"English",icon:"✎",color:"#FF9A67",
-    description:"Strengthen communication, reading, writing, and language skills.",
-    topics:[
-      {
-        id:"grammar",name:"Grammar",description:"Understand how language is structured.",
-        lessons:[
-          {
-            title:"Parts of Speech",
-            subtitle:"The building blocks of English sentences",
-            objectives:["Identify the major parts of speech.","Explain their roles in sentences."],
-            sections:[
-              ["What are Parts of Speech?","Parts of speech are categories of words based on the roles they perform in sentences."],
-              ["Major Categories","Common categories include nouns, pronouns, verbs, adjectives, adverbs, prepositions, conjunctions, and interjections."],
-              ["Using Them","In the sentence 'The curious student reads carefully,' student is a noun, curious is an adjective, reads is a verb, and carefully is an adverb."]
-            ],
-            terms:[["Noun","Names a person, place, thing, or idea."],["Verb","Expresses an action or state of being."],["Adjective","Describes or modifies a noun or pronoun."],["Adverb","Modifies a verb, adjective, or another adverb."]],
-            practice:"Identify the parts of speech in this sentence: 'The bright stars shine beautifully.'"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    id:"history",name:"History",icon:"⌛",color:"#FFB36B",
-    description:"Study people, events, societies, and the development of civilizations.",
-    topics:[
-      {
-        id:"world-history",name:"World History",description:"Explore events and developments across human history.",
-        lessons:[
-          {
-            title:"Understanding History",
-            subtitle:"Studying the human past",
-            objectives:["Define history.","Explain the importance of historical sources."],
-            sections:[
-              ["What is History?","History is the study of the human past through evidence, records, and interpretation."],
-              ["Historical Sources","Primary sources come from the time being studied, while secondary sources interpret or discuss historical information using other sources."],
-              ["Why History Matters","Studying history helps us understand how societies change, how decisions affect people, and how the past influences the present."]
-            ],
-            terms:[["Primary source","Evidence created during the period being studied."],["Secondary source","A source that interprets or analyzes historical evidence."],["Chronology","The arrangement of events in time order."]],
-            practice:"Give one example each of a primary and a secondary historical source."
-          }
-        ]
-      }
-    ]
-  },
-  {
-    id:"technology",name:"Technology",icon:"⌘",color:"#63D8C1",
-    description:"Explore computing, digital tools, engineering, and innovation.",
-    topics:[
-      {
-        id:"computing",name:"Computer Science",description:"Understand computers, software, and computational thinking.",
-        lessons:[
-          {
-            title:"Introduction to Computer Science",
-            subtitle:"Understanding computing and information",
-            objectives:["Define computer science.","Identify areas of computing."],
-            sections:[
-              ["What is Computer Science?","Computer science is the study of computation, algorithms, data, and computer systems."],
-              ["Areas of Computing","Computer science includes programming, algorithms, cybersecurity, artificial intelligence, databases, networks, and human-computer interaction."],
-              ["Computational Thinking","Computational thinking involves breaking down problems, identifying patterns, abstracting important details, and designing step-by-step solutions."]
-            ],
-            terms:[["Algorithm","A defined sequence of steps for solving a problem."],["Programming","Creating instructions that a computer can execute."],["Data","Information that can be stored and processed."]],
-            practice:"Describe a simple everyday task as a sequence of algorithmic steps."
-          }
-        ]
-      }
-    ]
-  },
-  {
-    id:"arts",name:"Arts & Humanities",icon:"✧",color:"#F18BC6",
-    description:"Discover creativity, culture, literature, philosophy, and the arts.",
-    topics:[
-      {
-        id:"art-history",name:"Art Appreciation",description:"Explore artistic expression, styles, and interpretation.",
-        lessons:[
-          {
-            title:"Understanding Art",
-            subtitle:"Exploring creative expression",
-            objectives:["Explain what art is.","Identify common elements of art."],
-            sections:[
-              ["What is Art?","Art is a form of human expression that communicates ideas, emotions, experiences, and perspectives through creative work."],
-              ["Elements of Art","Common elements include line, shape, form, color, value, texture, and space."],
-              ["Interpreting Art","Art can be understood through its visual elements, historical context, purpose, and the meanings viewers discover."]
-            ],
-            terms:[["Composition","The arrangement of elements in an artwork."],["Texture","The actual or visual surface quality of an artwork."],["Perspective","A way of representing spatial relationships or a point of view."]],
-            practice:"Choose an artwork and identify three elements of art that you can observe."
-          }
-        ]
-      }
-    ]
-  }
-];
+const pageContent = document.getElementById("pageContent");
+const breadcrumb = document.getElementById("breadcrumb");
+const sidebar = document.getElementById("sidebar");
 
-const quizQuestions = [
-  {q:"What is the basic structural and functional unit of life?",a:["Atom","Cell","Organ","Tissue"],correct:1,explain:"The cell is the basic structural and functional unit of life."},
-  {q:"Which branch of science studies matter and energy?",a:["Biology","History","Physics","Geography"],correct:2,explain:"Physics studies matter, energy, motion, forces, and their interactions."},
-  {q:"In the expression 5x + 2, what is the coefficient?",a:["2","5","x","7"],correct:1,explain:"The coefficient is 5 because it multiplies the variable x."},
-  {q:"Which source was created during the period being studied?",a:["Primary source","Secondary source","Modern summary","Textbook review"],correct:0,explain:"A primary source originates from the time or event being studied."},
-  {q:"What is an algorithm?",a:["A computer screen","A type of keyboard","A sequence of steps to solve a problem","A storage device"],correct:2,explain:"An algorithm is a defined sequence of steps for solving a problem."}
-];
+const pageNames = {
+  overview: "Overview",
+  learning: "Learning Center",
+  reviewers: "Reviewers",
+  quizzes: "Quizzes",
+  progress: "My Progress",
+  notes: "My Notes",
+  about: "About PELDRA"
+};
 
-let currentSubject=null;
-let currentTopic=null;
-let currentLesson=null;
-let completedLessons=[];
-let quizAttempts=0;
-let questionIndex=0;
-let quizScore=0;
-let answered=false;
-let notes=[];
+/* ==========================================
+   PAGE CONTENT
+========================================== */
+
+const pages = {
+
+  overview: () => `
+    <section class="page">
+
+      <div class="hero">
+        <div class="hero-content">
+          <div class="eyebrow">WELCOME TO PELDRA</div>
+
+          <h1>
+            Education without<br>
+            <span class="gradient-text">boundaries.</span>
+          </h1>
+
+          <p>
+            A learning environment designed to help people
+            understand more, develop their abilities, discover
+            new ideas, and achieve their goals.
+          </p>
+
+          <div class="hero-actions">
+            <button class="primary-button" onclick="navigate('learning')">
+              Explore Learning Center →
+            </button>
+
+            <button class="secondary-button" onclick="navigate('about')">
+              Discover PELDRA
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-heading">
+        <h2>Your learning environment</h2>
+        <span>Platform overview</span>
+      </div>
+
+      <div class="foundation-grid">
+
+        <article class="foundation-card" onclick="navigate('learning')" role="button" tabindex="0" onkeydown="if(event.key==='Enter')navigate('learning')">
+          <div class="card-icon icon-blue">◈</div>
+          <span class="card-arrow">↗</span>
+          <h3>Learning Center</h3>
+          <p>A dedicated space for structured educational content and learning materials.</p>
+        </article>
+
+        <article class="foundation-card" onclick="navigate('reviewers')" role="button" tabindex="0" onkeydown="if(event.key==='Enter')navigate('reviewers')">
+          <div class="card-icon icon-purple">▤</div>
+          <span class="card-arrow">↗</span>
+          <h3>Reviewers</h3>
+          <p>A future workspace for organizing, creating, and managing study reviewers.</p>
+        </article>
+
+        <article class="foundation-card" onclick="navigate('quizzes')" role="button" tabindex="0" onkeydown="if(event.key==='Enter')navigate('quizzes')">
+          <div class="card-icon icon-orange">✳</div>
+          <span class="card-arrow">↗</span>
+          <h3>Quizzes</h3>
+          <p>A dedicated assessment area for checking knowledge and understanding.</p>
+        </article>
+
+      </div>
+
+      <div class="brand-strip">
+        <div>
+          <strong>Learn. Develop. Discover. Achieve.</strong>
+          <p>Every step forward begins with understanding.</p>
+        </div>
+        <div class="brand-strip-mark">THE PELDRA VISION</div>
+      </div>
+
+      <footer class="footer">
+        <span>© 2026 PELDRA. All rights reserved.</span>
+        <span>Platform for Education, Learning, Development, Research & Achievement.</span>
+      </footer>
+
+    </section>
+  `,
+
+  learning: () => `
+    <section class="page">
+
+      <div class="module-header">
+        <div class="eyebrow">MODULE 001</div>
+        <h1 class="page-title">Learning <span class="gradient-text">Center.</span></h1>
+        <p class="page-description">
+          A structured learning environment designed to organize
+          educational content into subjects, topics, and individual lessons.
+        </p>
+      </div>
+
+      <div class="module-banner">
+        <div class="module-tag">MODULE 001 · LEARNING CENTER</div>
+        <h2>Knowledge starts here.</h2>
+        <p>
+          This is the designated home of the PELDRA learning catalogue.
+          Subjects, topics, and lessons will be introduced as part of
+          Module 001 development.
+        </p>
+      </div>
+
+      <div class="empty-state">
+        <div class="empty-symbol">◈</div>
+        <h2>Learning Center is not built yet.</h2>
+        <p>
+          No subjects or learning materials are loaded in the foundation.
+          The complete Subject → Topic → Individual Lessons structure
+          will be developed in Module 001.
+        </p>
+      </div>
+
+    </section>
+  `,
+
+  reviewers: () => `
+    <section class="page">
+
+      <div class="module-header">
+        <div class="eyebrow">MODULE 002</div>
+        <h1 class="page-title">Your <span class="gradient-text">Reviewers.</span></h1>
+        <p class="page-description">
+          A dedicated space for creating, organizing, and managing
+          educational reviewers.
+        </p>
+      </div>
+
+      <div class="module-banner">
+        <div class="module-tag">MODULE 002 · REVIEWERS</div>
+        <h2>Organize your learning materials.</h2>
+        <p>
+          The reviewer creation and management system will be
+          developed in its designated module.
+        </p>
+      </div>
+
+      <div class="empty-state">
+        <div class="empty-symbol">▤</div>
+        <h2>Reviewer workspace coming later.</h2>
+        <p>
+          No example reviewers or documents are included in this
+          foundation version.
+        </p>
+      </div>
+
+    </section>
+  `,
+
+  quizzes: () => `
+    <section class="page">
+
+      <div class="module-header">
+        <div class="eyebrow">MODULE 003</div>
+        <h1 class="page-title">Knowledge <span class="gradient-text">Check.</span></h1>
+        <p class="page-description">
+          An assessment environment for testing knowledge,
+          practicing concepts, and understanding progress.
+        </p>
+      </div>
+
+      <div class="module-banner">
+        <div class="module-tag">MODULE 003 · QUIZZES</div>
+        <h2>Understanding goes beyond memorization.</h2>
+        <p>
+          The quiz engine, question management, scoring,
+          and explanations will be developed in Module 003.
+        </p>
+      </div>
+
+      <div class="empty-state">
+        <div class="empty-symbol">✳</div>
+        <h2>Quiz system not available yet.</h2>
+        <p>
+          The foundation does not contain sample quizzes.
+          The complete assessment system will be implemented separately.
+        </p>
+      </div>
+
+    </section>
+  `,
+
+  progress: () => `
+    <section class="page">
+
+      <div class="module-header">
+        <div class="eyebrow">PERSONAL WORKSPACE</div>
+        <h1 class="page-title">My <span class="gradient-text">Progress.</span></h1>
+        <p class="page-description">
+          A future space for tracking learning activity,
+          achievements, and educational development.
+        </p>
+      </div>
+
+      <div class="empty-state">
+        <div class="empty-symbol">◷</div>
+        <h2>Progress tracking is not available yet.</h2>
+        <p>
+          No progress data is being collected or stored in this
+          foundation version.
+        </p>
+      </div>
+
+    </section>
+  `,
+
+  notes: () => `
+    <section class="page">
+
+      <div class="module-header">
+        <div class="eyebrow">PERSONAL WORKSPACE</div>
+        <h1 class="page-title">My <span class="gradient-text">Notes.</span></h1>
+        <p class="page-description">
+          A future workspace for personal learning notes,
+          written materials, and organized documents.
+        </p>
+      </div>
+
+      <div class="empty-state">
+        <div class="empty-symbol">✎</div>
+        <h2>Your notes workspace is coming later.</h2>
+        <p>
+          The document editor and note management features
+          have not been implemented in this foundation.
+        </p>
+      </div>
+
+    </section>
+  `,
+
+  about: () => `
+    <section class="page">
+
+      <div class="module-header">
+        <div class="eyebrow">OUR PURPOSE</div>
+        <h1 class="page-title">About <span class="gradient-text">PELDRA.</span></h1>
+        <p class="page-description">
+          A platform built around the belief that education
+          should help people develop real understanding.
+        </p>
+      </div>
+
+      <div class="about-panel">
+        <div class="eyebrow">WHAT IS PELDRA?</div>
+        <h2>Education should empower people.</h2>
+        <p>
+          PELDRA stands for Platform for Education, Learning,
+          Development, Research & Achievement.
+
+          It is an educational platform concept designed to bring
+          structured learning, educational resources, and knowledge
+          development into one organized environment.
+
+          Its goal is not simply to provide information, but to
+          encourage understanding, independent learning, and growth.
+        </p>
+
+        <div class="about-motto">
+          LEARN. DEVELOP. DISCOVER. ACHIEVE.
+        </div>
+      </div>
+
+    </section>
+  `
+};
+
+/* ==========================================
+   NAVIGATION
+========================================== */
 
 function navigate(page) {
-  document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"));
-  const target=document.getElementById("page-"+page);
-  if(target) target.classList.add("active");
 
-  document.querySelectorAll(".side-link").forEach(b=>{
-    b.classList.toggle("active",b.dataset.page===page);
+  if (!pages[page]) return;
+
+  // Update navigation appearance
+  document.querySelectorAll(".nav-item").forEach(item => {
+    item.classList.toggle(
+      "active",
+      item.dataset.page === page
+    );
   });
 
-  document.getElementById("sidebar").classList.remove("open");
-  window.scrollTo({top:0,behavior:"smooth"});
+  // Update breadcrumb
+  breadcrumb.innerHTML =
+    `Workspace / <strong>${pageNames[page]}</strong>`;
 
-  if(page==="learning") renderLearning();
-  if(page==="progress") renderProgress();
-  if(page==="dashboard") updateStats();
+  // Render selected page
+  pageContent.innerHTML = pages[page]();
+
+  // Close mobile navigation
+  sidebar.classList.remove("open");
+
+  // Return to top
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+  });
 }
 
-function toggleSidebar() {
-  document.getElementById("sidebar").classList.toggle("open");
-}
+/* ==========================================
+   NAVIGATION EVENT LISTENERS
+========================================== */
 
-function showToast(message) {
-  const toast=document.getElementById("toast");
-  toast.textContent=message;
-  toast.classList.add("show");
-  clearTimeout(window.toastTimer);
-  window.toastTimer=setTimeout(()=>toast.classList.remove("show"),2600);
-}
+document.querySelectorAll(".nav-item").forEach(item => {
 
-function findSubject(id) {
-  return subjects.find(s=>s.id===id);
-}
-function findTopic(subject,id) {
-  return subject.topics.find(t=>t.id===id);
-}
-
-function renderSubjectCards(container,items) {
-  container.innerHTML=items.map(s=>`
-    <div class="card subject-card" style="--accent:${s.color};--glow:${s.color}" onclick="openSubject('${s.id}')">
-      <div class="subject-symbol">${s.icon}</div>
-      <div class="subject-tag">${s.topics.length} topic collection${s.topics.length===1?"":"s"}</div>
-      <h3>${s.name}</h3>
-      <p>${s.description}</p>
-    </div>
-  `).join("");
-}
-
-function renderDashboard() {
-  renderSubjectCards(document.getElementById("dashboardSubjects"),subjects.slice(0,3));
-  updateStats();
-}
-
-function renderLearning() {
-  const query=document.getElementById("learningSearch").value.toLowerCase().trim();
-  const filters=document.getElementById("subjectFilters");
-  const grid=document.getElementById("subjectGrid");
-
-  filters.innerHTML=`<button class="filter active" onclick="setFilter('all',this)">All subjects</button>`+
-    subjects.map(s=>`<button class="filter" onclick="setFilter('${s.id}',this)">${s.name}</button>`).join("");
-
-  const selected=window.activeSubjectFilter||"all";
-
-  const filtered=subjects.filter(s=>{
-    const matchesFilter=selected==="all"||s.id===selected;
-    const searchable=[s.name,s.description,...s.topics.flatMap(t=>[
-      t.name,t.description,...t.lessons.map(l=>l.title)
-    ])].join(" ").toLowerCase();
-    return matchesFilter&&searchable.includes(query);
+  item.addEventListener("click", () => {
+    navigate(item.dataset.page);
   });
 
-  if(!filtered.length) {
-    grid.innerHTML=`<div class="empty-state">No matching subjects or lessons found.</div>`;
-    return;
+});
+
+/* ==========================================
+   MOBILE SIDEBAR
+========================================== */
+
+document.getElementById("menuButton").addEventListener("click", () => {
+  sidebar.classList.toggle("open");
+});
+
+document.addEventListener("click", event => {
+
+  const clickedInsideSidebar = sidebar.contains(event.target);
+  const clickedMenuButton = event.target.closest("#menuButton");
+
+  if (!clickedInsideSidebar && !clickedMenuButton) {
+    sidebar.classList.remove("open");
   }
-  renderSubjectCards(grid,filtered);
-}
 
-function setFilter(id,button) {
-  window.activeSubjectFilter=id;
-  document.querySelectorAll("#subjectFilters .filter").forEach(b=>b.classList.remove("active"));
-  button.classList.add("active");
-  renderLearningKeepFilter();
-}
+});
 
-function renderLearningKeepFilter() {
-  const query=document.getElementById("learningSearch").value.toLowerCase().trim();
-  const selected=window.activeSubjectFilter||"all";
-  const filtered=subjects.filter(s=>{
-    const matchesFilter=selected==="all"||s.id===selected;
-    const searchable=[s.name,s.description,...s.topics.flatMap(t=>[
-      t.name,t.description,...t.lessons.map(l=>l.title)
-    ])].join(" ").toLowerCase();
-    return matchesFilter&&searchable.includes(query);
-  });
-  const grid=document.getElementById("subjectGrid");
-  if(!filtered.length) {
-    grid.innerHTML=`<div class="empty-state">No matching results.</div>`;
-  } else renderSubjectCards(grid,filtered);
-}
+/* ==========================================
+   INITIALIZE
+========================================== */
 
-function openSubject(id) {
-  currentSubject=findSubject(id);
-  if(!currentSubject) return;
+navigate("overview");
 
-  document.getElementById("subjectBreadcrumb").textContent=currentSubject.name;
-  document.getElementById("subjectTitle").textContent=currentSubject.name;
-  document.getElementById("subjectDescription").textContent=currentSubject.description;
-
-  document.getElementById("topicGrid").innerHTML=currentSubject.topics.map(t=>`
-    <div class="card topic-card" onclick="openTopic('${t.id}')">
-      <div class="eyebrow">TOPIC COLLECTION</div>
-      <h3 style="margin-top:15px">${t.name}</h3>
-      <p>${t.description}</p>
-      <div class="muted small">${t.lessons.length} individual lesson${t.lessons.length===1?"":"s"} →</div>
-    </div>
-  `).join("");
-
-  navigate("subject");
-}
-
-function openTopic(id) {
-  currentTopic=findTopic(currentSubject,id);
-  if(!currentTopic) return;
-
-  document.getElementById("topicSubjectLink").textContent=currentSubject.name;
-  document.getElementById("topicSubjectLink").onclick=()=>openSubject(currentSubject.id);
-  document.getElementById("topicBreadcrumb").textContent=currentTopic.name;
-  document.getElementById("topicTitle").textContent=currentTopic.name;
-  document.getElementById("topicDescription").textContent=currentTopic.description;
-
-  document.getElementById("lessonList").innerHTML=currentTopic.lessons.map((l,i)=>{
-    const key=lessonKey(l);
-    const done=completedLessons.includes(key);
-    return `
-      <div class="lesson-row ${done?"done":""}" onclick="openLesson(${i})">
-        <div class="lesson-index">${done?"✓":String(i+1).padStart(2,"0")}</div>
-        <div class="lesson-meta">
-          <strong>${l.title}</strong>
-          <span>${l.subtitle}</span>
-        </div>
-        <div class="lesson-arrow">→</div>
-      </div>
-    `;
-  }).join("");
-
-  navigate("topic");
-}
-
-function lessonKey(lesson) {
-  return currentSubject.id+"-"+currentTopic.id+"-"+lesson.title;
-}
-
-function openLesson(index) {
-  currentLesson=currentTopic.lessons[index];
-  document.getElementById("lessonSubjectLink").textContent=currentSubject.name;
-  document.getElementById("lessonSubjectLink").onclick=()=>openSubject(currentSubject.id);
-  document.getElementById("lessonTopicLink").textContent=currentTopic.name;
-  document.getElementById("lessonTopicLink").onclick=()=>openTopic(currentTopic.id);
-  document.getElementById("lessonTitle").textContent=currentLesson.title;
-  document.getElementById("lessonSubtitle").textContent=currentLesson.subtitle;
-
-  let html=`
-    <div class="eyebrow">LESSON OBJECTIVES</div>
-    <h2>What you will learn</h2>
-    <ul>${currentLesson.objectives.map(o=>`<li>${o}</li>`).join("")}</ul>
-    <div class="callout"><p>Take your time with each section. Focus on understanding the ideas, not just memorizing words.</p></div>
-  `;
-
-  currentLesson.sections.forEach(section=>{
-    html+=`<h2>${section[0]}</h2><p>${section[1]}</p>`;
-  });
-
-  html+=`<h2>Key Terms</h2>`;
-  currentLesson.terms.forEach(term=>{
-    html+=`<div class="example"><strong>${term[0]}</strong><p style="margin:5px 0 0">${term[1]}</p></div>`;
-  });
-
-  html+=`<h2>Practice</h2><div class="callout"><p>${currentLesson.practice}</p></div>`;
-  document.getElementById("lessonContent").innerHTML=html;
-  navigate("lesson");
-}
-
-function completeLesson() {
-  if(!currentLesson||!currentSubject||!currentTopic) return;
-  const key=lessonKey(currentLesson);
-  if(!completedLessons.includes(key)) {
-    completedLessons.push(key);
-    showToast("Lesson marked as completed!");
-  } else showToast("You've already completed this lesson.");
-  updateStats();
-  openTopic(currentTopic.id);
-}
-
-function updateStats() {
-  const total=subjects.reduce((sum,s)=>sum+s.topics.reduce((n,t)=>n+t.lessons.length,0),0);
-  const percent=total?Math.round(completedLessons.length/total*100):0;
-
-  document.getElementById("statSubjects").textContent=subjects.length;
-  document.getElementById("statLessons").textContent=completedLessons.length;
-  document.getElementById("statQuizzes").textContent=quizAttempts;
-  document.getElementById("statProgress").textContent=percent+"%";
-  document.getElementById("dashboardProgress").style.width=percent+"%";
-}
-
-function renderProgress() {
-  const total=subjects.reduce((sum,s)=>sum+s.topics.reduce((n,t)=>n+t.lessons.length,0),0);
-  const percent=total?Math.round(completedLessons.length/total*100):0;
-  document.getElementById("progressLessons").textContent=completedLessons.length;
-  document.getElementById("progressQuizzes").textContent=quizAttempts;
-  document.getElementById("progressPercent").textContent=percent+"%";
-  document.getElementById("progressBar").style.width=percent+"%";
-
-  document.getElementById("completedList").innerHTML=completedLessons.length
-    ?completedLessons.map(k=>`<div class="list-item"><div class="list-icon">✓</div><div class="list-info"><strong>${k.split("-").slice(2).join("-")}</strong><span>Completed this session</span></div></div>`).join("")
-    :`<div class="empty-state">You haven't completed any lessons yet. Start exploring!</div>`;
-}
-
-/* QUIZ */
-function renderQuestion() {
-  const q=quizQuestions[questionIndex];
-  answered=false;
-  document.getElementById("quizCounter").textContent=`Question ${questionIndex+1} of ${quizQuestions.length}`;
-  document.getElementById("quizScore").textContent=`Score: ${quizScore}`;
-  document.getElementById("quizProgress").style.width=((questionIndex+1)/quizQuestions.length*100)+"%";
-  document.getElementById("quizQuestion").textContent=q.q;
-  document.getElementById("quizFeedback").classList.add("hidden");
-  document.getElementById("quizNext").disabled=true;
-  document.getElementById("quizNext").textContent=questionIndex===quizQuestions.length-1?"See results →":"Next question →";
-
-  document.getElementById("quizOptions").innerHTML=q.a.map((a,i)=>`
-    <button class="quiz-option" onclick="answerQuestion(${i})">${String.fromCharCode(65+i)}. ${a}</button>
-  `).join("");
-}
-
-function answerQuestion(index) {
-  if(answered) return;
-  answered=true;
-  const q=quizQuestions[questionIndex];
-  const options=document.querySelectorAll(".quiz-option");
-  options.forEach((b,i)=>{
-    b.disabled=true;
-    if(i===q.correct) b.classList.add("correct");
-    else if(i===index) b.classList.add("wrong");
-  });
-
-  const correct=index===q.correct;
-  if(correct) quizScore++;
-
-  const feedback=document.getElementById("quizFeedback");
-  feedback.classList.remove("hidden");
-  feedback.innerHTML=`<strong>${correct?"Correct! ✓":"Not quite."}</strong><p>${q.explain}</p>`;
-  document.getElementById("quizScore").textContent=`Score: ${quizScore}`;
-  document.getElementById("quizNext").disabled=false;
-}
-
-function nextQuestion() {
-  if(!answered) return;
-  if(questionIndex<quizQuestions.length-1) {
-    questionIndex++;
-    renderQuestion();
-  } else finishQuiz();
-}
-
-function finishQuiz() {
-  quizAttempts++;
-  document.getElementById("quizContainer").classList.add("hidden");
-  document.getElementById("quizResult").classList.remove("hidden");
-  document.getElementById("finalScore").textContent=quizScore+"/"+quizQuestions.length;
-  const pct=quizScore/quizQuestions.length;
-  document.getElementById("finalMessage").textContent=
-    pct===1?"Excellent work! You answered every question correctly.":
-    pct>=.6?"Good effort! Review the explanations and keep learning.":
-    "This is a chance to learn. Review the explanations and try again.";
-  updateStats();
-}
-
-function restartQuiz() {
-  questionIndex=0;
-  quizScore=0;
-  document.getElementById("quizResult").classList.add("hidden");
-  document.getElementById("quizContainer").classList.remove("hidden");
-  renderQuestion();
-}
-
-/* NOTES */
-function formatText(command) {
-  const area=document.getElementById("noteEditor");
-  const start=area.selectionStart;
-  const end=area.selectionEnd;
-  const selected=area.value.slice(start,end);
-  if(!selected) return showToast("Select some text first.");
-  const wrapper=command==="bold"?"**":command==="italic"?"*":"__";
-  area.setRangeText(wrapper+selected+wrapper,start,end,"select");
-  area.focus();
-}
-
-function insertText(value) {
-  const area=document.getElementById("noteEditor");
-  const start=area.selectionStart;
-  area.setRangeText(value,start,area.selectionEnd,"end");
-  area.focus();
-}
-
-function saveNote() {
-  const title=document.getElementById("noteTitle").value.trim();
-  const content=document.getElementById("noteEditor").value.trim();
-  if(!title&&!content) return showToast("Write something before saving.");
-  notes.push({title:title||"Untitled note",content:content||"No content"});
-  document.getElementById("noteTitle").value="";
-  document.getElementById("noteEditor").value="";
-  renderNotes();
-  showToast("Note added to this session.");
-}
-
-function renderNotes() {
-  const container=document.getElementById("notesList");
-  if(!notes.length) {
-    container.innerHTML=`<div class="empty-state">Your saved session notes will appear here.</div>`;
-    return;
-  }
-  container.innerHTML=notes.map(n=>`
-    <div class="list-item">
-      <div class="list-icon">▧</div>
-      <div class="list-info"><strong>${escapeHTML(n.title)}</strong><span>${escapeHTML(n.content.slice(0,100))}</span></div>
-    </div>
-  `).join("");
-}
-
-function escapeHTML(value) {
-  return value.replace(/[&<>"']/g,c=>({
-    "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
-  })[c]);
-}
-
-/* INITIALIZE */
-renderDashboard();
-renderLearning();
-renderQuestion();
-renderProgress();
 </script>
+
 </body>
 </html>
