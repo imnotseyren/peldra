@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PELDRA Complete System Test</title>
+  <title>PELDRA Master Catalog Test</title>
   <style>
     body {
       background: #10121b;
@@ -26,28 +26,47 @@
 
     .pass { color: #65e6a5; }
     .fail { color: #ff7777; }
+
+    #total {
+      font-size: 22px;
+      font-weight: bold;
+      margin: 20px 0;
+    }
   </style>
 </head>
 <body>
 
-<h1>PELDRA Complete System Test</h1>
-<p>Testing all three PELDRA catalog components.</p>
+<h1>PELDRA Master Catalog Test</h1>
+<p>Testing all four catalog components and the imported data.</p>
 
-<h2>Catalog Engine</h2>
+<div id="total">Tests running...</div>
+
+<h2>1. Catalog Engine</h2>
 <div id="catalog-results"></div>
 
-<h2>Core Subject Registry</h2>
+<h2>2. Core Subject Registry</h2>
 <div id="subject-results"></div>
 
-<h2>Classification Framework Registry</h2>
+<h2>3. Classification Framework Engine</h2>
 <div id="framework-results"></div>
+
+<h2>4. Actual Classification Dataset</h2>
+<div id="data-results"></div>
 
 <script src="catalog.js"></script>
 <script src="core-subjects.js"></script>
 <script src="classification-frameworks.js"></script>
+<script src="classification-data.js"></script>
 
 <script>
+let totalTests = 0;
+let passedTests = 0;
+
 function report(section, name, passed, details = "") {
+  totalTests++;
+
+  if (passed) passedTests++;
+
   const container = document.getElementById(section);
   const item = document.createElement("div");
   item.className = "result";
@@ -63,23 +82,45 @@ function report(section, name, passed, details = "") {
   container.appendChild(item);
 }
 
+function updateTotal() {
+  const output = document.getElementById("total");
+
+  output.textContent =
+    passedTests + " / " + totalTests + " tests passed";
+
+  output.style.color =
+    passedTests === totalTests ? "#65e6a5" : "#ff7777";
+}
+
+// ================================================
 // 1. CATALOG ENGINE: 8 TESTS
+// ================================================
 
 try {
   const c = window.PELDRA_CATALOG;
 
   report("catalog-results", "Catalog loaded", Boolean(c));
 
-  c.addCoreSubject({ id: "test-science", name: "Test Science" });
+  c.addCoreSubject({
+    id: "test-science",
+    name: "Test Science"
+  });
+
   c.addSubject("test-science", {
-    id: "test-biology", name: "Test Biology"
+    id: "test-biology",
+    name: "Test Biology"
   });
+
   c.addCoreTopic("test-biology", {
-    id: "test-life", name: "Test Life Science"
+    id: "test-life",
+    name: "Test Life Science"
   });
+
   c.addTopic("test-life", {
-    id: "test-cells", name: "Test Cells"
+    id: "test-cells",
+    name: "Test Cells"
   });
+
   c.addLesson("test-cells", {
     id: "test-cell-structure",
     name: "Test Cell Structure"
@@ -148,7 +189,9 @@ try {
   report("catalog-results", "Catalog execution", false, error.message);
 }
 
+// ================================================
 // 2. CORE SUBJECT REGISTRY: 7 TESTS
+// ================================================
 
 try {
   const s = window.PELDRA_CORE_SUBJECTS;
@@ -206,12 +249,14 @@ try {
   report("subject-results", "Registry execution", false, error.message);
 }
 
-// 3. CLASSIFICATION FRAMEWORK REGISTRY: 7 TESTS
+// ================================================
+// 3. FRAMEWORK ENGINE: 7 TESTS
+// ================================================
 
 try {
   const f = window.PELDRA_CLASSIFICATION;
 
-  report("framework-results", "Framework registry loaded", Boolean(f));
+  report("framework-results", "Framework engine loaded", Boolean(f));
 
   f.addFramework({
     id: "test-framework-a",
@@ -291,6 +336,113 @@ try {
 } catch (error) {
   report("framework-results", "Framework execution", false, error.message);
 }
+
+// ================================================
+// 4. ACTUAL CLASSIFICATION DATA: 9 TESTS
+// ================================================
+
+try {
+  const f = window.PELDRA_CLASSIFICATION;
+  const data = window.PELDRA_CLASSIFICATION_DATA;
+
+  report(
+    "data-results",
+    "Classification dataset loaded",
+    Boolean(data)
+  );
+
+  const frameworks = f.data.frameworks;
+
+  report(
+    "data-results",
+    "Four classification systems registered",
+    frameworks.length === 4
+  );
+
+  const expected = [
+    ["unesco-isced-f", 11],
+    ["oecd-ford", 6],
+    ["universal-decimal-classification", 10],
+    ["dewey-decimal-classification", 10]
+  ];
+
+  let allCountsCorrect = true;
+  let countDetails = [];
+
+  for (const [id, expectedCount] of expected) {
+    const framework = f.findFramework(id);
+    const actualCount = framework
+      ? framework.classifications.length
+      : -1;
+
+    if (actualCount !== expectedCount) {
+      allCountsCorrect = false;
+    }
+
+    countDetails.push(
+      id + ": " + actualCount + " / " + expectedCount
+    );
+  }
+
+  report(
+    "data-results",
+    "All four classification counts",
+    allCountsCorrect,
+    countDetails.join(" | ")
+  );
+
+  report(
+    "data-results",
+    "UNESCO has 11 broad fields",
+    f.findFramework("unesco-isced-f")?.classifications.length === 11
+  );
+
+  report(
+    "data-results",
+    "OECD has 6 broad fields",
+    f.findFramework("oecd-ford")?.classifications.length === 6
+  );
+
+  report(
+    "data-results",
+    "UDC has 10 main class entries",
+    f.findFramework("universal-decimal-classification")?.classifications.length === 10
+  );
+
+  report(
+    "data-results",
+    "Dewey has 10 main classes",
+    f.findFramework("dewey-decimal-classification")?.classifications.length === 10
+  );
+
+  const totalClassifications = frameworks.reduce(
+    (sum, framework) =>
+      sum + framework.classifications.length,
+    0
+  );
+
+  report(
+    "data-results",
+    "37 total classification entries",
+    totalClassifications === 37,
+    "Actual entries: " + totalClassifications
+  );
+
+  const allUnderReview = frameworks.every(
+    framework => framework.reviewStatus === "under-review"
+  );
+
+  report(
+    "data-results",
+    "Research review status recorded",
+    allUnderReview
+  );
+
+} catch (error) {
+  report("data-results", "Dataset execution", false, error.message);
+}
+
+updateTotal();
 </script>
 
 </body>
