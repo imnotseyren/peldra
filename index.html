@@ -330,30 +330,94 @@
           <div class="lesson-status" id="learning-status"></div>
         </article>
 
-        <div class="ai-panel" id="learning-ai-panel">
-          <div class="ai-header">
-            <div class="ai-avatar">S</div>
-            <div>
-              <h3>SERYEN AI</h3>
-              <p><span class="online-dot"></span> Learning assistant interface</p>
+        <!-- SERYEN AI FLOATING ASSISTANT -->
+
+        <div id="sery-en-widget" class="sery-en-widget">
+
+          <!-- COLLAPSED FLOATING BUTTON -->
+
+          <button
+            type="button"
+            id="sery-en-toggle"
+            class="sery-en-toggle"
+            aria-label="Open SERYEN AI"
+            aria-expanded="false"
+            aria-controls="sery-en-panel"
+          >
+            <span class="sery-en-avatar">S</span>
+            <span>SERYEN</span>
+          </button>
+
+          <!-- EXPANDED CHAT PANEL -->
+
+          <div
+            id="sery-en-panel"
+            class="sery-en-panel"
+            role="dialog"
+            aria-label="SERYEN AI assistant"
+            aria-modal="false"
+            hidden
+          >
+
+            <div class="ai-header">
+
+              <div class="ai-avatar">S</div>
+
+              <div>
+                <h3>SERYEN AI</h3>
+                <p><span class="online-dot"></span> Learning assistant interface</p>
+              </div>
+
+              <button
+                type="button"
+                id="sery-en-close"
+                class="icon-button"
+                aria-label="Close SERYEN AI"
+              >×</button>
+
             </div>
+
+            <div class="sery-en-chat-content">
+
+              <p>Ask questions, request explanations, or get help understanding a lesson.</p>
+
+              <div class="ai-suggestions">
+
+                <button type="button" data-ai-prompt="Explain this topic simply.">
+                  Explain simply
+                </button>
+
+                <button type="button" data-ai-prompt="Give me another example.">
+                  Give an example
+                </button>
+
+                <button type="button" data-ai-prompt="Help me understand this lesson.">
+                  Help me understand
+                </button>
+
+              </div>
+
+              <div id="learning-ai-response" aria-live="polite"></div>
+
+            </div>
+
+            <form id="learning-ai-form">
+
+              <input
+                id="learning-ai-input"
+                class="ai-input"
+                type="text"
+                placeholder="Ask SERYEN AI..."
+                aria-label="Ask SERYEN AI"
+                autocomplete="off"
+              >
+
+              <button type="submit" class="primary-button">Send</button>
+
+            </form>
+
           </div>
 
-          <p>Ask questions, request explanations, or get help understanding a lesson.</p>
-
-          <div class="ai-suggestions">
-            <button type="button" data-ai-prompt="Explain this topic simply.">Explain simply</button>
-            <button type="button" data-ai-prompt="Give me another example.">Give an example</button>
-            <button type="button" data-ai-prompt="Help me understand this lesson.">Help me understand</button>
-          </div>
-
-          <form id="learning-ai-form">
-            <input id="learning-ai-input" class="ai-input" type="text"
-              placeholder="Ask SERYEN AI..." aria-label="Ask SERYEN AI">
-            <button type="submit" class="primary-button">Send</button>
-          </form>
-
-          <div id="learning-ai-response" aria-live="polite"></div>
         </div>
 
         <p class="prototype-note">
