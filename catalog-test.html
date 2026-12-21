@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PELDRA Catalog Engine Test</title>
+  <title>PELDRA System Test</title>
   <style>
     body {
       background: #10121b;
@@ -14,6 +14,8 @@
     }
 
     h1 { color: #a78bfa; }
+
+    h2 { color: #8db8ff; }
 
     .result {
       background: #1b1e2b;
@@ -34,18 +36,22 @@
 </head>
 <body>
 
-  <h1>PELDRA Catalog Engine Test</h1>
-  <p>Testing the five-level knowledge hierarchy.</p>
+  <h1>PELDRA System Test</h1>
+  <p>Testing the catalog engine and Core Subject registry.</p>
 
-  <div id="results"></div>
+  <h2>Catalog Engine</h2>
+  <div id="catalog-results"></div>
+
+  <h2>Core Subject Registry</h2>
+  <div id="registry-results"></div>
 
   <script src="catalog.js"></script>
+  <script src="core-subjects.js"></script>
 
   <script>
-    const results = document.getElementById("results");
-    const catalog = window.PELDRA_CATALOG;
+    function report(containerId, name, passed, details = "") {
+      const container = document.getElementById(containerId);
 
-    function report(name, passed, details = "") {
       const item = document.createElement("div");
       item.className = "result";
 
@@ -58,14 +64,18 @@
       description.textContent = details;
 
       item.append(heading, description);
-      results.appendChild(item);
+      container.appendChild(item);
     }
 
+    // CATALOG ENGINE TESTS
+
     try {
+      const catalog = window.PELDRA_CATALOG;
+
       report(
+        "catalog-results",
         "Catalog loaded",
-        Boolean(catalog),
-        "PELDRA catalog API is available."
+        Boolean(catalog)
       );
 
       catalog.addCoreSubject({
@@ -95,38 +105,41 @@
         explanation: "A temporary test lesson."
       });
 
+      const counts = catalog.getSummary();
+
       report(
+        "catalog-results",
         "Five-level hierarchy",
-        catalog.getSummary().coreSubjects === 1 &&
-        catalog.getSummary().subjects === 1 &&
-        catalog.getSummary().coreTopics === 1 &&
-        catalog.getSummary().topics === 1 &&
-        catalog.getSummary().lessons === 1,
-        JSON.stringify(catalog.getSummary(), null, 2)
+        counts.coreSubjects === 1 &&
+        counts.subjects === 1 &&
+        counts.coreTopics === 1 &&
+        counts.topics === 1 &&
+        counts.lessons === 1,
+        JSON.stringify(counts)
       );
 
       report(
+        "catalog-results",
         "Find lesson",
-        catalog.findById("test-cell-structure")?.type === "lesson",
-        "The engine can locate a lesson at the fifth level."
+        catalog.findById("test-cell-structure")?.type === "lesson"
       );
 
       report(
-        "Find parent",
-        catalog.findById("test-biology")?.type === "subject",
-        "The engine can locate a subject."
+        "catalog-results",
+        "Find subject",
+        catalog.findById("test-biology")?.type === "subject"
       );
 
       report(
+        "catalog-results",
         "Retrieve children",
-        catalog.getChildren("test-cells")?.length === 1,
-        "The topic correctly returns its lesson."
+        catalog.getChildren("test-cells")?.length === 1
       );
 
       report(
+        "catalog-results",
         "Search catalog",
-        catalog.search("Cells").length === 1,
-        "Search can find matching entries."
+        catalog.search("Cells").length === 1
       );
 
       let duplicateBlocked = false;
@@ -141,19 +154,99 @@
       }
 
       report(
+        "catalog-results",
         "Duplicate ID protection",
-        duplicateBlocked,
-        "The engine blocks repeated IDs."
+        duplicateBlocked
       );
 
       report(
+        "catalog-results",
         "Export catalog",
-        catalog.export().coreSubjects.length === 1,
-        "The engine can produce a catalog export."
+        catalog.export().coreSubjects.length === 1
       );
 
     } catch (error) {
-      report("Unexpected error", false, error.message);
+      report(
+        "catalog-results",
+        "Catalog engine execution",
+        false,
+        error.message
+      );
+    }
+
+    // CORE SUBJECT REGISTRY TESTS
+
+    try {
+      const registry = window.PELDRA_CORE_SUBJECTS;
+
+      report(
+        "registry-results",
+        "Registry loaded",
+        Boolean(registry)
+      );
+
+      registry.add({
+        id: "test-knowledge-domain",
+        name: "Test Knowledge Domain",
+        description: "Temporary registry test entry.",
+        scope: "Used only to test registry functions.",
+        references: [
+          "https://example.com/test-reference"
+        ],
+        aliases: ["Test Domain"]
+      });
+
+      report(
+        "registry-results",
+        "Add Core Subject",
+        Boolean(registry.find("test-knowledge-domain"))
+      );
+
+      report(
+        "registry-results",
+        "Find Core Subject",
+        registry.find("test-knowledge-domain")?.name ===
+        "Test Knowledge Domain"
+      );
+
+      report(
+        "registry-results",
+        "Search Core Subjects",
+        registry.search("Test Domain").length === 1
+      );
+
+      registry.updateStatus(
+        "test-knowledge-domain",
+        "verified",
+        "Temporary automated test."
+      );
+
+      report(
+        "registry-results",
+        "Update review status",
+        registry.find("test-knowledge-domain")?.status === "verified"
+      );
+
+      report(
+        "registry-results",
+        "Registry audit",
+        registry.audit().passed,
+        "The temporary entry has the required description, scope and reference."
+      );
+
+      report(
+        "registry-results",
+        "Export registry",
+        registry.export().coreSubjects.length === 1
+      );
+
+    } catch (error) {
+      report(
+        "registry-results",
+        "Registry execution",
+        false,
+        error.message
+      );
     }
   </script>
 
