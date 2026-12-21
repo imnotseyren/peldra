@@ -1,4 +1,592 @@
 
+/* =========================================================
+   PELDRA — MODULE 001: LEARNING CENTER
+   File: learning-center.js
+
+   Subject → Core Subject → Topic → Individual Lessons
+   Floating SERYEN AI interface
+   Prototype data is temporary and resets on refresh.
+========================================================= */
+
+(() => {
+  "use strict";
+
+  /* =======================================================
+     1. LEARNING CATALOGUE
+  ======================================================= */
+
+  const catalogue = [
+    {
+      id: "mathematics",
+      name: "Mathematics",
+      icon: "∑",
+      description: "Develop mathematical understanding, reasoning, and problem-solving.",
+      cores: [
+        {
+          id: "algebra",
+          name: "Algebra",
+          topics: [
+            {
+              id: "linear-equations",
+              name: "Linear Equations",
+              description: "Understand and solve equations involving variables.",
+              lessons: [
+                {
+                  title: "Introduction to Linear Equations",
+                  objectives: [
+                    "Understand what an equation is.",
+                    "Identify variables, constants, and coefficients.",
+                    "Recognize linear equations."
+                  ],
+                  introduction: "An equation is a mathematical statement showing that two expressions have equal values.",
+                  explanation: "A linear equation is an equation in which the highest power of its variable is 1. It can contain numbers, variables, and mathematical operations. The equal sign shows that both sides have the same value.",
+                  examples: [
+                    {
+                      problem: "x + 3 = 7",
+                      solution: "Subtract 3 from both sides: x = 7 − 3.",
+                      answer: "x = 4"
+                    }
+                  ],
+                  terms: [
+                    ["Equation", "A mathematical statement showing equality."],
+                    ["Variable", "A symbol representing an unknown or changing value."],
+                    ["Constant", "A fixed numerical value."],
+                    ["Coefficient", "A number multiplied by a variable."]
+                  ],
+                  questions: [
+                    {
+                      question: "What does the equal sign represent?",
+                      choices: [
+                        "Both expressions have equal values",
+                        "The left side is always larger",
+                        "The right side is always larger",
+                        "The numbers must be multiplied",
+                        "A variable must be zero"
+                      ],
+                      answer: 0,
+                      explanation: "The equal sign indicates that both sides have the same value."
+                    }
+                  ],
+                  references: ["OpenStax Algebra and Trigonometry"]
+                },
+                {
+                  title: "Understanding Variables and Constants",
+                  objectives: [
+                    "Identify variables in expressions.",
+                    "Distinguish variables from constants.",
+                    "Recognize coefficients."
+                  ],
+                  introduction: "Variables and constants are important parts of algebraic expressions.",
+                  explanation: "A variable is a letter or symbol representing a value. A constant is a fixed number. In 5x + 8, x is the variable, 5 is its coefficient, and 8 is the constant.",
+                  examples: [
+                    {
+                      problem: "Identify the parts of 7y + 12.",
+                      solution: "The variable is y. Its coefficient is 7. The constant is 12.",
+                      answer: "Variable: y; coefficient: 7; constant: 12."
+                    }
+                  ],
+                  terms: [
+                    ["Variable", "A symbol representing a value."],
+                    ["Constant", "A fixed value."],
+                    ["Coefficient", "A number multiplying a variable."]
+                  ],
+                  questions: [
+                    {
+                      question: "In 9x + 4, what is the coefficient?",
+                      choices: ["4", "9", "x", "13", "0"],
+                      answer: 1,
+                      explanation: "9 is multiplied by x, so 9 is the coefficient."
+                    }
+                  ],
+                  references: ["OpenStax Algebra and Trigonometry"]
+                },
+                {
+                  title: "Properties of Equality",
+                  objectives: [
+                    "Identify properties of equality.",
+                    "Understand why operations must be applied to both sides.",
+                    "Use equality properties to solve equations."
+                  ],
+                  introduction: "Properties of equality help us maintain a balanced equation.",
+                  explanation: "Performing the same valid operation on both sides of an equation preserves equality. Important properties include addition, subtraction, multiplication, and division properties of equality.",
+                  examples: [
+                    {
+                      problem: "If x − 5 = 10, solve for x.",
+                      solution: "Add 5 to both sides.",
+                      answer: "x = 15"
+                    }
+                  ],
+                  terms: [
+                    ["Addition Property", "Adding the same value to both sides preserves equality."],
+                    ["Subtraction Property", "Subtracting the same value from both sides preserves equality."],
+                    ["Multiplication Property", "Multiplying both sides by the same value preserves equality."],
+                    ["Division Property", "Dividing both sides by the same nonzero value preserves equality."]
+                  ],
+                  questions: [
+                    {
+                      question: "What should you do to both sides of x − 8 = 3?",
+                      choices: ["Add 8", "Subtract 8", "Multiply by 8", "Divide by 8", "Add 3"],
+                      answer: 0,
+                      explanation: "Adding 8 to both sides isolates x."
+                    }
+                  ],
+                  references: ["OpenStax Algebra and Trigonometry"]
+                },
+                {
+                  title: "Solving One-Step Equations",
+                  objectives: [
+                    "Solve equations requiring one operation.",
+                    "Use inverse operations.",
+                    "Check solutions by substitution."
+                  ],
+                  introduction: "A one-step equation can be solved using one inverse operation.",
+                  explanation: "Inverse operations undo each other. Addition and subtraction are inverses. Multiplication and division are inverses. Apply the appropriate inverse operation to both sides.",
+                  examples: [
+                    {
+                      problem: "3x = 18",
+                      solution: "Divide both sides by 3.",
+                      answer: "x = 6"
+                    }
+                  ],
+                  terms: [
+                    ["Inverse Operation", "An operation that reverses another operation."],
+                    ["Substitution", "Replacing a variable with a known value."]
+                  ],
+                  questions: [
+                    {
+                      question: "Solve x + 9 = 14.",
+                      choices: ["3", "4", "5", "6", "7"],
+                      answer: 2,
+                      explanation: "Subtract 9 from both sides. x = 5."
+                    }
+                  ],
+                  references: ["OpenStax Algebra and Trigonometry"]
+                },
+                {
+                  title: "Solving Two-Step Equations",
+                  objectives: [
+                    "Recognize two-step equations.",
+                    "Apply inverse operations in the correct order.",
+                    "Verify answers."
+                  ],
+                  introduction: "Two-step equations require two operations to isolate the variable.",
+                  explanation: "Undo addition or subtraction first, then undo multiplication or division. Keep both sides balanced throughout the solution.",
+                  examples: [
+                    {
+                      problem: "2x + 3 = 11",
+                      solution: "Subtract 3: 2x = 8. Divide by 2.",
+                      answer: "x = 4"
+                    }
+                  ],
+                  terms: [
+                    ["Two-step equation", "An equation requiring two inverse operations."],
+                    ["Isolate", "To leave a variable alone on one side."]
+                  ],
+                  questions: [
+                    {
+                      question: "Solve 3x + 2 = 14.",
+                      choices: ["2", "3", "4", "5", "6"],
+                      answer: 2,
+                      explanation: "Subtract 2 to get 3x = 12. Divide by 3. x = 4."
+                    }
+                  ],
+                  references: ["OpenStax Algebra and Trigonometry"]
+                },
+                {
+                  title: "Solving Multi-Step Equations",
+                  objectives: [
+                    "Simplify expressions before solving.",
+                    "Use the distributive property.",
+                    "Solve equations requiring several operations."
+                  ],
+                  introduction: "Some equations require several steps before the variable can be isolated.",
+                  explanation: "Simplify each side by distributing and combining like terms. Then use inverse operations to isolate the variable.",
+                  examples: [
+                    {
+                      problem: "2(x + 3) = 14",
+                      solution: "Distribute: 2x + 6 = 14. Subtract 6: 2x = 8. Divide by 2.",
+                      answer: "x = 4"
+                    }
+                  ],
+                  terms: [
+                    ["Distributive Property", "Multiplying a factor by each term inside parentheses."],
+                    ["Like Terms", "Terms with the same variable and exponent."]
+                  ],
+                  questions: [
+                    {
+                      question: "What is the first step in solving 3(x + 2) = 15?",
+                      choices: ["Divide by 3", "Distribute 3", "Subtract 15", "Add 2", "Square x"],
+                      answer: 1,
+                      explanation: "Distribute 3 to both terms inside the parentheses."
+                    }
+                  ],
+                  references: ["OpenStax Algebra and Trigonometry"]
+                },
+                {
+                  title: "Equations with Variables on Both Sides",
+                  objectives: [
+                    "Collect variable terms on one side.",
+                    "Collect constants on the other side.",
+                    "Solve and verify the equation."
+                  ],
+                  introduction: "Some equations contain variables on both sides of the equal sign.",
+                  explanation: "Use addition or subtraction to collect variable terms on one side. Then simplify and isolate the variable.",
+                  examples: [
+                    {
+                      problem: "3x + 2 = x + 10",
+                      solution: "Subtract x: 2x + 2 = 10. Subtract 2: 2x = 8. Divide by 2.",
+                      answer: "x = 4"
+                    }
+                  ],
+                  terms: [
+                    ["Variable Term", "A term containing a variable."],
+                    ["Constant Term", "A term containing only a number."]
+                  ],
+                  questions: [
+                    {
+                      question: "Solve 5x = 3x + 8.",
+                      choices: ["2", "3", "4", "5", "8"],
+                      answer: 2,
+                      explanation: "Subtract 3x to get 2x = 8. Divide by 2."
+                    }
+                  ],
+                  references: ["OpenStax Algebra and Trigonometry"]
+                },
+                {
+                  title: "Equations with Fractions and Decimals",
+                  objectives: [
+                    "Solve equations containing fractions.",
+                    "Solve equations containing decimals.",
+                    "Use equivalent equations."
+                  ],
+                  introduction: "Fractions and decimals can make equations look more complicated, but the same equality principles apply.",
+                  explanation: "Multiply both sides by a common denominator to remove fractions. For decimals, use inverse operations or multiply by an appropriate power of ten when helpful.",
+                  examples: [
+                    {
+                      problem: "x / 2 = 6",
+                      solution: "Multiply both sides by 2.",
+                      answer: "x = 12"
+                    }
+                  ],
+                  terms: [
+                    ["Common Denominator", "A shared denominator used to combine or compare fractions."],
+                    ["Equivalent Equation", "An equation with the same solution as another equation."]
+                  ],
+                  questions: [
+                    {
+                      question: "Solve x / 4 = 5.",
+                      choices: ["9", "10", "15", "20", "25"],
+                      answer: 3,
+                      explanation: "Multiply both sides by 4. x = 20."
+                    }
+                  ],
+                  references: ["OpenStax Algebra and Trigonometry"]
+                },
+                {
+                  title: "Word Problems Involving Linear Equations",
+                  objectives: [
+                    "Translate verbal statements into equations.",
+                    "Identify unknown quantities.",
+                    "Solve and interpret answers."
+                  ],
+                  introduction: "Word problems use real situations to describe mathematical relationships.",
+                  explanation: "Identify what is unknown, assign a variable, translate the information into an equation, solve, and check whether the answer makes sense.",
+                  examples: [
+                    {
+                      problem: "A number increased by 7 is 15. Find the number.",
+                      solution: "Let x represent the number. x + 7 = 15. Subtract 7.",
+                      answer: "x = 8"
+                    }
+                  ],
+                  terms: [
+                    ["Unknown", "A quantity whose value must be found."],
+                    ["Mathematical Model", "A mathematical representation of a real situation."]
+                  ],
+                  questions: [
+                    {
+                      question: "Which equation represents 'a number decreased by 4 equals 10'?",
+                      choices: ["x + 4 = 10", "4x = 10", "x − 4 = 10", "x / 4 = 10", "10 − x = 4"],
+                      answer: 2,
+                      explanation: "Decreased by 4 means subtract 4 from the number."
+                    }
+                  ],
+                  references: ["OpenStax Algebra and Trigonometry"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      id: "science",
+      name: "Science",
+      icon: "⚛",
+      description: "Explore the natural world through observation and evidence.",
+      cores: [
+        {
+          id: "physical-science",
+          name: "Physical Science",
+          topics: [
+            {
+              id: "matter",
+              name: "Matter and Its Properties",
+              description: "Study matter, its characteristics, and changes.",
+              lessons: [
+                {
+                  title: "Introduction to Matter",
+                  objectives: ["Define matter.", "Identify mass and volume.", "Recognize states of matter."],
+                  introduction: "Matter makes up the physical materials around us.",
+                  explanation: "Matter is anything that has mass and occupies space. Common states include solid, liquid, and gas.",
+                  examples: [{ problem: "Is air matter?", solution: "Air has mass and occupies space.", answer: "Yes." }],
+                  terms: [
+                    ["Matter", "Anything that has mass and occupies space."],
+                    ["Mass", "The amount of matter in an object."],
+                    ["Volume", "The amount of space occupied."]
+                  ],
+                  questions: [{
+                    question: "Which property is shared by all matter?",
+                    choices: ["Color", "Mass", "Shape", "Smell", "Hardness"],
+                    answer: 1,
+                    explanation: "All matter has mass and occupies space."
+                  }],
+                  references: ["OpenStax Chemistry"]
+                },
+                {
+                  title: "States of Matter",
+                  objectives: ["Compare solids, liquids, and gases.", "Describe particle movement.", "Identify state changes."],
+                  introduction: "Matter exists in different physical states.",
+                  explanation: "Solids have a definite shape and volume. Liquids have a definite volume but take the shape of their container. Gases have neither a definite shape nor a definite volume.",
+                  examples: [{ problem: "Why does a gas fill its container?", solution: "Its particles move freely and spread out.", answer: "Gas particles spread throughout available space." }],
+                  terms: [
+                    ["Solid", "Matter with definite shape and volume."],
+                    ["Liquid", "Matter with definite volume but no fixed shape."],
+                    ["Gas", "Matter with no fixed shape or volume."]
+                  ],
+                  questions: [{
+                    question: "Which state has a definite volume but takes the shape of its container?",
+                    choices: ["Solid", "Liquid", "Gas", "Plasma", "None"],
+                    answer: 1,
+                    explanation: "A liquid keeps its volume but changes shape to fit its container."
+                  }],
+                  references: ["OpenStax Chemistry"]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          id: "earth-science",
+          name: "Earth Science",
+          topics: [
+            {
+              id: "plate-tectonics",
+              name: "Plate Tectonics",
+              description: "Understand Earth's moving lithospheric plates.",
+              lessons: [
+                {
+                  title: "Structure of the Earth",
+                  objectives: ["Identify Earth's major layers.", "Describe their characteristics."],
+                  introduction: "Earth has several layers with different compositions and physical properties.",
+                  explanation: "Earth's major layers are the crust, mantle, outer core, and inner core. The crust is the thin outer layer. The mantle lies beneath it. The core is mainly metallic and is divided into outer and inner parts.",
+                  examples: [{ problem: "Which layer is Earth's outermost solid layer?", solution: "The crust is the outermost solid layer.", answer: "Crust" }],
+                  terms: [
+                    ["Crust", "Earth's outermost solid layer."],
+                    ["Mantle", "A thick layer beneath the crust."],
+                    ["Outer Core", "A liquid metallic layer."],
+                    ["Inner Core", "A solid metallic central layer."]
+                  ],
+                  questions: [{
+                    question: "Which layer is located directly beneath the crust?",
+                    choices: ["Inner core", "Outer core", "Mantle", "Atmosphere", "Hydrosphere"],
+                    answer: 2,
+                    explanation: "The mantle lies directly beneath Earth's crust."
+                  }],
+                  references: ["USGS — Earthquake and plate tectonics resources"]
+                },
+                {
+                  title: "Types of Plate Boundaries",
+                  objectives: ["Identify three main plate boundary types.", "Compare plate movement."],
+                  introduction: "Tectonic plates interact at their boundaries.",
+                  explanation: "Divergent boundaries occur when plates move apart. Convergent boundaries occur when plates move toward each other. Transform boundaries occur when plates slide past one another.",
+                  examples: [{ problem: "What boundary occurs when two plates move away from each other?", solution: "This is a divergent boundary.", answer: "Divergent boundary" }],
+                  terms: [
+                    ["Divergent", "A boundary where plates move apart."],
+                    ["Convergent", "A boundary where plates move toward one another."],
+                    ["Transform", "A boundary where plates slide past one another."]
+                  ],
+                  questions: [{
+                    question: "Which boundary involves plates moving toward each other?",
+                    choices: ["Divergent", "Convergent", "Transform", "Passive", "None"],
+                    answer: 1,
+                    explanation: "Convergent boundaries involve plates moving toward one another."
+                  }],
+                  references: ["USGS — Plate Tectonics"]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          id: "biology",
+          name: "Biology",
+          topics: [
+            {
+              id: "cells",
+              name: "Cell Structure and Function",
+              description: "Explore cells and their parts.",
+              lessons: [
+                {
+                  title: "Introduction to Cells",
+                  objectives: ["Define a cell.", "Compare unicellular and multicellular organisms.", "Understand cell theory."],
+                  introduction: "Cells are the basic structural and functional units of living organisms.",
+                  explanation: "Some organisms consist of one cell, while others consist of many cells working together. Cell theory explains that living things are made of cells, cells are basic units of life, and cells come from existing cells.",
+                  examples: [{ problem: "What is a unicellular organism?", solution: "An organism made of one cell.", answer: "A single-celled organism." }],
+                  terms: [
+                    ["Cell", "The basic structural and functional unit of life."],
+                    ["Unicellular", "Made of one cell."],
+                    ["Multicellular", "Made of many cells."]
+                  ],
+                  questions: [{
+                    question: "What is the basic unit of life?",
+                    choices: ["Organ", "Tissue", "Cell", "Organ system", "Molecule"],
+                    answer: 2,
+                    explanation: "The cell is the basic structural and functional unit of life."
+                  }],
+                  references: ["OpenStax Biology"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      id: "english",
+      name: "English",
+      icon: "A",
+      description: "Build communication, reading, writing, and language skills.",
+      cores: [
+        {
+          id: "grammar",
+          name: "Grammar",
+          topics: [
+            {
+              id: "parts-of-speech",
+              name: "Parts of Speech",
+              description: "Understand the roles of words in sentences.",
+              lessons: [
+                {
+                  title: "Introduction to Parts of Speech",
+                  objectives: ["Identify common parts of speech.", "Understand their functions."],
+                  introduction: "Words perform different jobs in sentences.",
+                  explanation: "Common parts of speech include nouns, pronouns, verbs, adjectives, adverbs, prepositions, conjunctions, and interjections.",
+                  examples: [{ problem: "Identify the noun in 'The student reads.'", solution: "Student names a person.", answer: "Student" }],
+                  terms: [
+                    ["Noun", "Names a person, place, thing, or idea."],
+                    ["Verb", "Expresses an action or state."],
+                    ["Adjective", "Describes a noun or pronoun."],
+                    ["Adverb", "Modifies a verb, adjective, or another adverb."]
+                  ],
+                  questions: [{
+                    question: "Which part of speech names a person, place, thing, or idea?",
+                    choices: ["Verb", "Noun", "Adverb", "Preposition", "Conjunction"],
+                    answer: 1,
+                    explanation: "A noun names a person, place, thing, or idea."
+                  }],
+                  references: ["Purdue OWL — Grammar"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ];
+
+  /* =======================================================
+     2. IN-MEMORY STATE
+  ======================================================= */
+
+  const completedLessons = new Set();
+  const lessonAttempts = new Map();
+
+  let currentSubject = null;
+  let currentCore = null;
+  let currentTopic = null;
+  let currentLesson = null;
+  let currentQuestionIndex = 0;
+  let selectedAnswer = null;
+  let searchResults = [];
+
+  const $ = selector => document.querySelector(selector);
+
+  const $$ = (selector, root = document) =>
+    Array.from(root.querySelectorAll(selector));
+
+  const escapeHTML = value =>
+    String(value ?? "").replace(/[&<>"']/g, char => ({
+      "&": "&amp;",
+      "<": "&lt;",
+      ">": "&gt;",
+      '"': "&quot;",
+      "'": "&#39;"
+    })[char]);
+
+  /* =======================================================
+     3. CATALOGUE HELPERS
+  ======================================================= */
+
+  function getAllLessons() {
+    const lessons = [];
+
+    catalogue.forEach(subject => {
+      subject.cores.forEach(core => {
+        core.topics.forEach(topic => {
+          topic.lessons.forEach(lesson => {
+            lessons.push({
+              ...lesson,
+              subject,
+              core,
+              topic
+            });
+          });
+        });
+      });
+    });
+
+    return lessons;
+  }
+
+  function getTopicCount() {
+    return catalogue.reduce((total, subject) =>
+      total + subject.cores.reduce((coreTotal, core) =>
+        coreTotal + core.topics.length, 0), 0);
+  }
+
+  function getCoreCount() {
+    return catalogue.reduce(
+      (total, subject) => total + subject.cores.length,
+      0
+    );
+  }
+
+  function getLessonCount() {
+    return getAllLessons().length;
+  }
+
+  function findLesson(title) {
+    return getAllLessons().find(item => item.title === title);
+  }
+
+  function countSubjectLessons(subject) {
+    return subject.cores.reduce((total, core) =>
+      total + core.topics.reduce((topicTotal, topic) =>
+        topicTotal + topic.lessons.length, 0), 0);
+  }
+
   /* =======================================================
      4. CATALOGUE OVERVIEW
   ======================================================= */
@@ -288,34 +876,6 @@
           ${isComplete ? "Completed" : "Mark as completed"}
         </button>
       </div>
-
-      <div class="ai-panel">
-        <div class="ai-header">
-          <div class="ai-avatar">S</div>
-          <div>
-            <strong>SERYEN AI</strong>
-            <span class="online-dot"></span>
-          </div>
-        </div>
-
-        <p>Ask questions about this lesson or request a simpler explanation.</p>
-
-        <div class="ai-suggestions">
-          <button data-ai-question="Explain this lesson in simpler words.">Explain simply</button>
-          <button data-ai-question="Give me another example.">Another example</button>
-          <button data-ai-question="Help me understand the key terms.">Explain key terms</button>
-        </div>
-
-        <form id="lesson-ai-form">
-          <input id="lesson-ai-input" class="ai-input"
-            placeholder="Ask about this lesson...">
-          <button class="primary-button" type="submit">Ask</button>
-        </form>
-
-        <p id="lesson-ai-response" class="prototype-note">
-          AI connection is not active in this prototype.
-        </p>
-      </div>
     `;
 
     $("#lesson-back-button").addEventListener("click", () => {
@@ -327,7 +887,6 @@
     });
 
     renderKnowledgeCheck();
-    setupLessonAI();
 
     showBrowseLevel("lesson");
     updateBreadcrumb();
@@ -618,36 +1177,92 @@
   }
 
   /* =======================================================
-     12. SERYEN AI PLACEHOLDER
+     12. FLOATING SERYEN AI WIDGET
   ======================================================= */
 
   function setupLessonAI() {
-    const form = $("#lesson-ai-form");
+    const widget = $("#sery-en-widget");
+    const toggle = $("#sery-en-toggle");
+    const panel = $("#sery-en-panel");
+    const close = $("#sery-en-close");
 
-    form?.addEventListener("submit", event => {
-      event.preventDefault();
+    const form = $("#learning-ai-form");
+    const input = $("#learning-ai-input");
+    const response = $("#learning-ai-response");
 
-      const input = $("#lesson-ai-input");
-      const response = $("#lesson-ai-response");
+    if (!widget || !toggle || !panel) {
+      console.warn("SERYEN AI widget elements were not found.");
+      return;
+    }
 
-      if (!input || !response || !input.value.trim()) return;
+    // Prevent duplicate event listeners.
+    if (widget.dataset.initialized === "true") return;
+    widget.dataset.initialized = "true";
 
-      response.textContent =
-        "SERYEN AI is not connected yet. Your question was not sent or stored. " +
-        "The lesson content remains available above.";
+    function openPanel() {
+      panel.hidden = false;
+      toggle.setAttribute("aria-expanded", "true");
 
-      input.value = "";
+      if (input) input.focus();
+    }
+
+    function closePanel() {
+      panel.hidden = true;
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.focus();
+    }
+
+    // Toggle the floating assistant.
+    toggle.addEventListener("click", () => {
+      if (panel.hidden) {
+        openPanel();
+      } else {
+        closePanel();
+      }
     });
 
-    $$("[data-ai-question]").forEach(button => {
+    // Close button.
+    if (close) {
+      close.addEventListener("click", closePanel);
+    }
+
+    // Close with Escape.
+    panel.addEventListener("keydown", event => {
+      if (event.key === "Escape") {
+        closePanel();
+      }
+    });
+
+    // Suggested prompts.
+    $$("[data-ai-prompt]", widget).forEach(button => {
       button.addEventListener("click", () => {
-        const input = $("#lesson-ai-input");
         if (!input) return;
 
-        input.value = button.dataset.aiQuestion;
+        input.value = button.dataset.aiPrompt || "";
         input.focus();
       });
     });
+
+    // AI connection placeholder.
+    if (form && input) {
+      form.addEventListener("submit", event => {
+        event.preventDefault();
+
+        const question = input.value.trim();
+        if (!question) return;
+
+        if (response) {
+          response.textContent =
+            "SERYEN AI is not connected yet. Your question was not sent or stored. Connect a secure AI service to enable responses.";
+        }
+
+        input.value = "";
+      });
+    }
+
+    // Make sure the panel starts closed.
+    panel.hidden = true;
+    toggle.setAttribute("aria-expanded", "false");
   }
 
   /* =======================================================
@@ -758,6 +1373,7 @@
 
     setupSearch();
     setupLearningNavigation();
+    setupLessonAI();
 
     console.info("PELDRA Module 001 initialized.");
     console.info("Catalogue lessons:", getLessonCount());
