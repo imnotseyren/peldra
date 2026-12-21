@@ -1,10 +1,10 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>PELDRA Master Catalog Test</title>
+
   <style>
     body {
       background: #10121b;
@@ -34,10 +34,14 @@
     }
   </style>
 </head>
+
 <body>
 
 <h1>PELDRA Master Catalog Test</h1>
-<p>Testing all four catalog components and the imported data.</p>
+
+<p>
+  Testing all four catalog components and the imported data.
+</p>
 
 <div id="total">Tests running...</div>
 
@@ -59,21 +63,29 @@
 <script src="classification-data.js"></script>
 
 <script>
+"use strict";
+
 let totalTests = 0;
 let passedTests = 0;
 
 function report(section, name, passed, details = "") {
   totalTests++;
 
-  if (passed) passedTests++;
+  if (passed) {
+    passedTests++;
+  }
 
   const container = document.getElementById(section);
   const item = document.createElement("div");
+
   item.className = "result";
 
   const heading = document.createElement("strong");
+
   heading.className = passed ? "pass" : "fail";
-  heading.textContent = (passed ? "PASS: " : "FAIL: ") + name;
+
+  heading.textContent =
+    (passed ? "PASS: " : "FAIL: ") + name;
 
   const description = document.createElement("p");
   description.textContent = details;
@@ -89,8 +101,39 @@ function updateTotal() {
     passedTests + " / " + totalTests + " tests passed";
 
   output.style.color =
-    passedTests === totalTests ? "#65e6a5" : "#ff7777";
+    passedTests === totalTests
+      ? "#65e6a5"
+      : "#ff7777";
 }
+
+// ================================================
+// DATASET BASELINE
+// Capture real imported data BEFORE temporary tests.
+// ================================================
+
+const classificationAPI = window.PELDRA_CLASSIFICATION;
+
+const realFrameworkIds = [
+  "unesco-isced-f",
+  "oecd-ford",
+  "universal-decimal-classification",
+  "dewey-decimal-classification"
+];
+
+const initialFrameworkCount =
+  classificationAPI
+    ? classificationAPI.getSummary().totalFrameworks
+    : 0;
+
+const initialClassificationCount =
+  classificationAPI
+    ? classificationAPI.getSummary().totalClassifications
+    : 0;
+
+const initialCrossReferenceCount =
+  classificationAPI
+    ? classificationAPI.getSummary().totalCrossReferences
+    : 0;
 
 // ================================================
 // 1. CATALOG ENGINE: 8 TESTS
@@ -99,7 +142,11 @@ function updateTotal() {
 try {
   const c = window.PELDRA_CATALOG;
 
-  report("catalog-results", "Catalog loaded", Boolean(c));
+  report(
+    "catalog-results",
+    "Catalog loaded",
+    Boolean(c)
+  );
 
   c.addCoreSubject({
     id: "test-science",
@@ -186,7 +233,12 @@ try {
   );
 
 } catch (error) {
-  report("catalog-results", "Catalog execution", false, error.message);
+  report(
+    "catalog-results",
+    "Catalog execution",
+    false,
+    error.message
+  );
 }
 
 // ================================================
@@ -196,14 +248,20 @@ try {
 try {
   const s = window.PELDRA_CORE_SUBJECTS;
 
-  report("subject-results", "Registry loaded", Boolean(s));
+  report(
+    "subject-results",
+    "Registry loaded",
+    Boolean(s)
+  );
 
   s.add({
     id: "test-domain",
     name: "Test Knowledge Domain",
     description: "Temporary test entry.",
     scope: "Testing the registry.",
-    references: ["https://example.com/reference"],
+    references: [
+      "https://example.com/reference"
+    ],
     aliases: ["Test Domain"]
   });
 
@@ -216,7 +274,8 @@ try {
   report(
     "subject-results",
     "Find Core Subject",
-    s.find("test-domain")?.name === "Test Knowledge Domain"
+    s.find("test-domain")?.name ===
+      "Test Knowledge Domain"
   );
 
   report(
@@ -225,7 +284,11 @@ try {
     s.search("Test Domain").length === 1
   );
 
-  s.updateStatus("test-domain", "verified", "Temporary test.");
+  s.updateStatus(
+    "test-domain",
+    "verified",
+    "Temporary test."
+  );
 
   report(
     "subject-results",
@@ -246,7 +309,12 @@ try {
   );
 
 } catch (error) {
-  report("subject-results", "Registry execution", false, error.message);
+  report(
+    "subject-results",
+    "Registry execution",
+    false,
+    error.message
+  );
 }
 
 // ================================================
@@ -256,14 +324,23 @@ try {
 try {
   const f = window.PELDRA_CLASSIFICATION;
 
-  report("framework-results", "Framework engine loaded", Boolean(f));
+  report(
+    "framework-results",
+    "Framework engine loaded",
+    Boolean(f)
+  );
+
+  // Use unique temporary IDs.
+  // The four real frameworks already exist.
 
   f.addFramework({
     id: "test-framework-a",
     name: "Test Framework A",
     organization: "Test Organization",
     purpose: "Testing framework registration.",
-    sourceReferences: ["https://example.com/a"]
+    sourceReferences: [
+      "https://example.com/a"
+    ]
   });
 
   f.addFramework({
@@ -271,13 +348,18 @@ try {
     name: "Test Framework B",
     organization: "Test Organization",
     purpose: "Testing cross-referencing.",
-    sourceReferences: ["https://example.com/b"]
+    sourceReferences: [
+      "https://example.com/b"
+    ]
   });
 
   report(
     "framework-results",
     "Add frameworks",
-    f.getSummary().totalFrameworks === 2
+    f.getSummary().totalFrameworks ===
+      initialFrameworkCount + 2,
+    "Expected: " + (initialFrameworkCount + 2) +
+    "; Actual: " + f.getSummary().totalFrameworks
   );
 
   f.addClassification("test-framework-a", {
@@ -295,7 +377,10 @@ try {
   report(
     "framework-results",
     "Add classifications",
-    f.getSummary().totalClassifications === 2
+    f.getSummary().totalClassifications ===
+      initialClassificationCount + 2,
+    "Expected: " + (initialClassificationCount + 2) +
+    "; Actual: " + f.getSummary().totalClassifications
   );
 
   f.addCrossReference({
@@ -310,15 +395,20 @@ try {
   report(
     "framework-results",
     "Cross-reference classifications",
-    f.getSummary().totalCrossReferences === 1
+    f.getSummary().totalCrossReferences ===
+      initialCrossReferenceCount + 1
   );
 
-  f.updateFrameworkStatus("test-framework-a", "verified");
+  f.updateFrameworkStatus(
+    "test-framework-a",
+    "verified"
+  );
 
   report(
     "framework-results",
     "Update framework status",
-    f.findFramework("test-framework-a")?.reviewStatus === "verified"
+    f.findFramework("test-framework-a")
+      ?.reviewStatus === "verified"
   );
 
   report(
@@ -330,11 +420,17 @@ try {
   report(
     "framework-results",
     "Export framework registry",
-    f.export().frameworks.length === 2
+    f.export().frameworks.length ===
+      initialFrameworkCount + 2
   );
 
 } catch (error) {
-  report("framework-results", "Framework execution", false, error.message);
+  report(
+    "framework-results",
+    "Framework execution",
+    false,
+    error.message
+  );
 }
 
 // ================================================
@@ -351,13 +447,24 @@ try {
     Boolean(data)
   );
 
-  const frameworks = f.data.frameworks;
+  // Check the four real framework IDs.
+  // Temporary test frameworks are excluded.
+
+  const realFrameworks = realFrameworkIds.map(
+    id => f.findFramework(id)
+  );
+
+  const allRealFrameworksExist =
+    realFrameworks.every(Boolean);
 
   report(
     "data-results",
     "Four classification systems registered",
-    frameworks.length === 4
+    allRealFrameworksExist,
+    "Four named source frameworks checked individually."
   );
+
+  // Expected initial top-level counts.
 
   const expected = [
     ["unesco-isced-f", 11],
@@ -367,10 +474,11 @@ try {
   ];
 
   let allCountsCorrect = true;
-  let countDetails = [];
+  const countDetails = [];
 
   for (const [id, expectedCount] of expected) {
     const framework = f.findFramework(id);
+
     const actualCount = framework
       ? framework.classifications.length
       : -1;
@@ -394,43 +502,57 @@ try {
   report(
     "data-results",
     "UNESCO has 11 broad fields",
-    f.findFramework("unesco-isced-f")?.classifications.length === 11
+    f.findFramework("unesco-isced-f")
+      ?.classifications.length === 11
   );
 
   report(
     "data-results",
     "OECD has 6 broad fields",
-    f.findFramework("oecd-ford")?.classifications.length === 6
+    f.findFramework("oecd-ford")
+      ?.classifications.length === 6
   );
 
   report(
     "data-results",
     "UDC has 10 main class entries",
-    f.findFramework("universal-decimal-classification")?.classifications.length === 10
+    f.findFramework("universal-decimal-classification")
+      ?.classifications.length === 10
   );
 
   report(
     "data-results",
     "Dewey has 10 main classes",
-    f.findFramework("dewey-decimal-classification")?.classifications.length === 10
+    f.findFramework("dewey-decimal-classification")
+      ?.classifications.length === 10
   );
 
-  const totalClassifications = frameworks.reduce(
-    (sum, framework) =>
-      sum + framework.classifications.length,
-    0
-  );
+  // Count only the four real classification systems.
+  // Temporary framework test entries are excluded.
+
+  const realClassificationTotal = realFrameworks
+    .filter(Boolean)
+    .reduce(
+      (sum, framework) =>
+        sum + framework.classifications.length,
+      0
+    );
 
   report(
     "data-results",
     "37 total classification entries",
-    totalClassifications === 37,
-    "Actual entries: " + totalClassifications
+    realClassificationTotal === 37,
+    "Real dataset entries: " + realClassificationTotal
   );
 
-  const allUnderReview = frameworks.every(
-    framework => framework.reviewStatus === "under-review"
-  );
+  // Check review status only for the four real systems.
+
+  const allUnderReview = realFrameworks
+    .filter(Boolean)
+    .every(
+      framework =>
+        framework.reviewStatus === "under-review"
+    );
 
   report(
     "data-results",
@@ -439,10 +561,25 @@ try {
   );
 
 } catch (error) {
-  report("data-results", "Dataset execution", false, error.message);
+  report(
+    "data-results",
+    "Dataset execution",
+    false,
+    error.message
+  );
 }
 
+// ================================================
+// FINAL RESULT
+// ================================================
+
 updateTotal();
+
+console.log(
+  "PELDRA Catalog Test:",
+  passedTests + "/" + totalTests
+);
+
 </script>
 
 </body>
