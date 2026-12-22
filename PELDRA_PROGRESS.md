@@ -43,7 +43,12 @@ Batch 2, commit c069af63f06c69172feb9a0216a14ee3f4ba707f:
 - Added Core Topic groups for 54 Subjects in computing, IT, AI, software engineering, computer/electrical/electronics/mechanical/civil/chemical/aerospace/biomedical/industrial/systems engineering, robotics, cybersecurity, data science, networking, cloud, operating systems, distributed systems, quantum computing, energy, optical and environmental engineering.
 - Added 671 Core Topic groups.
 
-Total added in this session: 90 Subjects and 1,088 Core Topic groups.
+Total documented in this session's authored batches: 110 Subjects and 1,353 Core Topic groups. The live repository currently has 649 covered Subjects; an intervening repository update accounts for additional coverage beyond the documented batches.
+
+## Additional work completed on 2026-12-22
+Batch 3, commit d0af88ee7705596c582a63ac8e9da0e20fb50784:
+- Added Core Topic groups for 20 Subjects across parasitology, entomology, mycology, limnology, glaciology, volcanology, seismology, biogeochemistry, medicine, nursing, public health, nutrition/pharmacy, anatomy/histology, physiology, pathology, pharmacology, medical microbiology, clinical immunology/allergy, medical genetics, and neurology.
+- Added 265 Core Topic groups.
 
 ## Foundational research references
 Use these as cross-checks, not as the only sources:
