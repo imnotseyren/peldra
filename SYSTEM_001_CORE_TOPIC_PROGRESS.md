@@ -147,3 +147,13 @@ Use these as cross-checks, not as rigid limits:
 
 ## Continuity instruction
 A future conversation continuing PELDRA should read this file first, then fetch the latest repository files and recalculate the audit. GitHub is the persistent source of truth. Counts in this log are snapshots, not immutable facts.
+
+
+## Latest 500-Subject Core Topic batch
+- Batch 004: added Core Topic groups for 500 previously uncovered Subjects, from International Aid and Cooperation through Comparative Legal Systems.
+- Added 4,000 Core Topic groups (8 per Subject), organized under existing stable Subject IDs, using domain-sensitive topic frameworks.
+- Subjects covered after batch: 3,428 / 4,695 (73.0%).
+- Subjects remaining: 1,267.
+- Total Core Topic groups in separate inventory: 29,544.
+- Core Topic inventory commit: `375e9d51fa98f0a5e4ce256ad69c58aedd9ca8a8`.
+- Progress log commit: recorded in Git history after this update.
