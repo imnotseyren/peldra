@@ -1,7 +1,7 @@
 {
   "system": "001",
   "title": "Universal Knowledge Master Catalog — Core Topic Inventory",
-  "coverage": "Core Topic expansion is ongoing across all 4,694 Subjects. Curated batches use field-specific subfield maps cross-checked against UNESCO ISCED-F and OECD FORD, with additional discipline standards and reference taxonomies to be consulted. No arbitrary topic-count cap; avoid duplication and preserve subject-specific scope.",
+  "coverage": "Core Topic expansion is ongoing across all 4,694 Subjects. Curated batches use field-specific subfield maps cross-checked against UNESCO ISCED-F and OECD FORD, with additional discipline standards and reference taxonomies to be consulted. No arbitrary topic-count cap; avoid duplication and preserve subject-specific scope. Additional expansion batch: 0 mathematics and natural-science Subjects received 0 curated Core Topic groups. Coverage remains iterative and subject-by-subject; no fixed Core Topic count is imposed.",
   "coreTopics": {
     "subject-core-immunology-innate-immunology": [
       "Physical and chemical barriers",
