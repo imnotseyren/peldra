@@ -15,7 +15,6 @@
   var playerIndex = 0;
   var playerScore = 0;
   var playerAnswered = false;
-  var storageKey = "";
 
   function el(id) { return document.getElementById(id); }
   function userKey() {
@@ -66,18 +65,9 @@
     clean(doc.body);
     return doc.body.innerHTML;
   }
+  // Demo mode: keep changes in memory only. Nothing is written to browser storage.
   function persist() {
-    if (!storageKey) return;
-    try {
-      localStorage.setItem(storageKey, JSON.stringify({
-        documents: appData.documents || [],
-        folders: folders,
-        quizzes: appData.documentQuizzes || []
-      }));
-      setSaveStatus("Saved locally");
-    } catch (error) {
-      setSaveStatus("Could not save — browser storage may be full");
-    }
+    setSaveStatus("Demo mode · changes are temporary");
   }
   function setSaveStatus(message) {
     var node = el("documentSaveStatus");
@@ -95,17 +85,15 @@
     return ids;
   }
   function loadDocumentsForUser() {
-    storageKey = userKey();
+    // Start each visit with a clean demo workspace. Ignore and clear legacy local saves.
     try {
-      var saved = JSON.parse(localStorage.getItem(storageKey) || "{}");
-      appData.documents = Array.isArray(saved.documents) ? saved.documents : [];
-      folders = Array.isArray(saved.folders) ? saved.folders : [];
-      appData.documentQuizzes = Array.isArray(saved.quizzes) ? saved.quizzes : [];
-    } catch (error) {
-      appData.documents = [];
-      folders = [];
-      appData.documentQuizzes = [];
-    }
+      var legacyEmail = (appData.user && appData.user.email) ? appData.user.email.toLowerCase() : "guest";
+      var legacyKey = "peldra_documents_v1_" + legacyEmail.replace(/[^a-z0-9_-]/g, "_");
+      localStorage.removeItem(legacyKey);
+    } catch (error) {}
+    appData.documents = [];
+    folders = [];
+    appData.documentQuizzes = [];
     appData.documents.forEach(function (doc) {
       if (typeof doc.content !== "string") doc.content = "";
       if (!Array.isArray(doc.history)) doc.history = [];
@@ -253,7 +241,7 @@
     el("documentFolderSelect").innerHTML = folderOptions(doc.folderId);
     el("starDocument").textContent = doc.starred ? "★" : "☆";
     updateWordCount();
-    setSaveStatus("Saved locally");
+    setSaveStatus("Demo mode · changes are temporary");
     el("documentTitle").focus();
   }
   function activeDoc() {
