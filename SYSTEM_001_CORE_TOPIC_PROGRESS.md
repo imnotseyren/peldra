@@ -163,3 +163,11 @@ A future conversation continuing PELDRA should read this file first, then fetch 
 - The Topic inventory was corrected after inspecting `app.js`; the earlier draft's nesting would not have matched the runtime merge keys. The corrected inventory is the source of truth.
 - Corrected Topic inventory commit: `f47b6e5dd978a9432097f0c18e150632a897df09`.
 - Total entries in this batch remain 500. No tests were run.
+
+
+## Latest Topic expansion batch — Neuroscience
+- Added 100 distinct Topics across 10 Neuroscience Core Topic groups (10 Topics per group).
+- Coverage includes molecular architecture, neurotransmitter systems, signaling, gene regulation, synaptic biology, neuronal and glial cell types, membrane excitability, and synaptic transmission.
+- Inventory: `topic-inventory.json`.
+- Commit: `2c3d74561682b76647bcd0bb5ea9262f986a89d6`.
+- No tests were run; testing remains deferred until Systems 001–004 are implemented and integrated.
