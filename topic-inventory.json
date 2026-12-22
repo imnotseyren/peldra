@@ -1,0 +1,189 @@
+{
+  "system": "001",
+  "title": "PELDRA Topic Inventory",
+  "coverage": "Initial curated Topic expansion. Entries merge into matching Subject and Core Topic groups.",
+  "topics": {
+    "mathematics": {
+      "Number and Quantity": [
+        "Natural Numbers, Whole Numbers, Integers and Rational Numbers",
+        "Real Numbers, Irrational Numbers and the Number Line",
+        "Complex Numbers and Number Representation",
+        "Prime Numbers, Divisibility and Factorization",
+        "Fractions, Decimals, Percentages and Place Value",
+        "Exponents, Radicals and Scientific Notation",
+        "Ratios, Rates, Proportions and Variation",
+        "Sequences, Patterns and Number Properties"
+      ],
+      "Algebra and Functions": [
+        "Polynomial Expressions and Operations",
+        "Linear Equations and Inequalities",
+        "Systems of Linear Equations",
+        "Quadratic Equations and Functions",
+        "Polynomial and Rational Functions",
+        "Exponential and Logarithmic Functions",
+        "Inverse Functions and Function Composition",
+        "Sequences, Series and Recurrence Relations"
+      ],
+      "Geometry and Measurement": [
+        "Points, Lines, Angles and Plane Figures",
+        "Triangles, Congruence and Similarity",
+        "Quadrilaterals and Polygon Properties",
+        "Circles, Arcs and Chords",
+        "Coordinate and Analytic Geometry",
+        "Solid Geometry and Three-Dimensional Figures",
+        "Perimeter, Area, Surface Area and Volume",
+        "Geometric Transformations and Symmetry"
+      ],
+      "Advanced Mathematics": [
+        "Trigonometric Ratios and Identities",
+        "Trigonometric Functions and Graphs",
+        "Limits and Continuity",
+        "Differential Calculus and Applications",
+        "Integral Calculus and Applications",
+        "Multivariable and Vector Calculus",
+        "Differential Equations",
+        "Real and Complex Analysis"
+      ],
+      "Number Systems and Mathematical Structures": [
+        "Axiomatic Number Systems and Field Properties",
+        "Integers, Divisibility and Modular Arithmetic",
+        "Rational, Real and Complex Number Constructions",
+        "Quaternions and Higher-Dimensional Number Systems",
+        "Ordered Fields and Algebraic Extensions",
+        "p-adic Numbers and Valuation Theory",
+        "Ordinal and Cardinal Number Systems",
+        "Numeral Systems and Bases of Representation"
+      ],
+      "Arithmetic and Elementary Operations": [
+        "Addition, Subtraction, Multiplication and Division",
+        "Mental Arithmetic and Estimation Strategies",
+        "Fractions, Decimals and Percent Computation",
+        "Ratios, Rates, Proportions and Unit Conversion",
+        "Powers, Roots and Order of Operations",
+        "Divisibility Rules, Factors and Multiples",
+        "Prime Factorization and Greatest Common Divisors",
+        "Approximation, Rounding and Error"
+      ],
+      "Algebraic Expressions and Equations": [
+        "Variables, Constants and Algebraic Notation",
+        "Simplification and Equivalent Expressions",
+        "Polynomial Operations and Factorization",
+        "Linear Equations and Inequalities",
+        "Quadratic Equations and Polynomial Roots",
+        "Rational, Radical and Absolute-Value Equations",
+        "Systems of Equations and Constraints",
+        "Parameters, Identities and Algebraic Proof"
+      ],
+      "Functions, Relations and Mappings": [
+        "Relations, Domains, Codomains and Ranges",
+        "Function Definitions and Representations",
+        "Injective, Surjective and Bijective Functions",
+        "Function Composition and Inverse Functions",
+        "Polynomial, Rational and Piecewise Functions",
+        "Exponential, Logarithmic and Trigonometric Functions",
+        "Sequences, Recursive Functions and Iteration",
+        "Transformations, Graphs and Function Behavior"
+      ],
+      "Euclidean and Non-Euclidean Geometry": [
+        "Euclidean Axioms, Postulates and Constructions",
+        "Triangles, Congruence and Similarity",
+        "Polygons, Circles and Classical Theorems",
+        "Coordinate and Vector Geometry",
+        "Transformational and Projective Geometry",
+        "Spherical and Hyperbolic Geometry",
+        "Affine and Differential Geometry",
+        "Geometric Proof and Logical Structure"
+      ],
+      "Measurement and Dimensional Reasoning": [
+        "Units, Standards and Measurement Systems",
+        "Length, Distance and Geometric Measurement",
+        "Area, Surface Area and Volume",
+        "Angle, Time, Mass and Derived Quantities",
+        "Dimensional Analysis and Unit Consistency",
+        "Scale, Similarity and Proportional Measurement",
+        "Precision, Accuracy and Measurement Uncertainty",
+        "Estimation and Measurement Models"
+      ],
+      "Trigonometry and Circular Functions": [
+        "Angles, Radians and Degree Measure",
+        "Right-Triangle Trigonometry",
+        "Unit Circle and Circular Functions",
+        "Trigonometric Graphs and Transformations",
+        "Trigonometric Identities and Equations",
+        "Inverse Trigonometric Functions",
+        "Laws of Sines and Cosines",
+        "Applications to Waves, Geometry and Modeling"
+      ],
+      "Calculus and Mathematical Change": [
+        "Limits, Continuity and Convergence",
+        "Derivatives and Differentiation Rules",
+        "Applications of Derivatives and Optimization",
+        "Definite and Indefinite Integrals",
+        "Techniques and Applications of Integration",
+        "Sequences, Series and Infinite Processes",
+        "Multivariable Calculus and Partial Derivatives",
+        "Differential Equations and Dynamical Models"
+      ],
+      "Discrete Mathematics and Counting": [
+        "Set Theory and Relations",
+        "Propositional and Predicate Logic",
+        "Combinatorics and Counting Principles",
+        "Permutations, Combinations and Generating Functions",
+        "Graph Theory and Network Structures",
+        "Trees, Paths and Connectivity",
+        "Recurrence Relations and Discrete Sequences",
+        "Finite-State Systems and Discrete Models"
+      ],
+      "Probability and Statistical Reasoning": [
+        "Sample Spaces, Events and Probability Rules",
+        "Conditional Probability and Independence",
+        "Random Variables and Probability Distributions",
+        "Expectation, Variance and Moments",
+        "Descriptive Statistics and Data Summaries",
+        "Sampling, Estimation and Confidence Intervals",
+        "Hypothesis Testing and Statistical Inference",
+        "Regression, Correlation and Probabilistic Models"
+      ],
+      "Mathematical Logic and Proof": [
+        "Propositions, Predicates and Logical Connectives",
+        "Quantifiers, Implication and Equivalence",
+        "Direct Proof and Proof by Contradiction",
+        "Mathematical Induction and Recursion",
+        "Set-Theoretic Foundations and Relations",
+        "Formal Systems, Axioms and Consistency",
+        "Computability, Decidability and Incompleteness",
+        "Model Theory and Proof Theory"
+      ],
+      "Applied Mathematics and Mathematical Modeling": [
+        "Model Formulation, Assumptions and Validation",
+        "Optimization and Operations Research",
+        "Mathematical Physics and Engineering Models",
+        "Differential-Equation Models of Change",
+        "Numerical Methods and Approximation",
+        "Decision Theory, Risk and Uncertainty",
+        "Networks, Scheduling and Resource Allocation",
+        "Interdisciplinary Modeling and Simulation"
+      ],
+      "Computational and Experimental Mathematics": [
+        "Numerical Analysis and Error Estimation",
+        "Symbolic Computation and Computer Algebra",
+        "Algorithmic Number Theory",
+        "Computational Geometry",
+        "Mathematical Simulation and Experiment Design",
+        "High-Performance and Parallel Computation",
+        "Visualization and Mathematical Exploration",
+        "Reproducibility and Verification of Computations"
+      ],
+      "History, Philosophy and Foundations of Mathematics": [
+        "Origins of Counting, Numerals and Arithmetic",
+        "Development of Algebra and Geometry",
+        "History of Calculus and Modern Analysis",
+        "Mathematical Cultures and Historical Traditions",
+        "Philosophy of Mathematical Objects and Truth",
+        "Axioms, Foundations and Set-Theoretic Programs",
+        "Formalism, Logicism, Intuitionism and Platonism",
+        "Mathematical Practice, Explanation and Discovery"
+      ]
+    }
+  }
+}
