@@ -225,7 +225,7 @@
     const total=session.responses.length||session.questions.length;
     const percentage=total?Math.round((session.score/total)*100):0;
     lastMistakes=session.wrong.map(x=>x.question);
-    const attempt={id:Date.now().toString(36),score:session.score,total:total,percentage,date:new Date().toISOString(),source:"system-003",mode:session.mode,wrongQuestions:lastMistakes.map(q=>q.id)};
+    const attempt={id:Date.now().toString(36),title:session.title||modeNames[session.mode],score:session.score,total:total,percentage,date:new Date().toISOString(),source:"system-003",mode:session.mode,correct:session.score,incorrect:Math.max(0,total-session.score),wrongQuestions:lastMistakes.map(q=>q.id)};
     appData.quizAttempts.unshift(attempt);
     if(typeof recordActivity==="function")recordActivity("Completed "+modeNames[session.mode]+" with "+percentage+"%.");
     $("quizRunner").classList.add("hidden");$("quizResults").classList.remove("hidden");
