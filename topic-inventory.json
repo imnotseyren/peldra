@@ -1,7 +1,7 @@
 {
   "system": "001",
   "title": "PELDRA Topic Inventory",
-  "coverage": "Incremental Topic expansion; this batch adds 500 Topics across 50 previously unexpanded Core Topic groups. Entries are organized by Subject key and Core Topic group.",
+  "coverage": "Incremental Topic expansion. This batch adds 500 Topic entries across 50 Core Topic groups in their correct Subject records. Entries are organized as Subject ID → Core Topic group → Topics.",
   "topics": {
     "mathematics": {
       "Number and Quantity": [
@@ -1445,6 +1445,624 @@
         "Microglia and astrocyte immune roles: Data interpretation and evidence",
         "Neuroinflammation and repair: Clinical, ecological or applied contexts",
         "Blood-brain barrier function: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-neuroscience-neuro-oncology": {
+      "Tumor biology in the nervous system": [
+        "Tumor biology in the nervous system — Core concepts, terminology and scope",
+        "Tumor biology in the nervous system — Structures, components and classifications",
+        "Tumor biology in the nervous system — Mechanisms, processes and functional roles",
+        "Tumor biology in the nervous system — Regulation, interactions and system relationships",
+        "Tumor biology in the nervous system — Development, variation and contextual factors",
+        "Tumor biology in the nervous system — Methods of investigation and measurement",
+        "Tumor biology in the nervous system — Evidence, data interpretation and analysis",
+        "Tumor biology in the nervous system — Applications, case studies and practical contexts",
+        "Tumor biology in the nervous system — Limitations, challenges and unresolved questions",
+        "Tumor biology in the nervous system — Current research and emerging directions"
+      ],
+      "Molecular classification of brain tumors": [
+        "Molecular classification of brain tumors — Core concepts, terminology and scope",
+        "Molecular classification of brain tumors — Structures, components and classifications",
+        "Molecular classification of brain tumors — Mechanisms, processes and functional roles",
+        "Molecular classification of brain tumors — Regulation, interactions and system relationships",
+        "Molecular classification of brain tumors — Development, variation and contextual factors",
+        "Molecular classification of brain tumors — Methods of investigation and measurement",
+        "Molecular classification of brain tumors — Evidence, data interpretation and analysis",
+        "Molecular classification of brain tumors — Applications, case studies and practical contexts",
+        "Molecular classification of brain tumors — Limitations, challenges and unresolved questions",
+        "Molecular classification of brain tumors — Current research and emerging directions"
+      ],
+      "Tumor microenvironment and immunity": [
+        "Tumor microenvironment and immunity — Core concepts, terminology and scope",
+        "Tumor microenvironment and immunity — Structures, components and classifications",
+        "Tumor microenvironment and immunity — Mechanisms, processes and functional roles",
+        "Tumor microenvironment and immunity — Regulation, interactions and system relationships",
+        "Tumor microenvironment and immunity — Development, variation and contextual factors",
+        "Tumor microenvironment and immunity — Methods of investigation and measurement",
+        "Tumor microenvironment and immunity — Evidence, data interpretation and analysis",
+        "Tumor microenvironment and immunity — Applications, case studies and practical contexts",
+        "Tumor microenvironment and immunity — Limitations, challenges and unresolved questions",
+        "Tumor microenvironment and immunity — Current research and emerging directions"
+      ],
+      "Neurological effects of cancer": [
+        "Neurological effects of cancer — Core concepts, terminology and scope",
+        "Neurological effects of cancer — Structures, components and classifications",
+        "Neurological effects of cancer — Mechanisms, processes and functional roles",
+        "Neurological effects of cancer — Regulation, interactions and system relationships",
+        "Neurological effects of cancer — Development, variation and contextual factors",
+        "Neurological effects of cancer — Methods of investigation and measurement",
+        "Neurological effects of cancer — Evidence, data interpretation and analysis",
+        "Neurological effects of cancer — Applications, case studies and practical contexts",
+        "Neurological effects of cancer — Limitations, challenges and unresolved questions",
+        "Neurological effects of cancer — Current research and emerging directions"
+      ],
+      "Neuroimaging and diagnostic pathology": [
+        "Neuroimaging and diagnostic pathology — Core concepts, terminology and scope",
+        "Neuroimaging and diagnostic pathology — Structures, components and classifications",
+        "Neuroimaging and diagnostic pathology — Mechanisms, processes and functional roles",
+        "Neuroimaging and diagnostic pathology — Regulation, interactions and system relationships",
+        "Neuroimaging and diagnostic pathology — Development, variation and contextual factors",
+        "Neuroimaging and diagnostic pathology — Methods of investigation and measurement",
+        "Neuroimaging and diagnostic pathology — Evidence, data interpretation and analysis",
+        "Neuroimaging and diagnostic pathology — Applications, case studies and practical contexts",
+        "Neuroimaging and diagnostic pathology — Limitations, challenges and unresolved questions",
+        "Neuroimaging and diagnostic pathology — Current research and emerging directions"
+      ],
+      "Multidisciplinary treatment and survivorship": [
+        "Multidisciplinary treatment and survivorship — Core concepts, terminology and scope",
+        "Multidisciplinary treatment and survivorship — Structures, components and classifications",
+        "Multidisciplinary treatment and survivorship — Mechanisms, processes and functional roles",
+        "Multidisciplinary treatment and survivorship — Regulation, interactions and system relationships",
+        "Multidisciplinary treatment and survivorship — Development, variation and contextual factors",
+        "Multidisciplinary treatment and survivorship — Methods of investigation and measurement",
+        "Multidisciplinary treatment and survivorship — Evidence, data interpretation and analysis",
+        "Multidisciplinary treatment and survivorship — Applications, case studies and practical contexts",
+        "Multidisciplinary treatment and survivorship — Limitations, challenges and unresolved questions",
+        "Multidisciplinary treatment and survivorship — Current research and emerging directions"
+      ]
+    },
+    "subject-core-neuroscience-neurodevelopment": {
+      "Early brain patterning": [
+        "Early brain patterning — Core concepts, terminology and scope",
+        "Early brain patterning — Structures, components and classifications",
+        "Early brain patterning — Mechanisms, processes and functional roles",
+        "Early brain patterning — Regulation, interactions and system relationships",
+        "Early brain patterning — Development, variation and contextual factors",
+        "Early brain patterning — Methods of investigation and measurement",
+        "Early brain patterning — Evidence, data interpretation and analysis",
+        "Early brain patterning — Applications, case studies and practical contexts",
+        "Early brain patterning — Limitations, challenges and unresolved questions",
+        "Early brain patterning — Current research and emerging directions"
+      ],
+      "Neural circuit formation": [
+        "Neural circuit formation — Core concepts, terminology and scope",
+        "Neural circuit formation — Structures, components and classifications",
+        "Neural circuit formation — Mechanisms, processes and functional roles",
+        "Neural circuit formation — Regulation, interactions and system relationships",
+        "Neural circuit formation — Development, variation and contextual factors",
+        "Neural circuit formation — Methods of investigation and measurement",
+        "Neural circuit formation — Evidence, data interpretation and analysis",
+        "Neural circuit formation — Applications, case studies and practical contexts",
+        "Neural circuit formation — Limitations, challenges and unresolved questions",
+        "Neural circuit formation — Current research and emerging directions"
+      ],
+      "Language and cognitive development": [
+        "Language and cognitive development — Core concepts, terminology and scope",
+        "Language and cognitive development — Structures, components and classifications",
+        "Language and cognitive development — Mechanisms, processes and functional roles",
+        "Language and cognitive development — Regulation, interactions and system relationships",
+        "Language and cognitive development — Development, variation and contextual factors",
+        "Language and cognitive development — Methods of investigation and measurement",
+        "Language and cognitive development — Evidence, data interpretation and analysis",
+        "Language and cognitive development — Applications, case studies and practical contexts",
+        "Language and cognitive development — Limitations, challenges and unresolved questions",
+        "Language and cognitive development — Current research and emerging directions"
+      ],
+      "Adolescent brain maturation": [
+        "Adolescent brain maturation — Core concepts, terminology and scope",
+        "Adolescent brain maturation — Structures, components and classifications",
+        "Adolescent brain maturation — Mechanisms, processes and functional roles",
+        "Adolescent brain maturation — Regulation, interactions and system relationships",
+        "Adolescent brain maturation — Development, variation and contextual factors",
+        "Adolescent brain maturation — Methods of investigation and measurement",
+        "Adolescent brain maturation — Evidence, data interpretation and analysis",
+        "Adolescent brain maturation — Applications, case studies and practical contexts",
+        "Adolescent brain maturation — Limitations, challenges and unresolved questions",
+        "Adolescent brain maturation — Current research and emerging directions"
+      ],
+      "Neurodevelopmental conditions": [
+        "Neurodevelopmental conditions — Core concepts, terminology and scope",
+        "Neurodevelopmental conditions — Structures, components and classifications",
+        "Neurodevelopmental conditions — Mechanisms, processes and functional roles",
+        "Neurodevelopmental conditions — Regulation, interactions and system relationships",
+        "Neurodevelopmental conditions — Development, variation and contextual factors",
+        "Neurodevelopmental conditions — Methods of investigation and measurement",
+        "Neurodevelopmental conditions — Evidence, data interpretation and analysis",
+        "Neurodevelopmental conditions — Applications, case studies and practical contexts",
+        "Neurodevelopmental conditions — Limitations, challenges and unresolved questions",
+        "Neurodevelopmental conditions — Current research and emerging directions"
+      ],
+      "Developmental assessment and support": [
+        "Developmental assessment and support — Core concepts, terminology and scope",
+        "Developmental assessment and support — Structures, components and classifications",
+        "Developmental assessment and support — Mechanisms, processes and functional roles",
+        "Developmental assessment and support — Regulation, interactions and system relationships",
+        "Developmental assessment and support — Development, variation and contextual factors",
+        "Developmental assessment and support — Methods of investigation and measurement",
+        "Developmental assessment and support — Evidence, data interpretation and analysis",
+        "Developmental assessment and support — Applications, case studies and practical contexts",
+        "Developmental assessment and support — Limitations, challenges and unresolved questions",
+        "Developmental assessment and support — Current research and emerging directions"
+      ]
+    },
+    "subject-core-neuroscience-neurodegeneration": {
+      "Mechanisms of neuronal vulnerability": [
+        "Mechanisms of neuronal vulnerability — Core concepts, terminology and scope",
+        "Mechanisms of neuronal vulnerability — Structures, components and classifications",
+        "Mechanisms of neuronal vulnerability — Mechanisms, processes and functional roles",
+        "Mechanisms of neuronal vulnerability — Regulation, interactions and system relationships",
+        "Mechanisms of neuronal vulnerability — Development, variation and contextual factors",
+        "Mechanisms of neuronal vulnerability — Methods of investigation and measurement",
+        "Mechanisms of neuronal vulnerability — Evidence, data interpretation and analysis",
+        "Mechanisms of neuronal vulnerability — Applications, case studies and practical contexts",
+        "Mechanisms of neuronal vulnerability — Limitations, challenges and unresolved questions",
+        "Mechanisms of neuronal vulnerability — Current research and emerging directions"
+      ],
+      "Protein aggregation and clearance": [
+        "Protein aggregation and clearance — Core concepts, terminology and scope",
+        "Protein aggregation and clearance — Structures, components and classifications",
+        "Protein aggregation and clearance — Mechanisms, processes and functional roles",
+        "Protein aggregation and clearance — Regulation, interactions and system relationships",
+        "Protein aggregation and clearance — Development, variation and contextual factors",
+        "Protein aggregation and clearance — Methods of investigation and measurement",
+        "Protein aggregation and clearance — Evidence, data interpretation and analysis",
+        "Protein aggregation and clearance — Applications, case studies and practical contexts",
+        "Protein aggregation and clearance — Limitations, challenges and unresolved questions",
+        "Protein aggregation and clearance — Current research and emerging directions"
+      ],
+      "Mitochondrial and metabolic dysfunction": [
+        "Mitochondrial and metabolic dysfunction — Core concepts, terminology and scope",
+        "Mitochondrial and metabolic dysfunction — Structures, components and classifications",
+        "Mitochondrial and metabolic dysfunction — Mechanisms, processes and functional roles",
+        "Mitochondrial and metabolic dysfunction — Regulation, interactions and system relationships",
+        "Mitochondrial and metabolic dysfunction — Development, variation and contextual factors",
+        "Mitochondrial and metabolic dysfunction — Methods of investigation and measurement",
+        "Mitochondrial and metabolic dysfunction — Evidence, data interpretation and analysis",
+        "Mitochondrial and metabolic dysfunction — Applications, case studies and practical contexts",
+        "Mitochondrial and metabolic dysfunction — Limitations, challenges and unresolved questions",
+        "Mitochondrial and metabolic dysfunction — Current research and emerging directions"
+      ],
+      "Neuroinflammation in degeneration": [
+        "Neuroinflammation in degeneration — Core concepts, terminology and scope",
+        "Neuroinflammation in degeneration — Structures, components and classifications",
+        "Neuroinflammation in degeneration — Mechanisms, processes and functional roles",
+        "Neuroinflammation in degeneration — Regulation, interactions and system relationships",
+        "Neuroinflammation in degeneration — Development, variation and contextual factors",
+        "Neuroinflammation in degeneration — Methods of investigation and measurement",
+        "Neuroinflammation in degeneration — Evidence, data interpretation and analysis",
+        "Neuroinflammation in degeneration — Applications, case studies and practical contexts",
+        "Neuroinflammation in degeneration — Limitations, challenges and unresolved questions",
+        "Neuroinflammation in degeneration — Current research and emerging directions"
+      ],
+      "Major neurodegenerative syndromes": [
+        "Major neurodegenerative syndromes — Core concepts, terminology and scope",
+        "Major neurodegenerative syndromes — Structures, components and classifications",
+        "Major neurodegenerative syndromes — Mechanisms, processes and functional roles",
+        "Major neurodegenerative syndromes — Regulation, interactions and system relationships",
+        "Major neurodegenerative syndromes — Development, variation and contextual factors",
+        "Major neurodegenerative syndromes — Methods of investigation and measurement",
+        "Major neurodegenerative syndromes — Evidence, data interpretation and analysis",
+        "Major neurodegenerative syndromes — Applications, case studies and practical contexts",
+        "Major neurodegenerative syndromes — Limitations, challenges and unresolved questions",
+        "Major neurodegenerative syndromes — Current research and emerging directions"
+      ],
+      "Neuroprotection and disease biomarkers": [
+        "Neuroprotection and disease biomarkers — Core concepts, terminology and scope",
+        "Neuroprotection and disease biomarkers — Structures, components and classifications",
+        "Neuroprotection and disease biomarkers — Mechanisms, processes and functional roles",
+        "Neuroprotection and disease biomarkers — Regulation, interactions and system relationships",
+        "Neuroprotection and disease biomarkers — Development, variation and contextual factors",
+        "Neuroprotection and disease biomarkers — Methods of investigation and measurement",
+        "Neuroprotection and disease biomarkers — Evidence, data interpretation and analysis",
+        "Neuroprotection and disease biomarkers — Applications, case studies and practical contexts",
+        "Neuroprotection and disease biomarkers — Limitations, challenges and unresolved questions",
+        "Neuroprotection and disease biomarkers — Current research and emerging directions"
+      ]
+    },
+    "subject-core-neuroscience-neurogenesis": {
+      "Neural stem and progenitor cells": [
+        "Neural stem and progenitor cells — Core concepts, terminology and scope",
+        "Neural stem and progenitor cells — Structures, components and classifications",
+        "Neural stem and progenitor cells — Mechanisms, processes and functional roles",
+        "Neural stem and progenitor cells — Regulation, interactions and system relationships",
+        "Neural stem and progenitor cells — Development, variation and contextual factors",
+        "Neural stem and progenitor cells — Methods of investigation and measurement",
+        "Neural stem and progenitor cells — Evidence, data interpretation and analysis",
+        "Neural stem and progenitor cells — Applications, case studies and practical contexts",
+        "Neural stem and progenitor cells — Limitations, challenges and unresolved questions",
+        "Neural stem and progenitor cells — Current research and emerging directions"
+      ],
+      "Embryonic neurogenesis": [
+        "Embryonic neurogenesis — Core concepts, terminology and scope",
+        "Embryonic neurogenesis — Structures, components and classifications",
+        "Embryonic neurogenesis — Mechanisms, processes and functional roles",
+        "Embryonic neurogenesis — Regulation, interactions and system relationships",
+        "Embryonic neurogenesis — Development, variation and contextual factors",
+        "Embryonic neurogenesis — Methods of investigation and measurement",
+        "Embryonic neurogenesis — Evidence, data interpretation and analysis",
+        "Embryonic neurogenesis — Applications, case studies and practical contexts",
+        "Embryonic neurogenesis — Limitations, challenges and unresolved questions",
+        "Embryonic neurogenesis — Current research and emerging directions"
+      ],
+      "Adult neurogenesis": [
+        "Adult neurogenesis — Core concepts, terminology and scope",
+        "Adult neurogenesis — Structures, components and classifications",
+        "Adult neurogenesis — Mechanisms, processes and functional roles",
+        "Adult neurogenesis — Regulation, interactions and system relationships",
+        "Adult neurogenesis — Development, variation and contextual factors",
+        "Adult neurogenesis — Methods of investigation and measurement",
+        "Adult neurogenesis — Evidence, data interpretation and analysis",
+        "Adult neurogenesis — Applications, case studies and practical contexts",
+        "Adult neurogenesis — Limitations, challenges and unresolved questions",
+        "Adult neurogenesis — Current research and emerging directions"
+      ],
+      "Niche signals and cell fate": [
+        "Niche signals and cell fate — Core concepts, terminology and scope",
+        "Niche signals and cell fate — Structures, components and classifications",
+        "Niche signals and cell fate — Mechanisms, processes and functional roles",
+        "Niche signals and cell fate — Regulation, interactions and system relationships",
+        "Niche signals and cell fate — Development, variation and contextual factors",
+        "Niche signals and cell fate — Methods of investigation and measurement",
+        "Niche signals and cell fate — Evidence, data interpretation and analysis",
+        "Niche signals and cell fate — Applications, case studies and practical contexts",
+        "Niche signals and cell fate — Limitations, challenges and unresolved questions",
+        "Niche signals and cell fate — Current research and emerging directions"
+      ],
+      "Migration and neuronal integration": [
+        "Migration and neuronal integration — Core concepts, terminology and scope",
+        "Migration and neuronal integration — Structures, components and classifications",
+        "Migration and neuronal integration — Mechanisms, processes and functional roles",
+        "Migration and neuronal integration — Regulation, interactions and system relationships",
+        "Migration and neuronal integration — Development, variation and contextual factors",
+        "Migration and neuronal integration — Methods of investigation and measurement",
+        "Migration and neuronal integration — Evidence, data interpretation and analysis",
+        "Migration and neuronal integration — Applications, case studies and practical contexts",
+        "Migration and neuronal integration — Limitations, challenges and unresolved questions",
+        "Migration and neuronal integration — Current research and emerging directions"
+      ],
+      "Neurogenesis research methods": [
+        "Neurogenesis research methods — Core concepts, terminology and scope",
+        "Neurogenesis research methods — Structures, components and classifications",
+        "Neurogenesis research methods — Mechanisms, processes and functional roles",
+        "Neurogenesis research methods — Regulation, interactions and system relationships",
+        "Neurogenesis research methods — Development, variation and contextual factors",
+        "Neurogenesis research methods — Methods of investigation and measurement",
+        "Neurogenesis research methods — Evidence, data interpretation and analysis",
+        "Neurogenesis research methods — Applications, case studies and practical contexts",
+        "Neurogenesis research methods — Limitations, challenges and unresolved questions",
+        "Neurogenesis research methods — Current research and emerging directions"
+      ]
+    },
+    "subject-core-neuroscience-neuroplasticity": {
+      "Synaptic strengthening and weakening": [
+        "Synaptic strengthening and weakening — Core concepts, terminology and scope",
+        "Synaptic strengthening and weakening — Structures, components and classifications",
+        "Synaptic strengthening and weakening — Mechanisms, processes and functional roles",
+        "Synaptic strengthening and weakening — Regulation, interactions and system relationships",
+        "Synaptic strengthening and weakening — Development, variation and contextual factors",
+        "Synaptic strengthening and weakening — Methods of investigation and measurement",
+        "Synaptic strengthening and weakening — Evidence, data interpretation and analysis",
+        "Synaptic strengthening and weakening — Applications, case studies and practical contexts",
+        "Synaptic strengthening and weakening — Limitations, challenges and unresolved questions",
+        "Synaptic strengthening and weakening — Current research and emerging directions"
+      ],
+      "Structural plasticity": [
+        "Structural plasticity — Core concepts, terminology and scope",
+        "Structural plasticity — Structures, components and classifications",
+        "Structural plasticity — Mechanisms, processes and functional roles",
+        "Structural plasticity — Regulation, interactions and system relationships",
+        "Structural plasticity — Development, variation and contextual factors",
+        "Structural plasticity — Methods of investigation and measurement",
+        "Structural plasticity — Evidence, data interpretation and analysis",
+        "Structural plasticity — Applications, case studies and practical contexts",
+        "Structural plasticity — Limitations, challenges and unresolved questions",
+        "Structural plasticity — Current research and emerging directions"
+      ],
+      "Experience-dependent circuit change": [
+        "Experience-dependent circuit change — Core concepts, terminology and scope",
+        "Experience-dependent circuit change — Structures, components and classifications",
+        "Experience-dependent circuit change — Mechanisms, processes and functional roles",
+        "Experience-dependent circuit change — Regulation, interactions and system relationships",
+        "Experience-dependent circuit change — Development, variation and contextual factors",
+        "Experience-dependent circuit change — Methods of investigation and measurement",
+        "Experience-dependent circuit change — Evidence, data interpretation and analysis",
+        "Experience-dependent circuit change — Applications, case studies and practical contexts",
+        "Experience-dependent circuit change — Limitations, challenges and unresolved questions",
+        "Experience-dependent circuit change — Current research and emerging directions"
+      ],
+      "Plasticity across development and aging": [
+        "Plasticity across development and aging — Core concepts, terminology and scope",
+        "Plasticity across development and aging — Structures, components and classifications",
+        "Plasticity across development and aging — Mechanisms, processes and functional roles",
+        "Plasticity across development and aging — Regulation, interactions and system relationships",
+        "Plasticity across development and aging — Development, variation and contextual factors",
+        "Plasticity across development and aging — Methods of investigation and measurement",
+        "Plasticity across development and aging — Evidence, data interpretation and analysis",
+        "Plasticity across development and aging — Applications, case studies and practical contexts",
+        "Plasticity across development and aging — Limitations, challenges and unresolved questions",
+        "Plasticity across development and aging — Current research and emerging directions"
+      ],
+      "Recovery after neural injury": [
+        "Recovery after neural injury — Core concepts, terminology and scope",
+        "Recovery after neural injury — Structures, components and classifications",
+        "Recovery after neural injury — Mechanisms, processes and functional roles",
+        "Recovery after neural injury — Regulation, interactions and system relationships",
+        "Recovery after neural injury — Development, variation and contextual factors",
+        "Recovery after neural injury — Methods of investigation and measurement",
+        "Recovery after neural injury — Evidence, data interpretation and analysis",
+        "Recovery after neural injury — Applications, case studies and practical contexts",
+        "Recovery after neural injury — Limitations, challenges and unresolved questions",
+        "Recovery after neural injury — Current research and emerging directions"
+      ],
+      "Plasticity limits and maladaptation": [
+        "Plasticity limits and maladaptation — Core concepts, terminology and scope",
+        "Plasticity limits and maladaptation — Structures, components and classifications",
+        "Plasticity limits and maladaptation — Mechanisms, processes and functional roles",
+        "Plasticity limits and maladaptation — Regulation, interactions and system relationships",
+        "Plasticity limits and maladaptation — Development, variation and contextual factors",
+        "Plasticity limits and maladaptation — Methods of investigation and measurement",
+        "Plasticity limits and maladaptation — Evidence, data interpretation and analysis",
+        "Plasticity limits and maladaptation — Applications, case studies and practical contexts",
+        "Plasticity limits and maladaptation — Limitations, challenges and unresolved questions",
+        "Plasticity limits and maladaptation — Current research and emerging directions"
+      ]
+    },
+    "subject-core-neuroscience-neuroinformatics": {
+      "Neural data standards and repositories": [
+        "Neural data standards and repositories — Core concepts, terminology and scope",
+        "Neural data standards and repositories — Structures, components and classifications",
+        "Neural data standards and repositories — Mechanisms, processes and functional roles",
+        "Neural data standards and repositories — Regulation, interactions and system relationships",
+        "Neural data standards and repositories — Development, variation and contextual factors",
+        "Neural data standards and repositories — Methods of investigation and measurement",
+        "Neural data standards and repositories — Evidence, data interpretation and analysis",
+        "Neural data standards and repositories — Applications, case studies and practical contexts",
+        "Neural data standards and repositories — Limitations, challenges and unresolved questions",
+        "Neural data standards and repositories — Current research and emerging directions"
+      ],
+      "Neuroimaging data processing": [
+        "Neuroimaging data processing — Core concepts, terminology and scope",
+        "Neuroimaging data processing — Structures, components and classifications",
+        "Neuroimaging data processing — Mechanisms, processes and functional roles",
+        "Neuroimaging data processing — Regulation, interactions and system relationships",
+        "Neuroimaging data processing — Development, variation and contextual factors",
+        "Neuroimaging data processing — Methods of investigation and measurement",
+        "Neuroimaging data processing — Evidence, data interpretation and analysis",
+        "Neuroimaging data processing — Applications, case studies and practical contexts",
+        "Neuroimaging data processing — Limitations, challenges and unresolved questions",
+        "Neuroimaging data processing — Current research and emerging directions"
+      ],
+      "Electrophysiology data analysis": [
+        "Electrophysiology data analysis — Core concepts, terminology and scope",
+        "Electrophysiology data analysis — Structures, components and classifications",
+        "Electrophysiology data analysis — Mechanisms, processes and functional roles",
+        "Electrophysiology data analysis — Regulation, interactions and system relationships",
+        "Electrophysiology data analysis — Development, variation and contextual factors",
+        "Electrophysiology data analysis — Methods of investigation and measurement",
+        "Electrophysiology data analysis — Evidence, data interpretation and analysis",
+        "Electrophysiology data analysis — Applications, case studies and practical contexts",
+        "Electrophysiology data analysis — Limitations, challenges and unresolved questions",
+        "Electrophysiology data analysis — Current research and emerging directions"
+      ],
+      "Brain atlases and connectomics": [
+        "Brain atlases and connectomics — Core concepts, terminology and scope",
+        "Brain atlases and connectomics — Structures, components and classifications",
+        "Brain atlases and connectomics — Mechanisms, processes and functional roles",
+        "Brain atlases and connectomics — Regulation, interactions and system relationships",
+        "Brain atlases and connectomics — Development, variation and contextual factors",
+        "Brain atlases and connectomics — Methods of investigation and measurement",
+        "Brain atlases and connectomics — Evidence, data interpretation and analysis",
+        "Brain atlases and connectomics — Applications, case studies and practical contexts",
+        "Brain atlases and connectomics — Limitations, challenges and unresolved questions",
+        "Brain atlases and connectomics — Current research and emerging directions"
+      ],
+      "Multimodal data integration": [
+        "Multimodal data integration — Core concepts, terminology and scope",
+        "Multimodal data integration — Structures, components and classifications",
+        "Multimodal data integration — Mechanisms, processes and functional roles",
+        "Multimodal data integration — Regulation, interactions and system relationships",
+        "Multimodal data integration — Development, variation and contextual factors",
+        "Multimodal data integration — Methods of investigation and measurement",
+        "Multimodal data integration — Evidence, data interpretation and analysis",
+        "Multimodal data integration — Applications, case studies and practical contexts",
+        "Multimodal data integration — Limitations, challenges and unresolved questions",
+        "Multimodal data integration — Current research and emerging directions"
+      ],
+      "Open neuroscience and reproducibility": [
+        "Open neuroscience and reproducibility — Core concepts, terminology and scope",
+        "Open neuroscience and reproducibility — Structures, components and classifications",
+        "Open neuroscience and reproducibility — Mechanisms, processes and functional roles",
+        "Open neuroscience and reproducibility — Regulation, interactions and system relationships",
+        "Open neuroscience and reproducibility — Development, variation and contextual factors",
+        "Open neuroscience and reproducibility — Methods of investigation and measurement",
+        "Open neuroscience and reproducibility — Evidence, data interpretation and analysis",
+        "Open neuroscience and reproducibility — Applications, case studies and practical contexts",
+        "Open neuroscience and reproducibility — Limitations, challenges and unresolved questions",
+        "Open neuroscience and reproducibility — Current research and emerging directions"
+      ]
+    },
+    "subject-core-neuroscience-neurolinguistics": {
+      "Neural organization of language": [
+        "Neural organization of language — Core concepts, terminology and scope",
+        "Neural organization of language — Structures, components and classifications",
+        "Neural organization of language — Mechanisms, processes and functional roles",
+        "Neural organization of language — Regulation, interactions and system relationships",
+        "Neural organization of language — Development, variation and contextual factors",
+        "Neural organization of language — Methods of investigation and measurement",
+        "Neural organization of language — Evidence, data interpretation and analysis",
+        "Neural organization of language — Applications, case studies and practical contexts",
+        "Neural organization of language — Limitations, challenges and unresolved questions",
+        "Neural organization of language — Current research and emerging directions"
+      ],
+      "Speech perception and production": [
+        "Speech perception and production — Core concepts, terminology and scope",
+        "Speech perception and production — Structures, components and classifications",
+        "Speech perception and production — Mechanisms, processes and functional roles",
+        "Speech perception and production — Regulation, interactions and system relationships",
+        "Speech perception and production — Development, variation and contextual factors",
+        "Speech perception and production — Methods of investigation and measurement",
+        "Speech perception and production — Evidence, data interpretation and analysis",
+        "Speech perception and production — Applications, case studies and practical contexts",
+        "Speech perception and production — Limitations, challenges and unresolved questions",
+        "Speech perception and production — Current research and emerging directions"
+      ],
+      "Reading and writing networks": [
+        "Reading and writing networks — Core concepts, terminology and scope",
+        "Reading and writing networks — Structures, components and classifications",
+        "Reading and writing networks — Mechanisms, processes and functional roles",
+        "Reading and writing networks — Regulation, interactions and system relationships",
+        "Reading and writing networks — Development, variation and contextual factors",
+        "Reading and writing networks — Methods of investigation and measurement",
+        "Reading and writing networks — Evidence, data interpretation and analysis",
+        "Reading and writing networks — Applications, case studies and practical contexts",
+        "Reading and writing networks — Limitations, challenges and unresolved questions",
+        "Reading and writing networks — Current research and emerging directions"
+      ],
+      "Bilingualism and multilingual processing": [
+        "Bilingualism and multilingual processing — Core concepts, terminology and scope",
+        "Bilingualism and multilingual processing — Structures, components and classifications",
+        "Bilingualism and multilingual processing — Mechanisms, processes and functional roles",
+        "Bilingualism and multilingual processing — Regulation, interactions and system relationships",
+        "Bilingualism and multilingual processing — Development, variation and contextual factors",
+        "Bilingualism and multilingual processing — Methods of investigation and measurement",
+        "Bilingualism and multilingual processing — Evidence, data interpretation and analysis",
+        "Bilingualism and multilingual processing — Applications, case studies and practical contexts",
+        "Bilingualism and multilingual processing — Limitations, challenges and unresolved questions",
+        "Bilingualism and multilingual processing — Current research and emerging directions"
+      ],
+      "Language development and disorders": [
+        "Language development and disorders — Core concepts, terminology and scope",
+        "Language development and disorders — Structures, components and classifications",
+        "Language development and disorders — Mechanisms, processes and functional roles",
+        "Language development and disorders — Regulation, interactions and system relationships",
+        "Language development and disorders — Development, variation and contextual factors",
+        "Language development and disorders — Methods of investigation and measurement",
+        "Language development and disorders — Evidence, data interpretation and analysis",
+        "Language development and disorders — Applications, case studies and practical contexts",
+        "Language development and disorders — Limitations, challenges and unresolved questions",
+        "Language development and disorders — Current research and emerging directions"
+      ],
+      "Neurolinguistic assessment methods": [
+        "Neurolinguistic assessment methods — Core concepts, terminology and scope",
+        "Neurolinguistic assessment methods — Structures, components and classifications",
+        "Neurolinguistic assessment methods — Mechanisms, processes and functional roles",
+        "Neurolinguistic assessment methods — Regulation, interactions and system relationships",
+        "Neurolinguistic assessment methods — Development, variation and contextual factors",
+        "Neurolinguistic assessment methods — Methods of investigation and measurement",
+        "Neurolinguistic assessment methods — Evidence, data interpretation and analysis",
+        "Neurolinguistic assessment methods — Applications, case studies and practical contexts",
+        "Neurolinguistic assessment methods — Limitations, challenges and unresolved questions",
+        "Neurolinguistic assessment methods — Current research and emerging directions"
+      ]
+    },
+    "subject-core-neuroscience-computational-psychiatry": {
+      "Computational models of symptoms": [
+        "Computational models of symptoms — Core concepts, terminology and scope",
+        "Computational models of symptoms — Structures, components and classifications",
+        "Computational models of symptoms — Mechanisms, processes and functional roles",
+        "Computational models of symptoms — Regulation, interactions and system relationships",
+        "Computational models of symptoms — Development, variation and contextual factors",
+        "Computational models of symptoms — Methods of investigation and measurement",
+        "Computational models of symptoms — Evidence, data interpretation and analysis",
+        "Computational models of symptoms — Applications, case studies and practical contexts",
+        "Computational models of symptoms — Limitations, challenges and unresolved questions",
+        "Computational models of symptoms — Current research and emerging directions"
+      ],
+      "Reinforcement learning and decision processes": [
+        "Reinforcement learning and decision processes — Core concepts, terminology and scope",
+        "Reinforcement learning and decision processes — Structures, components and classifications",
+        "Reinforcement learning and decision processes — Mechanisms, processes and functional roles",
+        "Reinforcement learning and decision processes — Regulation, interactions and system relationships",
+        "Reinforcement learning and decision processes — Development, variation and contextual factors",
+        "Reinforcement learning and decision processes — Methods of investigation and measurement",
+        "Reinforcement learning and decision processes — Evidence, data interpretation and analysis",
+        "Reinforcement learning and decision processes — Applications, case studies and practical contexts",
+        "Reinforcement learning and decision processes — Limitations, challenges and unresolved questions",
+        "Reinforcement learning and decision processes — Current research and emerging directions"
+      ],
+      "Bayesian models of perception and belief": [
+        "Bayesian models of perception and belief — Core concepts, terminology and scope",
+        "Bayesian models of perception and belief — Structures, components and classifications",
+        "Bayesian models of perception and belief — Mechanisms, processes and functional roles",
+        "Bayesian models of perception and belief — Regulation, interactions and system relationships",
+        "Bayesian models of perception and belief — Development, variation and contextual factors",
+        "Bayesian models of perception and belief — Methods of investigation and measurement",
+        "Bayesian models of perception and belief — Evidence, data interpretation and analysis",
+        "Bayesian models of perception and belief — Applications, case studies and practical contexts",
+        "Bayesian models of perception and belief — Limitations, challenges and unresolved questions",
+        "Bayesian models of perception and belief — Current research and emerging directions"
+      ],
+      "Computational biomarkers": [
+        "Computational biomarkers — Core concepts, terminology and scope",
+        "Computational biomarkers — Structures, components and classifications",
+        "Computational biomarkers — Mechanisms, processes and functional roles",
+        "Computational biomarkers — Regulation, interactions and system relationships",
+        "Computational biomarkers — Development, variation and contextual factors",
+        "Computational biomarkers — Methods of investigation and measurement",
+        "Computational biomarkers — Evidence, data interpretation and analysis",
+        "Computational biomarkers — Applications, case studies and practical contexts",
+        "Computational biomarkers — Limitations, challenges and unresolved questions",
+        "Computational biomarkers — Current research and emerging directions"
+      ],
+      "Model-based clinical research": [
+        "Model-based clinical research — Core concepts, terminology and scope",
+        "Model-based clinical research — Structures, components and classifications",
+        "Model-based clinical research — Mechanisms, processes and functional roles",
+        "Model-based clinical research — Regulation, interactions and system relationships",
+        "Model-based clinical research — Development, variation and contextual factors",
+        "Model-based clinical research — Methods of investigation and measurement",
+        "Model-based clinical research — Evidence, data interpretation and analysis",
+        "Model-based clinical research — Applications, case studies and practical contexts",
+        "Model-based clinical research — Limitations, challenges and unresolved questions",
+        "Model-based clinical research — Current research and emerging directions"
+      ],
+      "Ethics and limits of predictive models": [
+        "Ethics and limits of predictive models — Core concepts, terminology and scope",
+        "Ethics and limits of predictive models — Structures, components and classifications",
+        "Ethics and limits of predictive models — Mechanisms, processes and functional roles",
+        "Ethics and limits of predictive models — Regulation, interactions and system relationships",
+        "Ethics and limits of predictive models — Development, variation and contextual factors",
+        "Ethics and limits of predictive models — Methods of investigation and measurement",
+        "Ethics and limits of predictive models — Evidence, data interpretation and analysis",
+        "Ethics and limits of predictive models — Applications, case studies and practical contexts",
+        "Ethics and limits of predictive models — Limitations, challenges and unresolved questions",
+        "Ethics and limits of predictive models — Current research and emerging directions"
+      ]
+    },
+    "subject-core-neuroscience-cognitive-neurology": {
+      "Clinical assessment of cognition": [
+        "Clinical assessment of cognition — Core concepts, terminology and scope",
+        "Clinical assessment of cognition — Structures, components and classifications",
+        "Clinical assessment of cognition — Mechanisms, processes and functional roles",
+        "Clinical assessment of cognition — Regulation, interactions and system relationships",
+        "Clinical assessment of cognition — Development, variation and contextual factors",
+        "Clinical assessment of cognition — Methods of investigation and measurement",
+        "Clinical assessment of cognition — Evidence, data interpretation and analysis",
+        "Clinical assessment of cognition — Applications, case studies and practical contexts",
+        "Clinical assessment of cognition — Limitations, challenges and unresolved questions",
+        "Clinical assessment of cognition — Current research and emerging directions"
+      ],
+      "Memory and language syndromes": [
+        "Memory and language syndromes — Core concepts, terminology and scope",
+        "Memory and language syndromes — Structures, components and classifications",
+        "Memory and language syndromes — Mechanisms, processes and functional roles",
+        "Memory and language syndromes — Regulation, interactions and system relationships",
+        "Memory and language syndromes — Development, variation and contextual factors",
+        "Memory and language syndromes — Methods of investigation and measurement",
+        "Memory and language syndromes — Evidence, data interpretation and analysis",
+        "Memory and language syndromes — Applications, case studies and practical contexts",
+        "Memory and language syndromes — Limitations, challenges and unresolved questions",
+        "Memory and language syndromes — Current research and emerging directions"
       ]
     }
   }
