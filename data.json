@@ -1,0 +1,203 @@
+{
+  "platform": {
+    "name": "PELDRA",
+    "version": "1.0.0",
+    "description": "Platform for Education, Learning, Development, Research & Achievement"
+  },
+  "catalog": [
+    {
+      "coreSubject": "Natural and Formal Sciences",
+      "subjects": [
+        {
+          "name": "Mathematics",
+          "coreTopics": [
+            {
+              "name": "Algebra",
+              "topics": [
+                {
+                  "name": "Linear Equations",
+                  "lessons": [
+                    {
+                      "title": "Introduction to Linear Equations",
+                      "description": "Understand variables, constants, expressions, and equations."
+                    },
+                    {
+                      "title": "Solving Linear Equations",
+                      "description": "Learn how to solve equations using inverse operations."
+                    }
+                  ]
+                },
+                {
+                  "name": "Linear Inequalities",
+                  "lessons": [
+                    {
+                      "title": "Introduction to Linear Inequalities",
+                      "description": "Understand inequality symbols and their meaning."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Geometry",
+              "topics": [
+                {
+                  "name": "Basic Geometric Concepts",
+                  "lessons": [
+                    {
+                      "title": "Points, Lines, and Planes",
+                      "description": "Explore the fundamental objects of geometry."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Physics",
+          "coreTopics": [
+            {
+              "name": "Mechanics",
+              "topics": [
+                {
+                  "name": "Motion",
+                  "lessons": [
+                    {
+                      "title": "Introduction to Motion",
+                      "description": "Understand position, distance, displacement, speed, and velocity."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Chemistry",
+          "coreTopics": [
+            {
+              "name": "Atomic Structure",
+              "topics": [
+                {
+                  "name": "Atoms and Subatomic Particles",
+                  "lessons": [
+                    {
+                      "title": "Introduction to Atomic Structure",
+                      "description": "Learn about protons, neutrons, and electrons."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Biology",
+          "coreTopics": [
+            {
+              "name": "Cell Biology",
+              "topics": [
+                {
+                  "name": "Cell Structure",
+                  "lessons": [
+                    {
+                      "title": "Introduction to Cells",
+                      "description": "Understand cells as the basic units of life."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "coreSubject": "Computing, Engineering and Technology",
+      "subjects": [
+        {
+          "name": "Computer Science",
+          "coreTopics": [
+            {
+              "name": "Programming",
+              "topics": [
+                {
+                  "name": "Programming Fundamentals",
+                  "lessons": [
+                    {
+                      "title": "Introduction to Programming",
+                      "description": "Understand algorithms, instructions, and basic programming concepts."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Information Technology",
+          "coreTopics": [
+            {
+              "name": "Computer Systems",
+              "topics": [
+                {
+                  "name": "Computer Hardware",
+                  "lessons": [
+                    {
+                      "title": "Introduction to Computer Hardware",
+                      "description": "Explore the main physical components of a computer."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "coreSubject": "Humanities, Languages and Philosophy",
+      "subjects": [
+        {
+          "name": "History",
+          "coreTopics": [
+            {
+              "name": "World History",
+              "topics": [
+                {
+                  "name": "Ancient Civilizations",
+                  "lessons": [
+                    {
+                      "title": "Introduction to Ancient Civilizations",
+                      "description": "Explore early societies and their contributions."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Philosophy",
+          "coreTopics": [
+            {
+              "name": "Ethics",
+              "topics": [
+                {
+                  "name": "Moral Philosophy",
+                  "lessons": [
+                    {
+                      "title": "Introduction to Ethics",
+                      "description": "Explore moral questions, values, and ethical reasoning."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
