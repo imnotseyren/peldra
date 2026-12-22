@@ -125,3 +125,16 @@ A future conversation continuing PELDRA should read this file first, then fetch 
 - Total Core Topic groups in separate inventory: 39,680.
 - Core Topic inventory commit: `72e46a1bbd4a18081fcc4f127608ff7a3147cb3d`.
 - Important: 100% means every Subject has Core Topic entries; it does not mean every discipline's taxonomy is fully exhaustive or quality-reviewed. Continue with a discipline-specific refinement and duplicate/coverage audit before expanding Topics and Lessons.
+
+
+## Topic expansion — first curated batch
+- Date: 2026-12-22
+- Subject expanded: Mathematics (under Mathematics and Formal Sciences).
+- Core Topic groups covered: 18 (4 embedded groups plus 14 supplementary groups).
+- Curated Topic entries added to the separate inventory: 144 (8 per group).
+- Existing embedded Mathematics Topics retained: 8.
+- Expected Mathematics Topic total after runtime merge: 152; this count is based on exact-name deduplication against the embedded Mathematics groups.
+- New inventory: `topic-inventory.json`.
+- Application integration: `app.js` now loads the Topic inventory and merges its entries into matching Subject/Core Topic groups while preserving existing Topics and Lessons.
+- Commits: Topic inventory `01338fc40c816d467ba3acdc961ebea8162bf659`; application integration `fec514ff66f16af4e266317087cc200c8f67623d`.
+- No tests were run, in accordance with the project instruction.
