@@ -1,7 +1,7 @@
 {
   "system": "001",
   "title": "Universal Knowledge Master Catalog — Core Topic Inventory",
-  "coverage": "Curated first expansion batch for Immunology. Each Subject is expanded into distinct Core Topic groups; additional Core Subjects will be added in subsequent audited batches. Taxonomy cross-checks include UNESCO ISCED-F and OECD Frascati Fields of Science and Technology classifications.",
+  "coverage": "Curated expansion batches include Immunology, Neuroscience, and Physiology. Each Subject is expanded into distinct Core Topic groups; remaining Core Subjects continue through audited batches. Taxonomy cross-checks include UNESCO ISCED-F and OECD Frascati Fields of Science and Technology classifications.",
   "coreTopics": {
     "subject-core-immunology-innate-immunology": [
       "Physical and chemical barriers",
@@ -242,6 +242,486 @@
       "Immune checkpoints and anergy",
       "Tolerance in transplantation and pregnancy",
       "Tolerance restoration and therapeutic research"
+    ],
+    "subject-core-neuroscience-molecular-neuroscience": [
+      "Neuronal and glial molecular architecture",
+      "Neurotransmitters and neuromodulators",
+      "Molecular signaling pathways",
+      "Gene expression and epigenetic regulation",
+      "Synaptic proteins and plasticity",
+      "Molecular mechanisms of neurological disease"
+    ],
+    "subject-core-neuroscience-cellular-neuroscience": [
+      "Neuronal cell types and morphology",
+      "Glial cell biology",
+      "Membrane excitability",
+      "Synaptic transmission",
+      "Intracellular transport and metabolism",
+      "Cellular responses to injury"
+    ],
+    "subject-core-neuroscience-systems-neuroscience": [
+      "Neural circuits and connectivity",
+      "Sensory systems",
+      "Motor systems",
+      "Autonomic and homeostatic systems",
+      "Circuit development and plasticity",
+      "Systems-level neural measurement"
+    ],
+    "subject-core-neuroscience-cognitive-neuroscience": [
+      "Attention and executive control",
+      "Learning and memory",
+      "Language and communication",
+      "Perception and multisensory integration",
+      "Decision-making and reasoning",
+      "Cognitive development and aging"
+    ],
+    "subject-core-neuroscience-behavioral-neuroscience": [
+      "Neural bases of behavior",
+      "Motivation and reward",
+      "Emotion and stress",
+      "Sleep and biological rhythms",
+      "Social and reproductive behavior",
+      "Behavioral research methods"
+    ],
+    "subject-core-neuroscience-developmental-neuroscience": [
+      "Neural induction and patterning",
+      "Neuronal proliferation and migration",
+      "Axon guidance and synaptogenesis",
+      "Programmed cell death and refinement",
+      "Critical periods and maturation",
+      "Developmental disorders"
+    ],
+    "subject-core-neuroscience-computational-neuroscience": [
+      "Neural coding and information theory",
+      "Dynamical systems and neural models",
+      "Learning algorithms in neural circuits",
+      "Statistical analysis of neural data",
+      "Network models and simulation",
+      "Computational tools and reproducibility"
+    ],
+    "subject-core-neuroscience-clinical-neuroscience": [
+      "Neurological examination and localization",
+      "Clinical neurophysiology",
+      "Neuroimaging and biomarkers",
+      "Common neurological syndromes",
+      "Neurorehabilitation and recovery",
+      "Clinical research and translational care"
+    ],
+    "subject-core-neuroscience-neuroanatomy": [
+      "Gross organization of the nervous system",
+      "Cerebral cortex and subcortical structures",
+      "Brainstem and cranial nerves",
+      "Spinal cord and peripheral nerves",
+      "Vascular and meningeal anatomy",
+      "Functional pathways and neuroanatomical mapping"
+    ],
+    "subject-core-neuroscience-neurophysiology": [
+      "Resting potentials and action potentials",
+      "Synaptic physiology",
+      "Sensory and motor physiology",
+      "Autonomic neurophysiology",
+      "Electrophysiological recording",
+      "Neural adaptation and plasticity"
+    ],
+    "subject-core-neuroscience-neuropharmacology": [
+      "Neurotransmitter receptors and transporters",
+      "Drug action in neural circuits",
+      "Pharmacokinetics in the nervous system",
+      "Analgesics and anesthetic mechanisms",
+      "Psychotropic and neurological medicines",
+      "Neurotoxicity and therapeutic safety"
+    ],
+    "subject-core-neuroscience-neurogenetics": [
+      "Neural development genes",
+      "Genetic architecture of neurological traits",
+      "Inherited neurological disorders",
+      "Genetic regulation of neural function",
+      "Model organisms and functional genomics",
+      "Genetic counseling and ethical questions"
+    ],
+    "subject-core-neuroscience-affective-neuroscience": [
+      "Neural systems of emotion",
+      "Reward and reinforcement",
+      "Threat, fear, and stress responses",
+      "Mood regulation",
+      "Emotion and social cognition",
+      "Affective measurement and modeling"
+    ],
+    "subject-core-neuroscience-auditory-neuroscience": [
+      "Sound transmission and cochlear mechanics",
+      "Auditory transduction",
+      "Central auditory pathways",
+      "Sound localization and speech perception",
+      "Auditory development and plasticity",
+      "Hearing disorders and neural prostheses"
+    ],
+    "subject-core-neuroscience-visual-neuroscience": [
+      "Retinal structure and processing",
+      "Visual pathways",
+      "Cortical visual processing",
+      "Color, motion, and depth perception",
+      "Visual attention and eye movements",
+      "Visual development and disorders"
+    ],
+    "subject-core-neuroscience-motor-systems-neuroscience": [
+      "Motor cortex and descending pathways",
+      "Basal ganglia and movement selection",
+      "Cerebellar control and learning",
+      "Spinal motor circuits",
+      "Motor planning and coordination",
+      "Movement disorders and recovery"
+    ],
+    "subject-core-neuroscience-sensory-neuroscience": [
+      "Somatosensory receptors and pathways",
+      "Pain and temperature processing",
+      "Proprioception and body representation",
+      "Multisensory integration",
+      "Sensory coding and adaptation",
+      "Sensory loss and neural compensation"
+    ],
+    "subject-core-neuroscience-social-neuroscience": [
+      "Social perception and cognition",
+      "Empathy and mental-state inference",
+      "Social reward and decision-making",
+      "Attachment and social development",
+      "Group behavior and neural processes",
+      "Social neuroscience methods and ethics"
+    ],
+    "subject-core-neuroscience-neuroendocrinology": [
+      "Hypothalamic control systems",
+      "Neuroendocrine signaling",
+      "Stress-axis regulation",
+      "Reproductive neuroendocrinology",
+      "Circadian and metabolic regulation",
+      "Neuroendocrine disorders"
+    ],
+    "subject-core-neuroscience-neuroimmunology": [
+      "Neural-immune communication",
+      "Microglia and astrocyte immune roles",
+      "Neuroinflammation and repair",
+      "Blood-brain barrier function",
+      "Autoimmune and infectious neurobiology",
+      "Neuroimmune biomarkers and therapies"
+    ],
+    "subject-core-neuroscience-neuro-oncology": [
+      "Tumor biology in the nervous system",
+      "Molecular classification of brain tumors",
+      "Tumor microenvironment and immunity",
+      "Neurological effects of cancer",
+      "Neuroimaging and diagnostic pathology",
+      "Multidisciplinary treatment and survivorship"
+    ],
+    "subject-core-neuroscience-neurodevelopment": [
+      "Early brain patterning",
+      "Neural circuit formation",
+      "Language and cognitive development",
+      "Adolescent brain maturation",
+      "Neurodevelopmental conditions",
+      "Developmental assessment and support"
+    ],
+    "subject-core-neuroscience-neurodegeneration": [
+      "Mechanisms of neuronal vulnerability",
+      "Protein aggregation and clearance",
+      "Mitochondrial and metabolic dysfunction",
+      "Neuroinflammation in degeneration",
+      "Major neurodegenerative syndromes",
+      "Neuroprotection and disease biomarkers"
+    ],
+    "subject-core-neuroscience-neurogenesis": [
+      "Neural stem and progenitor cells",
+      "Embryonic neurogenesis",
+      "Adult neurogenesis",
+      "Niche signals and cell fate",
+      "Migration and neuronal integration",
+      "Neurogenesis research methods"
+    ],
+    "subject-core-neuroscience-neuroplasticity": [
+      "Synaptic strengthening and weakening",
+      "Structural plasticity",
+      "Experience-dependent circuit change",
+      "Plasticity across development and aging",
+      "Recovery after neural injury",
+      "Plasticity limits and maladaptation"
+    ],
+    "subject-core-neuroscience-neuroinformatics": [
+      "Neural data standards and repositories",
+      "Neuroimaging data processing",
+      "Electrophysiology data analysis",
+      "Brain atlases and connectomics",
+      "Multimodal data integration",
+      "Open neuroscience and reproducibility"
+    ],
+    "subject-core-neuroscience-neurolinguistics": [
+      "Neural organization of language",
+      "Speech perception and production",
+      "Reading and writing networks",
+      "Bilingualism and multilingual processing",
+      "Language development and disorders",
+      "Neurolinguistic assessment methods"
+    ],
+    "subject-core-neuroscience-computational-psychiatry": [
+      "Computational models of symptoms",
+      "Reinforcement learning and decision processes",
+      "Bayesian models of perception and belief",
+      "Computational biomarkers",
+      "Model-based clinical research",
+      "Ethics and limits of predictive models"
+    ],
+    "subject-core-neuroscience-cognitive-neurology": [
+      "Clinical assessment of cognition",
+      "Memory and language syndromes",
+      "Attention and executive dysfunction",
+      "Neurodegenerative cognitive disorders",
+      "Neuroimaging and cognitive biomarkers",
+      "Cognitive rehabilitation"
+    ],
+    "subject-core-neuroscience-neuroethology": [
+      "Evolution of neural behavior",
+      "Sensory-guided natural behavior",
+      "Navigation and orientation",
+      "Communication and signaling",
+      "Comparative neural circuits",
+      "Field and laboratory methods"
+    ],
+    "subject-core-neuroscience-neurotechnology": [
+      "Neural sensors and interfaces",
+      "Brain-computer interface principles",
+      "Neuromodulation technologies",
+      "Neuroprosthetics and assistive systems",
+      "Neural data engineering",
+      "Safety, privacy, and responsible innovation"
+    ],
+    "subject-core-neuroscience-translational-neuroscience": [
+      "From mechanism to clinical target",
+      "Preclinical models and validation",
+      "Human experimental neuroscience",
+      "Biomarker and outcome development",
+      "Clinical trial design",
+      "Implementation and translational ethics"
+    ],
+    "subject-core-physiology-human-physiology": [
+      "Cellular and tissue physiology",
+      "Nervous system regulation",
+      "Cardiovascular and respiratory function",
+      "Renal, fluid, and electrolyte balance",
+      "Endocrine, digestive, and metabolic function",
+      "Homeostasis and integrated responses"
+    ],
+    "subject-core-physiology-animal-physiology": [
+      "Comparative body systems",
+      "Animal energetics and metabolism",
+      "Neural and sensory function",
+      "Circulation and gas exchange",
+      "Reproduction and development",
+      "Physiological adaptation"
+    ],
+    "subject-core-physiology-plant-physiology": [
+      "Plant water relations",
+      "Mineral nutrition and transport",
+      "Photosynthesis and respiration",
+      "Plant growth regulators",
+      "Growth, development, and reproduction",
+      "Responses to environmental stress"
+    ],
+    "subject-core-physiology-cell-physiology": [
+      "Cell membranes and transport",
+      "Cell signaling and communication",
+      "Cellular energetics",
+      "Intracellular organization",
+      "Cell cycle and homeostasis",
+      "Cellular adaptation and stress"
+    ],
+    "subject-core-physiology-systems-physiology": [
+      "Integrated organ-system function",
+      "Neural and hormonal coordination",
+      "Cardiorespiratory integration",
+      "Metabolic and temperature regulation",
+      "Fluid balance and homeostasis",
+      "Systems modeling and measurement"
+    ],
+    "subject-core-physiology-cardiovascular-physiology": [
+      "Cardiac structure and electrophysiology",
+      "Cardiac cycle and output",
+      "Vascular function and blood pressure",
+      "Microcirculation and exchange",
+      "Cardiovascular regulation",
+      "Cardiovascular adaptation and disease"
+    ],
+    "subject-core-physiology-respiratory-physiology": [
+      "Ventilation mechanics",
+      "Pulmonary gas exchange",
+      "Gas transport in blood",
+      "Control of breathing",
+      "Ventilation-perfusion relationships",
+      "Respiratory adaptation and dysfunction"
+    ],
+    "subject-core-physiology-renal-physiology": [
+      "Renal structure and filtration",
+      "Tubular transport processes",
+      "Water and electrolyte regulation",
+      "Acid-base balance",
+      "Hormonal control of kidney function",
+      "Renal adaptation and disease"
+    ],
+    "subject-core-physiology-endocrine-physiology": [
+      "Hormone synthesis and secretion",
+      "Receptors and signal transduction",
+      "Hypothalamic-pituitary regulation",
+      "Metabolic and growth hormones",
+      "Reproductive and stress hormones",
+      "Endocrine feedback and disorders"
+    ],
+    "subject-core-physiology-exercise-physiology": [
+      "Acute responses to exercise",
+      "Cardiorespiratory adaptation",
+      "Muscle energetics and fatigue",
+      "Training adaptation",
+      "Environmental and altitude responses",
+      "Exercise testing and prescription principles"
+    ],
+    "subject-core-physiology-comparative-physiology": [
+      "Physiological diversity across taxa",
+      "Thermoregulation strategies",
+      "Osmoregulation and water balance",
+      "Respiratory adaptations",
+      "Metabolic and energetic strategies",
+      "Evolutionary physiology"
+    ],
+    "subject-core-physiology-digestive-physiology": [
+      "Gastrointestinal motility",
+      "Digestion and absorption",
+      "Secretions and digestive enzymes",
+      "Gut barrier and microbiome",
+      "Neural and hormonal regulation",
+      "Digestive function and disorders"
+    ],
+    "subject-core-physiology-gastrointestinal-physiology": [
+      "Gastrointestinal tract organization",
+      "Motility and transit",
+      "Mucosal secretion and absorption",
+      "Enteric nervous system",
+      "Gut hormones and signaling",
+      "Gastrointestinal pathophysiology"
+    ],
+    "subject-core-physiology-reproductive-physiology": [
+      "Reproductive system function",
+      "Gametogenesis and reproductive cycles",
+      "Hormonal regulation",
+      "Fertilization and early development",
+      "Pregnancy and lactation physiology",
+      "Reproductive aging and disorders"
+    ],
+    "subject-core-physiology-neurophysiology": [
+      "Neuronal excitability",
+      "Synaptic transmission",
+      "Sensory processing",
+      "Motor control",
+      "Autonomic regulation",
+      "Neural plasticity and recording"
+    ],
+    "subject-core-physiology-muscle-physiology": [
+      "Muscle fiber structure and types",
+      "Excitation-contraction coupling",
+      "Force production and mechanics",
+      "Energy systems and fatigue",
+      "Muscle adaptation and repair",
+      "Muscle disorders and measurement"
+    ],
+    "subject-core-physiology-exercise-and-sport-physiology": [
+      "Energy systems in sport",
+      "Exercise response and recovery",
+      "Training principles and adaptation",
+      "Strength, endurance, and power",
+      "Thermoregulation and hydration",
+      "Performance assessment and athlete health"
+    ],
+    "subject-core-physiology-environmental-physiology": [
+      "Thermal stress and acclimation",
+      "Altitude and hypoxia",
+      "Pressure and aquatic environments",
+      "Environmental effects on metabolism",
+      "Circadian and seasonal adaptation",
+      "Environmental limits and health"
+    ],
+    "subject-core-physiology-comparative-animal-physiology": [
+      "Animal system comparisons",
+      "Metabolic scaling",
+      "Circulatory and respiratory diversity",
+      "Thermal and water balance",
+      "Reproductive strategies",
+      "Adaptation and evolutionary constraints"
+    ],
+    "subject-core-physiology-insect-physiology": [
+      "Insect integument and molting",
+      "Insect nervous and sensory systems",
+      "Gas exchange and circulation",
+      "Feeding and digestion",
+      "Endocrine control and reproduction",
+      "Insect metabolism and environmental responses"
+    ],
+    "subject-core-physiology-fish-physiology": [
+      "Gill function and gas exchange",
+      "Osmoregulation in aquatic environments",
+      "Fish circulation and metabolism",
+      "Sensory and locomotor physiology",
+      "Reproduction and development",
+      "Environmental stress and adaptation"
+    ],
+    "subject-core-physiology-avian-physiology": [
+      "Avian respiration and circulation",
+      "Flight energetics and muscle function",
+      "Thermoregulation and water balance",
+      "Digestive specialization",
+      "Reproduction and migration physiology",
+      "Avian sensory and neural systems"
+    ],
+    "subject-core-physiology-mammalian-physiology": [
+      "Mammalian organ-system function",
+      "Thermoregulation and metabolism",
+      "Cardiorespiratory physiology",
+      "Renal and digestive regulation",
+      "Reproductive physiology",
+      "Comparative mammalian adaptation"
+    ],
+    "subject-core-physiology-developmental-physiology": [
+      "Physiological change before birth",
+      "Organ maturation",
+      "Neonatal transition",
+      "Growth and endocrine regulation",
+      "Puberty and reproductive maturation",
+      "Physiology across the lifespan"
+    ],
+    "subject-core-physiology-pathophysiology": [
+      "Mechanisms of physiological dysfunction",
+      "Cellular injury and adaptation",
+      "Inflammation and repair",
+      "Organ-system failure",
+      "Compensatory responses and disease progression",
+      "Physiological assessment and biomarkers"
+    ],
+    "subject-core-physiology-integrative-physiology": [
+      "Cross-system regulation",
+      "Neural-endocrine integration",
+      "Exercise and stress responses",
+      "Metabolic homeostasis",
+      "Physiological control systems",
+      "Integrated experimental methods"
+    ],
+    "subject-core-physiology-physiological-ecology": [
+      "Environmental constraints on function",
+      "Energy and water budgets",
+      "Thermal ecology",
+      "Physiological responses to climate",
+      "Stress tolerance and acclimation",
+      "Ecological trade-offs"
+    ],
+    "subject-core-physiology-plant-stress-physiology": [
+      "Abiotic stress sensing",
+      "Drought and salinity responses",
+      "Heat, cold, and flooding stress",
+      "Oxidative stress and defense",
+      "Stress signaling and gene regulation",
+      "Acclimation and crop resilience"
     ]
   }
 }
