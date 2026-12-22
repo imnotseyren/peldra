@@ -32,6 +32,8 @@ Current Core Topic inventory:
 - Latest known expansion commit: c069af63f06c69172feb9a0216a14ee3f4ba707f
 - First expansion commit: f5419e56481bd906fdd077d4657546df8172541e
 
+A static cross-file audit found one Core Topic key that did not match the reconstructed Subject IDs in that audit. Reconcile this apparent orphan before treating the inventory as integrity-clean; concurrent updates may have caused a mixed snapshot. Thus 649 keys exist, 4,045 Subjects have no key, and 1 key needs reconciliation (effective clean coverage may be 648 until resolved).
+
 Counts are inventory counts, not a claim of end-to-end completion or quality approval.
 
 ## Completed work in this session
