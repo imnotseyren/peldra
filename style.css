@@ -2803,3 +2803,177 @@ body {
   .docs-question-options { grid-template-columns:1fr; }
   .docs-editor-footer { flex-direction:column; }
 }
+
+
+/* SYSTEM 002 — full-screen, touch-friendly document editor */
+.docs-editor-shell {
+  position: fixed;
+  inset: 0;
+  z-index: 950;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  max-height: 100vh;
+  max-height: 100dvh;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  overflow: hidden;
+  background: #111725;
+}
+.docs-editor-top,
+.docs-editor-meta,
+.docs-format-toolbar,
+.docs-editor-footer {
+  flex: 0 0 auto;
+}
+.docs-editor-top {
+  min-height: 68px;
+  padding: 12px 18px;
+}
+.docs-editor-top-actions button,
+.docs-editor-top > button {
+  min-height: 42px;
+  padding: 9px 13px;
+  font-size: 12px;
+}
+.docs-title-input {
+  min-height: 38px;
+  font-size: 18px;
+}
+.docs-save-status {
+  font-size: 11px;
+}
+.docs-editor-meta {
+  min-height: 52px;
+  padding: 8px 18px;
+  font-size: 12px;
+}
+.docs-editor-meta select {
+  min-height: 38px;
+  font-size: 12px;
+}
+.docs-convert-button {
+  min-height: 40px;
+  padding: 9px 15px;
+  font-size: 12px;
+}
+.docs-format-toolbar {
+  gap: 7px;
+  padding: 10px 14px;
+}
+.docs-format-toolbar button {
+  min-width: 40px;
+  height: 40px;
+  padding: 0 11px;
+  font-size: 13px;
+}
+.docs-format-toolbar select {
+  height: 40px;
+  max-width: 150px;
+  padding: 0 10px;
+  font-size: 12px;
+}
+.docs-color-control {
+  width: 40px;
+  height: 40px;
+  font-size: 15px;
+}
+.docs-paper-stage {
+  flex: 1 1 auto;
+  min-height: 0;
+  padding: 26px 20px;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.docs-paper {
+  width: min(100%, 980px);
+  min-height: 100%;
+  padding: 70px 84px;
+  font-size: 16px;
+}
+.docs-paper p {
+  margin-bottom: 14px;
+}
+.docs-editor-footer {
+  min-height: 38px;
+  padding: 9px 18px;
+  font-size: 11px;
+}
+@media (max-width: 650px) {
+  .docs-editor-top {
+    gap: 8px;
+    padding: 9px 10px;
+  }
+  .docs-editor-top > button {
+    min-height: 42px;
+    padding: 8px 10px;
+    font-size: 11px;
+  }
+  .docs-editor-title-wrap {
+    order: initial;
+    flex: 1 1 100%;
+    min-width: 0;
+  }
+  .docs-title-input {
+    font-size: 17px;
+  }
+  .docs-editor-top-actions {
+    width: 100%;
+    gap: 6px;
+  }
+  .docs-editor-top-actions button {
+    flex: 1 1 auto;
+    min-width: 0;
+    min-height: 42px;
+    padding: 8px 7px;
+    font-size: 11px;
+  }
+  .docs-editor-meta {
+    gap: 7px;
+    padding: 8px 10px;
+  }
+  .docs-editor-meta label {
+    font-size: 11px;
+  }
+  .docs-editor-meta select {
+    flex: 1 1 130px;
+    min-width: 0;
+  }
+  .docs-convert-button {
+    flex: 1 1 100%;
+    min-height: 42px;
+  }
+  .docs-format-toolbar {
+    gap: 5px;
+    padding: 8px;
+  }
+  .docs-format-toolbar button {
+    min-width: 40px;
+    height: 40px;
+    padding: 0 9px;
+    font-size: 13px;
+  }
+  .docs-format-toolbar select {
+    max-width: 125px;
+    height: 40px;
+    font-size: 11px;
+  }
+  .docs-paper-stage {
+    padding: 12px 8px;
+  }
+  .docs-paper {
+    width: 100%;
+    min-height: 100%;
+    padding: 30px 22px;
+    font-size: 15px;
+    line-height: 1.8;
+  }
+  .docs-editor-footer {
+    gap: 4px;
+    padding: 8px 11px;
+    font-size: 10px;
+  }
+}
