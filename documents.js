@@ -369,7 +369,8 @@
     var type = card.querySelector("[data-question-type]").value;
     var area = card.querySelector("[data-question-answer-fields]");
     if (type === "truefalse") {
-      area.innerHTML = '<div class="docs-question-options"><label><input type="radio" name="truth-' + createId() + '" value="true" checked> True</label><label><input type="radio" name="truth-' + createId() + '" value="false"> False</label></div>';
+      var truthGroup = "truth-" + createId();
+      area.innerHTML = '<div class="docs-question-options"><label><input type="radio" name="' + truthGroup + '" value="true" checked> True</label><label><input type="radio" name="' + truthGroup + '" value="false"> False</label></div>';
     } else if (type === "short") {
       area.innerHTML = '<input data-short-answer placeholder="Expected answer">';
     } else {
