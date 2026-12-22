@@ -16,19 +16,26 @@ The goal is broad, useful coverage for learners generally—not a personal-only 
 
 ## Current repository state
 
-Static inspection of `data.json`, `subject-inventory.json`, and `core-topic-inventory.json` on 2026-12-22 produced:
+Static inspection of the current repository files on 2026-12-22 produced:
 
 - Core Subjects: **160**
-- Combined unique Subjects: **4694**
-- Subjects with at least one Core Topic group: **734**
+- Combined unique Subjects: **4695**
+- Subject entries in the supplemental Subject inventory: **4594**
+- Subjects with Core Topics embedded in `data.json`: **101**
+- Subject IDs in `core-topic-inventory.json`: **649**
+- Valid supplemental Subject IDs: **649**
+- Subjects with at least one Core Topic group across both sources: **735**
 - Subjects still without Core Topics: **3960**
-- Core Topic groups already embedded in `data.json`: **284**
+- Core Topic groups embedded in `data.json`: **284**
 - Core Topic groups in `core-topic-inventory.json`: **5177**
-- Combined Core Topic groups: **5461**
-- Invalid Subject IDs in supplemental Core Topic inventory: **1**
-- Subjects with duplicate Core Topic names within their supplemental list: **0**
+- Effective distinct Core Topic groups after de-duplicating matching names across both sources: **5460**
+- Invalid Subject IDs in the supplemental Core Topic inventory: **0**
+- Duplicate names within supplemental Subject lists: **0**
+- Duplicate names across base and supplemental Core Topic groups: **1**
 
-Important count correction: the previously discussed **4,269** remaining figure was based on an earlier snapshot. The current repository contains 4,694 unique Subjects, and some Subjects already have Core Topics embedded in `data.json` or added in later inventory commits. After the work in this update, the current remaining count is **3960**, not 4,269. Recalculate from the live repository files before every future batch; do not rely on stale chat counts.
+The earlier **4,269** figure was from an older snapshot. The latest repository snapshot now contains **4695** unique Subjects and **3960** Subjects still lacking Core Topics. Recalculate these values from the live files before each batch; never reuse a stale count.
+
+All supplemental Core Topic IDs map to a current Subject.
 
 ## Work completed in this continuation
 
@@ -37,14 +44,18 @@ Added curated Core Topic inventories for:
 1. **Sustainability Studies** — 25 Subjects, 256 Core Topic groups.
 2. **Climate Science** — 29 Subjects, 296 Core Topic groups.
 
-Total added in this continuation: **54 Subjects and 552 Core Topic groups**.
+Total authored in this continuation: **54 Subjects and 552 Core Topic groups**. The Subject `Climate Information Services Applications` was also registered in `subject-inventory.json` so its Core Topic entry has a valid stable Subject ID.
 
 Commits:
-- Sustainability batch: `9378297abff4c8e757d075a9b458ed4ea5da04e2`
-- Climate science batch: `d6d416085a941b4ccec04d0bd7653fe41decdaf6`
+- Sustainability Core Topic batch: `9378297abff4c8e757d075a9b458ed4ea5da04e2`
+- Climate Science Core Topic batch: `d6d416085a941b4ccec04d0bd7653fe41decdaf6`
+- Climate Information Services Applications Subject registration: `3218a42bd68c2b9382844c6808f527c73e0059b7`
 
-The new entries are keyed by the app's stable Subject ID convention:
-`subject-<core-subject-id>-<lowercase-subject-slug>`.
+Current live file snapshots:
+- `core-topic-inventory.json`: `3b490bcbbdbcd60d9294a00250339a53d4c18724`
+- `subject-inventory.json`: `eb0608812cc9795b634e07a6863f9f295ed60332`
+
+The supplemental inventory currently has 5177 groups across 649 Subject IDs. Its latest count is larger than the first snapshot inspected in this continuation, so use the current static totals above rather than extrapolating from older chat figures.
 
 ## Source frameworks to use for ongoing coverage
 
