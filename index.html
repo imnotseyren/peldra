@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,13 +6,17 @@
   <meta name="theme-color" content="#090b13">
   <meta name="description" content="PELDRA — Platform for Education, Learning, Development, Research & Achievement.">
   <title>PELDRA — Learning Platform</title>
+
   <link rel="stylesheet" href="style.css">
   <link rel="manifest" href="manifest.json">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
+
 <body>
+  <!-- AMBIENT BACKGROUND -->
   <div class="ambient-background" aria-hidden="true">
     <div class="ambient-glow glow-one"></div>
     <div class="ambient-glow glow-two"></div>
@@ -21,6 +24,7 @@
     <div class="ambient-particles"></div>
   </div>
 
+  <!-- INTRO -->
   <section id="intro" class="intro-screen">
     <div class="intro-content">
       <div class="intro-mark">P</div>
@@ -30,6 +34,7 @@
     </div>
   </section>
 
+  <!-- AUTHENTICATION -->
   <section id="authScreen" class="auth-screen hidden">
     <div class="auth-card">
       <div class="brand-small">PELDRA</div>
@@ -56,14 +61,18 @@
         <div id="termsAgreement" class="terms-agreement hidden">
           <label class="checkbox-label">
             <input id="acceptTerms" type="checkbox">
-            <span>I have read and agree to the
+            <span>
+              I have read and agree to the
               <button class="inline-link" type="button" data-open-terms>Terms and Conditions</button>.
             </span>
           </label>
         </div>
 
         <p id="authMessage" class="form-message" aria-live="polite"></p>
-        <button class="primary-button full-width" type="submit" id="authSubmit">Sign in</button>
+
+        <button class="primary-button full-width" type="submit" id="authSubmit">
+          Sign in
+        </button>
       </form>
 
       <div class="auth-divider"><span>OR</span></div>
@@ -72,6 +81,7 @@
         <span class="google-icon">G</span>
         Continue with Google
       </button>
+
       <p id="googleMessage" class="form-message" aria-live="polite"></p>
 
       <p class="auth-switch">
@@ -79,12 +89,20 @@
         <button id="authSwitch" class="text-button" type="button">Create account</button>
       </p>
 
-      <p class="tiny muted">Testing mode: information is temporary and will disappear when you refresh or close this page. Do not use a real or reused password.</p>
-      <button class="auth-terms-link" type="button" data-open-terms>Terms and Conditions</button>
+      <p class="tiny muted">
+        Testing mode: information is temporary and will disappear when you refresh or close this page. Do not use a real or reused password.
+      </p>
+
+      <button class="auth-terms-link" type="button" data-open-terms>
+        Terms and Conditions
+      </button>
     </div>
   </section>
 
+  <!-- APPLICATION -->
   <div id="appShell" class="app-shell hidden">
+
+    <!-- SIDEBAR -->
     <aside class="sidebar" id="sidebar">
       <div class="sidebar-brand">
         <div class="brand-symbol">P</div>
@@ -95,6 +113,7 @@
       </div>
 
       <div class="sidebar-label">WORKSPACE</div>
+
       <nav class="nav-list">
         <button class="nav-link active" data-page="overview"><span>◈</span> Overview</button>
         <button class="nav-link" data-page="learning"><span>⌘</span> Learning Center</button>
@@ -105,6 +124,7 @@
       </nav>
 
       <div class="sidebar-label">INFORMATION</div>
+
       <nav class="nav-list">
         <button class="nav-link" data-page="about"><span>ⓘ</span> About PELDRA</button>
         <button class="nav-link" data-page="terms"><span>▣</span> Terms and Conditions</button>
@@ -118,14 +138,21 @@
             <span>TEMPORARY TEST ACCOUNT</span>
           </div>
         </div>
+
         <button id="logoutButton" class="logout-button">↪ Sign out</button>
       </div>
     </aside>
 
+    <!-- MAIN AREA -->
     <main class="main-area">
       <header class="topbar">
         <button id="menuButton" class="icon-button" aria-label="Open navigation">☰</button>
-        <div class="breadcrumb">PELDRA <span>/</span> <strong id="currentPageLabel">Overview</strong></div>
+
+        <div class="breadcrumb">
+          PELDRA <span>/</span>
+          <strong id="currentPageLabel">Overview</strong>
+        </div>
+
         <div class="topbar-right">
           <span class="status-dot"></span>
           <span class="muted small-text">Temporary testing workspace</span>
@@ -133,116 +160,269 @@
       </header>
 
       <div class="page-container">
+
+        <!-- OVERVIEW -->
         <section id="page-overview" class="page active-page">
           <div class="welcome-banner">
             <div>
               <p class="eyebrow">YOUR LEARNING SPACE</p>
               <h1>Keep moving forward<span>.</span></h1>
-              <p class="muted">Welcome back, <strong id="welcomeName">Learner</strong>. Your next step starts here.</p>
+              <p class="muted">
+                Welcome back, <strong id="welcomeName">Learner</strong>. Your next step starts here.
+              </p>
             </div>
             <div class="welcome-decoration">P</div>
           </div>
 
           <div class="section-heading">
-            <div><p class="eyebrow">YOUR WORKSPACE</p><h2>Overview</h2></div>
+            <div>
+              <p class="eyebrow">YOUR WORKSPACE</p>
+              <h2>Overview</h2>
+            </div>
           </div>
 
           <div class="stats-grid">
-            <article class="stat-card"><span class="stat-icon purple">▤</span><p>Documents</p><strong id="statDocuments">0</strong><span class="stat-caption">Temporary documents</span></article>
-            <article class="stat-card"><span class="stat-icon blue">▦</span><p>Quiz attempts</p><strong id="statQuizzes">0</strong><span class="stat-caption">Temporary attempts</span></article>
-            <article class="stat-card"><span class="stat-icon orange">✓</span><p>Lessons completed</p><strong id="statLessons">0</strong><span class="stat-caption">Temporary milestones</span></article>
-            <article class="stat-card"><span class="stat-icon green">✎</span><p>My notes</p><strong id="statNotes">0</strong><span class="stat-caption">Temporary notes</span></article>
+            <article class="stat-card">
+              <span class="stat-icon purple">▤</span>
+              <p>Documents</p>
+              <strong id="statDocuments">0</strong>
+              <span class="stat-caption">Temporary documents</span>
+            </article>
+
+            <article class="stat-card">
+              <span class="stat-icon blue">▦</span>
+              <p>Quiz attempts</p>
+              <strong id="statQuizzes">0</strong>
+              <span class="stat-caption">Temporary attempts</span>
+            </article>
+
+            <article class="stat-card">
+              <span class="stat-icon orange">✓</span>
+              <p>Lessons completed</p>
+              <strong id="statLessons">0</strong>
+              <span class="stat-caption">Temporary milestones</span>
+            </article>
+
+            <article class="stat-card">
+              <span class="stat-icon green">✎</span>
+              <p>My notes</p>
+              <strong id="statNotes">0</strong>
+              <span class="stat-caption">Temporary notes</span>
+            </article>
           </div>
 
           <div class="content-grid">
             <article class="panel">
-              <div class="panel-heading"><div><p class="eyebrow">GET STARTED</p><h3>Explore PELDRA</h3></div></div>
+              <div class="panel-heading">
+                <div>
+                  <p class="eyebrow">GET STARTED</p>
+                  <h3>Explore PELDRA</h3>
+                </div>
+              </div>
+
               <div class="quick-links">
-                <button data-go="learning" class="quick-link"><span class="quick-icon blue">⌘</span><span><strong>Learning Center</strong><small>Explore organized knowledge</small></span><b>→</b></button>
-                <button data-go="documents" class="quick-link"><span class="quick-icon purple">▤</span><span><strong>Documents</strong><small>Create and manage documents</small></span><b>→</b></button>
-                <button data-go="quizzes" class="quick-link"><span class="quick-icon orange">▦</span><span><strong>Quizzes</strong><small>Practice what you learn</small></span><b>→</b></button>
+                <button data-go="learning" class="quick-link">
+                  <span class="quick-icon blue">⌘</span>
+                  <span>
+                    <strong>Learning Center</strong>
+                    <small>Explore organized knowledge</small>
+                  </span>
+                  <b>→</b>
+                </button>
+
+                <button data-go="documents" class="quick-link">
+                  <span class="quick-icon purple">▤</span>
+                  <span>
+                    <strong>Documents</strong>
+                    <small>Create and manage documents</small>
+                  </span>
+                  <b>→</b>
+                </button>
+
+                <button data-go="quizzes" class="quick-link">
+                  <span class="quick-icon orange">▦</span>
+                  <span>
+                    <strong>Quizzes</strong>
+                    <small>Practice what you learn</small>
+                  </span>
+                  <b>→</b>
+                </button>
               </div>
             </article>
+
             <article class="panel">
-              <div class="panel-heading"><div><p class="eyebrow">RECENT ACTIVITY</p><h3>Your activity</h3></div></div>
-              <div id="recentActivity" class="activity-list"><p class="empty-state">Your learning activity will appear here.</p></div>
+              <div class="panel-heading">
+                <div>
+                  <p class="eyebrow">RECENT ACTIVITY</p>
+                  <h3>Your activity</h3>
+                </div>
+              </div>
+
+              <div id="recentActivity" class="activity-list">
+                <p class="empty-state">Your learning activity will appear here.</p>
+              </div>
             </article>
           </div>
         </section>
 
+        <!-- LEARNING CENTER -->
         <section id="page-learning" class="page">
-          <div class="page-heading"><p class="eyebrow">SYSTEM 001</p><h1>Learning Center</h1><p class="muted">Explore knowledge through an organized learning structure.</p></div>
+          <div class="page-heading">
+            <p class="eyebrow">SYSTEM 001</p>
+            <h1>Learning Center</h1>
+            <p class="muted">Explore knowledge through an organized learning structure.</p>
+          </div>
+
           <div class="panel">
             <div class="toolbar">
               <input id="catalogSearch" class="search-input" type="search" placeholder="Search subjects and topics...">
             </div>
-            <div class="hierarchy-note">Core Subject <span>→</span> Subject <span>→</span> Core Topics <span>→</span> Topic <span>→</span> Lessons</div>
-            <div id="catalogContainer"><p class="empty-state">Loading catalog...</p></div>
+
+            <div class="hierarchy-note">
+              Core Subject <span>→</span> Subject <span>→</span> Core Topics <span>→</span> Topic <span>→</span> Lessons
+            </div>
+
+            <div id="catalogContainer">
+              <p class="empty-state">Loading catalog...</p>
+            </div>
           </div>
         </section>
 
+        <!-- DOCUMENTS -->
         <section id="page-documents" class="page">
-          <div class="page-heading"><p class="eyebrow">SYSTEM 002</p><h1>Documents</h1><p class="muted">Create and organize your learning documents.</p></div>
+          <div class="page-heading">
+            <p class="eyebrow">SYSTEM 002</p>
+            <h1>Documents</h1>
+            <p class="muted">Create and organize your learning documents.</p>
+          </div>
+
           <div class="panel">
-            <div class="toolbar"><input id="documentSearch" class="search-input" placeholder="Search documents..."><button id="newDocument" class="primary-button">＋ New document</button></div>
+            <div class="toolbar">
+              <input id="documentSearch" class="search-input" placeholder="Search documents...">
+              <button id="newDocument" class="primary-button">＋ New document</button>
+            </div>
+
             <div id="documentEditor" class="editor-box hidden">
               <input id="documentTitle" class="editor-title" placeholder="Document title">
               <textarea id="documentContent" class="document-content" placeholder="Start writing..."></textarea>
-              <div class="editor-actions"><button id="saveDocument" class="primary-button">Save document</button><button id="cancelDocument" class="secondary-button">Cancel</button></div>
+
+              <div class="editor-actions">
+                <button id="saveDocument" class="primary-button">Save document</button>
+                <button id="cancelDocument" class="secondary-button">Cancel</button>
+              </div>
             </div>
+
             <div id="documentsList" class="document-list"></div>
           </div>
         </section>
 
+        <!-- QUIZZES -->
         <section id="page-quizzes" class="page">
-          <div class="page-heading"><p class="eyebrow">SYSTEM 003</p><h1>Quizzes</h1><p class="muted">Practice your knowledge and review your results.</p></div>
+          <div class="page-heading">
+            <p class="eyebrow">SYSTEM 003</p>
+            <h1>Quizzes</h1>
+            <p class="muted">Practice your knowledge and review your results.</p>
+          </div>
+
           <div class="panel">
             <div id="quizStart">
               <h3>Sample knowledge check</h3>
-              <p class="muted">A short demonstration quiz. The complete quiz system will support multiple question formats and creation options.</p>
+              <p class="muted">
+                A short demonstration quiz. The complete quiz system will support multiple question formats and creation options.
+              </p>
               <button id="startQuiz" class="primary-button">Start quiz</button>
             </div>
+
             <div id="quizArea" class="hidden">
-              <div class="quiz-progress"><span id="quizCounter">Question 1 of 3</span><span id="quizScoreLive"></span></div>
+              <div class="quiz-progress">
+                <span id="quizCounter">Question 1 of 3</span>
+                <span id="quizScoreLive"></span>
+              </div>
+
               <h3 id="quizQuestion"></h3>
               <div id="quizChoices" class="quiz-choices"></div>
               <p id="quizFeedback" class="form-message"></p>
               <button id="nextQuestion" class="primary-button hidden">Next question</button>
             </div>
+
             <div id="quizResult" class="hidden">
-              <p class="eyebrow">QUIZ COMPLETE</p><h2 id="quizFinalScore"></h2>
+              <p class="eyebrow">QUIZ COMPLETE</p>
+              <h2 id="quizFinalScore"></h2>
               <p id="quizFinalMessage" class="muted"></p>
               <button id="retryQuiz" class="primary-button">Try again</button>
             </div>
           </div>
         </section>
 
+        <!-- PROGRESS -->
         <section id="page-progress" class="page">
-          <div class="page-heading"><p class="eyebrow">SYSTEM 004</p><h1>My Progress</h1><p class="muted">Keep track of your learning activity and achievements.</p></div>
-          <div class="stats-grid">
-            <article class="stat-card"><p>Lessons completed</p><strong id="progressLessons">0</strong></article>
-            <article class="stat-card"><p>Quiz attempts</p><strong id="progressAttempts">0</strong></article>
-            <article class="stat-card"><p>Average score</p><strong id="progressAverage">0%</strong></article>
-            <article class="stat-card"><p>Documents saved</p><strong id="progressDocuments">0</strong></article>
+          <div class="page-heading">
+            <p class="eyebrow">SYSTEM 004</p>
+            <h1>My Progress</h1>
+            <p class="muted">Keep track of your learning activity and achievements.</p>
           </div>
-          <div class="panel"><p class="eyebrow">LEARNING HISTORY</p><h3>Recent activity</h3><div id="progressHistory" class="activity-list"></div></div>
+
+          <div class="stats-grid">
+            <article class="stat-card">
+              <p>Lessons completed</p>
+              <strong id="progressLessons">0</strong>
+            </article>
+
+            <article class="stat-card">
+              <p>Quiz attempts</p>
+              <strong id="progressAttempts">0</strong>
+            </article>
+
+            <article class="stat-card">
+              <p>Average score</p>
+              <strong id="progressAverage">0%</strong>
+            </article>
+
+            <article class="stat-card">
+              <p>Documents saved</p>
+              <strong id="progressDocuments">0</strong>
+            </article>
+          </div>
+
+          <div class="panel">
+            <p class="eyebrow">LEARNING HISTORY</p>
+            <h3>Recent activity</h3>
+            <div id="progressHistory" class="activity-list"></div>
+          </div>
         </section>
 
+        <!-- NOTES -->
         <section id="page-notes" class="page">
-          <div class="page-heading"><p class="eyebrow">PERSONAL WORKSPACE</p><h1>My Notes</h1><p class="muted">Keep your own learning observations and ideas.</p></div>
+          <div class="page-heading">
+            <p class="eyebrow">PERSONAL WORKSPACE</p>
+            <h1>My Notes</h1>
+            <p class="muted">Keep your own learning observations and ideas.</p>
+          </div>
+
           <div class="panel">
-            <div class="toolbar"><input id="noteTitle" class="search-input" placeholder="Note title"><button id="addNote" class="primary-button">＋ Add note</button></div>
+            <div class="toolbar">
+              <input id="noteTitle" class="search-input" placeholder="Note title">
+              <button id="addNote" class="primary-button">＋ Add note</button>
+            </div>
+
             <textarea id="noteContent" class="note-input" placeholder="Write your note here..."></textarea>
             <div id="notesList" class="notes-grid"></div>
           </div>
         </section>
 
+        <!-- ABOUT -->
         <section id="page-about" class="page">
-          <div class="page-heading"><p class="eyebrow">THE PLATFORM</p><h1>About PELDRA</h1><p class="muted">The idea and purpose behind the platform.</p></div>
+          <div class="page-heading">
+            <p class="eyebrow">THE PLATFORM</p>
+            <h1>About PELDRA</h1>
+            <p class="muted">The idea and purpose behind the platform.</p>
+          </div>
+
           <div class="panel about-panel">
             <div class="about-logo">P</div>
             <h2>PELDRA</h2>
             <p class="about-subtitle">Platform for Education, Learning, Development, Research &amp; Achievement</p>
+
             <div class="about-copy">
               <p>PELDRA stands for Platform for Education, Learning, Development, Research &amp; Achievement.</p>
               <p>It is an educational platform concept to bring structured learning, educational resources, and knowledge development into one organized environment.</p>
@@ -253,12 +433,14 @@
           </div>
         </section>
 
+        <!-- TERMS -->
         <section id="page-terms" class="page">
           <div class="page-heading">
             <p class="eyebrow">PLATFORM INFORMATION</p>
             <h1>Terms and Conditions</h1>
             <p class="muted">Please read these terms before using PELDRA.</p>
           </div>
+
           <div class="panel terms-panel">
             <p class="terms-updated">PELDRA testing version · December 2026</p>
 
@@ -304,7 +486,10 @@
           </div>
         </section>
 
-        <footer class="footer">PELDRA <span>•</span> Beyond learning. Towards understanding.</footer>
+        <footer class="footer">
+          PELDRA <span>•</span> Beyond learning. Towards understanding.
+        </footer>
+
       </div>
     </main>
   </div>
