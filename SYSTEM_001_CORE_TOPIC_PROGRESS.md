@@ -171,3 +171,10 @@ A future conversation continuing PELDRA should read this file first, then fetch 
 - Inventory: `topic-inventory.json`.
 - Commit: `2c3d74561682b76647bcd0bb5ea9262f986a89d6`.
 - No tests were run; testing remains deferred until Systems 001–004 are implemented and integrated.
+
+## Topic expansion batch — 2026-12-22
+- Added 100 discipline-specific Topics across 10 existing Immunology Core Topic groups.
+- Coverage includes cancer-immune interactions, checkpoint signaling, therapeutic antibodies, adoptive cell therapy, cancer vaccines, immune gene expression, receptor and ligand structure, cytokine signaling, allergen biology, and IgE-mediated mechanisms.
+- Updated `topic-inventory.json`; the inventory now contains 1,544 Topic entries.
+- Commit: `a3734bfebe120040b30c6381b850e6634be880de`.
+- The inventory is loaded by `app.js` and merged into the catalog by Subject ID and Core Topic group. No tests were run.
