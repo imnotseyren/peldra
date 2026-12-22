@@ -419,190 +419,65 @@ h1,h2,h3 {font-family:'Manrope',sans-serif}
 .auth-glow-purple {background:var(--purple);bottom:-170px;right:-100px}
 .hidden {display:none!important}
 
-/* FIRST ENCOUNTER INTRODUCTION */
+/* SIMPLE 7-SECOND INTRO */
 
 #peldra-intro {
-  position:fixed;inset:0;z-index:2000;
-  background:#090b14;color:#f4f3fa;
-  font-family:'DM Sans',sans-serif;
-  overflow-y:auto;
-}
-.pi-background {
-  position:absolute;inset:0;overflow:hidden;
-  pointer-events:none;
-  background:
-    radial-gradient(ellipse at 20% 20%,rgba(100,139,255,.13),transparent 40%),
-    radial-gradient(ellipse at 85% 80%,rgba(164,122,255,.12),transparent 45%);
-}
-.pi-orb {
-  position:absolute;width:360px;height:360px;
-  border-radius:50%;filter:blur(110px);opacity:.19;
-  animation:piFloat 12s ease-in-out infinite alternate;
-}
-.pi-orb.one {background:#648bff;top:-200px;left:10%}
-.pi-orb.two {background:#a47aff;bottom:-210px;right:5%;animation-delay:-5s}
-@keyframes piFloat {
-  from {transform:translate(0,0) scale(1)}
-  to {transform:translate(50px,35px) scale(1.2)}
-}
-.pi-shell {
-  min-height:100vh;position:relative;z-index:1;
-  display:flex;flex-direction:column;
-  max-width:1200px;margin:auto;padding:25px 35px;
-}
-.pi-topbar {
-  display:flex;justify-content:space-between;
-  align-items:center;gap:15px;
-}
-.pi-brand {
-  font-family:'Manrope',sans-serif;font-weight:800;
-  letter-spacing:4px;font-size:19px;
-}
-.pi-controls {display:flex;align-items:center;gap:10px}
-.pi-control {
-  border:1px solid rgba(255,255,255,.13);
-  background:rgba(255,255,255,.045);
-  color:#dddced;border-radius:9px;
-  padding:9px 13px;font-size:10px;font-weight:700;
-}
-.pi-volume {width:75px;accent-color:#a47aff}
-.pi-main {
-  flex:1;display:flex;align-items:center;
-  justify-content:center;min-height:530px;
-  padding:35px 0;
-}
-.pi-scenes {
-  width:100%;max-width:760px;min-height:350px;
-  display:flex;align-items:center;justify-content:center;
+  position:fixed;
+  inset:0;
+  z-index:2000;
+  display:flex;
+  align-items:center;
+  justify-content:center;
   text-align:center;
+  background:#090b14;
+  color:#f4f3fa;
+  font-family:'DM Sans',sans-serif;
 }
-.pi-scene {
-  width:100%;animation:piFadeIn .9s ease both;
+
+.pi-content {
+  width:100%;
+  max-width:600px;
+  padding:24px;
+  animation:peldraIntro 7s ease both;
 }
-.pi-scene.exit {animation:piFadeOut .5s ease both}
-@keyframes piFadeIn {
-  from {opacity:0;transform:translateY(22px)}
-  to {opacity:1;transform:translateY(0)}
-}
-@keyframes piFadeOut {
-  from {opacity:1;transform:translateY(0)}
-  to {opacity:0;transform:translateY(-15px)}
-}
-.pi-eyebrow {
-  color:#b99bff;font-size:10px;font-weight:800;
-  letter-spacing:3px;text-transform:uppercase;
+
+.pi-logo {
+  font-family:'Manrope',sans-serif;
+  font-size:clamp(55px,12vw,90px);
+  font-weight:800;
+  letter-spacing:10px;
+  color:#fff;
   margin-bottom:22px;
 }
-.pi-logo {
-  font-family:'Manrope',sans-serif;font-size:clamp(65px,12vw,115px);
-  font-weight:800;letter-spacing:12px;
-  background:linear-gradient(110deg,#80a4ff,#b48bff 55%,#ffad78);
-  -webkit-background-clip:text;background-clip:text;color:transparent;
-  filter:drop-shadow(0 10px 35px rgba(164,122,255,.17));
+
+.pi-meaning {
+  max-width:440px;
+  margin:0 auto 20px;
+  color:#aeb0c5;
+  font-size:12px;
+  line-height:1.8;
 }
-.pi-motto {
-  margin-top:20px;color:#b9bad0;
-  font-size:11px;letter-spacing:4px;font-weight:700;
-}
-.pi-title {
-  font-family:'Manrope',sans-serif;
-  font-size:clamp(31px,5vw,55px);
-  letter-spacing:-2px;line-height:1.18;
-  margin-bottom:20px;
-}
-.pi-copy {
-  color:#aeb0c5;font-size:14px;
-  line-height:2;max-width:650px;margin:0 auto;
-}
-.pi-accent {color:#c0a7ff;font-weight:800}
-.pi-feature-list {
-  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:13px;text-align:left;margin-top:30px;
-}
-.pi-feature {
-  padding:19px;border-radius:15px;
-  background:rgba(255,255,255,.035);
-  border:1px solid rgba(255,255,255,.09);
-}
-.pi-feature strong {
-  display:block;font-size:13px;margin-bottom:7px;
-}
-.pi-feature span {
-  color:#a3a6bb;font-size:11px;line-height:1.7;
-}
-.pi-progress-area {margin-top:auto;padding:0 0 14px}
-.pi-progress-meta {
-  display:flex;justify-content:space-between;
-  color:#8589a0;font-size:10px;margin-bottom:10px;
+
+.pi-credit {
+  color:#8589a0;
+  font-size:11px;
   letter-spacing:1px;
 }
-.pi-progress-track {
-  height:3px;background:rgba(255,255,255,.09);
-  border-radius:5px;overflow:hidden;
+
+@keyframes peldraIntro {
+  0%,10% {
+    opacity:0;
+    transform:translateY(8px);
+  }
+  20%,75% {
+    opacity:1;
+    transform:translateY(0);
+  }
+  100% {
+    opacity:0;
+    transform:translateY(-5px);
+  }
 }
-.pi-progress-fill {
-  height:100%;width:0%;
-  background:linear-gradient(90deg,#648bff,#a47aff,#ff9c63);
-  transition:width .1s linear;
-}
-.pi-footer {
-  display:flex;justify-content:space-between;gap:15px;
-  color:#676b81;font-size:10px;
-  padding-top:15px;border-top:1px solid rgba(255,255,255,.07);
-}
-.pi-demo {
-  width:100%;max-width:760px;
-  animation:piFadeIn .8s ease both;
-}
-.pi-demo-heading {text-align:center;margin-bottom:24px}
-.pi-demo-heading .pi-title {font-size:36px}
-.pi-demo-card {
-  padding:21px;margin-bottom:13px;border-radius:16px;
-  border:1px solid rgba(255,255,255,.09);
-  background:rgba(255,255,255,.035);
-}
-.pi-demo-card h3 {font-size:16px;margin-bottom:10px}
-.pi-demo-card p {
-  color:#aeb0c5;font-size:12px;line-height:1.8;
-}
-.pi-demo-card .pi-eyebrow {margin-bottom:10px;font-size:9px}
-.pi-demo-options {
-  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:8px;margin-top:15px;
-}
-.pi-option {
-  border:1px solid rgba(255,255,255,.1);
-  background:rgba(255,255,255,.035);
-  color:#e8e7f2;padding:12px;border-radius:9px;
-  text-align:left;font-size:11px;
-}
-.pi-option:hover {background:rgba(164,122,255,.12)}
-.pi-option:disabled {cursor:default;opacity:.8}
-.pi-option.correct {
-  border-color:#69d6ad;background:rgba(105,214,173,.12);
-}
-.pi-option.wrong {border-color:#ff9c63}
-.pi-feedback {
-  margin-top:13px;min-height:20px;
-  color:#b9a3ff;font-size:11px;line-height:1.6;
-}
-.pi-demo-actions {
-  display:flex;justify-content:center;gap:12px;
-  flex-wrap:wrap;margin:22px 0 5px;
-}
-.pi-button,.pi-primary {
-  padding:13px 20px;border-radius:10px;
-  font-size:11px;font-weight:800;
-}
-.pi-button {
-  border:1px solid rgba(255,255,255,.13);
-  background:rgba(255,255,255,.05);
-}
-.pi-primary {
-  border:0;background:linear-gradient(110deg,#638aff,#9875ed);
-  box-shadow:0 8px 25px rgba(100,139,255,.2);
-}
-.pi-hidden {display:none!important}
 
 @media(max-width:760px) {
   :root {--sidebar:0px}
@@ -622,21 +497,11 @@ h1,h2,h3 {font-family:'Manrope',sans-serif}
   .brand-strip {align-items:flex-start;flex-direction:column}
   .status-pill {display:none}
   .footer {flex-direction:column}
-  .pi-shell {padding:20px 17px}
-  .pi-main {min-height:500px;padding:25px 0}
-  .pi-feature-list {grid-template-columns:1fr}
-  .pi-logo {letter-spacing:6px}
-  .pi-motto {letter-spacing:2px;font-size:9px}
-  .pi-controls {gap:6px}
-  .pi-volume {width:55px}
-  .pi-demo-options {grid-template-columns:1fr}
 }
 @media(max-width:480px) {
   .auth-card {padding:25px 21px}
   .auth-heading h1 {font-size:29px}
-  .pi-topbar {align-items:flex-start}
-  .pi-controls {flex-wrap:wrap;justify-content:flex-end}
-  .pi-control {padding:8px}
+  .pi-logo {letter-spacing:6px}
 }
 @media(prefers-reduced-motion:reduce) {
   *,*::before,*::after {
@@ -795,89 +660,18 @@ h1,h2,h3 {font-family:'Manrope',sans-serif}
   </div>
 </div>
 
-<!-- FIRST ENCOUNTER INTRODUCTION -->
+<!-- SIMPLE PELDRA INTRO -->
 
 <div id="peldra-intro">
-  <div class="pi-background">
-    <div class="pi-orb one"></div>
-    <div class="pi-orb two"></div>
-  </div>
+  <div class="pi-content">
+    <div class="pi-logo">PELDRA</div>
 
-  <div class="pi-shell">
-    <header class="pi-topbar">
-      <div class="pi-brand">PELDRA</div>
-      <div class="pi-controls">
-        <button class="pi-control" id="piSound">Sound off</button>
-        <input class="pi-volume" id="piVolume" type="range" min="0" max="100" value="35" aria-label="Sound volume">
-        <button class="pi-control" id="piSkip">Skip</button>
-      </div>
-    </header>
-
-    <main class="pi-main">
-      <div class="pi-scenes" id="piScenes"></div>
-
-      <section class="pi-demo pi-hidden" id="piDemo">
-        <div class="pi-demo-heading">
-          <div class="pi-eyebrow">Interactive preview</div>
-          <h1 class="pi-title">Explore PELDRA.</h1>
-          <p class="pi-copy">
-            Try a small demonstration of the learning experience.
-            This is sample content, and your activity is temporary.
-          </p>
-        </div>
-
-        <div class="pi-demo-card">
-          <div class="pi-eyebrow">Sample subject</div>
-          <h3>Science</h3>
-          <p>Science is the systematic study of the natural world through observation, investigation, and evidence.</p>
-          <p><strong>Sample topic:</strong> The Solar System</p>
-        </div>
-
-        <div class="pi-demo-card">
-          <div class="pi-eyebrow">Sample lesson</div>
-          <h3>What is the Solar System?</h3>
-          <p>The Solar System consists of the Sun and the objects that orbit it, including planets, moons, asteroids, and comets.</p>
-          <p><strong>Key idea:</strong> The Sun's gravity keeps the planets in orbit.</p>
-        </div>
-
-        <div class="pi-demo-card">
-          <div class="pi-eyebrow">Try a sample quiz</div>
-          <h3>Which object is at the center of our Solar System?</h3>
-
-          <div class="pi-demo-options">
-            <button class="pi-option" data-answer="wrong">A. Earth</button>
-            <button class="pi-option" data-answer="correct">B. The Sun</button>
-            <button class="pi-option" data-answer="wrong">C. The Moon</button>
-            <button class="pi-option" data-answer="wrong">D. Jupiter</button>
-            <button class="pi-option" data-answer="wrong">E. Mars</button>
-          </div>
-
-          <div class="pi-feedback" id="piFeedback" aria-live="polite">
-            Choose an answer to see the explanation.
-          </div>
-        </div>
-
-        <div class="pi-demo-actions">
-          <button class="pi-button" id="piReplay">Replay introduction</button>
-          <button class="pi-primary" id="piEnter">Enter PELDRA</button>
-        </div>
-      </section>
-    </main>
-
-    <div class="pi-progress-area" id="piProgressArea">
-      <div class="pi-progress-meta">
-        <span id="piStatus">INTRODUCTION</span>
-        <span id="piTime">00:00 / 01:00</span>
-      </div>
-      <div class="pi-progress-track">
-        <div class="pi-progress-fill" id="piProgress"></div>
-      </div>
+    <div class="pi-meaning">
+      Platform for Education, Learning,
+      Development, Research &amp; Achievement
     </div>
 
-    <footer class="pi-footer" id="piFooter">
-      <span>PELDRA · Learn. Develop. Discover. Achieve.</span>
-      <span id="piSceneCount">01 / 08</span>
-    </footer>
+    <div class="pi-credit">Created by: Seyren</div>
   </div>
 </div>
 
@@ -1266,353 +1060,18 @@ function previewNotice() {
 }
 
 /* ==========================================
-   FIRST ENCOUNTER — 60 SECOND INTRODUCTION
+   PELDRA — 7 SECOND INTRODUCTION
 ========================================== */
 
 const intro = document.getElementById("peldra-intro");
-const piScenes = document.getElementById("piScenes");
-const piDemo = document.getElementById("piDemo");
-const piProgress = document.getElementById("piProgress");
-const piTime = document.getElementById("piTime");
-const piStatus = document.getElementById("piStatus");
-const piSceneCount = document.getElementById("piSceneCount");
-
-const introScenes = [
-  {
-    duration:5000,
-    eyebrow:"A new way to explore knowledge",
-    html:`<div class="pi-logo">PELDRA</div>
-          <div class="pi-motto">LEARN. DEVELOP. DISCOVER. ACHIEVE.</div>`
-  },
-  {
-    duration:10000,
-    eyebrow:"Introducing PELDRA",
-    title:"Knowledge deserves a place to grow.",
-    copy:"PELDRA is a learning platform designed to bring education, learning, development, research, and achievement together in one organized environment."
-  },
-  {
-    duration:10000,
-    eyebrow:"Our purpose",
-    title:"Learning should go beyond memorization.",
-    copy:"Our goal is to make knowledge easier to explore, understand, organize, and apply — helping learners develop skills and discover new ideas."
-  },
-  {
-    duration:7000,
-    eyebrow:"The creator",
-    title:"An idea brought to life.",
-    copy:'PELDRA was created by <span class="pi-accent">Seyren Grey</span>, under the ZORION working brand, with the ambition of building a more connected learning experience.'
-  },
-  {
-    duration:11000,
-    eyebrow:"Explore the platform",
-    title:"A place for learning and discovery.",
-    html:`
-      <div class="pi-feature-list">
-        <div class="pi-feature"><strong>Learning Center</strong><span>Explore subjects, topics, and lessons.</span></div>
-        <div class="pi-feature"><strong>Reviewers</strong><span>Organize study materials and notes.</span></div>
-        <div class="pi-feature"><strong>Quizzes</strong><span>Practice and check your understanding.</span></div>
-        <div class="pi-feature"><strong>Future developments</strong><span>More tools and learning experiences are planned.</span></div>
-      </div>`
-  },
-  {
-    duration:7000,
-    eyebrow:"The road ahead",
-    title:"Still growing. Still developing.",
-    copy:"PELDRA is currently under development. Features are being built and connected. The public release date will be announced when the platform is ready."
-  },
-  {
-    duration:7000,
-    eyebrow:"A first look",
-    title:"Discover what PELDRA can become.",
-    copy:"Explore a preview of the learning experience. Try sample content and interact with a demonstration before entering the platform."
-  },
-  {
-    duration:3000,
-    eyebrow:"",
-    html:`<div class="pi-logo">PELDRA</div>
-          <h1 class="pi-title" style="margin-top:25px">Welcome to PELDRA.</h1>
-          <p class="pi-copy">Your journey starts here.</p>`
-  }
-];
-
-const INTRO_TOTAL = 60000;
-let introIndex = 0;
-let introElapsed = 0;
-let introStartedAt = 0;
-let introSceneTimer = null;
-let introProgressTimer = null;
-let introAudio = null;
-let introMasterGain = null;
-let introSoundOn = false;
-let introFinished = false;
-let demoAnswered = false;
-
-function renderIntroScene(index) {
-  const scene = introScenes[index];
-  const previous = piScenes.querySelector(".pi-scene");
-
-  if (previous) {
-    previous.classList.add("exit");
-    setTimeout(() => previous.remove(),500);
-  }
-
-  const section = document.createElement("section");
-  section.className = "pi-scene";
-
-  let html = "";
-
-  if (scene.eyebrow) {
-    html += `<div class="pi-eyebrow">${scene.eyebrow}</div>`;
-  }
-
-  if (scene.title) {
-    html += `<h1 class="pi-title">${scene.title}</h1>`;
-  }
-
-  if (scene.copy) {
-    html += `<p class="pi-copy">${scene.copy}</p>`;
-  }
-
-  if (scene.html) html += scene.html;
-
-  section.innerHTML = html;
-  piScenes.appendChild(section);
-
-  piSceneCount.textContent =
-    `${String(index+1).padStart(2,"0")} / 08`;
-}
-
-function updateIntroProgress() {
-  if (introFinished) return;
-
-  const elapsed = Math.min(
-    INTRO_TOTAL,
-    introElapsed + Date.now() - introStartedAt
-  );
-
-  piProgress.style.width = `${elapsed/INTRO_TOTAL*100}%`;
-
-  const seconds = Math.floor(elapsed/1000);
-  piTime.textContent =
-    `00:${String(seconds).padStart(2,"0")} / 01:00`;
-}
-
-function scheduleIntroScene() {
-  if (introIndex >= introScenes.length-1) {
-    showIntroDemo();
-    return;
-  }
-
-  introSceneTimer = setTimeout(() => {
-    introIndex++;
-    renderIntroScene(introIndex);
-    playIntroTransition();
-    scheduleIntroScene();
-  },introScenes[introIndex].duration);
-}
 
 function startIntro() {
-  clearTimeout(introSceneTimer);
-  clearInterval(introProgressTimer);
+  if (!intro) return;
 
-  introFinished = false;
-  introIndex = 0;
-  introElapsed = 0;
-  introStartedAt = Date.now();
-  demoAnswered = false;
-
-  piScenes.innerHTML = "";
-  piDemo.classList.add("pi-hidden");
-  piScenes.classList.remove("pi-hidden");
-  document.getElementById("piProgressArea").classList.remove("pi-hidden");
-  document.getElementById("piFooter").classList.remove("pi-hidden");
-
-  document.getElementById("piSkip").textContent = "Skip";
-  piStatus.textContent = "INTRODUCTION";
-  piProgress.style.width = "0%";
-
-  renderIntroScene(0);
-  playIntroTransition();
-  scheduleIntroScene();
-
-  introProgressTimer = setInterval(updateIntroProgress,100);
+  window.setTimeout(() => {
+    intro.remove();
+  },7000);
 }
-
-function showIntroDemo() {
-  clearTimeout(introSceneTimer);
-  clearInterval(introProgressTimer);
-
-  introFinished = true;
-
-  piScenes.classList.add("pi-hidden");
-  piDemo.classList.remove("pi-hidden");
-  document.getElementById("piProgressArea").classList.add("pi-hidden");
-  document.getElementById("piFooter").classList.add("pi-hidden");
-
-  piStatus.textContent = "DEMO";
-  piTime.textContent = "COMPLETE";
-  document.getElementById("piSkip").textContent = "Close";
-}
-
-function skipIntro() {
-  if (!introFinished) {
-    showIntroDemo();
-  } else {
-    closeIntro();
-  }
-}
-
-/* ORIGINAL SYNTHESIZED AMBIENT SOUND */
-
-function enableIntroSound() {
-  const AudioContextClass =
-    window.AudioContext || window.webkitAudioContext;
-
-  if (!AudioContextClass) {
-    document.getElementById("piSound").textContent = "Unavailable";
-    return;
-  }
-
-  if (!introAudio) {
-    introAudio = new AudioContextClass();
-    introMasterGain = introAudio.createGain();
-    introMasterGain.gain.value = 0;
-    introMasterGain.connect(introAudio.destination);
-
-    [110,164.81,220].forEach((frequency,index) => {
-      const oscillator = introAudio.createOscillator();
-      const gain = introAudio.createGain();
-
-      oscillator.type = "sine";
-      oscillator.frequency.value = frequency;
-      gain.gain.value = index === 0 ? .18 : .07;
-
-      oscillator.connect(gain);
-      gain.connect(introMasterGain);
-      oscillator.start();
-    });
-  }
-
-  introAudio.resume();
-
-  const volume =
-    Number(document.getElementById("piVolume").value)/100;
-
-  introMasterGain.gain.setTargetAtTime(
-    volume*.22,introAudio.currentTime,.8
-  );
-
-  introSoundOn = true;
-  document.getElementById("piSound").textContent = "Sound on";
-}
-
-function disableIntroSound() {
-  if (introAudio && introMasterGain) {
-    introMasterGain.gain.setTargetAtTime(
-      0,introAudio.currentTime,.3
-    );
-  }
-
-  introSoundOn = false;
-  document.getElementById("piSound").textContent = "Sound off";
-}
-
-function playIntroTransition() {
-  if (!introSoundOn || !introAudio || !introMasterGain) return;
-
-  const oscillator = introAudio.createOscillator();
-  const gain = introAudio.createGain();
-
-  oscillator.type = "sine";
-  oscillator.frequency.setValueAtTime(440,introAudio.currentTime);
-  oscillator.frequency.exponentialRampToValueAtTime(
-    660,introAudio.currentTime+.25
-  );
-
-  gain.gain.setValueAtTime(.0001,introAudio.currentTime);
-  gain.gain.exponentialRampToValueAtTime(
-    .055,introAudio.currentTime+.04
-  );
-  gain.gain.exponentialRampToValueAtTime(
-    .0001,introAudio.currentTime+.35
-  );
-
-  oscillator.connect(gain);
-  gain.connect(introMasterGain);
-  oscillator.start();
-  oscillator.stop(introAudio.currentTime+.4);
-}
-
-function updateIntroVolume(value) {
-  if (!introSoundOn || !introAudio || !introMasterGain) return;
-
-  introMasterGain.gain.setTargetAtTime(
-    Number(value)/100*.22,introAudio.currentTime,.15
-  );
-}
-
-/* INTERACTIVE DEMO */
-
-piDemo.addEventListener("click",event => {
-  const button = event.target.closest("[data-answer]");
-  if (!button || demoAnswered) return;
-
-  demoAnswered = true;
-
-  const correct = button.dataset.answer === "correct";
-
-  button.classList.add(correct ? "correct" : "wrong");
-
-  document.getElementById("piFeedback").textContent =
-    correct
-      ? "Correct! The Sun is at the center of our Solar System."
-      : "Not quite. The correct answer is B: The Sun.";
-
-  piDemo.querySelectorAll("[data-answer]").forEach(option => {
-    option.disabled = true;
-    if (option.dataset.answer === "correct") {
-      option.classList.add("correct");
-    }
-  });
-});
-
-/* INTRO BUTTONS */
-
-document.getElementById("piSound").addEventListener("click",() => {
-  introSoundOn ? disableIntroSound() : enableIntroSound();
-});
-
-document.getElementById("piVolume").addEventListener("input",event => {
-  updateIntroVolume(event.target.value);
-});
-
-document.getElementById("piSkip").addEventListener("click",skipIntro);
-
-document.getElementById("piReplay").addEventListener("click",() => {
-  startIntro();
-});
-
-document.getElementById("piEnter").addEventListener("click",closeIntro);
-
-function closeIntro() {
-  clearTimeout(introSceneTimer);
-  clearInterval(introProgressTimer);
-
-  if (introAudio) {
-    disableIntroSound();
-    introAudio.close().catch(() => {});
-    introAudio = null;
-    introMasterGain = null;
-  }
-
-  intro.remove();
-}
-
-document.addEventListener("keydown",event => {
-  if (event.key === "Escape" && document.getElementById("peldra-intro")) {
-    skipIntro();
-  }
-});
 
 /* ==========================================
    INITIALIZE
