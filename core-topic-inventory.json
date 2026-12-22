@@ -1,7 +1,7 @@
 {
   "system": "001",
   "title": "Universal Knowledge Master Catalog — Core Topic Inventory",
-  "coverage": "Curated expansion batches include Immunology, Neuroscience, Physiology, Anatomy, and Biochemistry. Every included Subject has multiple distinct Core Topic groups. Remaining Core Subjects continue through field-by-field expansion and duplicate review. Taxonomy cross-checks include UNESCO ISCED-F and OECD Frascati Fields of Science and Technology classifications.",
+  "coverage": "Curated expansion batches include Immunology, Neuroscience, Physiology, Anatomy, Biochemistry, Biophysics, and Bioinformatics. Each included Subject has multiple distinct Core Topic groups. Remaining Core Subjects continue through field-by-field expansion and duplicate review. Taxonomy cross-checks include UNESCO ISCED-F and OECD Frascati Fields of Science and Technology classifications.",
   "coreTopics": {
     "subject-core-immunology-innate-immunology": [
       "Physical and chemical barriers",
@@ -1170,6 +1170,454 @@
       "Glycan recognition and signaling",
       "Glycobiology in disease",
       "Glycan analysis technologies"
+    ],
+    "subject-core-biophysics-molecular-biophysics": [
+      "Molecular forces and energy landscapes",
+      "Protein dynamics and conformational change",
+      "Nucleic acid biophysics",
+      "Molecular recognition and binding",
+      "Single-molecule measurement",
+      "Molecular simulation and modeling"
+    ],
+    "subject-core-biophysics-structural-biophysics": [
+      "Macromolecular structure determination",
+      "X-ray and neutron scattering",
+      "Nuclear magnetic resonance methods",
+      "Cryogenic electron microscopy",
+      "Structural dynamics and ensembles",
+      "Structure-function analysis"
+    ],
+    "subject-core-biophysics-membrane-biophysics": [
+      "Membrane organization and mechanics",
+      "Lipid bilayer phase behavior",
+      "Membrane proteins and channels",
+      "Membrane transport energetics",
+      "Membrane curvature and remodeling",
+      "Membrane biophysical measurement"
+    ],
+    "subject-core-biophysics-cellular-biophysics": [
+      "Cell mechanics and material properties",
+      "Cell membrane electrophysiology",
+      "Intracellular transport and forces",
+      "Cell migration and adhesion",
+      "Mechanobiology and signaling",
+      "Quantitative cell imaging"
+    ],
+    "subject-core-biophysics-neurobiophysics": [
+      "Electrical properties of neurons",
+      "Ion channels and excitability",
+      "Synaptic biophysics",
+      "Neural network dynamics",
+      "Sensory transduction",
+      "Biophysical approaches to neural function"
+    ],
+    "subject-core-biophysics-medical-biophysics": [
+      "Physical principles of medical imaging",
+      "Radiation interactions with tissue",
+      "Ultrasound and acoustic physics",
+      "Magnetic resonance principles",
+      "Radiation dosimetry and protection",
+      "Biophysical measurement in medicine"
+    ],
+    "subject-core-biophysics-computational-biophysics": [
+      "Molecular dynamics simulation",
+      "Monte Carlo and statistical methods",
+      "Protein structure prediction",
+      "Free-energy calculations",
+      "Multiscale biological modeling",
+      "Computational validation and reproducibility"
+    ],
+    "subject-core-biophysics-radiation-biophysics": [
+      "Radiation types and energy deposition",
+      "Molecular and cellular radiation effects",
+      "DNA damage and repair",
+      "Radiation response models",
+      "Radiation measurement and dosimetry",
+      "Biological protection principles"
+    ],
+    "subject-core-biophysics-biomechanics": [
+      "Statics and dynamics of biological systems",
+      "Soft tissue mechanics",
+      "Bone and joint mechanics",
+      "Musculoskeletal movement analysis",
+      "Fluid mechanics in organisms",
+      "Biomechanical modeling and measurement"
+    ],
+    "subject-core-biophysics-biophysical-chemistry": [
+      "Thermodynamics of biomolecular systems",
+      "Chemical kinetics in biology",
+      "Molecular spectroscopy",
+      "Binding equilibria and interactions",
+      "Electrochemical processes",
+      "Quantitative biochemical analysis"
+    ],
+    "subject-core-biophysics-single-molecule-biophysics": [
+      "Single-molecule force spectroscopy",
+      "Single-molecule fluorescence",
+      "Molecular motor dynamics",
+      "Conformational state transitions",
+      "Stochastic molecular processes",
+      "Single-molecule data analysis"
+    ],
+    "subject-core-biophysics-computational-structural-biology": [
+      "Protein structure modeling",
+      "Molecular docking and recognition",
+      "Molecular dynamics and flexibility",
+      "Structural bioinformatics",
+      "Macromolecular complex prediction",
+      "Model assessment and benchmarking"
+    ],
+    "subject-core-biophysics-protein-dynamics": [
+      "Protein folding landscapes",
+      "Conformational transitions",
+      "Allostery and regulation",
+      "Protein-ligand dynamics",
+      "Aggregation and misfolding",
+      "Experimental and computational dynamics"
+    ],
+    "subject-core-biophysics-biomolecular-nmr": [
+      "Nuclear spin and resonance principles",
+      "Protein and nucleic acid NMR",
+      "Relaxation and dynamics",
+      "Chemical shift and structure determination",
+      "NMR spectroscopy workflows",
+      "Spectral interpretation and validation"
+    ],
+    "subject-core-biophysics-x-ray-biophysics": [
+      "X-ray generation and interaction",
+      "Diffraction and scattering principles",
+      "Crystallography of biomolecules",
+      "Small-angle X-ray scattering",
+      "Time-resolved structural studies",
+      "Radiation damage and data quality"
+    ],
+    "subject-core-biophysics-cryo-electron-microscopy": [
+      "Sample preparation and vitrification",
+      "Electron optics and image formation",
+      "Single-particle analysis",
+      "Cryo-electron tomography",
+      "Image processing and reconstruction",
+      "Resolution assessment and model validation"
+    ],
+    "subject-core-biophysics-optical-biophysics": [
+      "Light-matter interactions in biology",
+      "Fluorescence and luminescence",
+      "Optical microscopy principles",
+      "Super-resolution imaging",
+      "Optical trapping and manipulation",
+      "Quantitative optical measurements"
+    ],
+    "subject-core-biophysics-quantum-biology": [
+      "Quantum effects in biomolecules",
+      "Electron and proton transfer",
+      "Excitation energy transfer",
+      "Quantum coherence in biological systems",
+      "Biological magnetoreception hypotheses",
+      "Experimental tests and model limits"
+    ],
+    "subject-core-biophysics-biophysical-imaging": [
+      "Contrast mechanisms in biological imaging",
+      "Microscopy system design",
+      "Live-cell imaging",
+      "Image formation and resolution",
+      "Quantitative image analysis",
+      "Multimodal imaging integration"
+    ],
+    "subject-core-biophysics-mechanobiology": [
+      "Cellular force sensing",
+      "Mechanically activated signaling",
+      "Extracellular matrix mechanics",
+      "Tissue mechanics and development",
+      "Mechanotransduction in disease",
+      "Experimental mechanobiology"
+    ],
+    "subject-core-biophysics-molecular-motors": [
+      "Motor protein structure and cycles",
+      "ATP-driven molecular movement",
+      "Cytoskeletal transport systems",
+      "Force generation and efficiency",
+      "Collective motor behavior",
+      "Single-molecule motor assays"
+    ],
+    "subject-core-biophysics-biological-membranes": [
+      "Membrane composition and organization",
+      "Bilayer structure and phase behavior",
+      "Membrane protein function",
+      "Membrane permeability and transport",
+      "Membrane fusion and trafficking",
+      "Membrane dynamics and measurement"
+    ],
+    "subject-core-biophysics-radiation-dosimetry-and-biology": [
+      "Radiation quantities and units",
+      "Absorbed dose and dose distribution",
+      "Biological effectiveness",
+      "Dosimeter types and calibration",
+      "Dose measurement in biological samples",
+      "Uncertainty and quality assurance"
+    ],
+    "subject-core-biophysics-biophysical-instrumentation": [
+      "Sensors and transducers",
+      "Optical and spectroscopic instruments",
+      "Electrophysiology equipment",
+      "Force and motion measurement",
+      "Calibration and signal processing",
+      "Instrument validation and laboratory safety"
+    ],
+    "subject-core-biophysics-cellular-mechanics": [
+      "Cell stiffness and viscoelasticity",
+      "Adhesion and traction forces",
+      "Cytoskeletal mechanics",
+      "Cell deformation and migration",
+      "Mechanical microenvironments",
+      "Cell mechanics assays"
+    ],
+    "subject-core-biophysics-molecular-spectroscopy": [
+      "Absorption and emission spectroscopy",
+      "Fluorescence spectroscopy",
+      "Circular dichroism",
+      "Infrared and Raman methods",
+      "Time-resolved spectroscopy",
+      "Spectral data interpretation"
+    ],
+    "subject-core-biophysics-biological-thermodynamics": [
+      "Thermodynamic laws in living systems",
+      "Free energy and chemical potential",
+      "Equilibrium and nonequilibrium processes",
+      "Molecular binding thermodynamics",
+      "Energy coupling in cells",
+      "Calorimetry and thermodynamic measurement"
+    ],
+    "subject-core-biophysics-biological-membrane-transport": [
+      "Passive diffusion and permeability",
+      "Channels and carrier proteins",
+      "Active transport and pumps",
+      "Electrochemical gradients",
+      "Vesicular transport",
+      "Transport kinetics and regulation"
+    ],
+    "subject-core-biophysics-molecular-biomechanics": [
+      "Molecular force generation",
+      "Protein and nucleic acid mechanics",
+      "Molecular motor function",
+      "Force-dependent binding",
+      "Molecular mechanotransduction",
+      "Force spectroscopy and modeling"
+    ],
+    "subject-core-biophysics-biophysical-pharmacology": [
+      "Ligand-receptor binding thermodynamics",
+      "Drug-target interaction kinetics",
+      "Allosteric modulation",
+      "Membrane effects of compounds",
+      "Biophysical screening methods",
+      "Structure-guided pharmacology"
+    ],
+    "subject-core-bioinformatics-sequence-analysis": [
+      "Sequence databases and formats",
+      "Pairwise sequence alignment",
+      "Multiple sequence alignment",
+      "Motif and domain discovery",
+      "Sequence similarity and homology",
+      "Phylogenetic sequence interpretation"
+    ],
+    "subject-core-bioinformatics-genomics": [
+      "Genome organization and annotation",
+      "Genome assembly and quality",
+      "Variant detection and interpretation",
+      "Comparative genome analysis",
+      "Functional genomics",
+      "Genome data standards and ethics"
+    ],
+    "subject-core-bioinformatics-transcriptomics": [
+      "RNA-sequencing workflows",
+      "Expression quantification",
+      "Differential expression analysis",
+      "Transcript isoforms and splicing",
+      "Single-cell transcriptomics",
+      "Functional enrichment and interpretation"
+    ],
+    "subject-core-bioinformatics-proteomics": [
+      "Protein identification and quantification",
+      "Mass spectrometry data analysis",
+      "Protein modification analysis",
+      "Protein interaction networks",
+      "Quantitative and comparative proteomics",
+      "Proteomics quality and reproducibility"
+    ],
+    "subject-core-bioinformatics-metabolomics": [
+      "Metabolite identification",
+      "Targeted metabolomics",
+      "Untargeted metabolomics",
+      "Mass spectrometry and NMR data",
+      "Metabolic pathway interpretation",
+      "Normalization and statistical analysis"
+    ],
+    "subject-core-bioinformatics-structural-bioinformatics": [
+      "Protein and nucleic acid structures",
+      "Structure prediction and assessment",
+      "Molecular docking",
+      "Protein-ligand interaction analysis",
+      "Structural comparison and classification",
+      "Molecular visualization and data sharing"
+    ],
+    "subject-core-bioinformatics-systems-biology": [
+      "Biological network construction",
+      "Pathway and network analysis",
+      "Dynamic systems models",
+      "Multi-omics integration",
+      "Model parameterization and validation",
+      "Systems-level interpretation"
+    ],
+    "subject-core-bioinformatics-computational-genomics": [
+      "Genome-scale data processing",
+      "Variant calling pipelines",
+      "Genome-wide association analysis",
+      "Population and comparative genomics",
+      "Functional variant annotation",
+      "Workflow automation and reproducibility"
+    ],
+    "subject-core-bioinformatics-clinical-bioinformatics": [
+      "Clinical genomic data",
+      "Variant interpretation frameworks",
+      "Molecular diagnostic databases",
+      "Precision medicine data integration",
+      "Clinical decision support",
+      "Privacy and responsible health-data use"
+    ],
+    "subject-core-bioinformatics-biostatistics-for-bioinformatics": [
+      "Probability and statistical foundations",
+      "Experimental design and power",
+      "Multiple testing and false discovery",
+      "Regression and classification",
+      "High-dimensional data analysis",
+      "Statistical reporting and reproducibility"
+    ],
+    "subject-core-bioinformatics-biological-database-design": [
+      "Biological data models",
+      "Relational and graph databases",
+      "Sequence and structure repositories",
+      "Metadata and ontologies",
+      "Database querying and APIs",
+      "Curation, provenance, and interoperability"
+    ],
+    "subject-core-bioinformatics-metagenomics": [
+      "Metagenomic sampling and sequencing",
+      "Read quality and preprocessing",
+      "Taxonomic profiling",
+      "Functional profiling",
+      "Metagenome assembly and binning",
+      "Microbiome statistics and interpretation"
+    ],
+    "subject-core-bioinformatics-metatranscriptomics": [
+      "Community RNA sampling",
+      "Transcript read processing",
+      "Taxonomic assignment of transcripts",
+      "Functional activity profiling",
+      "Differential community expression",
+      "Metatranscriptome integration and limitations"
+    ],
+    "subject-core-bioinformatics-epigenomics": [
+      "Epigenomic data types",
+      "DNA methylation analysis",
+      "Chromatin accessibility",
+      "Histone modification profiling",
+      "Regulatory element annotation",
+      "Integrative epigenome analysis"
+    ],
+    "subject-core-bioinformatics-pharmacogenomics-informatics": [
+      "Pharmacogenomic variant databases",
+      "Gene-drug evidence interpretation",
+      "Clinical genotype-to-phenotype translation",
+      "Pharmacogenomic decision support",
+      "Population variation and representation",
+      "Implementation and privacy"
+    ],
+    "subject-core-bioinformatics-comparative-genomics": [
+      "Orthology and paralogy",
+      "Genome synteny and rearrangement",
+      "Gene family evolution",
+      "Comparative genome annotation",
+      "Evolutionary rate analysis",
+      "Comparative genomics applications"
+    ],
+    "subject-core-bioinformatics-population-genomics": [
+      "Population sampling and study design",
+      "Allele frequencies and diversity",
+      "Population structure and ancestry",
+      "Selection and demographic inference",
+      "Genotype-environment association",
+      "Ethical interpretation of population data"
+    ],
+    "subject-core-bioinformatics-single-cell-omics": [
+      "Single-cell experimental design",
+      "Cell barcode and quality processing",
+      "Cell clustering and annotation",
+      "Trajectory and lineage inference",
+      "Cell-cell communication analysis",
+      "Single-cell multi-omics integration"
+    ],
+    "subject-core-bioinformatics-spatial-omics": [
+      "Spatial assay technologies",
+      "Spatial data preprocessing",
+      "Cell and tissue mapping",
+      "Spatial gene expression analysis",
+      "Neighborhood and interaction analysis",
+      "Spatial multi-omics integration"
+    ],
+    "subject-core-bioinformatics-metabolic-network-analysis": [
+      "Metabolic network reconstruction",
+      "Stoichiometric modeling",
+      "Flux balance analysis",
+      "Constraint-based model validation",
+      "Pathway and flux interpretation",
+      "Integration with experimental data"
+    ],
+    "subject-core-bioinformatics-biological-text-mining": [
+      "Biomedical text sources and corpora",
+      "Named entity recognition",
+      "Relation and event extraction",
+      "Literature-based knowledge discovery",
+      "Language models in biological research",
+      "Text-mining evaluation and bias"
+    ],
+    "subject-core-bioinformatics-biological-ontologies": [
+      "Ontology structure and relations",
+      "Gene and disease ontologies",
+      "Ontology annotation workflows",
+      "Semantic querying and reasoning",
+      "Ontology alignment and interoperability",
+      "Curation and versioning"
+    ],
+    "subject-core-bioinformatics-phylogenetic-informatics": [
+      "Phylogenetic data preparation",
+      "Evolutionary models and assumptions",
+      "Tree inference methods",
+      "Tree support and uncertainty",
+      "Comparative phylogenetic analysis",
+      "Reproducible phylogenetic workflows"
+    ],
+    "subject-core-bioinformatics-precision-medicine-informatics": [
+      "Multi-source patient data integration",
+      "Genomic and molecular profiling",
+      "Clinical phenotype representation",
+      "Predictive modeling and validation",
+      "Decision support and implementation",
+      "Equity, consent, and data governance"
+    ],
+    "subject-core-bioinformatics-biological-image-informatics": [
+      "Biological image data formats",
+      "Image preprocessing and segmentation",
+      "Object detection and tracking",
+      "Quantitative image features",
+      "Deep learning for image analysis",
+      "Image data annotation and reproducibility"
+    ],
+    "subject-core-bioinformatics-reproducible-bioinformatics": [
+      "Version control and project structure",
+      "Workflow management systems",
+      "Containerized computational environments",
+      "Data and code provenance",
+      "Benchmarking and validation",
+      "Open science and research reporting"
     ]
   }
 }
