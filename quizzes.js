@@ -182,9 +182,25 @@
     $("quizRevealFlashcard").classList.add("hidden");$("quizFlashcardRating").classList.remove("hidden");session.flashRevealed=true;
   }
   function rateFlashcard(known){
-    const q=session.questions[session.index];scoreAnswer(q,known?[true]:[],!known);
-    if(known){session.responses[session.responses.length-1].correct=true;session.score++;session.wrong.pop();}
-    $("quizFlashcardRating").classList.add("hidden");$("quizNextQuestion").classList.remove("hidden");$("quizNextQuestion").textContent=session.index===session.questions.length-1?"See results":"Next card";
+    const q=session.questions[session.index];
+    session.answered++;
+    if(known){
+      session.score++;
+      session.responses.push({question:q,correct:true,answer:"Marked as known",correctAnswer:correctLabel(q)});
+    }else{
+      session.wrong.push({question:q,answer:"Marked for review",correct:correctLabel(q)});
+      session.responses.push({question:q,correct:false,answer:"Marked for review",correctAnswer:correctLabel(q)});
+    }
+    session.locked=true;
+    $("quizRunnerScore").textContent="Score: "+session.score;
+    const feedback=$("quizRunnerFeedback");
+    if(session.explanations&&session.explanationTiming==="immediate"){
+      feedback.classList.remove("hidden");feedback.classList.add(known?"correct":"incorrect");
+      feedback.innerHTML='<strong>'+(known?"Marked as known":"Added to review")+'</strong><br>'+escape(correctLabel(q))+'<br>'+escape(q.explanation);
+    }
+    $("quizFlashcardRating").classList.add("hidden");
+    $("quizNextQuestion").classList.remove("hidden");
+    $("quizNextQuestion").textContent=session.index===session.questions.length-1?"See results":"Next card";
   }
   function next(){
     if(!session)return;
