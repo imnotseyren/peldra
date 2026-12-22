@@ -1176,7 +1176,19 @@
       "Virtual and Augmented Reality Graphics",
       "Computational Geometry",
       "Real-Time Graphics",
-      "Graphics Hardware"
+      "Graphics Hardware",
+      "Raster Graphics",
+      "Vector Graphics",
+      "3D Modeling",
+      "Physically Based Rendering",
+      "Real-Time Rendering",
+      "Scientific Visualization",
+      "Medical Visualization",
+      "Information Visualization",
+      "Image-Based Rendering",
+      "Computational Imaging",
+      "Visual Effects Technology",
+      "Geometric Processing"
     ],
     "core-game-development": [
       "Game Design",
@@ -1188,7 +1200,20 @@
       "Multiplayer and Networked Games",
       "Game Production",
       "Game User Experience",
-      "Serious and Educational Games"
+      "Serious and Educational Games",
+      "Gameplay Programming",
+      "Game Physics",
+      "Level Design",
+      "Game Narrative Design",
+      "Game UX Research",
+      "Game Monetization Systems",
+      "Game Networking",
+      "Game Security and Anti-Cheat",
+      "Procedural Content Generation",
+      "Game Accessibility",
+      "Game Testing and Quality Assurance",
+      "Game Localization",
+      "Virtual Production for Games"
     ],
     "core-web-development": [
       "Frontend Engineering",
@@ -1200,7 +1225,19 @@
       "Web Security",
       "Progressive Web Applications",
       "Web APIs and Services",
-      "Content Management Systems"
+      "Content Management Systems",
+      "Web Application Architecture",
+      "Web Component Engineering",
+      "Web Accessibility Engineering",
+      "Web Standards",
+      "Web API Design",
+      "Web Authentication",
+      "Web Content Engineering",
+      "Search Engine Technology",
+      "Web Data Engineering",
+      "Web3 Application Engineering",
+      "WebAssembly Development",
+      "Web Testing and Reliability"
     ],
     "core-mobile-computing": [
       "Mobile Application Development",
@@ -1211,7 +1248,17 @@
       "Wearable Computing",
       "Context-Aware Computing",
       "Mobile Cloud Computing",
-      "Cross-Platform Development"
+      "Cross-Platform Development",
+      "Android Systems Development",
+      "iOS Systems Development",
+      "Mobile Hardware Architecture",
+      "Mobile Application Security",
+      "Mobile Device Management",
+      "Mobile Edge Computing",
+      "Mobile Augmented Reality",
+      "Mobile Health Computing",
+      "Mobile Payment Systems",
+      "Mobile App Performance Engineering"
     ],
     "core-cloud-computing": [
       "Cloud Architecture",
@@ -1223,7 +1270,19 @@
       "Cloud Security",
       "Cloud Networking",
       "Cloud Reliability Engineering",
-      "Cloud Cost Management"
+      "Cloud Cost Management",
+      "Infrastructure as Code",
+      "Cloud Platform Engineering",
+      "Cloud Observability",
+      "Cloud Orchestration",
+      "Cloud Data Platforms",
+      "Cloud Disaster Recovery",
+      "Multi-Cloud Architecture",
+      "Hybrid Cloud Systems",
+      "Cloud Workload Security",
+      "Cloud Native Security",
+      "Cloud FinOps",
+      "Cloud Migration Engineering"
     ],
     "core-computer-networks": [
       "Network Architecture",
@@ -1235,7 +1294,19 @@
       "Network Security",
       "Software-Defined Networking",
       "Telecommunications Networks",
-      "Internet Architecture"
+      "Internet Architecture",
+      "Internet Routing",
+      "Network Switching",
+      "Optical Networks",
+      "Mobile and Cellular Networks",
+      "Satellite Communications Networks",
+      "Data Center Networks",
+      "Network Function Virtualization",
+      "Network Automation",
+      "Network Measurement",
+      "Quality of Service Engineering",
+      "Delay-Tolerant Networks",
+      "Next-Generation Internet Architecture"
     ],
     "core-database-systems": [
       "Relational Database Systems",
@@ -1247,7 +1318,20 @@
       "Data Warehousing",
       "Database Security",
       "Database Reliability",
-      "Data Governance"
+      "Data Governance",
+      "Object-Oriented Databases",
+      "Object-Relational Databases",
+      "In-Memory Databases",
+      "Time-Series Databases",
+      "Graph Databases",
+      "Spatial Databases",
+      "Stream Processing Systems",
+      "Distributed Transaction Processing",
+      "Database Replication",
+      "Database Recovery",
+      "Database Indexing",
+      "Data Lake Architecture",
+      "Lakehouse Systems"
     ],
     "core-algorithms-and-complexity": [
       "Algorithm Design",
@@ -1260,7 +1344,19 @@
       "Parallel Algorithms",
       "Distributed Algorithms",
       "Computational Geometry",
-      "Online Algorithms"
+      "Online Algorithms",
+      "String Algorithms",
+      "Sorting and Searching",
+      "Dynamic Programming",
+      "Greedy Algorithms",
+      "Backtracking and Branch-and-Bound",
+      "Algebraic Algorithms",
+      "Geometric Algorithms",
+      "Streaming Algorithms",
+      "Parameterized Complexity",
+      "Fine-Grained Complexity",
+      "Quantum Algorithms",
+      "Cryptographic Algorithms"
     ],
     "core-discrete-mathematics": [
       "Combinatorics",
@@ -1272,7 +1368,19 @@
       "Discrete Optimization",
       "Coding Theory",
       "Mathematical Structures",
-      "Discrete Models"
+      "Discrete Models",
+      "Matroid Theory",
+      "Design Theory",
+      "Extremal Combinatorics",
+      "Ramsey Theory",
+      "Combinatorial Game Theory",
+      "Finite Geometry",
+      "Order Theory",
+      "Lattice Theory",
+      "Automata Theory",
+      "Formal Languages",
+      "Discrete Structures in Computing",
+      "Graph Algorithms"
     ],
     "core-applied-mathematics": [
       "Numerical Analysis",
@@ -1285,7 +1393,18 @@
       "Scientific Computing",
       "Financial Mathematics",
       "Mathematical Biology",
-      "Industrial Mathematics"
+      "Industrial Mathematics",
+      "Control Theory Mathematics",
+      "Inverse Problems",
+      "Mathematical Finance",
+      "Mathematical Epidemiology",
+      "Mathematical Ecology",
+      "Mathematical Neuroscience",
+      "Operations Research Mathematics",
+      "Mathematical Image Processing",
+      "Uncertainty Quantification",
+      "Mathematical Optimization",
+      "Computational Fluid Dynamics Mathematics"
     ],
     "core-pure-mathematics": [
       "Algebra",
@@ -1298,7 +1417,22 @@
       "Functional Analysis",
       "Algebraic Geometry",
       "Mathematical Logic",
-      "Set-Theoretic Mathematics"
+      "Set-Theoretic Mathematics",
+      "Group Theory",
+      "Ring Theory",
+      "Field Theory",
+      "Representation Theory",
+      "Commutative Algebra",
+      "Homological Algebra",
+      "Measure Theory",
+      "Harmonic Analysis",
+      "Partial Differential Equations",
+      "Operator Theory",
+      "Algebraic Topology",
+      "Geometric Topology",
+      "Lie Theory",
+      "Category Theory",
+      "Arithmetic Geometry"
     ],
     "core-mathematical-logic": [
       "Propositional Logic",
@@ -1309,7 +1443,17 @@
       "Modal Logic",
       "Intuitionistic Logic",
       "Type Theory",
-      "Formal Verification Logic"
+      "Formal Verification Logic",
+      "Proof Assistants and Formalization",
+      "Reverse Mathematics",
+      "Descriptive Set Theory",
+      "Computability and Degree Theory",
+      "Finite Model Theory",
+      "Temporal Logic",
+      "Dynamic Logic",
+      "Linear Logic",
+      "Constructive Mathematics",
+      "Automated Theorem Proving"
     ],
     "core-operations-research": [
       "Linear Programming",
@@ -1322,7 +1466,19 @@
       "Scheduling Theory",
       "Network Optimization",
       "Inventory Theory",
-      "Game Theory Applications"
+      "Game Theory Applications",
+      "Robust Optimization",
+      "Multiobjective Optimization",
+      "Stochastic Processes",
+      "Markov Decision Processes",
+      "Combinatorial Optimization",
+      "Vehicle Routing",
+      "Facility Location",
+      "Revenue Management",
+      "Healthcare Operations Research",
+      "Humanitarian Logistics",
+      "Supply Chain Optimization",
+      "Decision Support Modeling"
     ],
     "core-actuarial-science": [
       "Life Contingencies",
@@ -1334,7 +1490,17 @@
       "Pension Mathematics",
       "Health Actuarial Science",
       "Enterprise Risk Management",
-      "Actuarial Modeling"
+      "Actuarial Modeling",
+      "Property and Casualty Pricing",
+      "Loss Reserving",
+      "Catastrophe Modeling",
+      "Reinsurance Mathematics",
+      "Longevity Risk",
+      "Retirement Systems Modeling",
+      "Predictive Modeling for Insurance",
+      "Insurance Capital Modeling",
+      "Solvency and Capital Regulation",
+      "Climate Risk Actuarial Science"
     ],
     "core-econometrics": [
       "Cross-Sectional Econometrics",
@@ -1346,7 +1512,17 @@
       "Microeconometrics",
       "Macroeconometrics",
       "Econometric Forecasting",
-      "Applied Econometric Computing"
+      "Applied Econometric Computing",
+      "Spatial Econometrics",
+      "Network Econometrics",
+      "High-Dimensional Econometrics",
+      "Nonlinear Econometrics",
+      "Limited Dependent Variable Models",
+      "Treatment Effects Estimation",
+      "Regression Discontinuity Methods",
+      "Instrumental Variables",
+      "Structural Econometrics",
+      "Computational Econometrics"
     ],
     "core-quantitative-finance": [
       "Financial Mathematics",
@@ -1358,7 +1534,17 @@
       "Algorithmic Trading Research",
       "Stochastic Finance",
       "Financial Time Series",
-      "Credit Risk Modeling"
+      "Credit Risk Modeling",
+      "Interest Rate Modeling",
+      "Option Pricing Models",
+      "Market Microstructure",
+      "Portfolio Optimization",
+      "Asset-Liability Management",
+      "Financial Derivatives Modeling",
+      "Systemic Financial Risk",
+      "Financial Machine Learning",
+      "Quantitative Credit Analysis",
+      "Liquidity Risk Modeling"
     ],
     "core-accounting": [
       "Financial Accounting",
@@ -1370,7 +1556,17 @@
       "Accounting Information Systems",
       "Forensic Accounting",
       "Sustainability Accounting",
-      "Accounting Theory"
+      "Accounting Theory",
+      "International Financial Reporting",
+      "Public Sector Financial Reporting",
+      "Sustainability and ESG Accounting",
+      "Environmental Management Accounting",
+      "Nonprofit Financial Reporting",
+      "Consolidation Accounting",
+      "Revenue Recognition",
+      "Financial Statement Analysis",
+      "Accounting for Mergers and Acquisitions",
+      "Accounting Information Systems Audit"
     ],
     "core-auditing": [
       "External Auditing",
@@ -1382,7 +1578,17 @@
       "Compliance Auditing",
       "Performance Auditing",
       "Audit Analytics",
-      "Assurance Services"
+      "Assurance Services",
+      "Financial Statement Audit",
+      "Integrated Audit",
+      "IT General Controls Audit",
+      "Cybersecurity Audit",
+      "Fraud Examination",
+      "Forensic Accounting Investigation",
+      "Environmental and Sustainability Assurance",
+      "Continuous Auditing",
+      "Audit Sampling",
+      "Audit Quality Management"
     ],
     "core-taxation": [
       "Tax Policy",
@@ -1394,7 +1600,17 @@
       "Tax Administration",
       "Tax Accounting",
       "Estate and Gift Taxation",
-      "Tax Compliance"
+      "Tax Compliance",
+      "Value Added Tax",
+      "Goods and Services Tax",
+      "Excise Taxation",
+      "Customs and Tariff Law",
+      "International Tax Treaties",
+      "Digital Economy Taxation",
+      "Tax Incentives",
+      "Tax Dispute Resolution",
+      "Tax Risk Management",
+      "Tax Technology and Analytics"
     ],
     "core-corporate-finance": [
       "Capital Budgeting",
@@ -1406,7 +1622,17 @@
       "Corporate Risk Management",
       "Financial Planning and Analysis",
       "Restructuring and Insolvency",
-      "Corporate Governance Finance"
+      "Corporate Governance Finance",
+      "Project Finance",
+      "Infrastructure Finance",
+      "Private Equity",
+      "Venture Capital Finance",
+      "Corporate Treasury",
+      "Financial Distress and Restructuring",
+      "M&A Due Diligence",
+      "Corporate Governance",
+      "Strategic Financial Management",
+      "Behavioral Corporate Finance"
     ],
     "core-banking": [
       "Retail Banking",
@@ -1418,7 +1644,17 @@
       "Bank Risk Management",
       "Digital Banking",
       "Islamic Banking",
-      "Bank Treasury Management"
+      "Bank Treasury Management",
+      "Bank Credit Risk",
+      "Market Risk in Banking",
+      "Operational Risk in Banking",
+      "Liquidity and Asset-Liability Management",
+      "Payment Systems",
+      "Correspondent Banking",
+      "Trade Finance",
+      "Microfinance",
+      "Development Banking",
+      "Banking Technology and Innovation"
     ],
     "core-economics": [
       "Microeconomics",
@@ -1431,7 +1667,18 @@
       "Urban Economics",
       "Health Economics",
       "Economic History",
-      "Economic Thought"
+      "Economic Thought",
+      "Public Choice Economics",
+      "Law and Economics",
+      "Education Economics",
+      "Sports Economics",
+      "Cultural Economics",
+      "Transport Economics",
+      "Resource Economics",
+      "Energy Economics",
+      "Information Economics",
+      "Experimental Economics",
+      "Computational Economics"
     ],
     "core-development-economics": [
       "Poverty and Inequality",
@@ -1443,7 +1690,17 @@
       "Urban Development Economics",
       "International Development Policy",
       "Institutions and Development",
-      "Impact Evaluation"
+      "Impact Evaluation",
+      "Development Macroeconomics",
+      "Development Microeconomics",
+      "International Aid and Cooperation",
+      "Microfinance and Financial Inclusion",
+      "Gender and Development Economics",
+      "Education and Human Capital",
+      "Health and Development",
+      "Migration and Development",
+      "Conflict and Development",
+      "Climate and Development"
     ],
     "core-international-economics": [
       "International Trade",
@@ -1455,7 +1712,17 @@
       "Foreign Direct Investment",
       "Global Value Chains",
       "International Development Finance",
-      "Regional Economic Integration"
+      "Regional Economic Integration",
+      "International Trade Theory",
+      "Trade Agreements and Institutions",
+      "Trade in Services",
+      "International Capital Flows",
+      "Global Financial Governance",
+      "Balance of Payments",
+      "International Tax Competition",
+      "International Migration Economics",
+      "Regional Trade Blocs",
+      "Global Economic Policy"
     ],
     "core-public-economics": [
       "Public Finance",
@@ -1467,7 +1734,17 @@
       "Cost-Benefit Analysis",
       "Fiscal Federalism",
       "Public Debt",
-      "Government Budgeting"
+      "Government Budgeting",
+      "Public Choice",
+      "Public Expenditure Analysis",
+      "Fiscal Decentralization",
+      "Intergovernmental Finance",
+      "Public Pension Economics",
+      "Health Financing",
+      "Education Finance",
+      "Public Investment Management",
+      "Debt Sustainability Analysis",
+      "Public Sector Economics"
     ],
     "core-marketing": [
       "Marketing Strategy",
@@ -1480,7 +1757,19 @@
       "Retail and Channel Marketing",
       "Services Marketing",
       "International Marketing",
-      "Marketing Analytics"
+      "Marketing Analytics",
+      "Marketing Communications",
+      "Advertising Strategy",
+      "Public Relations Marketing",
+      "Influencer Marketing",
+      "Social Media Marketing",
+      "Search Marketing",
+      "Email and Lifecycle Marketing",
+      "Customer Experience Management",
+      "Customer Relationship Marketing",
+      "Marketing Attribution",
+      "Retail Analytics",
+      "International Brand Strategy"
     ],
     "core-human-resource-management": [
       "Talent Acquisition",
@@ -1492,7 +1781,18 @@
       "Organizational Development",
       "Strategic Human Resource Management",
       "Diversity Equity and Inclusion",
-      "People Analytics"
+      "People Analytics",
+      "Strategic Workforce Analytics",
+      "Organizational Psychology",
+      "Workplace Learning",
+      "Leadership Development",
+      "Labor Market Analysis",
+      "Industrial Relations",
+      "Employee Wellbeing",
+      "Talent Management",
+      "HR Information Systems",
+      "Global Human Resource Management",
+      "Workforce Diversity Management"
     ],
     "core-operations-management": [
       "Process Analysis and Design",
@@ -1504,7 +1804,17 @@
       "Operations Strategy",
       "Maintenance Management",
       "Operations Analytics",
-      "Technology and Innovation Management"
+      "Technology and Innovation Management",
+      "Service Design and Operations",
+      "Revenue and Yield Management",
+      "Project Production Systems",
+      "Supply and Demand Planning",
+      "Business Process Management",
+      "Operations Research Applications",
+      "Sustainable Operations",
+      "Operations Risk Management",
+      "Healthcare Operations",
+      "Queueing and Service Systems"
     ],
     "core-supply-chain-management": [
       "Supply Chain Strategy",
@@ -1517,7 +1827,19 @@
       "Global Supply Chains",
       "Sustainable Supply Chains",
       "Supply Chain Risk and Resilience",
-      "Distribution Management"
+      "Distribution Management",
+      "Strategic Procurement",
+      "Supplier Relationship Management",
+      "Global Logistics",
+      "Freight Systems",
+      "Last-Mile Logistics",
+      "Cold Chain Management",
+      "Reverse Logistics",
+      "Humanitarian Supply Chains",
+      "Supply Chain Finance",
+      "Supply Chain Digitalization",
+      "Supplier Sustainability",
+      "Resilient Network Design"
     ],
     "core-entrepreneurship": [
       "New Venture Creation",
@@ -1530,7 +1852,18 @@
       "Small Business Management",
       "Venture Growth",
       "Entrepreneurial Marketing",
-      "Business Model Design"
+      "Business Model Design",
+      "Entrepreneurial Leadership",
+      "Venture Capital and Startup Funding",
+      "Business Incubation and Acceleration",
+      "Technology Commercialization",
+      "Entrepreneurial Ecosystems",
+      "Corporate Entrepreneurship",
+      "Inclusive Entrepreneurship",
+      "Rural Entrepreneurship",
+      "Digital Entrepreneurship",
+      "Entrepreneurial Strategy",
+      "Startup Operations"
     ],
     "core-business-analytics": [
       "Business Intelligence",
@@ -1542,7 +1875,18 @@
       "Financial Analytics",
       "People Analytics",
       "Operations Analytics",
-      "Business Data Visualization"
+      "Business Data Visualization",
+      "Marketing Analytics",
+      "Financial Business Analytics",
+      "Supply Chain Analytics",
+      "Workforce Analytics",
+      "Risk Analytics",
+      "Pricing Analytics",
+      "Customer Lifetime Value Modeling",
+      "Business Forecasting",
+      "Process Mining",
+      "Decision Intelligence",
+      "Performance Measurement"
     ],
     "core-project-management": [
       "Project Planning and Scheduling",
@@ -1554,7 +1898,18 @@
       "Program and Portfolio Management",
       "Project Governance",
       "Project Leadership",
-      "Project Monitoring and Evaluation"
+      "Project Monitoring and Evaluation",
+      "Construction Project Management",
+      "Engineering Project Management",
+      "IT Project Management",
+      "Research Project Management",
+      "Public Project Management",
+      "Project Scheduling Methods",
+      "Earned Value Management",
+      "Stakeholder Management",
+      "Project Change Control",
+      "Project Benefits Realization",
+      "Project Risk Quantification"
     ],
     "core-public-administration": [
       "Public Organization Management",
