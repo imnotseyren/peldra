@@ -290,98 +290,162 @@
           </div>
         </section>
 
-        <!-- DOCUMENTS -->
+        <!-- DOCUMENTS — SYSTEM 002 -->
         <section id="page-documents" class="page">
-          <div class="page-heading">
-            <p class="eyebrow">SYSTEM 002</p>
-            <h1>Documents</h1>
-            <p class="muted">A focused workspace for writing, organizing, and studying.</p>
+          <div class="page-heading docs-page-heading">
+            <div>
+              <p class="eyebrow">SYSTEM 002</p>
+              <h1>Documents</h1>
+              <p class="muted">A focused workspace for writing, organizing, and studying.</p>
+            </div>
+            <button id="newDocument" class="primary-button">＋ New document</button>
           </div>
 
-          <div class="documents-workspace">
-            <aside class="documents-sidebar panel">
-              <div class="documents-sidebar-heading">
-                <div><span class="eyebrow">YOUR WORKSPACE</span><h3>My documents</h3></div>
-                <button id="newFolder" class="small-button" type="button">＋ Folder</button>
+          <div id="documentsWorkspace" class="docs-workspace">
+            <aside class="docs-sidebar">
+              <button class="docs-sidebar-link active" data-doc-filter="all"><span>▤</span> All documents</button>
+              <button class="docs-sidebar-link" data-doc-filter="recent"><span>◷</span> Recent</button>
+              <button class="docs-sidebar-link" data-doc-filter="starred"><span>☆</span> Starred</button>
+              <div class="docs-sidebar-heading">
+                <span>MY FOLDERS</span>
+                <button id="newFolder" class="icon-button docs-add-folder" title="Create folder" aria-label="Create folder">＋</button>
               </div>
-              <button class="folder-nav active" type="button" data-folder-id="all">▤ <span>All documents</span></button>
-              <button class="folder-nav" type="button" data-folder-id="starred">☆ <span>Starred</span></button>
-              <button class="folder-nav" type="button" data-folder-id="recent">◷ <span>Recently edited</span></button>
-              <div class="folder-tree-heading">FOLDERS</div>
-              <div id="folderTree" class="folder-tree"></div>
+              <div id="documentFolderTree" class="docs-folder-tree"></div>
+              <div class="docs-sidebar-foot">Documents are saved in this browser on this device.</div>
             </aside>
 
-            <div class="documents-main panel">
-              <div id="documentLibraryView">
-                <div class="documents-library-heading">
-                  <div><span class="eyebrow">DOCUMENT LIBRARY</span><h2 id="documentFolderTitle">All documents</h2></div>
-                  <button id="newDocument" class="primary-button" type="button">＋ New document</button>
+            <div class="docs-library">
+              <div class="docs-library-top">
+                <div>
+                  <p class="eyebrow" id="documentCollectionLabel">YOUR WORKSPACE</p>
+                  <h2 id="documentCollectionTitle">All documents</h2>
                 </div>
-                <div class="toolbar documents-toolbar">
-                  <input id="documentSearch" class="search-input" type="search" placeholder="Search documents and folders...">
-                  <select id="documentSort" class="document-sort" aria-label="Sort documents">
-                    <option value="updated">Last modified</option>
-                    <option value="created">Date created</option>
-                    <option value="name">Name</option>
-                  </select>
-                </div>
-                <div id="documentBreadcrumb" class="document-breadcrumb"></div>
-                <div id="documentsList" class="document-list"></div>
+                <input id="documentSearch" class="search-input docs-search" type="search" placeholder="Search your documents..." aria-label="Search documents">
               </div>
-
-              <div id="documentEditor" class="document-editor-view hidden">
-                <div class="document-editor-topbar">
-                  <button id="backToDocuments" class="secondary-button" type="button">← Library</button>
-                  <div class="document-save-state" id="documentSaveState" aria-live="polite">All changes saved</div>
-                  <button id="convertDocumentQuiz" class="secondary-button" type="button">▦ Create quiz</button>
-                  <button id="saveDocument" class="primary-button" type="button">Save</button>
-                </div>
-                <input id="documentTitle" class="editor-title" placeholder="Untitled document" aria-label="Document title">
-                <div class="document-format-toolbar" role="toolbar" aria-label="Document formatting">
-                  <select id="documentBlockStyle" aria-label="Text style">
-                    <option value="p">Normal text</option><option value="h1">Title</option><option value="h2">Heading 1</option><option value="h3">Heading 2</option>
-                  </select>
-                  <select id="documentFontSize" aria-label="Font size">
-                    <option value="3">11 pt</option><option value="4">12 pt</option><option value="5">14 pt</option><option value="6">18 pt</option><option value="7">24 pt</option>
-                  </select>
-                  <button type="button" data-doc-command="bold" title="Bold"><strong>B</strong></button>
-                  <button type="button" data-doc-command="italic" title="Italic"><em>I</em></button>
-                  <button type="button" data-doc-command="underline" title="Underline"><u>U</u></button>
-                  <button type="button" data-doc-command="strikeThrough" title="Strikethrough"><s>S</s></button>
-                  <span class="toolbar-divider"></span>
-                  <button type="button" data-doc-command="insertUnorderedList" title="Bulleted list">• List</button>
-                  <button type="button" data-doc-command="insertOrderedList" title="Numbered list">1. List</button>
-                  <button type="button" data-doc-command="justifyLeft" title="Align left">≡</button>
-                  <button type="button" data-doc-command="justifyCenter" title="Center">☰</button>
-                  <button type="button" data-doc-command="justifyRight" title="Align right">≡</button>
-                  <button type="button" data-doc-command="removeFormat" title="Clear formatting">Tx</button>
-                  <label class="doc-color-control" title="Text color">A <input id="documentTextColor" type="color" value="#202124" aria-label="Text color"></label>
-                  <label class="doc-color-control" title="Highlight">▰ <input id="documentHighlight" type="color" value="#fff2a8" aria-label="Highlight color"></label>
-                </div>
-                <div class="document-page-wrap">
-                  <article id="documentContent" class="document-page" contenteditable="true" spellcheck="true" aria-label="Document content"><p>Start writing your notes here...</p></article>
-                </div>
-                <div class="document-editor-footer"><span id="documentWordCount">0 words</span><span>Changes save in this session</span></div>
+              <div class="docs-library-tools">
+                <span id="documentCount" class="muted small-text">0 documents</span>
+                <select id="documentSort" class="docs-sort" aria-label="Sort documents">
+                  <option value="updated">Recently modified</option>
+                  <option value="created">Date created</option>
+                  <option value="name">Name</option>
+                </select>
               </div>
-
-              <div id="documentQuizBuilder" class="document-quiz-builder hidden">
-                <div class="document-editor-topbar">
-                  <button id="backToDocumentEditor" class="secondary-button" type="button">← Back to document</button>
-                  <span class="document-save-state">Quiz builder</span>
-                </div>
-                <span class="eyebrow">DOCUMENT-BASED QUIZ</span>
-                <h2 id="quizBuilderTitle">Create a quiz</h2>
-                <p class="muted quiz-builder-source" id="quizBuilderSource"></p>
-                <p class="quiz-builder-note">AI question generation is not enabled yet. Write your questions using the source document, then add answer choices and explanations.</p>
-                <div id="quizQuestionBuilder"></div>
-                <div class="quiz-builder-actions">
-                  <button id="addQuizQuestion" class="secondary-button" type="button">＋ Add question</button>
-                  <button id="saveDocumentQuiz" class="primary-button" type="button">Save quiz to Quiz Library</button>
-                </div>
-              </div>
+              <div id="documentsList" class="docs-grid"></div>
             </div>
           </div>
+
+          <section id="documentEditor" class="docs-editor-shell hidden" aria-label="Document editor">
+            <div class="docs-editor-top">
+              <button id="backToDocuments" class="secondary-button">← Documents</button>
+              <div class="docs-editor-title-wrap">
+                <input id="documentTitle" class="docs-title-input" maxlength="160" placeholder="Untitled document" aria-label="Document title">
+                <span id="documentSaveStatus" class="docs-save-status">Saved locally</span>
+              </div>
+              <div class="docs-editor-top-actions">
+                <button id="starDocument" class="secondary-button" title="Star document">☆</button>
+                <button id="printDocument" class="secondary-button">Print</button>
+                <button id="downloadDocument" class="secondary-button">Export .txt</button>
+                <button id="saveDocument" class="primary-button">Save</button>
+              </div>
+            </div>
+
+            <div class="docs-editor-meta">
+              <label for="documentFolderSelect">Folder</label>
+              <select id="documentFolderSelect" class="docs-sort"></select>
+              <button id="documentQuizButton" class="docs-convert-button">▦ Turn into quiz</button>
+            </div>
+
+            <div class="docs-format-toolbar" role="toolbar" aria-label="Text formatting">
+              <button type="button" data-doc-command="undo" title="Undo">↶</button>
+              <button type="button" data-doc-command="redo" title="Redo">↷</button>
+              <span class="docs-toolbar-divider"></span>
+              <select id="documentBlockStyle" aria-label="Paragraph style">
+                <option value="P">Normal text</option>
+                <option value="H1">Title</option>
+                <option value="H2">Heading 1</option>
+                <option value="H3">Heading 2</option>
+                <option value="BLOCKQUOTE">Quote</option>
+              </select>
+              <select id="documentFontSize" aria-label="Font size">
+                <option value="3">11 pt</option>
+                <option value="2">10 pt</option>
+                <option value="4">14 pt</option>
+                <option value="5">18 pt</option>
+                <option value="6">24 pt</option>
+              </select>
+              <span class="docs-toolbar-divider"></span>
+              <button type="button" data-doc-command="bold" title="Bold"><strong>B</strong></button>
+              <button type="button" data-doc-command="italic" title="Italic"><em>I</em></button>
+              <button type="button" data-doc-command="underline" title="Underline"><u>U</u></button>
+              <button type="button" data-doc-command="strikeThrough" title="Strikethrough"><s>S</s></button>
+              <span class="docs-toolbar-divider"></span>
+              <button type="button" data-doc-command="insertUnorderedList" title="Bulleted list">• List</button>
+              <button type="button" data-doc-command="insertOrderedList" title="Numbered list">1. List</button>
+              <button type="button" data-doc-command="justifyLeft" title="Align left">≡</button>
+              <button type="button" data-doc-command="justifyCenter" title="Center">☰</button>
+              <button type="button" data-doc-command="justifyRight" title="Align right">≣</button>
+              <button type="button" id="insertDocumentLink" title="Insert link">↗ Link</button>
+              <button type="button" id="insertDocumentTable" title="Insert table">▦ Table</button>
+              <label class="docs-color-control" title="Text color">A <input id="documentTextColor" type="color" value="#202938" aria-label="Text color"></label>
+              <label class="docs-color-control docs-highlight-control" title="Highlight">▰ <input id="documentHighlightColor" type="color" value="#fff0a8" aria-label="Highlight color"></label>
+            </div>
+
+            <div class="docs-paper-stage">
+              <article id="documentContent" class="docs-paper" contenteditable="true" spellcheck="true" aria-label="Document content">
+                <p><br></p>
+              </article>
+            </div>
+            <div class="docs-editor-footer">
+              <span id="documentWordCount">0 words</span>
+              <span>Changes save automatically in this browser</span>
+            </div>
+          </section>
         </section>
+
+        <div id="documentQuizModal" class="docs-modal hidden" role="dialog" aria-modal="true" aria-labelledby="documentQuizTitle">
+          <div class="docs-modal-card docs-quiz-builder">
+            <div class="docs-modal-heading">
+              <div>
+                <p class="eyebrow">DOCUMENT → QUIZ</p>
+                <h2 id="documentQuizTitle">Create a quiz from your document</h2>
+                <p class="muted">Use your notes as the source, then write and review the questions. Automatic AI question generation is not enabled yet.</p>
+              </div>
+              <button id="closeDocumentQuiz" class="icon-button" aria-label="Close">×</button>
+            </div>
+            <div class="docs-source-preview">
+              <strong>Source document</strong>
+              <span id="documentQuizSourceTitle"></span>
+              <p id="documentQuizSourceExcerpt"></p>
+            </div>
+            <div class="docs-quiz-form">
+              <label for="documentQuizName">Quiz title</label>
+              <input id="documentQuizName" class="search-input" placeholder="Enter a quiz title">
+              <div class="docs-question-heading">
+                <strong>Questions</strong>
+                <button id="addDocumentQuestion" class="secondary-button">＋ Add question</button>
+              </div>
+              <div id="documentQuizQuestions"></div>
+              <div class="docs-modal-actions">
+                <button id="cancelDocumentQuiz" class="secondary-button">Cancel</button>
+                <button id="saveDocumentQuiz" class="primary-button">Save quiz draft</button>
+              </div>
+              <p id="documentQuizMessage" class="form-message" role="status"></p>
+            </div>
+          </div>
+        </div>
+
+        <div id="documentQuizPlayer" class="docs-modal hidden" role="dialog" aria-modal="true" aria-labelledby="documentQuizPlayerTitle">
+          <div class="docs-modal-card docs-quiz-player">
+            <div class="docs-modal-heading">
+              <div>
+                <p class="eyebrow">PELDRA QUIZ</p>
+                <h2 id="documentQuizPlayerTitle">Quiz</h2>
+              </div>
+              <button id="closeDocumentQuizPlayer" class="icon-button" aria-label="Close">×</button>
+            </div>
+            <div id="documentQuizPlayerBody"></div>
+          </div>
+        </div>
 
         <!-- QUIZZES -->
         <section id="page-quizzes" class="page">
@@ -422,6 +486,10 @@
               <h2 id="quizFinalScore"></h2>
               <p id="quizFinalMessage" class="muted"></p>
               <button id="retryQuiz" class="primary-button">Try again</button>
+            </div>
+            <div id="documentQuizLibrary" class="docs-quiz-library">
+              <h3>Quizzes from your documents</h3>
+              <p class="empty-state">Quizzes you create from documents will appear here.</p>
             </div>
           </div>
         </section>
@@ -567,5 +635,6 @@
   </div>
 
   <script src="app.js"></script>
+  <script src="documents.js"></script>
 </body>
 </html>
