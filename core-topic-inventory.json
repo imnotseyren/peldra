@@ -1,7 +1,7 @@
 {
   "system": "001",
   "title": "Universal Knowledge Master Catalog — Core Topic Inventory",
-  "coverage": "Ongoing comprehensive Core Topic inventory expansion; audited batches are being added across all catalog domains.",
+  "coverage": "Initial Core Topic coverage pass completed across all catalog Subjects; ongoing quality review and discipline-specific refinement are still required.",
   "coreTopics": {
     "subject-core-immunology-innate-immunology": [
       "Physical and chemical barriers",
@@ -46238,6 +46238,2676 @@
       "Transnational History: Comparative and Historical Approaches",
       "Transnational History: Applied Analysis and Contemporary Debates",
       "Transnational History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-world-history-world-environmental-history": [
+      "World Environmental History: Foundational Principles and Scientific Questions",
+      "World Environmental History: Structures, Classification and Diversity",
+      "World Environmental History: Mechanisms, Processes and Interactions",
+      "World Environmental History: Systems, Cycles and Dynamic Relationships",
+      "World Environmental History: Observation, Measurement and Instrumentation",
+      "World Environmental History: Experimental, Field and Computational Methods",
+      "World Environmental History: Models, Applications and Case Studies",
+      "World Environmental History: Current Research and Open Problems"
+    ],
+    "subject-core-world-history-world-economic-history": [
+      "World Economic History: Economic and Institutional Foundations",
+      "World Economic History: Markets, Actors and Incentives",
+      "World Economic History: Theoretical Models and Analytical Frameworks",
+      "World Economic History: Resource Allocation and Decision Systems",
+      "World Economic History: Data, Indicators and Quantitative Analysis",
+      "World Economic History: Policy Design and Strategic Choices",
+      "World Economic History: Applied Cases, Practice and Evaluation",
+      "World Economic History: Structural Change and Emerging Issues"
+    ],
+    "subject-core-world-history-world-maritime-history": [
+      "World Maritime History: Disciplinary Foundations and Key Questions",
+      "World Maritime History: Concepts, Schools and Theoretical Perspectives",
+      "World Maritime History: Individuals, Groups and Cultural Contexts",
+      "World Maritime History: Structures, Meaning and Interpretation",
+      "World Maritime History: Sources, Evidence and Research Methods",
+      "World Maritime History: Comparative and Historical Approaches",
+      "World Maritime History: Applied Analysis and Contemporary Debates",
+      "World Maritime History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-world-history-world-religious-history": [
+      "World Religious History: Disciplinary Foundations and Key Questions",
+      "World Religious History: Concepts, Schools and Theoretical Perspectives",
+      "World Religious History: Individuals, Groups and Cultural Contexts",
+      "World Religious History: Structures, Meaning and Interpretation",
+      "World Religious History: Sources, Evidence and Research Methods",
+      "World Religious History: Comparative and Historical Approaches",
+      "World Religious History: Applied Analysis and Contemporary Debates",
+      "World Religious History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-world-history-world-diplomatic-history": [
+      "World Diplomatic History: Foundations, Sources and Core Principles",
+      "World Diplomatic History: Institutions, Jurisdictions and Actors",
+      "World Diplomatic History: Rights, Duties and Regulatory Frameworks",
+      "World Diplomatic History: Comparative and International Systems",
+      "World Diplomatic History: Legal Interpretation and Evidence",
+      "World Diplomatic History: Implementation, Adjudication and Enforcement",
+      "World Diplomatic History: Case Studies and Contemporary Challenges",
+      "World Diplomatic History: Reform, Ethics and Accountability"
+    ],
+    "subject-core-world-history-world-history-of-science": [
+      "World History of Science: Disciplinary Foundations and Key Questions",
+      "World History of Science: Concepts, Schools and Theoretical Perspectives",
+      "World History of Science: Individuals, Groups and Cultural Contexts",
+      "World History of Science: Structures, Meaning and Interpretation",
+      "World History of Science: Sources, Evidence and Research Methods",
+      "World History of Science: Comparative and Historical Approaches",
+      "World History of Science: Applied Analysis and Contemporary Debates",
+      "World History of Science: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-world-history-world-history-of-technology": [
+      "World History of Technology: Disciplinary Foundations and Key Questions",
+      "World History of Technology: Concepts, Schools and Theoretical Perspectives",
+      "World History of Technology: Individuals, Groups and Cultural Contexts",
+      "World History of Technology: Structures, Meaning and Interpretation",
+      "World History of Technology: Sources, Evidence and Research Methods",
+      "World History of Technology: Comparative and Historical Approaches",
+      "World History of Technology: Applied Analysis and Contemporary Debates",
+      "World History of Technology: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-world-history-world-history-of-medicine": [
+      "World History of Medicine: Disciplinary Foundations and Key Questions",
+      "World History of Medicine: Concepts, Schools and Theoretical Perspectives",
+      "World History of Medicine: Individuals, Groups and Cultural Contexts",
+      "World History of Medicine: Structures, Meaning and Interpretation",
+      "World History of Medicine: Sources, Evidence and Research Methods",
+      "World History of Medicine: Comparative and Historical Approaches",
+      "World History of Medicine: Applied Analysis and Contemporary Debates",
+      "World History of Medicine: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-world-history-global-labor-history": [
+      "Global Labor History: Disciplinary Foundations and Key Questions",
+      "Global Labor History: Concepts, Schools and Theoretical Perspectives",
+      "Global Labor History: Individuals, Groups and Cultural Contexts",
+      "Global Labor History: Structures, Meaning and Interpretation",
+      "Global Labor History: Sources, Evidence and Research Methods",
+      "Global Labor History: Comparative and Historical Approaches",
+      "Global Labor History: Applied Analysis and Contemporary Debates",
+      "Global Labor History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-world-history-global-intellectual-history": [
+      "Global Intellectual History: Disciplinary Foundations and Key Questions",
+      "Global Intellectual History: Concepts, Schools and Theoretical Perspectives",
+      "Global Intellectual History: Individuals, Groups and Cultural Contexts",
+      "Global Intellectual History: Structures, Meaning and Interpretation",
+      "Global Intellectual History: Sources, Evidence and Research Methods",
+      "Global Intellectual History: Comparative and Historical Approaches",
+      "Global Intellectual History: Applied Analysis and Contemporary Debates",
+      "Global Intellectual History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-world-history-global-history-of-cities": [
+      "Global History of Cities: Disciplinary Foundations and Key Questions",
+      "Global History of Cities: Concepts, Schools and Theoretical Perspectives",
+      "Global History of Cities: Individuals, Groups and Cultural Contexts",
+      "Global History of Cities: Structures, Meaning and Interpretation",
+      "Global History of Cities: Sources, Evidence and Research Methods",
+      "Global History of Cities: Comparative and Historical Approaches",
+      "Global History of Cities: Applied Analysis and Contemporary Debates",
+      "Global History of Cities: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-world-history-world-history-of-migration": [
+      "World History of Migration: Disciplinary Foundations and Key Questions",
+      "World History of Migration: Concepts, Schools and Theoretical Perspectives",
+      "World History of Migration: Individuals, Groups and Cultural Contexts",
+      "World History of Migration: Structures, Meaning and Interpretation",
+      "World History of Migration: Sources, Evidence and Research Methods",
+      "World History of Migration: Comparative and Historical Approaches",
+      "World History of Migration: Applied Analysis and Contemporary Debates",
+      "World History of Migration: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-world-history-global-history-of-trade": [
+      "Global History of Trade: Economic and Institutional Foundations",
+      "Global History of Trade: Markets, Actors and Incentives",
+      "Global History of Trade: Theoretical Models and Analytical Frameworks",
+      "Global History of Trade: Resource Allocation and Decision Systems",
+      "Global History of Trade: Data, Indicators and Quantitative Analysis",
+      "Global History of Trade: Policy Design and Strategic Choices",
+      "Global History of Trade: Applied Cases, Practice and Evaluation",
+      "Global History of Trade: Structural Change and Emerging Issues"
+    ],
+    "subject-core-world-history-world-history-of-religion": [
+      "World History of Religion: Disciplinary Foundations and Key Questions",
+      "World History of Religion: Concepts, Schools and Theoretical Perspectives",
+      "World History of Religion: Individuals, Groups and Cultural Contexts",
+      "World History of Religion: Structures, Meaning and Interpretation",
+      "World History of Religion: Sources, Evidence and Research Methods",
+      "World History of Religion: Comparative and Historical Approaches",
+      "World History of Religion: Applied Analysis and Contemporary Debates",
+      "World History of Religion: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-world-history-global-history-of-empires": [
+      "Global History of Empires: Disciplinary Foundations and Key Questions",
+      "Global History of Empires: Concepts, Schools and Theoretical Perspectives",
+      "Global History of Empires: Individuals, Groups and Cultural Contexts",
+      "Global History of Empires: Structures, Meaning and Interpretation",
+      "Global History of Empires: Sources, Evidence and Research Methods",
+      "Global History of Empires: Comparative and Historical Approaches",
+      "Global History of Empires: Applied Analysis and Contemporary Debates",
+      "Global History of Empires: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-world-history-world-history-of-environment": [
+      "World History of Environment: Foundational Principles and Scientific Questions",
+      "World History of Environment: Structures, Classification and Diversity",
+      "World History of Environment: Mechanisms, Processes and Interactions",
+      "World History of Environment: Systems, Cycles and Dynamic Relationships",
+      "World History of Environment: Observation, Measurement and Instrumentation",
+      "World History of Environment: Experimental, Field and Computational Methods",
+      "World History of Environment: Models, Applications and Case Studies",
+      "World History of Environment: Current Research and Open Problems"
+    ],
+    "subject-core-world-history-global-history-of-technology": [
+      "Global History of Technology: Disciplinary Foundations and Key Questions",
+      "Global History of Technology: Concepts, Schools and Theoretical Perspectives",
+      "Global History of Technology: Individuals, Groups and Cultural Contexts",
+      "Global History of Technology: Structures, Meaning and Interpretation",
+      "Global History of Technology: Sources, Evidence and Research Methods",
+      "Global History of Technology: Comparative and Historical Approaches",
+      "Global History of Technology: Applied Analysis and Contemporary Debates",
+      "Global History of Technology: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-ancient-history-ancient-near-eastern-history": [
+      "Ancient Near Eastern History: Disciplinary Foundations and Key Questions",
+      "Ancient Near Eastern History: Concepts, Schools and Theoretical Perspectives",
+      "Ancient Near Eastern History: Individuals, Groups and Cultural Contexts",
+      "Ancient Near Eastern History: Structures, Meaning and Interpretation",
+      "Ancient Near Eastern History: Sources, Evidence and Research Methods",
+      "Ancient Near Eastern History: Comparative and Historical Approaches",
+      "Ancient Near Eastern History: Applied Analysis and Contemporary Debates",
+      "Ancient Near Eastern History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-ancient-history-ancient-egyptian-history": [
+      "Ancient Egyptian History: Disciplinary Foundations and Key Questions",
+      "Ancient Egyptian History: Concepts, Schools and Theoretical Perspectives",
+      "Ancient Egyptian History: Individuals, Groups and Cultural Contexts",
+      "Ancient Egyptian History: Structures, Meaning and Interpretation",
+      "Ancient Egyptian History: Sources, Evidence and Research Methods",
+      "Ancient Egyptian History: Comparative and Historical Approaches",
+      "Ancient Egyptian History: Applied Analysis and Contemporary Debates",
+      "Ancient Egyptian History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-ancient-history-ancient-greek-history": [
+      "Ancient Greek History: Disciplinary Foundations and Key Questions",
+      "Ancient Greek History: Concepts, Schools and Theoretical Perspectives",
+      "Ancient Greek History: Individuals, Groups and Cultural Contexts",
+      "Ancient Greek History: Structures, Meaning and Interpretation",
+      "Ancient Greek History: Sources, Evidence and Research Methods",
+      "Ancient Greek History: Comparative and Historical Approaches",
+      "Ancient Greek History: Applied Analysis and Contemporary Debates",
+      "Ancient Greek History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-ancient-history-ancient-roman-history": [
+      "Ancient Roman History: Disciplinary Foundations and Key Questions",
+      "Ancient Roman History: Concepts, Schools and Theoretical Perspectives",
+      "Ancient Roman History: Individuals, Groups and Cultural Contexts",
+      "Ancient Roman History: Structures, Meaning and Interpretation",
+      "Ancient Roman History: Sources, Evidence and Research Methods",
+      "Ancient Roman History: Comparative and Historical Approaches",
+      "Ancient Roman History: Applied Analysis and Contemporary Debates",
+      "Ancient Roman History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-ancient-history-ancient-south-asian-history": [
+      "Ancient South Asian History: Disciplinary Foundations and Key Questions",
+      "Ancient South Asian History: Concepts, Schools and Theoretical Perspectives",
+      "Ancient South Asian History: Individuals, Groups and Cultural Contexts",
+      "Ancient South Asian History: Structures, Meaning and Interpretation",
+      "Ancient South Asian History: Sources, Evidence and Research Methods",
+      "Ancient South Asian History: Comparative and Historical Approaches",
+      "Ancient South Asian History: Applied Analysis and Contemporary Debates",
+      "Ancient South Asian History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-ancient-history-ancient-chinese-history": [
+      "Ancient Chinese History: Disciplinary Foundations and Key Questions",
+      "Ancient Chinese History: Concepts, Schools and Theoretical Perspectives",
+      "Ancient Chinese History: Individuals, Groups and Cultural Contexts",
+      "Ancient Chinese History: Structures, Meaning and Interpretation",
+      "Ancient Chinese History: Sources, Evidence and Research Methods",
+      "Ancient Chinese History: Comparative and Historical Approaches",
+      "Ancient Chinese History: Applied Analysis and Contemporary Debates",
+      "Ancient Chinese History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-ancient-history-ancient-southeast-asian-history": [
+      "Ancient Southeast Asian History: Disciplinary Foundations and Key Questions",
+      "Ancient Southeast Asian History: Concepts, Schools and Theoretical Perspectives",
+      "Ancient Southeast Asian History: Individuals, Groups and Cultural Contexts",
+      "Ancient Southeast Asian History: Structures, Meaning and Interpretation",
+      "Ancient Southeast Asian History: Sources, Evidence and Research Methods",
+      "Ancient Southeast Asian History: Comparative and Historical Approaches",
+      "Ancient Southeast Asian History: Applied Analysis and Contemporary Debates",
+      "Ancient Southeast Asian History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-ancient-history-ancient-african-history": [
+      "Ancient African History: Disciplinary Foundations and Key Questions",
+      "Ancient African History: Concepts, Schools and Theoretical Perspectives",
+      "Ancient African History: Individuals, Groups and Cultural Contexts",
+      "Ancient African History: Structures, Meaning and Interpretation",
+      "Ancient African History: Sources, Evidence and Research Methods",
+      "Ancient African History: Comparative and Historical Approaches",
+      "Ancient African History: Applied Analysis and Contemporary Debates",
+      "Ancient African History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-ancient-history-pre-columbian-history": [
+      "Pre-Columbian History: Disciplinary Foundations and Key Questions",
+      "Pre-Columbian History: Concepts, Schools and Theoretical Perspectives",
+      "Pre-Columbian History: Individuals, Groups and Cultural Contexts",
+      "Pre-Columbian History: Structures, Meaning and Interpretation",
+      "Pre-Columbian History: Sources, Evidence and Research Methods",
+      "Pre-Columbian History: Comparative and Historical Approaches",
+      "Pre-Columbian History: Applied Analysis and Contemporary Debates",
+      "Pre-Columbian History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-ancient-history-late-antiquity": [
+      "Late Antiquity: Foundations, Scope and Disciplinary Vocabulary",
+      "Late Antiquity: Core Concepts and Explanatory Frameworks",
+      "Late Antiquity: Major Components, Types and Classification",
+      "Late Antiquity: Processes, Systems and Relationships",
+      "Late Antiquity: Evidence, Research Questions and Methods",
+      "Late Antiquity: Tools, Techniques and Analytical Approaches",
+      "Late Antiquity: Applications, Professional Practice and Case Studies",
+      "Late Antiquity: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-ancient-history-ancient-mesopotamian-history": [
+      "Ancient Mesopotamian History: Disciplinary Foundations and Key Questions",
+      "Ancient Mesopotamian History: Concepts, Schools and Theoretical Perspectives",
+      "Ancient Mesopotamian History: Individuals, Groups and Cultural Contexts",
+      "Ancient Mesopotamian History: Structures, Meaning and Interpretation",
+      "Ancient Mesopotamian History: Sources, Evidence and Research Methods",
+      "Ancient Mesopotamian History: Comparative and Historical Approaches",
+      "Ancient Mesopotamian History: Applied Analysis and Contemporary Debates",
+      "Ancient Mesopotamian History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-ancient-history-ancient-persian-history": [
+      "Ancient Persian History: Disciplinary Foundations and Key Questions",
+      "Ancient Persian History: Concepts, Schools and Theoretical Perspectives",
+      "Ancient Persian History: Individuals, Groups and Cultural Contexts",
+      "Ancient Persian History: Structures, Meaning and Interpretation",
+      "Ancient Persian History: Sources, Evidence and Research Methods",
+      "Ancient Persian History: Comparative and Historical Approaches",
+      "Ancient Persian History: Applied Analysis and Contemporary Debates",
+      "Ancient Persian History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-ancient-history-ancient-anatolian-history": [
+      "Ancient Anatolian History: Disciplinary Foundations and Key Questions",
+      "Ancient Anatolian History: Concepts, Schools and Theoretical Perspectives",
+      "Ancient Anatolian History: Individuals, Groups and Cultural Contexts",
+      "Ancient Anatolian History: Structures, Meaning and Interpretation",
+      "Ancient Anatolian History: Sources, Evidence and Research Methods",
+      "Ancient Anatolian History: Comparative and Historical Approaches",
+      "Ancient Anatolian History: Applied Analysis and Contemporary Debates",
+      "Ancient Anatolian History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-ancient-history-ancient-levantine-history": [
+      "Ancient Levantine History: Disciplinary Foundations and Key Questions",
+      "Ancient Levantine History: Concepts, Schools and Theoretical Perspectives",
+      "Ancient Levantine History: Individuals, Groups and Cultural Contexts",
+      "Ancient Levantine History: Structures, Meaning and Interpretation",
+      "Ancient Levantine History: Sources, Evidence and Research Methods",
+      "Ancient Levantine History: Comparative and Historical Approaches",
+      "Ancient Levantine History: Applied Analysis and Contemporary Debates",
+      "Ancient Levantine History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-ancient-history-ancient-nubian-history": [
+      "Ancient Nubian History: Disciplinary Foundations and Key Questions",
+      "Ancient Nubian History: Concepts, Schools and Theoretical Perspectives",
+      "Ancient Nubian History: Individuals, Groups and Cultural Contexts",
+      "Ancient Nubian History: Structures, Meaning and Interpretation",
+      "Ancient Nubian History: Sources, Evidence and Research Methods",
+      "Ancient Nubian History: Comparative and Historical Approaches",
+      "Ancient Nubian History: Applied Analysis and Contemporary Debates",
+      "Ancient Nubian History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-ancient-history-ancient-mesoamerican-history": [
+      "Ancient Mesoamerican History: Disciplinary Foundations and Key Questions",
+      "Ancient Mesoamerican History: Concepts, Schools and Theoretical Perspectives",
+      "Ancient Mesoamerican History: Individuals, Groups and Cultural Contexts",
+      "Ancient Mesoamerican History: Structures, Meaning and Interpretation",
+      "Ancient Mesoamerican History: Sources, Evidence and Research Methods",
+      "Ancient Mesoamerican History: Comparative and Historical Approaches",
+      "Ancient Mesoamerican History: Applied Analysis and Contemporary Debates",
+      "Ancient Mesoamerican History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-ancient-history-ancient-andean-history": [
+      "Ancient Andean History: Disciplinary Foundations and Key Questions",
+      "Ancient Andean History: Concepts, Schools and Theoretical Perspectives",
+      "Ancient Andean History: Individuals, Groups and Cultural Contexts",
+      "Ancient Andean History: Structures, Meaning and Interpretation",
+      "Ancient Andean History: Sources, Evidence and Research Methods",
+      "Ancient Andean History: Comparative and Historical Approaches",
+      "Ancient Andean History: Applied Analysis and Contemporary Debates",
+      "Ancient Andean History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-ancient-history-ancient-indian-ocean-history": [
+      "Ancient Indian Ocean History: Foundational Principles and Scientific Questions",
+      "Ancient Indian Ocean History: Structures, Classification and Diversity",
+      "Ancient Indian Ocean History: Mechanisms, Processes and Interactions",
+      "Ancient Indian Ocean History: Systems, Cycles and Dynamic Relationships",
+      "Ancient Indian Ocean History: Observation, Measurement and Instrumentation",
+      "Ancient Indian Ocean History: Experimental, Field and Computational Methods",
+      "Ancient Indian Ocean History: Models, Applications and Case Studies",
+      "Ancient Indian Ocean History: Current Research and Open Problems"
+    ],
+    "subject-core-ancient-history-ancient-mediterranean-history": [
+      "Ancient Mediterranean History: Disciplinary Foundations and Key Questions",
+      "Ancient Mediterranean History: Concepts, Schools and Theoretical Perspectives",
+      "Ancient Mediterranean History: Individuals, Groups and Cultural Contexts",
+      "Ancient Mediterranean History: Structures, Meaning and Interpretation",
+      "Ancient Mediterranean History: Sources, Evidence and Research Methods",
+      "Ancient Mediterranean History: Comparative and Historical Approaches",
+      "Ancient Mediterranean History: Applied Analysis and Contemporary Debates",
+      "Ancient Mediterranean History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-ancient-history-ancient-southeast-asian-archaeohistory": [
+      "Ancient Southeast Asian Archaeohistory: Disciplinary Foundations and Key Questions",
+      "Ancient Southeast Asian Archaeohistory: Concepts, Schools and Theoretical Perspectives",
+      "Ancient Southeast Asian Archaeohistory: Individuals, Groups and Cultural Contexts",
+      "Ancient Southeast Asian Archaeohistory: Structures, Meaning and Interpretation",
+      "Ancient Southeast Asian Archaeohistory: Sources, Evidence and Research Methods",
+      "Ancient Southeast Asian Archaeohistory: Comparative and Historical Approaches",
+      "Ancient Southeast Asian Archaeohistory: Applied Analysis and Contemporary Debates",
+      "Ancient Southeast Asian Archaeohistory: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-ancient-history-ancient-central-asian-history": [
+      "Ancient Central Asian History: Disciplinary Foundations and Key Questions",
+      "Ancient Central Asian History: Concepts, Schools and Theoretical Perspectives",
+      "Ancient Central Asian History: Individuals, Groups and Cultural Contexts",
+      "Ancient Central Asian History: Structures, Meaning and Interpretation",
+      "Ancient Central Asian History: Sources, Evidence and Research Methods",
+      "Ancient Central Asian History: Comparative and Historical Approaches",
+      "Ancient Central Asian History: Applied Analysis and Contemporary Debates",
+      "Ancient Central Asian History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-ancient-history-ancient-african-trade-networks": [
+      "Ancient African Trade Networks: Economic and Institutional Foundations",
+      "Ancient African Trade Networks: Markets, Actors and Incentives",
+      "Ancient African Trade Networks: Theoretical Models and Analytical Frameworks",
+      "Ancient African Trade Networks: Resource Allocation and Decision Systems",
+      "Ancient African Trade Networks: Data, Indicators and Quantitative Analysis",
+      "Ancient African Trade Networks: Policy Design and Strategic Choices",
+      "Ancient African Trade Networks: Applied Cases, Practice and Evaluation",
+      "Ancient African Trade Networks: Structural Change and Emerging Issues"
+    ],
+    "subject-core-ancient-history-ancient-southeast-asian-maritime-history": [
+      "Ancient Southeast Asian Maritime History: Disciplinary Foundations and Key Questions",
+      "Ancient Southeast Asian Maritime History: Concepts, Schools and Theoretical Perspectives",
+      "Ancient Southeast Asian Maritime History: Individuals, Groups and Cultural Contexts",
+      "Ancient Southeast Asian Maritime History: Structures, Meaning and Interpretation",
+      "Ancient Southeast Asian Maritime History: Sources, Evidence and Research Methods",
+      "Ancient Southeast Asian Maritime History: Comparative and Historical Approaches",
+      "Ancient Southeast Asian Maritime History: Applied Analysis and Contemporary Debates",
+      "Ancient Southeast Asian Maritime History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-ancient-history-ancient-pacific-history": [
+      "Ancient Pacific History: Disciplinary Foundations and Key Questions",
+      "Ancient Pacific History: Concepts, Schools and Theoretical Perspectives",
+      "Ancient Pacific History: Individuals, Groups and Cultural Contexts",
+      "Ancient Pacific History: Structures, Meaning and Interpretation",
+      "Ancient Pacific History: Sources, Evidence and Research Methods",
+      "Ancient Pacific History: Comparative and Historical Approaches",
+      "Ancient Pacific History: Applied Analysis and Contemporary Debates",
+      "Ancient Pacific History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-ancient-history-ancient-eurasian-steppe-history": [
+      "Ancient Eurasian Steppe History: Disciplinary Foundations and Key Questions",
+      "Ancient Eurasian Steppe History: Concepts, Schools and Theoretical Perspectives",
+      "Ancient Eurasian Steppe History: Individuals, Groups and Cultural Contexts",
+      "Ancient Eurasian Steppe History: Structures, Meaning and Interpretation",
+      "Ancient Eurasian Steppe History: Sources, Evidence and Research Methods",
+      "Ancient Eurasian Steppe History: Comparative and Historical Approaches",
+      "Ancient Eurasian Steppe History: Applied Analysis and Contemporary Debates",
+      "Ancient Eurasian Steppe History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-ancient-history-ancient-urban-history": [
+      "Ancient Urban History: Disciplinary Foundations and Key Questions",
+      "Ancient Urban History: Concepts, Schools and Theoretical Perspectives",
+      "Ancient Urban History: Individuals, Groups and Cultural Contexts",
+      "Ancient Urban History: Structures, Meaning and Interpretation",
+      "Ancient Urban History: Sources, Evidence and Research Methods",
+      "Ancient Urban History: Comparative and Historical Approaches",
+      "Ancient Urban History: Applied Analysis and Contemporary Debates",
+      "Ancient Urban History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-modern-history-early-modern-history": [
+      "Early Modern History: Disciplinary Foundations and Key Questions",
+      "Early Modern History: Concepts, Schools and Theoretical Perspectives",
+      "Early Modern History: Individuals, Groups and Cultural Contexts",
+      "Early Modern History: Structures, Meaning and Interpretation",
+      "Early Modern History: Sources, Evidence and Research Methods",
+      "Early Modern History: Comparative and Historical Approaches",
+      "Early Modern History: Applied Analysis and Contemporary Debates",
+      "Early Modern History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-modern-history-nineteenth-century-history": [
+      "Nineteenth-Century History: Disciplinary Foundations and Key Questions",
+      "Nineteenth-Century History: Concepts, Schools and Theoretical Perspectives",
+      "Nineteenth-Century History: Individuals, Groups and Cultural Contexts",
+      "Nineteenth-Century History: Structures, Meaning and Interpretation",
+      "Nineteenth-Century History: Sources, Evidence and Research Methods",
+      "Nineteenth-Century History: Comparative and Historical Approaches",
+      "Nineteenth-Century History: Applied Analysis and Contemporary Debates",
+      "Nineteenth-Century History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-modern-history-twentieth-century-history": [
+      "Twentieth-Century History: Disciplinary Foundations and Key Questions",
+      "Twentieth-Century History: Concepts, Schools and Theoretical Perspectives",
+      "Twentieth-Century History: Individuals, Groups and Cultural Contexts",
+      "Twentieth-Century History: Structures, Meaning and Interpretation",
+      "Twentieth-Century History: Sources, Evidence and Research Methods",
+      "Twentieth-Century History: Comparative and Historical Approaches",
+      "Twentieth-Century History: Applied Analysis and Contemporary Debates",
+      "Twentieth-Century History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-modern-history-contemporary-history": [
+      "Contemporary History: Disciplinary Foundations and Key Questions",
+      "Contemporary History: Concepts, Schools and Theoretical Perspectives",
+      "Contemporary History: Individuals, Groups and Cultural Contexts",
+      "Contemporary History: Structures, Meaning and Interpretation",
+      "Contemporary History: Sources, Evidence and Research Methods",
+      "Contemporary History: Comparative and Historical Approaches",
+      "Contemporary History: Applied Analysis and Contemporary Debates",
+      "Contemporary History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-modern-history-modern-political-history": [
+      "Modern Political History: Foundations, Sources and Core Principles",
+      "Modern Political History: Institutions, Jurisdictions and Actors",
+      "Modern Political History: Rights, Duties and Regulatory Frameworks",
+      "Modern Political History: Comparative and International Systems",
+      "Modern Political History: Legal Interpretation and Evidence",
+      "Modern Political History: Implementation, Adjudication and Enforcement",
+      "Modern Political History: Case Studies and Contemporary Challenges",
+      "Modern Political History: Reform, Ethics and Accountability"
+    ],
+    "subject-core-modern-history-modern-social-movements": [
+      "Modern Social Movements: Foundations, Scope and Disciplinary Vocabulary",
+      "Modern Social Movements: Core Concepts and Explanatory Frameworks",
+      "Modern Social Movements: Major Components, Types and Classification",
+      "Modern Social Movements: Processes, Systems and Relationships",
+      "Modern Social Movements: Evidence, Research Questions and Methods",
+      "Modern Social Movements: Tools, Techniques and Analytical Approaches",
+      "Modern Social Movements: Applications, Professional Practice and Case Studies",
+      "Modern Social Movements: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-modern-history-colonialism-and-imperialism": [
+      "Colonialism and Imperialism: Foundations, Scope and Disciplinary Vocabulary",
+      "Colonialism and Imperialism: Core Concepts and Explanatory Frameworks",
+      "Colonialism and Imperialism: Major Components, Types and Classification",
+      "Colonialism and Imperialism: Processes, Systems and Relationships",
+      "Colonialism and Imperialism: Evidence, Research Questions and Methods",
+      "Colonialism and Imperialism: Tools, Techniques and Analytical Approaches",
+      "Colonialism and Imperialism: Applications, Professional Practice and Case Studies",
+      "Colonialism and Imperialism: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-modern-history-decolonization-studies": [
+      "Decolonization Studies: Foundations, Scope and Disciplinary Vocabulary",
+      "Decolonization Studies: Core Concepts and Explanatory Frameworks",
+      "Decolonization Studies: Major Components, Types and Classification",
+      "Decolonization Studies: Processes, Systems and Relationships",
+      "Decolonization Studies: Evidence, Research Questions and Methods",
+      "Decolonization Studies: Tools, Techniques and Analytical Approaches",
+      "Decolonization Studies: Applications, Professional Practice and Case Studies",
+      "Decolonization Studies: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-modern-history-modern-economic-history": [
+      "Modern Economic History: Economic and Institutional Foundations",
+      "Modern Economic History: Markets, Actors and Incentives",
+      "Modern Economic History: Theoretical Models and Analytical Frameworks",
+      "Modern Economic History: Resource Allocation and Decision Systems",
+      "Modern Economic History: Data, Indicators and Quantitative Analysis",
+      "Modern Economic History: Policy Design and Strategic Choices",
+      "Modern Economic History: Applied Cases, Practice and Evaluation",
+      "Modern Economic History: Structural Change and Emerging Issues"
+    ],
+    "subject-core-modern-history-history-of-science-and-technology": [
+      "History of Science and Technology: Disciplinary Foundations and Key Questions",
+      "History of Science and Technology: Concepts, Schools and Theoretical Perspectives",
+      "History of Science and Technology: Individuals, Groups and Cultural Contexts",
+      "History of Science and Technology: Structures, Meaning and Interpretation",
+      "History of Science and Technology: Sources, Evidence and Research Methods",
+      "History of Science and Technology: Comparative and Historical Approaches",
+      "History of Science and Technology: Applied Analysis and Contemporary Debates",
+      "History of Science and Technology: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-modern-history-history-of-capitalism": [
+      "History of Capitalism: Disciplinary Foundations and Key Questions",
+      "History of Capitalism: Concepts, Schools and Theoretical Perspectives",
+      "History of Capitalism: Individuals, Groups and Cultural Contexts",
+      "History of Capitalism: Structures, Meaning and Interpretation",
+      "History of Capitalism: Sources, Evidence and Research Methods",
+      "History of Capitalism: Comparative and Historical Approaches",
+      "History of Capitalism: Applied Analysis and Contemporary Debates",
+      "History of Capitalism: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-modern-history-history-of-communism-and-socialism": [
+      "History of Communism and Socialism: Disciplinary Foundations and Key Questions",
+      "History of Communism and Socialism: Concepts, Schools and Theoretical Perspectives",
+      "History of Communism and Socialism: Individuals, Groups and Cultural Contexts",
+      "History of Communism and Socialism: Structures, Meaning and Interpretation",
+      "History of Communism and Socialism: Sources, Evidence and Research Methods",
+      "History of Communism and Socialism: Comparative and Historical Approaches",
+      "History of Communism and Socialism: Applied Analysis and Contemporary Debates",
+      "History of Communism and Socialism: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-modern-history-history-of-nationalism": [
+      "History of Nationalism: Disciplinary Foundations and Key Questions",
+      "History of Nationalism: Concepts, Schools and Theoretical Perspectives",
+      "History of Nationalism: Individuals, Groups and Cultural Contexts",
+      "History of Nationalism: Structures, Meaning and Interpretation",
+      "History of Nationalism: Sources, Evidence and Research Methods",
+      "History of Nationalism: Comparative and Historical Approaches",
+      "History of Nationalism: Applied Analysis and Contemporary Debates",
+      "History of Nationalism: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-modern-history-history-of-colonial-empires": [
+      "History of Colonial Empires: Disciplinary Foundations and Key Questions",
+      "History of Colonial Empires: Concepts, Schools and Theoretical Perspectives",
+      "History of Colonial Empires: Individuals, Groups and Cultural Contexts",
+      "History of Colonial Empires: Structures, Meaning and Interpretation",
+      "History of Colonial Empires: Sources, Evidence and Research Methods",
+      "History of Colonial Empires: Comparative and Historical Approaches",
+      "History of Colonial Empires: Applied Analysis and Contemporary Debates",
+      "History of Colonial Empires: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-modern-history-history-of-decolonization": [
+      "History of Decolonization: Disciplinary Foundations and Key Questions",
+      "History of Decolonization: Concepts, Schools and Theoretical Perspectives",
+      "History of Decolonization: Individuals, Groups and Cultural Contexts",
+      "History of Decolonization: Structures, Meaning and Interpretation",
+      "History of Decolonization: Sources, Evidence and Research Methods",
+      "History of Decolonization: Comparative and Historical Approaches",
+      "History of Decolonization: Applied Analysis and Contemporary Debates",
+      "History of Decolonization: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-modern-history-history-of-human-rights": [
+      "History of Human Rights: Foundations, Sources and Core Principles",
+      "History of Human Rights: Institutions, Jurisdictions and Actors",
+      "History of Human Rights: Rights, Duties and Regulatory Frameworks",
+      "History of Human Rights: Comparative and International Systems",
+      "History of Human Rights: Legal Interpretation and Evidence",
+      "History of Human Rights: Implementation, Adjudication and Enforcement",
+      "History of Human Rights: Case Studies and Contemporary Challenges",
+      "History of Human Rights: Reform, Ethics and Accountability"
+    ],
+    "subject-core-modern-history-history-of-global-conflict": [
+      "History of Global Conflict: Foundations, Sources and Core Principles",
+      "History of Global Conflict: Institutions, Jurisdictions and Actors",
+      "History of Global Conflict: Rights, Duties and Regulatory Frameworks",
+      "History of Global Conflict: Comparative and International Systems",
+      "History of Global Conflict: Legal Interpretation and Evidence",
+      "History of Global Conflict: Implementation, Adjudication and Enforcement",
+      "History of Global Conflict: Case Studies and Contemporary Challenges",
+      "History of Global Conflict: Reform, Ethics and Accountability"
+    ],
+    "subject-core-modern-history-history-of-international-institutions": [
+      "History of International Institutions: Disciplinary Foundations and Key Questions",
+      "History of International Institutions: Concepts, Schools and Theoretical Perspectives",
+      "History of International Institutions: Individuals, Groups and Cultural Contexts",
+      "History of International Institutions: Structures, Meaning and Interpretation",
+      "History of International Institutions: Sources, Evidence and Research Methods",
+      "History of International Institutions: Comparative and Historical Approaches",
+      "History of International Institutions: Applied Analysis and Contemporary Debates",
+      "History of International Institutions: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-modern-history-history-of-popular-culture": [
+      "History of Popular Culture: Disciplinary Foundations and Key Questions",
+      "History of Popular Culture: Concepts, Schools and Theoretical Perspectives",
+      "History of Popular Culture: Individuals, Groups and Cultural Contexts",
+      "History of Popular Culture: Structures, Meaning and Interpretation",
+      "History of Popular Culture: Sources, Evidence and Research Methods",
+      "History of Popular Culture: Comparative and Historical Approaches",
+      "History of Popular Culture: Applied Analysis and Contemporary Debates",
+      "History of Popular Culture: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-modern-history-history-of-modern-cities": [
+      "History of Modern Cities: Disciplinary Foundations and Key Questions",
+      "History of Modern Cities: Concepts, Schools and Theoretical Perspectives",
+      "History of Modern Cities: Individuals, Groups and Cultural Contexts",
+      "History of Modern Cities: Structures, Meaning and Interpretation",
+      "History of Modern Cities: Sources, Evidence and Research Methods",
+      "History of Modern Cities: Comparative and Historical Approaches",
+      "History of Modern Cities: Applied Analysis and Contemporary Debates",
+      "History of Modern Cities: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-modern-history-digital-contemporary-history": [
+      "Digital Contemporary History: Disciplinary Foundations and Key Questions",
+      "Digital Contemporary History: Concepts, Schools and Theoretical Perspectives",
+      "Digital Contemporary History: Individuals, Groups and Cultural Contexts",
+      "Digital Contemporary History: Structures, Meaning and Interpretation",
+      "Digital Contemporary History: Sources, Evidence and Research Methods",
+      "Digital Contemporary History: Comparative and Historical Approaches",
+      "Digital Contemporary History: Applied Analysis and Contemporary Debates",
+      "Digital Contemporary History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-modern-history-history-of-modern-education": [
+      "History of Modern Education: Educational Foundations and Learning Theories",
+      "History of Modern Education: Learner Development and Individual Differences",
+      "History of Modern Education: Curriculum, Outcomes and Program Design",
+      "History of Modern Education: Instructional Methods and Learning Environments",
+      "History of Modern Education: Assessment, Measurement and Feedback",
+      "History of Modern Education: Research Methods and Evidence-Informed Practice",
+      "History of Modern Education: Technology, Inclusion and Accessibility",
+      "History of Modern Education: Policy, Leadership and Future Directions"
+    ],
+    "subject-core-modern-history-history-of-public-health": [
+      "History of Public Health: Disciplinary Foundations and Key Questions",
+      "History of Public Health: Concepts, Schools and Theoretical Perspectives",
+      "History of Public Health: Individuals, Groups and Cultural Contexts",
+      "History of Public Health: Structures, Meaning and Interpretation",
+      "History of Public Health: Sources, Evidence and Research Methods",
+      "History of Public Health: Comparative and Historical Approaches",
+      "History of Public Health: Applied Analysis and Contemporary Debates",
+      "History of Public Health: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-modern-history-history-of-modern-science": [
+      "History of Modern Science: Disciplinary Foundations and Key Questions",
+      "History of Modern Science: Concepts, Schools and Theoretical Perspectives",
+      "History of Modern Science: Individuals, Groups and Cultural Contexts",
+      "History of Modern Science: Structures, Meaning and Interpretation",
+      "History of Modern Science: Sources, Evidence and Research Methods",
+      "History of Modern Science: Comparative and Historical Approaches",
+      "History of Modern Science: Applied Analysis and Contemporary Debates",
+      "History of Modern Science: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-modern-history-history-of-media-and-communication": [
+      "History of Media and Communication: Disciplinary Foundations and Key Questions",
+      "History of Media and Communication: Concepts, Schools and Theoretical Perspectives",
+      "History of Media and Communication: Individuals, Groups and Cultural Contexts",
+      "History of Media and Communication: Structures, Meaning and Interpretation",
+      "History of Media and Communication: Sources, Evidence and Research Methods",
+      "History of Media and Communication: Comparative and Historical Approaches",
+      "History of Media and Communication: Applied Analysis and Contemporary Debates",
+      "History of Media and Communication: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-modern-history-history-of-global-development": [
+      "History of Global Development: Disciplinary Foundations and Key Questions",
+      "History of Global Development: Concepts, Schools and Theoretical Perspectives",
+      "History of Global Development: Individuals, Groups and Cultural Contexts",
+      "History of Global Development: Structures, Meaning and Interpretation",
+      "History of Global Development: Sources, Evidence and Research Methods",
+      "History of Global Development: Comparative and Historical Approaches",
+      "History of Global Development: Applied Analysis and Contemporary Debates",
+      "History of Global Development: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-modern-history-history-of-international-law": [
+      "History of International Law: Foundations, Sources and Core Principles",
+      "History of International Law: Institutions, Jurisdictions and Actors",
+      "History of International Law: Rights, Duties and Regulatory Frameworks",
+      "History of International Law: Comparative and International Systems",
+      "History of International Law: Legal Interpretation and Evidence",
+      "History of International Law: Implementation, Adjudication and Enforcement",
+      "History of International Law: Case Studies and Contemporary Challenges",
+      "History of International Law: Reform, Ethics and Accountability"
+    ],
+    "subject-core-art-history-prehistoric-art": [
+      "Prehistoric Art: Historical Traditions and Critical Context",
+      "Prehistoric Art: Elements, Principles and Core Techniques",
+      "Prehistoric Art: Forms, Genres and Specialized Practices",
+      "Prehistoric Art: Creative Planning and Development Processes",
+      "Prehistoric Art: Materials, Tools and Media Technologies",
+      "Prehistoric Art: Analysis, Interpretation and Evaluation",
+      "Prehistoric Art: Production, Performance and Professional Practice",
+      "Prehistoric Art: Innovation and Contemporary Directions"
+    ],
+    "subject-core-art-history-ancient-art": [
+      "Ancient Art: Historical Traditions and Critical Context",
+      "Ancient Art: Elements, Principles and Core Techniques",
+      "Ancient Art: Forms, Genres and Specialized Practices",
+      "Ancient Art: Creative Planning and Development Processes",
+      "Ancient Art: Materials, Tools and Media Technologies",
+      "Ancient Art: Analysis, Interpretation and Evaluation",
+      "Ancient Art: Production, Performance and Professional Practice",
+      "Ancient Art: Innovation and Contemporary Directions"
+    ],
+    "subject-core-art-history-medieval-art": [
+      "Medieval Art: Historical Traditions and Critical Context",
+      "Medieval Art: Elements, Principles and Core Techniques",
+      "Medieval Art: Forms, Genres and Specialized Practices",
+      "Medieval Art: Creative Planning and Development Processes",
+      "Medieval Art: Materials, Tools and Media Technologies",
+      "Medieval Art: Analysis, Interpretation and Evaluation",
+      "Medieval Art: Production, Performance and Professional Practice",
+      "Medieval Art: Innovation and Contemporary Directions"
+    ],
+    "subject-core-art-history-renaissance-art": [
+      "Renaissance Art: Historical Traditions and Critical Context",
+      "Renaissance Art: Elements, Principles and Core Techniques",
+      "Renaissance Art: Forms, Genres and Specialized Practices",
+      "Renaissance Art: Creative Planning and Development Processes",
+      "Renaissance Art: Materials, Tools and Media Technologies",
+      "Renaissance Art: Analysis, Interpretation and Evaluation",
+      "Renaissance Art: Production, Performance and Professional Practice",
+      "Renaissance Art: Innovation and Contemporary Directions"
+    ],
+    "subject-core-art-history-baroque-and-rococo-art": [
+      "Baroque and Rococo Art: Historical Traditions and Critical Context",
+      "Baroque and Rococo Art: Elements, Principles and Core Techniques",
+      "Baroque and Rococo Art: Forms, Genres and Specialized Practices",
+      "Baroque and Rococo Art: Creative Planning and Development Processes",
+      "Baroque and Rococo Art: Materials, Tools and Media Technologies",
+      "Baroque and Rococo Art: Analysis, Interpretation and Evaluation",
+      "Baroque and Rococo Art: Production, Performance and Professional Practice",
+      "Baroque and Rococo Art: Innovation and Contemporary Directions"
+    ],
+    "subject-core-art-history-modern-art": [
+      "Modern Art: Historical Traditions and Critical Context",
+      "Modern Art: Elements, Principles and Core Techniques",
+      "Modern Art: Forms, Genres and Specialized Practices",
+      "Modern Art: Creative Planning and Development Processes",
+      "Modern Art: Materials, Tools and Media Technologies",
+      "Modern Art: Analysis, Interpretation and Evaluation",
+      "Modern Art: Production, Performance and Professional Practice",
+      "Modern Art: Innovation and Contemporary Directions"
+    ],
+    "subject-core-art-history-contemporary-art": [
+      "Contemporary Art: Historical Traditions and Critical Context",
+      "Contemporary Art: Elements, Principles and Core Techniques",
+      "Contemporary Art: Forms, Genres and Specialized Practices",
+      "Contemporary Art: Creative Planning and Development Processes",
+      "Contemporary Art: Materials, Tools and Media Technologies",
+      "Contemporary Art: Analysis, Interpretation and Evaluation",
+      "Contemporary Art: Production, Performance and Professional Practice",
+      "Contemporary Art: Innovation and Contemporary Directions"
+    ],
+    "subject-core-art-history-asian-art-history": [
+      "Asian Art History: Disciplinary Foundations and Key Questions",
+      "Asian Art History: Concepts, Schools and Theoretical Perspectives",
+      "Asian Art History: Individuals, Groups and Cultural Contexts",
+      "Asian Art History: Structures, Meaning and Interpretation",
+      "Asian Art History: Sources, Evidence and Research Methods",
+      "Asian Art History: Comparative and Historical Approaches",
+      "Asian Art History: Applied Analysis and Contemporary Debates",
+      "Asian Art History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-art-history-african-and-indigenous-art-history": [
+      "African and Indigenous Art History: Disciplinary Foundations and Key Questions",
+      "African and Indigenous Art History: Concepts, Schools and Theoretical Perspectives",
+      "African and Indigenous Art History: Individuals, Groups and Cultural Contexts",
+      "African and Indigenous Art History: Structures, Meaning and Interpretation",
+      "African and Indigenous Art History: Sources, Evidence and Research Methods",
+      "African and Indigenous Art History: Comparative and Historical Approaches",
+      "African and Indigenous Art History: Applied Analysis and Contemporary Debates",
+      "African and Indigenous Art History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-art-history-art-historiography": [
+      "Art Historiography: Historical Traditions and Critical Context",
+      "Art Historiography: Elements, Principles and Core Techniques",
+      "Art Historiography: Forms, Genres and Specialized Practices",
+      "Art Historiography: Creative Planning and Development Processes",
+      "Art Historiography: Materials, Tools and Media Technologies",
+      "Art Historiography: Analysis, Interpretation and Evaluation",
+      "Art Historiography: Production, Performance and Professional Practice",
+      "Art Historiography: Innovation and Contemporary Directions"
+    ],
+    "subject-core-art-history-museum-and-curatorial-studies": [
+      "Museum and Curatorial Studies: Foundations, Scope and Disciplinary Vocabulary",
+      "Museum and Curatorial Studies: Core Concepts and Explanatory Frameworks",
+      "Museum and Curatorial Studies: Major Components, Types and Classification",
+      "Museum and Curatorial Studies: Processes, Systems and Relationships",
+      "Museum and Curatorial Studies: Evidence, Research Questions and Methods",
+      "Museum and Curatorial Studies: Tools, Techniques and Analytical Approaches",
+      "Museum and Curatorial Studies: Applications, Professional Practice and Case Studies",
+      "Museum and Curatorial Studies: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-art-history-islamic-art-history": [
+      "Islamic Art History: Disciplinary Foundations and Key Questions",
+      "Islamic Art History: Concepts, Schools and Theoretical Perspectives",
+      "Islamic Art History: Individuals, Groups and Cultural Contexts",
+      "Islamic Art History: Structures, Meaning and Interpretation",
+      "Islamic Art History: Sources, Evidence and Research Methods",
+      "Islamic Art History: Comparative and Historical Approaches",
+      "Islamic Art History: Applied Analysis and Contemporary Debates",
+      "Islamic Art History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-art-history-buddhist-art-history": [
+      "Buddhist Art History: Disciplinary Foundations and Key Questions",
+      "Buddhist Art History: Concepts, Schools and Theoretical Perspectives",
+      "Buddhist Art History: Individuals, Groups and Cultural Contexts",
+      "Buddhist Art History: Structures, Meaning and Interpretation",
+      "Buddhist Art History: Sources, Evidence and Research Methods",
+      "Buddhist Art History: Comparative and Historical Approaches",
+      "Buddhist Art History: Applied Analysis and Contemporary Debates",
+      "Buddhist Art History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-art-history-hindu-art-history": [
+      "Hindu Art History: Disciplinary Foundations and Key Questions",
+      "Hindu Art History: Concepts, Schools and Theoretical Perspectives",
+      "Hindu Art History: Individuals, Groups and Cultural Contexts",
+      "Hindu Art History: Structures, Meaning and Interpretation",
+      "Hindu Art History: Sources, Evidence and Research Methods",
+      "Hindu Art History: Comparative and Historical Approaches",
+      "Hindu Art History: Applied Analysis and Contemporary Debates",
+      "Hindu Art History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-art-history-chinese-art-history": [
+      "Chinese Art History: Disciplinary Foundations and Key Questions",
+      "Chinese Art History: Concepts, Schools and Theoretical Perspectives",
+      "Chinese Art History: Individuals, Groups and Cultural Contexts",
+      "Chinese Art History: Structures, Meaning and Interpretation",
+      "Chinese Art History: Sources, Evidence and Research Methods",
+      "Chinese Art History: Comparative and Historical Approaches",
+      "Chinese Art History: Applied Analysis and Contemporary Debates",
+      "Chinese Art History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-art-history-japanese-art-history": [
+      "Japanese Art History: Disciplinary Foundations and Key Questions",
+      "Japanese Art History: Concepts, Schools and Theoretical Perspectives",
+      "Japanese Art History: Individuals, Groups and Cultural Contexts",
+      "Japanese Art History: Structures, Meaning and Interpretation",
+      "Japanese Art History: Sources, Evidence and Research Methods",
+      "Japanese Art History: Comparative and Historical Approaches",
+      "Japanese Art History: Applied Analysis and Contemporary Debates",
+      "Japanese Art History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-art-history-korean-art-history": [
+      "Korean Art History: Disciplinary Foundations and Key Questions",
+      "Korean Art History: Concepts, Schools and Theoretical Perspectives",
+      "Korean Art History: Individuals, Groups and Cultural Contexts",
+      "Korean Art History: Structures, Meaning and Interpretation",
+      "Korean Art History: Sources, Evidence and Research Methods",
+      "Korean Art History: Comparative and Historical Approaches",
+      "Korean Art History: Applied Analysis and Contemporary Debates",
+      "Korean Art History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-art-history-southeast-asian-art-history": [
+      "Southeast Asian Art History: Disciplinary Foundations and Key Questions",
+      "Southeast Asian Art History: Concepts, Schools and Theoretical Perspectives",
+      "Southeast Asian Art History: Individuals, Groups and Cultural Contexts",
+      "Southeast Asian Art History: Structures, Meaning and Interpretation",
+      "Southeast Asian Art History: Sources, Evidence and Research Methods",
+      "Southeast Asian Art History: Comparative and Historical Approaches",
+      "Southeast Asian Art History: Applied Analysis and Contemporary Debates",
+      "Southeast Asian Art History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-art-history-philippine-art-history": [
+      "Philippine Art History: Disciplinary Foundations and Key Questions",
+      "Philippine Art History: Concepts, Schools and Theoretical Perspectives",
+      "Philippine Art History: Individuals, Groups and Cultural Contexts",
+      "Philippine Art History: Structures, Meaning and Interpretation",
+      "Philippine Art History: Sources, Evidence and Research Methods",
+      "Philippine Art History: Comparative and Historical Approaches",
+      "Philippine Art History: Applied Analysis and Contemporary Debates",
+      "Philippine Art History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-art-history-indigenous-art-histories": [
+      "Indigenous Art Histories: Historical Traditions and Critical Context",
+      "Indigenous Art Histories: Elements, Principles and Core Techniques",
+      "Indigenous Art Histories: Forms, Genres and Specialized Practices",
+      "Indigenous Art Histories: Creative Planning and Development Processes",
+      "Indigenous Art Histories: Materials, Tools and Media Technologies",
+      "Indigenous Art Histories: Analysis, Interpretation and Evaluation",
+      "Indigenous Art Histories: Production, Performance and Professional Practice",
+      "Indigenous Art Histories: Innovation and Contemporary Directions"
+    ],
+    "subject-core-art-history-african-diaspora-art": [
+      "African Diaspora Art: Historical Traditions and Critical Context",
+      "African Diaspora Art: Elements, Principles and Core Techniques",
+      "African Diaspora Art: Forms, Genres and Specialized Practices",
+      "African Diaspora Art: Creative Planning and Development Processes",
+      "African Diaspora Art: Materials, Tools and Media Technologies",
+      "African Diaspora Art: Analysis, Interpretation and Evaluation",
+      "African Diaspora Art: Production, Performance and Professional Practice",
+      "African Diaspora Art: Innovation and Contemporary Directions"
+    ],
+    "subject-core-art-history-latin-american-art-history": [
+      "Latin American Art History: Disciplinary Foundations and Key Questions",
+      "Latin American Art History: Concepts, Schools and Theoretical Perspectives",
+      "Latin American Art History: Individuals, Groups and Cultural Contexts",
+      "Latin American Art History: Structures, Meaning and Interpretation",
+      "Latin American Art History: Sources, Evidence and Research Methods",
+      "Latin American Art History: Comparative and Historical Approaches",
+      "Latin American Art History: Applied Analysis and Contemporary Debates",
+      "Latin American Art History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-art-history-photography-history": [
+      "Photography History: Disciplinary Foundations and Key Questions",
+      "Photography History: Concepts, Schools and Theoretical Perspectives",
+      "Photography History: Individuals, Groups and Cultural Contexts",
+      "Photography History: Structures, Meaning and Interpretation",
+      "Photography History: Sources, Evidence and Research Methods",
+      "Photography History: Comparative and Historical Approaches",
+      "Photography History: Applied Analysis and Contemporary Debates",
+      "Photography History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-art-history-design-history": [
+      "Design History: Disciplinary Foundations and Key Questions",
+      "Design History: Concepts, Schools and Theoretical Perspectives",
+      "Design History: Individuals, Groups and Cultural Contexts",
+      "Design History: Structures, Meaning and Interpretation",
+      "Design History: Sources, Evidence and Research Methods",
+      "Design History: Comparative and Historical Approaches",
+      "Design History: Applied Analysis and Contemporary Debates",
+      "Design History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-art-history-architecture-history": [
+      "Architecture History: Disciplinary Foundations and Key Questions",
+      "Architecture History: Concepts, Schools and Theoretical Perspectives",
+      "Architecture History: Individuals, Groups and Cultural Contexts",
+      "Architecture History: Structures, Meaning and Interpretation",
+      "Architecture History: Sources, Evidence and Research Methods",
+      "Architecture History: Comparative and Historical Approaches",
+      "Architecture History: Applied Analysis and Contemporary Debates",
+      "Architecture History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-fine-arts-painting": [
+      "Painting: Foundations, Scope and Disciplinary Vocabulary",
+      "Painting: Core Concepts and Explanatory Frameworks",
+      "Painting: Major Components, Types and Classification",
+      "Painting: Processes, Systems and Relationships",
+      "Painting: Evidence, Research Questions and Methods",
+      "Painting: Tools, Techniques and Analytical Approaches",
+      "Painting: Applications, Professional Practice and Case Studies",
+      "Painting: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-fine-arts-drawing": [
+      "Drawing: Foundations, Scope and Disciplinary Vocabulary",
+      "Drawing: Core Concepts and Explanatory Frameworks",
+      "Drawing: Major Components, Types and Classification",
+      "Drawing: Processes, Systems and Relationships",
+      "Drawing: Evidence, Research Questions and Methods",
+      "Drawing: Tools, Techniques and Analytical Approaches",
+      "Drawing: Applications, Professional Practice and Case Studies",
+      "Drawing: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-fine-arts-sculpture": [
+      "Sculpture: Foundations, Scope and Disciplinary Vocabulary",
+      "Sculpture: Core Concepts and Explanatory Frameworks",
+      "Sculpture: Major Components, Types and Classification",
+      "Sculpture: Processes, Systems and Relationships",
+      "Sculpture: Evidence, Research Questions and Methods",
+      "Sculpture: Tools, Techniques and Analytical Approaches",
+      "Sculpture: Applications, Professional Practice and Case Studies",
+      "Sculpture: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-fine-arts-printmaking": [
+      "Printmaking: Foundations, Scope and Disciplinary Vocabulary",
+      "Printmaking: Core Concepts and Explanatory Frameworks",
+      "Printmaking: Major Components, Types and Classification",
+      "Printmaking: Processes, Systems and Relationships",
+      "Printmaking: Evidence, Research Questions and Methods",
+      "Printmaking: Tools, Techniques and Analytical Approaches",
+      "Printmaking: Applications, Professional Practice and Case Studies",
+      "Printmaking: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-fine-arts-ceramics-and-pottery": [
+      "Ceramics and Pottery: Foundations, Scope and Disciplinary Vocabulary",
+      "Ceramics and Pottery: Core Concepts and Explanatory Frameworks",
+      "Ceramics and Pottery: Major Components, Types and Classification",
+      "Ceramics and Pottery: Processes, Systems and Relationships",
+      "Ceramics and Pottery: Evidence, Research Questions and Methods",
+      "Ceramics and Pottery: Tools, Techniques and Analytical Approaches",
+      "Ceramics and Pottery: Applications, Professional Practice and Case Studies",
+      "Ceramics and Pottery: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-fine-arts-installation-art": [
+      "Installation Art: Historical Traditions and Critical Context",
+      "Installation Art: Elements, Principles and Core Techniques",
+      "Installation Art: Forms, Genres and Specialized Practices",
+      "Installation Art: Creative Planning and Development Processes",
+      "Installation Art: Materials, Tools and Media Technologies",
+      "Installation Art: Analysis, Interpretation and Evaluation",
+      "Installation Art: Production, Performance and Professional Practice",
+      "Installation Art: Innovation and Contemporary Directions"
+    ],
+    "subject-core-fine-arts-performance-art": [
+      "Performance Art: Historical Traditions and Critical Context",
+      "Performance Art: Elements, Principles and Core Techniques",
+      "Performance Art: Forms, Genres and Specialized Practices",
+      "Performance Art: Creative Planning and Development Processes",
+      "Performance Art: Materials, Tools and Media Technologies",
+      "Performance Art: Analysis, Interpretation and Evaluation",
+      "Performance Art: Production, Performance and Professional Practice",
+      "Performance Art: Innovation and Contemporary Directions"
+    ],
+    "subject-core-fine-arts-mixed-media-practice": [
+      "Mixed Media Practice: Disciplinary Foundations and Key Questions",
+      "Mixed Media Practice: Concepts, Schools and Theoretical Perspectives",
+      "Mixed Media Practice: Individuals, Groups and Cultural Contexts",
+      "Mixed Media Practice: Structures, Meaning and Interpretation",
+      "Mixed Media Practice: Sources, Evidence and Research Methods",
+      "Mixed Media Practice: Comparative and Historical Approaches",
+      "Mixed Media Practice: Applied Analysis and Contemporary Debates",
+      "Mixed Media Practice: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-fine-arts-art-theory-and-criticism": [
+      "Art Theory and Criticism: Historical Traditions and Critical Context",
+      "Art Theory and Criticism: Elements, Principles and Core Techniques",
+      "Art Theory and Criticism: Forms, Genres and Specialized Practices",
+      "Art Theory and Criticism: Creative Planning and Development Processes",
+      "Art Theory and Criticism: Materials, Tools and Media Technologies",
+      "Art Theory and Criticism: Analysis, Interpretation and Evaluation",
+      "Art Theory and Criticism: Production, Performance and Professional Practice",
+      "Art Theory and Criticism: Innovation and Contemporary Directions"
+    ],
+    "subject-core-fine-arts-fine-arts-studio-practice": [
+      "Fine Arts Studio Practice: Historical Traditions and Critical Context",
+      "Fine Arts Studio Practice: Elements, Principles and Core Techniques",
+      "Fine Arts Studio Practice: Forms, Genres and Specialized Practices",
+      "Fine Arts Studio Practice: Creative Planning and Development Processes",
+      "Fine Arts Studio Practice: Materials, Tools and Media Technologies",
+      "Fine Arts Studio Practice: Analysis, Interpretation and Evaluation",
+      "Fine Arts Studio Practice: Production, Performance and Professional Practice",
+      "Fine Arts Studio Practice: Innovation and Contemporary Directions"
+    ],
+    "subject-core-fine-arts-watercolor-painting": [
+      "Watercolor Painting: Foundations, Scope and Disciplinary Vocabulary",
+      "Watercolor Painting: Core Concepts and Explanatory Frameworks",
+      "Watercolor Painting: Major Components, Types and Classification",
+      "Watercolor Painting: Processes, Systems and Relationships",
+      "Watercolor Painting: Evidence, Research Questions and Methods",
+      "Watercolor Painting: Tools, Techniques and Analytical Approaches",
+      "Watercolor Painting: Applications, Professional Practice and Case Studies",
+      "Watercolor Painting: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-fine-arts-oil-painting": [
+      "Oil Painting: Foundations, Scope and Disciplinary Vocabulary",
+      "Oil Painting: Core Concepts and Explanatory Frameworks",
+      "Oil Painting: Major Components, Types and Classification",
+      "Oil Painting: Processes, Systems and Relationships",
+      "Oil Painting: Evidence, Research Questions and Methods",
+      "Oil Painting: Tools, Techniques and Analytical Approaches",
+      "Oil Painting: Applications, Professional Practice and Case Studies",
+      "Oil Painting: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-fine-arts-acrylic-painting": [
+      "Acrylic Painting: Foundations, Scope and Disciplinary Vocabulary",
+      "Acrylic Painting: Core Concepts and Explanatory Frameworks",
+      "Acrylic Painting: Major Components, Types and Classification",
+      "Acrylic Painting: Processes, Systems and Relationships",
+      "Acrylic Painting: Evidence, Research Questions and Methods",
+      "Acrylic Painting: Tools, Techniques and Analytical Approaches",
+      "Acrylic Painting: Applications, Professional Practice and Case Studies",
+      "Acrylic Painting: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-fine-arts-mural-art": [
+      "Mural Art: Historical Traditions and Critical Context",
+      "Mural Art: Elements, Principles and Core Techniques",
+      "Mural Art: Forms, Genres and Specialized Practices",
+      "Mural Art: Creative Planning and Development Processes",
+      "Mural Art: Materials, Tools and Media Technologies",
+      "Mural Art: Analysis, Interpretation and Evaluation",
+      "Mural Art: Production, Performance and Professional Practice",
+      "Mural Art: Innovation and Contemporary Directions"
+    ],
+    "subject-core-fine-arts-relief-sculpture": [
+      "Relief Sculpture: Foundations, Scope and Disciplinary Vocabulary",
+      "Relief Sculpture: Core Concepts and Explanatory Frameworks",
+      "Relief Sculpture: Major Components, Types and Classification",
+      "Relief Sculpture: Processes, Systems and Relationships",
+      "Relief Sculpture: Evidence, Research Questions and Methods",
+      "Relief Sculpture: Tools, Techniques and Analytical Approaches",
+      "Relief Sculpture: Applications, Professional Practice and Case Studies",
+      "Relief Sculpture: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-fine-arts-installation-and-spatial-art": [
+      "Installation and Spatial Art: Historical Traditions and Critical Context",
+      "Installation and Spatial Art: Elements, Principles and Core Techniques",
+      "Installation and Spatial Art: Forms, Genres and Specialized Practices",
+      "Installation and Spatial Art: Creative Planning and Development Processes",
+      "Installation and Spatial Art: Materials, Tools and Media Technologies",
+      "Installation and Spatial Art: Analysis, Interpretation and Evaluation",
+      "Installation and Spatial Art: Production, Performance and Professional Practice",
+      "Installation and Spatial Art: Innovation and Contemporary Directions"
+    ],
+    "subject-core-fine-arts-glass-art": [
+      "Glass Art: Historical Traditions and Critical Context",
+      "Glass Art: Elements, Principles and Core Techniques",
+      "Glass Art: Forms, Genres and Specialized Practices",
+      "Glass Art: Creative Planning and Development Processes",
+      "Glass Art: Materials, Tools and Media Technologies",
+      "Glass Art: Analysis, Interpretation and Evaluation",
+      "Glass Art: Production, Performance and Professional Practice",
+      "Glass Art: Innovation and Contemporary Directions"
+    ],
+    "subject-core-fine-arts-metal-arts": [
+      "Metal Arts: Historical Traditions and Critical Context",
+      "Metal Arts: Elements, Principles and Core Techniques",
+      "Metal Arts: Forms, Genres and Specialized Practices",
+      "Metal Arts: Creative Planning and Development Processes",
+      "Metal Arts: Materials, Tools and Media Technologies",
+      "Metal Arts: Analysis, Interpretation and Evaluation",
+      "Metal Arts: Production, Performance and Professional Practice",
+      "Metal Arts: Innovation and Contemporary Directions"
+    ],
+    "subject-core-fine-arts-fiber-arts": [
+      "Fiber Arts: Historical Traditions and Critical Context",
+      "Fiber Arts: Elements, Principles and Core Techniques",
+      "Fiber Arts: Forms, Genres and Specialized Practices",
+      "Fiber Arts: Creative Planning and Development Processes",
+      "Fiber Arts: Materials, Tools and Media Technologies",
+      "Fiber Arts: Analysis, Interpretation and Evaluation",
+      "Fiber Arts: Production, Performance and Professional Practice",
+      "Fiber Arts: Innovation and Contemporary Directions"
+    ],
+    "subject-core-fine-arts-book-arts": [
+      "Book Arts: Historical Traditions and Critical Context",
+      "Book Arts: Elements, Principles and Core Techniques",
+      "Book Arts: Forms, Genres and Specialized Practices",
+      "Book Arts: Creative Planning and Development Processes",
+      "Book Arts: Materials, Tools and Media Technologies",
+      "Book Arts: Analysis, Interpretation and Evaluation",
+      "Book Arts: Production, Performance and Professional Practice",
+      "Book Arts: Innovation and Contemporary Directions"
+    ],
+    "subject-core-fine-arts-experimental-printmaking": [
+      "Experimental Printmaking: Foundations, Scope and Disciplinary Vocabulary",
+      "Experimental Printmaking: Core Concepts and Explanatory Frameworks",
+      "Experimental Printmaking: Major Components, Types and Classification",
+      "Experimental Printmaking: Processes, Systems and Relationships",
+      "Experimental Printmaking: Evidence, Research Questions and Methods",
+      "Experimental Printmaking: Tools, Techniques and Analytical Approaches",
+      "Experimental Printmaking: Applications, Professional Practice and Case Studies",
+      "Experimental Printmaking: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-fine-arts-conceptual-art-practice": [
+      "Conceptual Art Practice: Historical Traditions and Critical Context",
+      "Conceptual Art Practice: Elements, Principles and Core Techniques",
+      "Conceptual Art Practice: Forms, Genres and Specialized Practices",
+      "Conceptual Art Practice: Creative Planning and Development Processes",
+      "Conceptual Art Practice: Materials, Tools and Media Technologies",
+      "Conceptual Art Practice: Analysis, Interpretation and Evaluation",
+      "Conceptual Art Practice: Production, Performance and Professional Practice",
+      "Conceptual Art Practice: Innovation and Contemporary Directions"
+    ],
+    "subject-core-fine-arts-socially-engaged-art": [
+      "Socially Engaged Art: Historical Traditions and Critical Context",
+      "Socially Engaged Art: Elements, Principles and Core Techniques",
+      "Socially Engaged Art: Forms, Genres and Specialized Practices",
+      "Socially Engaged Art: Creative Planning and Development Processes",
+      "Socially Engaged Art: Materials, Tools and Media Technologies",
+      "Socially Engaged Art: Analysis, Interpretation and Evaluation",
+      "Socially Engaged Art: Production, Performance and Professional Practice",
+      "Socially Engaged Art: Innovation and Contemporary Directions"
+    ],
+    "subject-core-fine-arts-public-sculpture": [
+      "Public Sculpture: Foundations, Scope and Disciplinary Vocabulary",
+      "Public Sculpture: Core Concepts and Explanatory Frameworks",
+      "Public Sculpture: Major Components, Types and Classification",
+      "Public Sculpture: Processes, Systems and Relationships",
+      "Public Sculpture: Evidence, Research Questions and Methods",
+      "Public Sculpture: Tools, Techniques and Analytical Approaches",
+      "Public Sculpture: Applications, Professional Practice and Case Studies",
+      "Public Sculpture: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-fine-arts-art-installation-practice": [
+      "Art Installation Practice: Historical Traditions and Critical Context",
+      "Art Installation Practice: Elements, Principles and Core Techniques",
+      "Art Installation Practice: Forms, Genres and Specialized Practices",
+      "Art Installation Practice: Creative Planning and Development Processes",
+      "Art Installation Practice: Materials, Tools and Media Technologies",
+      "Art Installation Practice: Analysis, Interpretation and Evaluation",
+      "Art Installation Practice: Production, Performance and Professional Practice",
+      "Art Installation Practice: Innovation and Contemporary Directions"
+    ],
+    "subject-core-fine-arts-ceramic-sculpture": [
+      "Ceramic Sculpture: Foundations, Scope and Disciplinary Vocabulary",
+      "Ceramic Sculpture: Core Concepts and Explanatory Frameworks",
+      "Ceramic Sculpture: Major Components, Types and Classification",
+      "Ceramic Sculpture: Processes, Systems and Relationships",
+      "Ceramic Sculpture: Evidence, Research Questions and Methods",
+      "Ceramic Sculpture: Tools, Techniques and Analytical Approaches",
+      "Ceramic Sculpture: Applications, Professional Practice and Case Studies",
+      "Ceramic Sculpture: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-fine-arts-public-art-practice": [
+      "Public Art Practice: Historical Traditions and Critical Context",
+      "Public Art Practice: Elements, Principles and Core Techniques",
+      "Public Art Practice: Forms, Genres and Specialized Practices",
+      "Public Art Practice: Creative Planning and Development Processes",
+      "Public Art Practice: Materials, Tools and Media Technologies",
+      "Public Art Practice: Analysis, Interpretation and Evaluation",
+      "Public Art Practice: Production, Performance and Professional Practice",
+      "Public Art Practice: Innovation and Contemporary Directions"
+    ],
+    "subject-core-fine-arts-performance-and-live-art": [
+      "Performance and Live Art: Historical Traditions and Critical Context",
+      "Performance and Live Art: Elements, Principles and Core Techniques",
+      "Performance and Live Art: Forms, Genres and Specialized Practices",
+      "Performance and Live Art: Creative Planning and Development Processes",
+      "Performance and Live Art: Materials, Tools and Media Technologies",
+      "Performance and Live Art: Analysis, Interpretation and Evaluation",
+      "Performance and Live Art: Production, Performance and Professional Practice",
+      "Performance and Live Art: Innovation and Contemporary Directions"
+    ],
+    "subject-core-fine-arts-textile-sculpture": [
+      "Textile Sculpture: Foundations, Scope and Disciplinary Vocabulary",
+      "Textile Sculpture: Core Concepts and Explanatory Frameworks",
+      "Textile Sculpture: Major Components, Types and Classification",
+      "Textile Sculpture: Processes, Systems and Relationships",
+      "Textile Sculpture: Evidence, Research Questions and Methods",
+      "Textile Sculpture: Tools, Techniques and Analytical Approaches",
+      "Textile Sculpture: Applications, Professional Practice and Case Studies",
+      "Textile Sculpture: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-fine-arts-experimental-drawing": [
+      "Experimental Drawing: Foundations, Scope and Disciplinary Vocabulary",
+      "Experimental Drawing: Core Concepts and Explanatory Frameworks",
+      "Experimental Drawing: Major Components, Types and Classification",
+      "Experimental Drawing: Processes, Systems and Relationships",
+      "Experimental Drawing: Evidence, Research Questions and Methods",
+      "Experimental Drawing: Tools, Techniques and Analytical Approaches",
+      "Experimental Drawing: Applications, Professional Practice and Case Studies",
+      "Experimental Drawing: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-visual-arts-illustration": [
+      "Illustration: Foundations, Scope and Disciplinary Vocabulary",
+      "Illustration: Core Concepts and Explanatory Frameworks",
+      "Illustration: Major Components, Types and Classification",
+      "Illustration: Processes, Systems and Relationships",
+      "Illustration: Evidence, Research Questions and Methods",
+      "Illustration: Tools, Techniques and Analytical Approaches",
+      "Illustration: Applications, Professional Practice and Case Studies",
+      "Illustration: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-visual-arts-photography": [
+      "Photography: Foundations, Scope and Disciplinary Vocabulary",
+      "Photography: Core Concepts and Explanatory Frameworks",
+      "Photography: Major Components, Types and Classification",
+      "Photography: Processes, Systems and Relationships",
+      "Photography: Evidence, Research Questions and Methods",
+      "Photography: Tools, Techniques and Analytical Approaches",
+      "Photography: Applications, Professional Practice and Case Studies",
+      "Photography: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-visual-arts-visual-communication": [
+      "Visual Communication: Disciplinary Foundations and Key Questions",
+      "Visual Communication: Concepts, Schools and Theoretical Perspectives",
+      "Visual Communication: Individuals, Groups and Cultural Contexts",
+      "Visual Communication: Structures, Meaning and Interpretation",
+      "Visual Communication: Sources, Evidence and Research Methods",
+      "Visual Communication: Comparative and Historical Approaches",
+      "Visual Communication: Applied Analysis and Contemporary Debates",
+      "Visual Communication: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-visual-arts-digital-art": [
+      "Digital Art: Historical Traditions and Critical Context",
+      "Digital Art: Elements, Principles and Core Techniques",
+      "Digital Art: Forms, Genres and Specialized Practices",
+      "Digital Art: Creative Planning and Development Processes",
+      "Digital Art: Materials, Tools and Media Technologies",
+      "Digital Art: Analysis, Interpretation and Evaluation",
+      "Digital Art: Production, Performance and Professional Practice",
+      "Digital Art: Innovation and Contemporary Directions"
+    ],
+    "subject-core-visual-arts-motion-graphics": [
+      "Motion Graphics: Historical Traditions and Critical Context",
+      "Motion Graphics: Elements, Principles and Core Techniques",
+      "Motion Graphics: Forms, Genres and Specialized Practices",
+      "Motion Graphics: Creative Planning and Development Processes",
+      "Motion Graphics: Materials, Tools and Media Technologies",
+      "Motion Graphics: Analysis, Interpretation and Evaluation",
+      "Motion Graphics: Production, Performance and Professional Practice",
+      "Motion Graphics: Innovation and Contemporary Directions"
+    ],
+    "subject-core-visual-arts-sequential-art-and-comics": [
+      "Sequential Art and Comics: Historical Traditions and Critical Context",
+      "Sequential Art and Comics: Elements, Principles and Core Techniques",
+      "Sequential Art and Comics: Forms, Genres and Specialized Practices",
+      "Sequential Art and Comics: Creative Planning and Development Processes",
+      "Sequential Art and Comics: Materials, Tools and Media Technologies",
+      "Sequential Art and Comics: Analysis, Interpretation and Evaluation",
+      "Sequential Art and Comics: Production, Performance and Professional Practice",
+      "Sequential Art and Comics: Innovation and Contemporary Directions"
+    ],
+    "subject-core-visual-arts-public-art": [
+      "Public Art: Historical Traditions and Critical Context",
+      "Public Art: Elements, Principles and Core Techniques",
+      "Public Art: Forms, Genres and Specialized Practices",
+      "Public Art: Creative Planning and Development Processes",
+      "Public Art: Materials, Tools and Media Technologies",
+      "Public Art: Analysis, Interpretation and Evaluation",
+      "Public Art: Production, Performance and Professional Practice",
+      "Public Art: Innovation and Contemporary Directions"
+    ],
+    "subject-core-visual-arts-visual-storytelling": [
+      "Visual Storytelling: Foundations, Scope and Disciplinary Vocabulary",
+      "Visual Storytelling: Core Concepts and Explanatory Frameworks",
+      "Visual Storytelling: Major Components, Types and Classification",
+      "Visual Storytelling: Processes, Systems and Relationships",
+      "Visual Storytelling: Evidence, Research Questions and Methods",
+      "Visual Storytelling: Tools, Techniques and Analytical Approaches",
+      "Visual Storytelling: Applications, Professional Practice and Case Studies",
+      "Visual Storytelling: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-visual-arts-experimental-image-making": [
+      "Experimental Image Making: Foundations, Scope and Disciplinary Vocabulary",
+      "Experimental Image Making: Core Concepts and Explanatory Frameworks",
+      "Experimental Image Making: Major Components, Types and Classification",
+      "Experimental Image Making: Processes, Systems and Relationships",
+      "Experimental Image Making: Evidence, Research Questions and Methods",
+      "Experimental Image Making: Tools, Techniques and Analytical Approaches",
+      "Experimental Image Making: Applications, Professional Practice and Case Studies",
+      "Experimental Image Making: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-visual-arts-visual-arts-education": [
+      "Visual Arts Education: Educational Foundations and Learning Theories",
+      "Visual Arts Education: Learner Development and Individual Differences",
+      "Visual Arts Education: Curriculum, Outcomes and Program Design",
+      "Visual Arts Education: Instructional Methods and Learning Environments",
+      "Visual Arts Education: Assessment, Measurement and Feedback",
+      "Visual Arts Education: Research Methods and Evidence-Informed Practice",
+      "Visual Arts Education: Technology, Inclusion and Accessibility",
+      "Visual Arts Education: Policy, Leadership and Future Directions"
+    ],
+    "subject-core-visual-arts-scientific-illustration": [
+      "Scientific Illustration: Foundations, Scope and Disciplinary Vocabulary",
+      "Scientific Illustration: Core Concepts and Explanatory Frameworks",
+      "Scientific Illustration: Major Components, Types and Classification",
+      "Scientific Illustration: Processes, Systems and Relationships",
+      "Scientific Illustration: Evidence, Research Questions and Methods",
+      "Scientific Illustration: Tools, Techniques and Analytical Approaches",
+      "Scientific Illustration: Applications, Professional Practice and Case Studies",
+      "Scientific Illustration: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-visual-arts-medical-illustration": [
+      "Medical Illustration: Foundations, Scope and Disciplinary Vocabulary",
+      "Medical Illustration: Core Concepts and Explanatory Frameworks",
+      "Medical Illustration: Major Components, Types and Classification",
+      "Medical Illustration: Processes, Systems and Relationships",
+      "Medical Illustration: Evidence, Research Questions and Methods",
+      "Medical Illustration: Tools, Techniques and Analytical Approaches",
+      "Medical Illustration: Applications, Professional Practice and Case Studies",
+      "Medical Illustration: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-visual-arts-editorial-illustration": [
+      "Editorial Illustration: Foundations, Scope and Disciplinary Vocabulary",
+      "Editorial Illustration: Core Concepts and Explanatory Frameworks",
+      "Editorial Illustration: Major Components, Types and Classification",
+      "Editorial Illustration: Processes, Systems and Relationships",
+      "Editorial Illustration: Evidence, Research Questions and Methods",
+      "Editorial Illustration: Tools, Techniques and Analytical Approaches",
+      "Editorial Illustration: Applications, Professional Practice and Case Studies",
+      "Editorial Illustration: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-visual-arts-concept-art": [
+      "Concept Art: Historical Traditions and Critical Context",
+      "Concept Art: Elements, Principles and Core Techniques",
+      "Concept Art: Forms, Genres and Specialized Practices",
+      "Concept Art: Creative Planning and Development Processes",
+      "Concept Art: Materials, Tools and Media Technologies",
+      "Concept Art: Analysis, Interpretation and Evaluation",
+      "Concept Art: Production, Performance and Professional Practice",
+      "Concept Art: Innovation and Contemporary Directions"
+    ],
+    "subject-core-visual-arts-character-design": [
+      "Character Design: Historical Traditions and Critical Context",
+      "Character Design: Elements, Principles and Core Techniques",
+      "Character Design: Forms, Genres and Specialized Practices",
+      "Character Design: Creative Planning and Development Processes",
+      "Character Design: Materials, Tools and Media Technologies",
+      "Character Design: Analysis, Interpretation and Evaluation",
+      "Character Design: Production, Performance and Professional Practice",
+      "Character Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-visual-arts-environmental-art": [
+      "Environmental Art: Foundational Principles and Scientific Questions",
+      "Environmental Art: Structures, Classification and Diversity",
+      "Environmental Art: Mechanisms, Processes and Interactions",
+      "Environmental Art: Systems, Cycles and Dynamic Relationships",
+      "Environmental Art: Observation, Measurement and Instrumentation",
+      "Environmental Art: Experimental, Field and Computational Methods",
+      "Environmental Art: Models, Applications and Case Studies",
+      "Environmental Art: Current Research and Open Problems"
+    ],
+    "subject-core-visual-arts-data-visualization-art": [
+      "Data Visualization Art: Historical Traditions and Critical Context",
+      "Data Visualization Art: Elements, Principles and Core Techniques",
+      "Data Visualization Art: Forms, Genres and Specialized Practices",
+      "Data Visualization Art: Creative Planning and Development Processes",
+      "Data Visualization Art: Materials, Tools and Media Technologies",
+      "Data Visualization Art: Analysis, Interpretation and Evaluation",
+      "Data Visualization Art: Production, Performance and Professional Practice",
+      "Data Visualization Art: Innovation and Contemporary Directions"
+    ],
+    "subject-core-visual-arts-interactive-art": [
+      "Interactive Art: Historical Traditions and Critical Context",
+      "Interactive Art: Elements, Principles and Core Techniques",
+      "Interactive Art: Forms, Genres and Specialized Practices",
+      "Interactive Art: Creative Planning and Development Processes",
+      "Interactive Art: Materials, Tools and Media Technologies",
+      "Interactive Art: Analysis, Interpretation and Evaluation",
+      "Interactive Art: Production, Performance and Professional Practice",
+      "Interactive Art: Innovation and Contemporary Directions"
+    ],
+    "subject-core-visual-arts-generative-art": [
+      "Generative Art: Historical Traditions and Critical Context",
+      "Generative Art: Elements, Principles and Core Techniques",
+      "Generative Art: Forms, Genres and Specialized Practices",
+      "Generative Art: Creative Planning and Development Processes",
+      "Generative Art: Materials, Tools and Media Technologies",
+      "Generative Art: Analysis, Interpretation and Evaluation",
+      "Generative Art: Production, Performance and Professional Practice",
+      "Generative Art: Innovation and Contemporary Directions"
+    ],
+    "subject-core-visual-arts-virtual-photography": [
+      "Virtual Photography: Foundations, Scope and Disciplinary Vocabulary",
+      "Virtual Photography: Core Concepts and Explanatory Frameworks",
+      "Virtual Photography: Major Components, Types and Classification",
+      "Virtual Photography: Processes, Systems and Relationships",
+      "Virtual Photography: Evidence, Research Questions and Methods",
+      "Virtual Photography: Tools, Techniques and Analytical Approaches",
+      "Virtual Photography: Applications, Professional Practice and Case Studies",
+      "Virtual Photography: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-visual-arts-documentary-photography": [
+      "Documentary Photography: Foundations, Scope and Disciplinary Vocabulary",
+      "Documentary Photography: Core Concepts and Explanatory Frameworks",
+      "Documentary Photography: Major Components, Types and Classification",
+      "Documentary Photography: Processes, Systems and Relationships",
+      "Documentary Photography: Evidence, Research Questions and Methods",
+      "Documentary Photography: Tools, Techniques and Analytical Approaches",
+      "Documentary Photography: Applications, Professional Practice and Case Studies",
+      "Documentary Photography: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-visual-arts-fine-art-photography": [
+      "Fine Art Photography: Historical Traditions and Critical Context",
+      "Fine Art Photography: Elements, Principles and Core Techniques",
+      "Fine Art Photography: Forms, Genres and Specialized Practices",
+      "Fine Art Photography: Creative Planning and Development Processes",
+      "Fine Art Photography: Materials, Tools and Media Technologies",
+      "Fine Art Photography: Analysis, Interpretation and Evaluation",
+      "Fine Art Photography: Production, Performance and Professional Practice",
+      "Fine Art Photography: Innovation and Contemporary Directions"
+    ],
+    "subject-core-visual-arts-visual-anthropology-practice": [
+      "Visual Anthropology Practice: Disciplinary Foundations and Key Questions",
+      "Visual Anthropology Practice: Concepts, Schools and Theoretical Perspectives",
+      "Visual Anthropology Practice: Individuals, Groups and Cultural Contexts",
+      "Visual Anthropology Practice: Structures, Meaning and Interpretation",
+      "Visual Anthropology Practice: Sources, Evidence and Research Methods",
+      "Visual Anthropology Practice: Comparative and Historical Approaches",
+      "Visual Anthropology Practice: Applied Analysis and Contemporary Debates",
+      "Visual Anthropology Practice: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-visual-arts-visual-anthropology": [
+      "Visual Anthropology: Disciplinary Foundations and Key Questions",
+      "Visual Anthropology: Concepts, Schools and Theoretical Perspectives",
+      "Visual Anthropology: Individuals, Groups and Cultural Contexts",
+      "Visual Anthropology: Structures, Meaning and Interpretation",
+      "Visual Anthropology: Sources, Evidence and Research Methods",
+      "Visual Anthropology: Comparative and Historical Approaches",
+      "Visual Anthropology: Applied Analysis and Contemporary Debates",
+      "Visual Anthropology: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-visual-arts-editorial-illustration-practice": [
+      "Editorial Illustration Practice: Foundations, Scope and Disciplinary Vocabulary",
+      "Editorial Illustration Practice: Core Concepts and Explanatory Frameworks",
+      "Editorial Illustration Practice: Major Components, Types and Classification",
+      "Editorial Illustration Practice: Processes, Systems and Relationships",
+      "Editorial Illustration Practice: Evidence, Research Questions and Methods",
+      "Editorial Illustration Practice: Tools, Techniques and Analytical Approaches",
+      "Editorial Illustration Practice: Applications, Professional Practice and Case Studies",
+      "Editorial Illustration Practice: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-visual-arts-scientific-visualization-art": [
+      "Scientific Visualization Art: Historical Traditions and Critical Context",
+      "Scientific Visualization Art: Elements, Principles and Core Techniques",
+      "Scientific Visualization Art: Forms, Genres and Specialized Practices",
+      "Scientific Visualization Art: Creative Planning and Development Processes",
+      "Scientific Visualization Art: Materials, Tools and Media Technologies",
+      "Scientific Visualization Art: Analysis, Interpretation and Evaluation",
+      "Scientific Visualization Art: Production, Performance and Professional Practice",
+      "Scientific Visualization Art: Innovation and Contemporary Directions"
+    ],
+    "subject-core-visual-arts-digital-painting": [
+      "Digital Painting: Foundations, Scope and Disciplinary Vocabulary",
+      "Digital Painting: Core Concepts and Explanatory Frameworks",
+      "Digital Painting: Major Components, Types and Classification",
+      "Digital Painting: Processes, Systems and Relationships",
+      "Digital Painting: Evidence, Research Questions and Methods",
+      "Digital Painting: Tools, Techniques and Analytical Approaches",
+      "Digital Painting: Applications, Professional Practice and Case Studies",
+      "Digital Painting: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-visual-arts-interactive-visual-narrative": [
+      "Interactive Visual Narrative: Foundations, Scope and Disciplinary Vocabulary",
+      "Interactive Visual Narrative: Core Concepts and Explanatory Frameworks",
+      "Interactive Visual Narrative: Major Components, Types and Classification",
+      "Interactive Visual Narrative: Processes, Systems and Relationships",
+      "Interactive Visual Narrative: Evidence, Research Questions and Methods",
+      "Interactive Visual Narrative: Tools, Techniques and Analytical Approaches",
+      "Interactive Visual Narrative: Applications, Professional Practice and Case Studies",
+      "Interactive Visual Narrative: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-visual-arts-visual-research-methods": [
+      "Visual Research Methods: Foundations, Scope and Disciplinary Vocabulary",
+      "Visual Research Methods: Core Concepts and Explanatory Frameworks",
+      "Visual Research Methods: Major Components, Types and Classification",
+      "Visual Research Methods: Processes, Systems and Relationships",
+      "Visual Research Methods: Evidence, Research Questions and Methods",
+      "Visual Research Methods: Tools, Techniques and Analytical Approaches",
+      "Visual Research Methods: Applications, Professional Practice and Case Studies",
+      "Visual Research Methods: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-graphic-design-typography": [
+      "Typography: Foundations, Scope and Disciplinary Vocabulary",
+      "Typography: Core Concepts and Explanatory Frameworks",
+      "Typography: Major Components, Types and Classification",
+      "Typography: Processes, Systems and Relationships",
+      "Typography: Evidence, Research Questions and Methods",
+      "Typography: Tools, Techniques and Analytical Approaches",
+      "Typography: Applications, Professional Practice and Case Studies",
+      "Typography: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-graphic-design-brand-identity-design": [
+      "Brand Identity Design: Historical Traditions and Critical Context",
+      "Brand Identity Design: Elements, Principles and Core Techniques",
+      "Brand Identity Design: Forms, Genres and Specialized Practices",
+      "Brand Identity Design: Creative Planning and Development Processes",
+      "Brand Identity Design: Materials, Tools and Media Technologies",
+      "Brand Identity Design: Analysis, Interpretation and Evaluation",
+      "Brand Identity Design: Production, Performance and Professional Practice",
+      "Brand Identity Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-graphic-design-editorial-design": [
+      "Editorial Design: Historical Traditions and Critical Context",
+      "Editorial Design: Elements, Principles and Core Techniques",
+      "Editorial Design: Forms, Genres and Specialized Practices",
+      "Editorial Design: Creative Planning and Development Processes",
+      "Editorial Design: Materials, Tools and Media Technologies",
+      "Editorial Design: Analysis, Interpretation and Evaluation",
+      "Editorial Design: Production, Performance and Professional Practice",
+      "Editorial Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-graphic-design-publication-design": [
+      "Publication Design: Historical Traditions and Critical Context",
+      "Publication Design: Elements, Principles and Core Techniques",
+      "Publication Design: Forms, Genres and Specialized Practices",
+      "Publication Design: Creative Planning and Development Processes",
+      "Publication Design: Materials, Tools and Media Technologies",
+      "Publication Design: Analysis, Interpretation and Evaluation",
+      "Publication Design: Production, Performance and Professional Practice",
+      "Publication Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-graphic-design-packaging-design": [
+      "Packaging Design: Historical Traditions and Critical Context",
+      "Packaging Design: Elements, Principles and Core Techniques",
+      "Packaging Design: Forms, Genres and Specialized Practices",
+      "Packaging Design: Creative Planning and Development Processes",
+      "Packaging Design: Materials, Tools and Media Technologies",
+      "Packaging Design: Analysis, Interpretation and Evaluation",
+      "Packaging Design: Production, Performance and Professional Practice",
+      "Packaging Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-graphic-design-information-design": [
+      "Information Design: Historical Traditions and Critical Context",
+      "Information Design: Elements, Principles and Core Techniques",
+      "Information Design: Forms, Genres and Specialized Practices",
+      "Information Design: Creative Planning and Development Processes",
+      "Information Design: Materials, Tools and Media Technologies",
+      "Information Design: Analysis, Interpretation and Evaluation",
+      "Information Design: Production, Performance and Professional Practice",
+      "Information Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-graphic-design-interface-and-digital-product-design": [
+      "Interface and Digital Product Design: Historical Traditions and Critical Context",
+      "Interface and Digital Product Design: Elements, Principles and Core Techniques",
+      "Interface and Digital Product Design: Forms, Genres and Specialized Practices",
+      "Interface and Digital Product Design: Creative Planning and Development Processes",
+      "Interface and Digital Product Design: Materials, Tools and Media Technologies",
+      "Interface and Digital Product Design: Analysis, Interpretation and Evaluation",
+      "Interface and Digital Product Design: Production, Performance and Professional Practice",
+      "Interface and Digital Product Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-graphic-design-wayfinding-and-environmental-graphics": [
+      "Wayfinding and Environmental Graphics: Foundational Principles and Scientific Questions",
+      "Wayfinding and Environmental Graphics: Structures, Classification and Diversity",
+      "Wayfinding and Environmental Graphics: Mechanisms, Processes and Interactions",
+      "Wayfinding and Environmental Graphics: Systems, Cycles and Dynamic Relationships",
+      "Wayfinding and Environmental Graphics: Observation, Measurement and Instrumentation",
+      "Wayfinding and Environmental Graphics: Experimental, Field and Computational Methods",
+      "Wayfinding and Environmental Graphics: Models, Applications and Case Studies",
+      "Wayfinding and Environmental Graphics: Current Research and Open Problems"
+    ],
+    "subject-core-graphic-design-design-systems": [
+      "Design Systems: Historical Traditions and Critical Context",
+      "Design Systems: Elements, Principles and Core Techniques",
+      "Design Systems: Forms, Genres and Specialized Practices",
+      "Design Systems: Creative Planning and Development Processes",
+      "Design Systems: Materials, Tools and Media Technologies",
+      "Design Systems: Analysis, Interpretation and Evaluation",
+      "Design Systems: Production, Performance and Professional Practice",
+      "Design Systems: Innovation and Contemporary Directions"
+    ],
+    "subject-core-graphic-design-graphic-design-history-and-theory": [
+      "Graphic Design History and Theory: Disciplinary Foundations and Key Questions",
+      "Graphic Design History and Theory: Concepts, Schools and Theoretical Perspectives",
+      "Graphic Design History and Theory: Individuals, Groups and Cultural Contexts",
+      "Graphic Design History and Theory: Structures, Meaning and Interpretation",
+      "Graphic Design History and Theory: Sources, Evidence and Research Methods",
+      "Graphic Design History and Theory: Comparative and Historical Approaches",
+      "Graphic Design History and Theory: Applied Analysis and Contemporary Debates",
+      "Graphic Design History and Theory: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-graphic-design-type-design": [
+      "Type Design: Historical Traditions and Critical Context",
+      "Type Design: Elements, Principles and Core Techniques",
+      "Type Design: Forms, Genres and Specialized Practices",
+      "Type Design: Creative Planning and Development Processes",
+      "Type Design: Materials, Tools and Media Technologies",
+      "Type Design: Analysis, Interpretation and Evaluation",
+      "Type Design: Production, Performance and Professional Practice",
+      "Type Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-graphic-design-lettering": [
+      "Lettering: Foundations, Scope and Disciplinary Vocabulary",
+      "Lettering: Core Concepts and Explanatory Frameworks",
+      "Lettering: Major Components, Types and Classification",
+      "Lettering: Processes, Systems and Relationships",
+      "Lettering: Evidence, Research Questions and Methods",
+      "Lettering: Tools, Techniques and Analytical Approaches",
+      "Lettering: Applications, Professional Practice and Case Studies",
+      "Lettering: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-graphic-design-visual-identity-systems": [
+      "Visual Identity Systems: Foundations, Scope and Disciplinary Vocabulary",
+      "Visual Identity Systems: Core Concepts and Explanatory Frameworks",
+      "Visual Identity Systems: Major Components, Types and Classification",
+      "Visual Identity Systems: Processes, Systems and Relationships",
+      "Visual Identity Systems: Evidence, Research Questions and Methods",
+      "Visual Identity Systems: Tools, Techniques and Analytical Approaches",
+      "Visual Identity Systems: Applications, Professional Practice and Case Studies",
+      "Visual Identity Systems: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-graphic-design-advertising-design": [
+      "Advertising Design: Historical Traditions and Critical Context",
+      "Advertising Design: Elements, Principles and Core Techniques",
+      "Advertising Design: Forms, Genres and Specialized Practices",
+      "Advertising Design: Creative Planning and Development Processes",
+      "Advertising Design: Materials, Tools and Media Technologies",
+      "Advertising Design: Analysis, Interpretation and Evaluation",
+      "Advertising Design: Production, Performance and Professional Practice",
+      "Advertising Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-graphic-design-digital-publication-design": [
+      "Digital Publication Design: Historical Traditions and Critical Context",
+      "Digital Publication Design: Elements, Principles and Core Techniques",
+      "Digital Publication Design: Forms, Genres and Specialized Practices",
+      "Digital Publication Design: Creative Planning and Development Processes",
+      "Digital Publication Design: Materials, Tools and Media Technologies",
+      "Digital Publication Design: Analysis, Interpretation and Evaluation",
+      "Digital Publication Design: Production, Performance and Professional Practice",
+      "Digital Publication Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-graphic-design-data-visualization-design": [
+      "Data Visualization Design: Historical Traditions and Critical Context",
+      "Data Visualization Design: Elements, Principles and Core Techniques",
+      "Data Visualization Design: Forms, Genres and Specialized Practices",
+      "Data Visualization Design: Creative Planning and Development Processes",
+      "Data Visualization Design: Materials, Tools and Media Technologies",
+      "Data Visualization Design: Analysis, Interpretation and Evaluation",
+      "Data Visualization Design: Production, Performance and Professional Practice",
+      "Data Visualization Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-graphic-design-motion-identity-design": [
+      "Motion Identity Design: Historical Traditions and Critical Context",
+      "Motion Identity Design: Elements, Principles and Core Techniques",
+      "Motion Identity Design: Forms, Genres and Specialized Practices",
+      "Motion Identity Design: Creative Planning and Development Processes",
+      "Motion Identity Design: Materials, Tools and Media Technologies",
+      "Motion Identity Design: Analysis, Interpretation and Evaluation",
+      "Motion Identity Design: Production, Performance and Professional Practice",
+      "Motion Identity Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-graphic-design-user-interface-graphics": [
+      "User Interface Graphics: Historical Traditions and Critical Context",
+      "User Interface Graphics: Elements, Principles and Core Techniques",
+      "User Interface Graphics: Forms, Genres and Specialized Practices",
+      "User Interface Graphics: Creative Planning and Development Processes",
+      "User Interface Graphics: Materials, Tools and Media Technologies",
+      "User Interface Graphics: Analysis, Interpretation and Evaluation",
+      "User Interface Graphics: Production, Performance and Professional Practice",
+      "User Interface Graphics: Innovation and Contemporary Directions"
+    ],
+    "subject-core-graphic-design-accessible-graphic-communication": [
+      "Accessible Graphic Communication: Disciplinary Foundations and Key Questions",
+      "Accessible Graphic Communication: Concepts, Schools and Theoretical Perspectives",
+      "Accessible Graphic Communication: Individuals, Groups and Cultural Contexts",
+      "Accessible Graphic Communication: Structures, Meaning and Interpretation",
+      "Accessible Graphic Communication: Sources, Evidence and Research Methods",
+      "Accessible Graphic Communication: Comparative and Historical Approaches",
+      "Accessible Graphic Communication: Applied Analysis and Contemporary Debates",
+      "Accessible Graphic Communication: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-graphic-design-exhibition-graphics": [
+      "Exhibition Graphics: Historical Traditions and Critical Context",
+      "Exhibition Graphics: Elements, Principles and Core Techniques",
+      "Exhibition Graphics: Forms, Genres and Specialized Practices",
+      "Exhibition Graphics: Creative Planning and Development Processes",
+      "Exhibition Graphics: Materials, Tools and Media Technologies",
+      "Exhibition Graphics: Analysis, Interpretation and Evaluation",
+      "Exhibition Graphics: Production, Performance and Professional Practice",
+      "Exhibition Graphics: Innovation and Contemporary Directions"
+    ],
+    "subject-core-graphic-design-environmental-graphic-design": [
+      "Environmental Graphic Design: Foundational Principles and Scientific Questions",
+      "Environmental Graphic Design: Structures, Classification and Diversity",
+      "Environmental Graphic Design: Mechanisms, Processes and Interactions",
+      "Environmental Graphic Design: Systems, Cycles and Dynamic Relationships",
+      "Environmental Graphic Design: Observation, Measurement and Instrumentation",
+      "Environmental Graphic Design: Experimental, Field and Computational Methods",
+      "Environmental Graphic Design: Models, Applications and Case Studies",
+      "Environmental Graphic Design: Current Research and Open Problems"
+    ],
+    "subject-core-graphic-design-graphic-design-for-social-impact": [
+      "Graphic Design for Social Impact: Historical Traditions and Critical Context",
+      "Graphic Design for Social Impact: Elements, Principles and Core Techniques",
+      "Graphic Design for Social Impact: Forms, Genres and Specialized Practices",
+      "Graphic Design for Social Impact: Creative Planning and Development Processes",
+      "Graphic Design for Social Impact: Materials, Tools and Media Technologies",
+      "Graphic Design for Social Impact: Analysis, Interpretation and Evaluation",
+      "Graphic Design for Social Impact: Production, Performance and Professional Practice",
+      "Graphic Design for Social Impact: Innovation and Contemporary Directions"
+    ],
+    "subject-core-graphic-design-editorial-illustration-design": [
+      "Editorial Illustration Design: Historical Traditions and Critical Context",
+      "Editorial Illustration Design: Elements, Principles and Core Techniques",
+      "Editorial Illustration Design: Forms, Genres and Specialized Practices",
+      "Editorial Illustration Design: Creative Planning and Development Processes",
+      "Editorial Illustration Design: Materials, Tools and Media Technologies",
+      "Editorial Illustration Design: Analysis, Interpretation and Evaluation",
+      "Editorial Illustration Design: Production, Performance and Professional Practice",
+      "Editorial Illustration Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-graphic-design-digital-typography": [
+      "Digital Typography: Foundations, Scope and Disciplinary Vocabulary",
+      "Digital Typography: Core Concepts and Explanatory Frameworks",
+      "Digital Typography: Major Components, Types and Classification",
+      "Digital Typography: Processes, Systems and Relationships",
+      "Digital Typography: Evidence, Research Questions and Methods",
+      "Digital Typography: Tools, Techniques and Analytical Approaches",
+      "Digital Typography: Applications, Professional Practice and Case Studies",
+      "Digital Typography: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-graphic-design-brand-experience-design": [
+      "Brand Experience Design: Historical Traditions and Critical Context",
+      "Brand Experience Design: Elements, Principles and Core Techniques",
+      "Brand Experience Design: Forms, Genres and Specialized Practices",
+      "Brand Experience Design: Creative Planning and Development Processes",
+      "Brand Experience Design: Materials, Tools and Media Technologies",
+      "Brand Experience Design: Analysis, Interpretation and Evaluation",
+      "Brand Experience Design: Production, Performance and Professional Practice",
+      "Brand Experience Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-graphic-design-packaging-systems": [
+      "Packaging Systems: Foundations, Scope and Disciplinary Vocabulary",
+      "Packaging Systems: Core Concepts and Explanatory Frameworks",
+      "Packaging Systems: Major Components, Types and Classification",
+      "Packaging Systems: Processes, Systems and Relationships",
+      "Packaging Systems: Evidence, Research Questions and Methods",
+      "Packaging Systems: Tools, Techniques and Analytical Approaches",
+      "Packaging Systems: Applications, Professional Practice and Case Studies",
+      "Packaging Systems: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-graphic-design-motion-graphic-identity": [
+      "Motion Graphic Identity: Historical Traditions and Critical Context",
+      "Motion Graphic Identity: Elements, Principles and Core Techniques",
+      "Motion Graphic Identity: Forms, Genres and Specialized Practices",
+      "Motion Graphic Identity: Creative Planning and Development Processes",
+      "Motion Graphic Identity: Materials, Tools and Media Technologies",
+      "Motion Graphic Identity: Analysis, Interpretation and Evaluation",
+      "Motion Graphic Identity: Production, Performance and Professional Practice",
+      "Motion Graphic Identity: Innovation and Contemporary Directions"
+    ],
+    "subject-core-graphic-design-information-architecture-for-visual-communication": [
+      "Information Architecture for Visual Communication: Disciplinary Foundations and Key Questions",
+      "Information Architecture for Visual Communication: Concepts, Schools and Theoretical Perspectives",
+      "Information Architecture for Visual Communication: Individuals, Groups and Cultural Contexts",
+      "Information Architecture for Visual Communication: Structures, Meaning and Interpretation",
+      "Information Architecture for Visual Communication: Sources, Evidence and Research Methods",
+      "Information Architecture for Visual Communication: Comparative and Historical Approaches",
+      "Information Architecture for Visual Communication: Applied Analysis and Contemporary Debates",
+      "Information Architecture for Visual Communication: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-industrial-design-product-design": [
+      "Product Design: Historical Traditions and Critical Context",
+      "Product Design: Elements, Principles and Core Techniques",
+      "Product Design: Forms, Genres and Specialized Practices",
+      "Product Design: Creative Planning and Development Processes",
+      "Product Design: Materials, Tools and Media Technologies",
+      "Product Design: Analysis, Interpretation and Evaluation",
+      "Product Design: Production, Performance and Professional Practice",
+      "Product Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-industrial-design-furniture-design": [
+      "Furniture Design: Historical Traditions and Critical Context",
+      "Furniture Design: Elements, Principles and Core Techniques",
+      "Furniture Design: Forms, Genres and Specialized Practices",
+      "Furniture Design: Creative Planning and Development Processes",
+      "Furniture Design: Materials, Tools and Media Technologies",
+      "Furniture Design: Analysis, Interpretation and Evaluation",
+      "Furniture Design: Production, Performance and Professional Practice",
+      "Furniture Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-industrial-design-transportation-design": [
+      "Transportation Design: Historical Traditions and Critical Context",
+      "Transportation Design: Elements, Principles and Core Techniques",
+      "Transportation Design: Forms, Genres and Specialized Practices",
+      "Transportation Design: Creative Planning and Development Processes",
+      "Transportation Design: Materials, Tools and Media Technologies",
+      "Transportation Design: Analysis, Interpretation and Evaluation",
+      "Transportation Design: Production, Performance and Professional Practice",
+      "Transportation Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-industrial-design-human-centered-product-design": [
+      "Human-Centered Product Design: Historical Traditions and Critical Context",
+      "Human-Centered Product Design: Elements, Principles and Core Techniques",
+      "Human-Centered Product Design: Forms, Genres and Specialized Practices",
+      "Human-Centered Product Design: Creative Planning and Development Processes",
+      "Human-Centered Product Design: Materials, Tools and Media Technologies",
+      "Human-Centered Product Design: Analysis, Interpretation and Evaluation",
+      "Human-Centered Product Design: Production, Performance and Professional Practice",
+      "Human-Centered Product Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-industrial-design-design-for-manufacturing": [
+      "Design for Manufacturing: Core Principles and System Architecture",
+      "Design for Manufacturing: Components, Interfaces and Standards",
+      "Design for Manufacturing: Design, Modeling and Development Methods",
+      "Design for Manufacturing: Algorithms, Processes and Operations",
+      "Design for Manufacturing: Tools, Platforms and Instrumentation",
+      "Design for Manufacturing: Verification, Reliability, Safety and Quality",
+      "Design for Manufacturing: Deployment, Integration and Applications",
+      "Design for Manufacturing: Emerging Technologies and Research Frontiers"
+    ],
+    "subject-core-industrial-design-sustainable-product-design": [
+      "Sustainable Product Design: Historical Traditions and Critical Context",
+      "Sustainable Product Design: Elements, Principles and Core Techniques",
+      "Sustainable Product Design: Forms, Genres and Specialized Practices",
+      "Sustainable Product Design: Creative Planning and Development Processes",
+      "Sustainable Product Design: Materials, Tools and Media Technologies",
+      "Sustainable Product Design: Analysis, Interpretation and Evaluation",
+      "Sustainable Product Design: Production, Performance and Professional Practice",
+      "Sustainable Product Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-industrial-design-design-research": [
+      "Design Research: Historical Traditions and Critical Context",
+      "Design Research: Elements, Principles and Core Techniques",
+      "Design Research: Forms, Genres and Specialized Practices",
+      "Design Research: Creative Planning and Development Processes",
+      "Design Research: Materials, Tools and Media Technologies",
+      "Design Research: Analysis, Interpretation and Evaluation",
+      "Design Research: Production, Performance and Professional Practice",
+      "Design Research: Innovation and Contemporary Directions"
+    ],
+    "subject-core-industrial-design-prototyping-and-modelmaking": [
+      "Prototyping and Modelmaking: Foundations, Scope and Disciplinary Vocabulary",
+      "Prototyping and Modelmaking: Core Concepts and Explanatory Frameworks",
+      "Prototyping and Modelmaking: Major Components, Types and Classification",
+      "Prototyping and Modelmaking: Processes, Systems and Relationships",
+      "Prototyping and Modelmaking: Evidence, Research Questions and Methods",
+      "Prototyping and Modelmaking: Tools, Techniques and Analytical Approaches",
+      "Prototyping and Modelmaking: Applications, Professional Practice and Case Studies",
+      "Prototyping and Modelmaking: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-industrial-design-materials-and-processes-for-product-design": [
+      "Materials and Processes for Product Design: Core Principles and System Architecture",
+      "Materials and Processes for Product Design: Components, Interfaces and Standards",
+      "Materials and Processes for Product Design: Design, Modeling and Development Methods",
+      "Materials and Processes for Product Design: Algorithms, Processes and Operations",
+      "Materials and Processes for Product Design: Tools, Platforms and Instrumentation",
+      "Materials and Processes for Product Design: Verification, Reliability, Safety and Quality",
+      "Materials and Processes for Product Design: Deployment, Integration and Applications",
+      "Materials and Processes for Product Design: Emerging Technologies and Research Frontiers"
+    ],
+    "subject-core-industrial-design-universal-design": [
+      "Universal Design: Historical Traditions and Critical Context",
+      "Universal Design: Elements, Principles and Core Techniques",
+      "Universal Design: Forms, Genres and Specialized Practices",
+      "Universal Design: Creative Planning and Development Processes",
+      "Universal Design: Materials, Tools and Media Technologies",
+      "Universal Design: Analysis, Interpretation and Evaluation",
+      "Universal Design: Production, Performance and Professional Practice",
+      "Universal Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-industrial-design-consumer-electronics-design": [
+      "Consumer Electronics Design: Core Principles and System Architecture",
+      "Consumer Electronics Design: Components, Interfaces and Standards",
+      "Consumer Electronics Design: Design, Modeling and Development Methods",
+      "Consumer Electronics Design: Algorithms, Processes and Operations",
+      "Consumer Electronics Design: Tools, Platforms and Instrumentation",
+      "Consumer Electronics Design: Verification, Reliability, Safety and Quality",
+      "Consumer Electronics Design: Deployment, Integration and Applications",
+      "Consumer Electronics Design: Emerging Technologies and Research Frontiers"
+    ],
+    "subject-core-industrial-design-medical-product-design": [
+      "Medical Product Design: Historical Traditions and Critical Context",
+      "Medical Product Design: Elements, Principles and Core Techniques",
+      "Medical Product Design: Forms, Genres and Specialized Practices",
+      "Medical Product Design: Creative Planning and Development Processes",
+      "Medical Product Design: Materials, Tools and Media Technologies",
+      "Medical Product Design: Analysis, Interpretation and Evaluation",
+      "Medical Product Design: Production, Performance and Professional Practice",
+      "Medical Product Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-industrial-design-mobility-and-vehicle-product-design": [
+      "Mobility and Vehicle Product Design: Historical Traditions and Critical Context",
+      "Mobility and Vehicle Product Design: Elements, Principles and Core Techniques",
+      "Mobility and Vehicle Product Design: Forms, Genres and Specialized Practices",
+      "Mobility and Vehicle Product Design: Creative Planning and Development Processes",
+      "Mobility and Vehicle Product Design: Materials, Tools and Media Technologies",
+      "Mobility and Vehicle Product Design: Analysis, Interpretation and Evaluation",
+      "Mobility and Vehicle Product Design: Production, Performance and Professional Practice",
+      "Mobility and Vehicle Product Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-industrial-design-lighting-product-design": [
+      "Lighting Product Design: Historical Traditions and Critical Context",
+      "Lighting Product Design: Elements, Principles and Core Techniques",
+      "Lighting Product Design: Forms, Genres and Specialized Practices",
+      "Lighting Product Design: Creative Planning and Development Processes",
+      "Lighting Product Design: Materials, Tools and Media Technologies",
+      "Lighting Product Design: Analysis, Interpretation and Evaluation",
+      "Lighting Product Design: Production, Performance and Professional Practice",
+      "Lighting Product Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-industrial-design-appliance-design": [
+      "Appliance Design: Historical Traditions and Critical Context",
+      "Appliance Design: Elements, Principles and Core Techniques",
+      "Appliance Design: Forms, Genres and Specialized Practices",
+      "Appliance Design: Creative Planning and Development Processes",
+      "Appliance Design: Materials, Tools and Media Technologies",
+      "Appliance Design: Analysis, Interpretation and Evaluation",
+      "Appliance Design: Production, Performance and Professional Practice",
+      "Appliance Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-industrial-design-packaging-and-circular-product-design": [
+      "Packaging and Circular Product Design: Historical Traditions and Critical Context",
+      "Packaging and Circular Product Design: Elements, Principles and Core Techniques",
+      "Packaging and Circular Product Design: Forms, Genres and Specialized Practices",
+      "Packaging and Circular Product Design: Creative Planning and Development Processes",
+      "Packaging and Circular Product Design: Materials, Tools and Media Technologies",
+      "Packaging and Circular Product Design: Analysis, Interpretation and Evaluation",
+      "Packaging and Circular Product Design: Production, Performance and Professional Practice",
+      "Packaging and Circular Product Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-industrial-design-service-and-product-service-systems-design": [
+      "Service and Product-Service Systems Design: Historical Traditions and Critical Context",
+      "Service and Product-Service Systems Design: Elements, Principles and Core Techniques",
+      "Service and Product-Service Systems Design: Forms, Genres and Specialized Practices",
+      "Service and Product-Service Systems Design: Creative Planning and Development Processes",
+      "Service and Product-Service Systems Design: Materials, Tools and Media Technologies",
+      "Service and Product-Service Systems Design: Analysis, Interpretation and Evaluation",
+      "Service and Product-Service Systems Design: Production, Performance and Professional Practice",
+      "Service and Product-Service Systems Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-industrial-design-interaction-product-design": [
+      "Interaction Product Design: Historical Traditions and Critical Context",
+      "Interaction Product Design: Elements, Principles and Core Techniques",
+      "Interaction Product Design: Forms, Genres and Specialized Practices",
+      "Interaction Product Design: Creative Planning and Development Processes",
+      "Interaction Product Design: Materials, Tools and Media Technologies",
+      "Interaction Product Design: Analysis, Interpretation and Evaluation",
+      "Interaction Product Design: Production, Performance and Professional Practice",
+      "Interaction Product Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-industrial-design-inclusive-product-design": [
+      "Inclusive Product Design: Historical Traditions and Critical Context",
+      "Inclusive Product Design: Elements, Principles and Core Techniques",
+      "Inclusive Product Design: Forms, Genres and Specialized Practices",
+      "Inclusive Product Design: Creative Planning and Development Processes",
+      "Inclusive Product Design: Materials, Tools and Media Technologies",
+      "Inclusive Product Design: Analysis, Interpretation and Evaluation",
+      "Inclusive Product Design: Production, Performance and Professional Practice",
+      "Inclusive Product Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-industrial-design-design-for-disassembly": [
+      "Design for Disassembly: Historical Traditions and Critical Context",
+      "Design for Disassembly: Elements, Principles and Core Techniques",
+      "Design for Disassembly: Forms, Genres and Specialized Practices",
+      "Design for Disassembly: Creative Planning and Development Processes",
+      "Design for Disassembly: Materials, Tools and Media Technologies",
+      "Design for Disassembly: Analysis, Interpretation and Evaluation",
+      "Design for Disassembly: Production, Performance and Professional Practice",
+      "Design for Disassembly: Innovation and Contemporary Directions"
+    ],
+    "subject-core-industrial-design-industrial-design-engineering": [
+      "Industrial Design Engineering: Historical Traditions and Critical Context",
+      "Industrial Design Engineering: Elements, Principles and Core Techniques",
+      "Industrial Design Engineering: Forms, Genres and Specialized Practices",
+      "Industrial Design Engineering: Creative Planning and Development Processes",
+      "Industrial Design Engineering: Materials, Tools and Media Technologies",
+      "Industrial Design Engineering: Analysis, Interpretation and Evaluation",
+      "Industrial Design Engineering: Production, Performance and Professional Practice",
+      "Industrial Design Engineering: Innovation and Contemporary Directions"
+    ],
+    "subject-core-industrial-design-product-semantics": [
+      "Product Semantics: Foundations, Scope and Disciplinary Vocabulary",
+      "Product Semantics: Core Concepts and Explanatory Frameworks",
+      "Product Semantics: Major Components, Types and Classification",
+      "Product Semantics: Processes, Systems and Relationships",
+      "Product Semantics: Evidence, Research Questions and Methods",
+      "Product Semantics: Tools, Techniques and Analytical Approaches",
+      "Product Semantics: Applications, Professional Practice and Case Studies",
+      "Product Semantics: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-industrial-design-wearable-product-design": [
+      "Wearable Product Design: Historical Traditions and Critical Context",
+      "Wearable Product Design: Elements, Principles and Core Techniques",
+      "Wearable Product Design: Forms, Genres and Specialized Practices",
+      "Wearable Product Design: Creative Planning and Development Processes",
+      "Wearable Product Design: Materials, Tools and Media Technologies",
+      "Wearable Product Design: Analysis, Interpretation and Evaluation",
+      "Wearable Product Design: Production, Performance and Professional Practice",
+      "Wearable Product Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-industrial-design-assistive-product-design": [
+      "Assistive Product Design: Historical Traditions and Critical Context",
+      "Assistive Product Design: Elements, Principles and Core Techniques",
+      "Assistive Product Design: Forms, Genres and Specialized Practices",
+      "Assistive Product Design: Creative Planning and Development Processes",
+      "Assistive Product Design: Materials, Tools and Media Technologies",
+      "Assistive Product Design: Analysis, Interpretation and Evaluation",
+      "Assistive Product Design: Production, Performance and Professional Practice",
+      "Assistive Product Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-industrial-design-connected-product-design": [
+      "Connected Product Design: Historical Traditions and Critical Context",
+      "Connected Product Design: Elements, Principles and Core Techniques",
+      "Connected Product Design: Forms, Genres and Specialized Practices",
+      "Connected Product Design: Creative Planning and Development Processes",
+      "Connected Product Design: Materials, Tools and Media Technologies",
+      "Connected Product Design: Analysis, Interpretation and Evaluation",
+      "Connected Product Design: Production, Performance and Professional Practice",
+      "Connected Product Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-industrial-design-circular-product-systems": [
+      "Circular Product Systems: Foundations, Scope and Disciplinary Vocabulary",
+      "Circular Product Systems: Core Concepts and Explanatory Frameworks",
+      "Circular Product Systems: Major Components, Types and Classification",
+      "Circular Product Systems: Processes, Systems and Relationships",
+      "Circular Product Systems: Evidence, Research Questions and Methods",
+      "Circular Product Systems: Tools, Techniques and Analytical Approaches",
+      "Circular Product Systems: Applications, Professional Practice and Case Studies",
+      "Circular Product Systems: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-industrial-design-product-interaction-design": [
+      "Product Interaction Design: Historical Traditions and Critical Context",
+      "Product Interaction Design: Elements, Principles and Core Techniques",
+      "Product Interaction Design: Forms, Genres and Specialized Practices",
+      "Product Interaction Design: Creative Planning and Development Processes",
+      "Product Interaction Design: Materials, Tools and Media Technologies",
+      "Product Interaction Design: Analysis, Interpretation and Evaluation",
+      "Product Interaction Design: Production, Performance and Professional Practice",
+      "Product Interaction Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-industrial-design-industrial-design-for-healthcare": [
+      "Industrial Design for Healthcare: Historical Traditions and Critical Context",
+      "Industrial Design for Healthcare: Elements, Principles and Core Techniques",
+      "Industrial Design for Healthcare: Forms, Genres and Specialized Practices",
+      "Industrial Design for Healthcare: Creative Planning and Development Processes",
+      "Industrial Design for Healthcare: Materials, Tools and Media Technologies",
+      "Industrial Design for Healthcare: Analysis, Interpretation and Evaluation",
+      "Industrial Design for Healthcare: Production, Performance and Professional Practice",
+      "Industrial Design for Healthcare: Innovation and Contemporary Directions"
+    ],
+    "subject-core-interior-design-residential-interior-design": [
+      "Residential Interior Design: Historical Traditions and Critical Context",
+      "Residential Interior Design: Elements, Principles and Core Techniques",
+      "Residential Interior Design: Forms, Genres and Specialized Practices",
+      "Residential Interior Design: Creative Planning and Development Processes",
+      "Residential Interior Design: Materials, Tools and Media Technologies",
+      "Residential Interior Design: Analysis, Interpretation and Evaluation",
+      "Residential Interior Design: Production, Performance and Professional Practice",
+      "Residential Interior Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-interior-design-commercial-interior-design": [
+      "Commercial Interior Design: Historical Traditions and Critical Context",
+      "Commercial Interior Design: Elements, Principles and Core Techniques",
+      "Commercial Interior Design: Forms, Genres and Specialized Practices",
+      "Commercial Interior Design: Creative Planning and Development Processes",
+      "Commercial Interior Design: Materials, Tools and Media Technologies",
+      "Commercial Interior Design: Analysis, Interpretation and Evaluation",
+      "Commercial Interior Design: Production, Performance and Professional Practice",
+      "Commercial Interior Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-interior-design-hospitality-interior-design": [
+      "Hospitality Interior Design: Historical Traditions and Critical Context",
+      "Hospitality Interior Design: Elements, Principles and Core Techniques",
+      "Hospitality Interior Design: Forms, Genres and Specialized Practices",
+      "Hospitality Interior Design: Creative Planning and Development Processes",
+      "Hospitality Interior Design: Materials, Tools and Media Technologies",
+      "Hospitality Interior Design: Analysis, Interpretation and Evaluation",
+      "Hospitality Interior Design: Production, Performance and Professional Practice",
+      "Hospitality Interior Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-interior-design-healthcare-interior-design": [
+      "Healthcare Interior Design: Historical Traditions and Critical Context",
+      "Healthcare Interior Design: Elements, Principles and Core Techniques",
+      "Healthcare Interior Design: Forms, Genres and Specialized Practices",
+      "Healthcare Interior Design: Creative Planning and Development Processes",
+      "Healthcare Interior Design: Materials, Tools and Media Technologies",
+      "Healthcare Interior Design: Analysis, Interpretation and Evaluation",
+      "Healthcare Interior Design: Production, Performance and Professional Practice",
+      "Healthcare Interior Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-interior-design-lighting-design": [
+      "Lighting Design: Historical Traditions and Critical Context",
+      "Lighting Design: Elements, Principles and Core Techniques",
+      "Lighting Design: Forms, Genres and Specialized Practices",
+      "Lighting Design: Creative Planning and Development Processes",
+      "Lighting Design: Materials, Tools and Media Technologies",
+      "Lighting Design: Analysis, Interpretation and Evaluation",
+      "Lighting Design: Production, Performance and Professional Practice",
+      "Lighting Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-interior-design-interior-materials-and-finishes": [
+      "Interior Materials and Finishes: Core Principles and System Architecture",
+      "Interior Materials and Finishes: Components, Interfaces and Standards",
+      "Interior Materials and Finishes: Design, Modeling and Development Methods",
+      "Interior Materials and Finishes: Algorithms, Processes and Operations",
+      "Interior Materials and Finishes: Tools, Platforms and Instrumentation",
+      "Interior Materials and Finishes: Verification, Reliability, Safety and Quality",
+      "Interior Materials and Finishes: Deployment, Integration and Applications",
+      "Interior Materials and Finishes: Emerging Technologies and Research Frontiers"
+    ],
+    "subject-core-interior-design-spatial-planning": [
+      "Spatial Planning: Foundations, Scope and Disciplinary Vocabulary",
+      "Spatial Planning: Core Concepts and Explanatory Frameworks",
+      "Spatial Planning: Major Components, Types and Classification",
+      "Spatial Planning: Processes, Systems and Relationships",
+      "Spatial Planning: Evidence, Research Questions and Methods",
+      "Spatial Planning: Tools, Techniques and Analytical Approaches",
+      "Spatial Planning: Applications, Professional Practice and Case Studies",
+      "Spatial Planning: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-interior-design-interior-building-systems": [
+      "Interior Building Systems: Historical Traditions and Critical Context",
+      "Interior Building Systems: Elements, Principles and Core Techniques",
+      "Interior Building Systems: Forms, Genres and Specialized Practices",
+      "Interior Building Systems: Creative Planning and Development Processes",
+      "Interior Building Systems: Materials, Tools and Media Technologies",
+      "Interior Building Systems: Analysis, Interpretation and Evaluation",
+      "Interior Building Systems: Production, Performance and Professional Practice",
+      "Interior Building Systems: Innovation and Contemporary Directions"
+    ],
+    "subject-core-interior-design-sustainable-interior-design": [
+      "Sustainable Interior Design: Historical Traditions and Critical Context",
+      "Sustainable Interior Design: Elements, Principles and Core Techniques",
+      "Sustainable Interior Design: Forms, Genres and Specialized Practices",
+      "Sustainable Interior Design: Creative Planning and Development Processes",
+      "Sustainable Interior Design: Materials, Tools and Media Technologies",
+      "Sustainable Interior Design: Analysis, Interpretation and Evaluation",
+      "Sustainable Interior Design: Production, Performance and Professional Practice",
+      "Sustainable Interior Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-interior-design-interior-design-history-and-theory": [
+      "Interior Design History and Theory: Disciplinary Foundations and Key Questions",
+      "Interior Design History and Theory: Concepts, Schools and Theoretical Perspectives",
+      "Interior Design History and Theory: Individuals, Groups and Cultural Contexts",
+      "Interior Design History and Theory: Structures, Meaning and Interpretation",
+      "Interior Design History and Theory: Sources, Evidence and Research Methods",
+      "Interior Design History and Theory: Comparative and Historical Approaches",
+      "Interior Design History and Theory: Applied Analysis and Contemporary Debates",
+      "Interior Design History and Theory: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-interior-design-workplace-interior-design": [
+      "Workplace Interior Design: Historical Traditions and Critical Context",
+      "Workplace Interior Design: Elements, Principles and Core Techniques",
+      "Workplace Interior Design: Forms, Genres and Specialized Practices",
+      "Workplace Interior Design: Creative Planning and Development Processes",
+      "Workplace Interior Design: Materials, Tools and Media Technologies",
+      "Workplace Interior Design: Analysis, Interpretation and Evaluation",
+      "Workplace Interior Design: Production, Performance and Professional Practice",
+      "Workplace Interior Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-interior-design-retail-interior-design": [
+      "Retail Interior Design: Historical Traditions and Critical Context",
+      "Retail Interior Design: Elements, Principles and Core Techniques",
+      "Retail Interior Design: Forms, Genres and Specialized Practices",
+      "Retail Interior Design: Creative Planning and Development Processes",
+      "Retail Interior Design: Materials, Tools and Media Technologies",
+      "Retail Interior Design: Analysis, Interpretation and Evaluation",
+      "Retail Interior Design: Production, Performance and Professional Practice",
+      "Retail Interior Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-interior-design-exhibition-and-museum-interior-design": [
+      "Exhibition and Museum Interior Design: Historical Traditions and Critical Context",
+      "Exhibition and Museum Interior Design: Elements, Principles and Core Techniques",
+      "Exhibition and Museum Interior Design: Forms, Genres and Specialized Practices",
+      "Exhibition and Museum Interior Design: Creative Planning and Development Processes",
+      "Exhibition and Museum Interior Design: Materials, Tools and Media Technologies",
+      "Exhibition and Museum Interior Design: Analysis, Interpretation and Evaluation",
+      "Exhibition and Museum Interior Design: Production, Performance and Professional Practice",
+      "Exhibition and Museum Interior Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-interior-design-educational-interior-design": [
+      "Educational Interior Design: Educational Foundations and Learning Theories",
+      "Educational Interior Design: Learner Development and Individual Differences",
+      "Educational Interior Design: Curriculum, Outcomes and Program Design",
+      "Educational Interior Design: Instructional Methods and Learning Environments",
+      "Educational Interior Design: Assessment, Measurement and Feedback",
+      "Educational Interior Design: Research Methods and Evidence-Informed Practice",
+      "Educational Interior Design: Technology, Inclusion and Accessibility",
+      "Educational Interior Design: Policy, Leadership and Future Directions"
+    ],
+    "subject-core-interior-design-residential-lighting-design": [
+      "Residential Lighting Design: Historical Traditions and Critical Context",
+      "Residential Lighting Design: Elements, Principles and Core Techniques",
+      "Residential Lighting Design: Forms, Genres and Specialized Practices",
+      "Residential Lighting Design: Creative Planning and Development Processes",
+      "Residential Lighting Design: Materials, Tools and Media Technologies",
+      "Residential Lighting Design: Analysis, Interpretation and Evaluation",
+      "Residential Lighting Design: Production, Performance and Professional Practice",
+      "Residential Lighting Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-interior-design-acoustic-interior-design": [
+      "Acoustic Interior Design: Historical Traditions and Critical Context",
+      "Acoustic Interior Design: Elements, Principles and Core Techniques",
+      "Acoustic Interior Design: Forms, Genres and Specialized Practices",
+      "Acoustic Interior Design: Creative Planning and Development Processes",
+      "Acoustic Interior Design: Materials, Tools and Media Technologies",
+      "Acoustic Interior Design: Analysis, Interpretation and Evaluation",
+      "Acoustic Interior Design: Production, Performance and Professional Practice",
+      "Acoustic Interior Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-interior-design-interior-accessibility-design": [
+      "Interior Accessibility Design: Historical Traditions and Critical Context",
+      "Interior Accessibility Design: Elements, Principles and Core Techniques",
+      "Interior Accessibility Design: Forms, Genres and Specialized Practices",
+      "Interior Accessibility Design: Creative Planning and Development Processes",
+      "Interior Accessibility Design: Materials, Tools and Media Technologies",
+      "Interior Accessibility Design: Analysis, Interpretation and Evaluation",
+      "Interior Accessibility Design: Production, Performance and Professional Practice",
+      "Interior Accessibility Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-interior-design-adaptive-reuse-interiors": [
+      "Adaptive Reuse Interiors: Historical Traditions and Critical Context",
+      "Adaptive Reuse Interiors: Elements, Principles and Core Techniques",
+      "Adaptive Reuse Interiors: Forms, Genres and Specialized Practices",
+      "Adaptive Reuse Interiors: Creative Planning and Development Processes",
+      "Adaptive Reuse Interiors: Materials, Tools and Media Technologies",
+      "Adaptive Reuse Interiors: Analysis, Interpretation and Evaluation",
+      "Adaptive Reuse Interiors: Production, Performance and Professional Practice",
+      "Adaptive Reuse Interiors: Innovation and Contemporary Directions"
+    ],
+    "subject-core-interior-design-biophilic-interior-design": [
+      "Biophilic Interior Design: Historical Traditions and Critical Context",
+      "Biophilic Interior Design: Elements, Principles and Core Techniques",
+      "Biophilic Interior Design: Forms, Genres and Specialized Practices",
+      "Biophilic Interior Design: Creative Planning and Development Processes",
+      "Biophilic Interior Design: Materials, Tools and Media Technologies",
+      "Biophilic Interior Design: Analysis, Interpretation and Evaluation",
+      "Biophilic Interior Design: Production, Performance and Professional Practice",
+      "Biophilic Interior Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-interior-design-interior-conservation": [
+      "Interior Conservation: Historical Traditions and Critical Context",
+      "Interior Conservation: Elements, Principles and Core Techniques",
+      "Interior Conservation: Forms, Genres and Specialized Practices",
+      "Interior Conservation: Creative Planning and Development Processes",
+      "Interior Conservation: Materials, Tools and Media Technologies",
+      "Interior Conservation: Analysis, Interpretation and Evaluation",
+      "Interior Conservation: Production, Performance and Professional Practice",
+      "Interior Conservation: Innovation and Contemporary Directions"
+    ],
+    "subject-core-interior-design-hospitality-space-planning": [
+      "Hospitality Space Planning: Foundations, Scope and Disciplinary Vocabulary",
+      "Hospitality Space Planning: Core Concepts and Explanatory Frameworks",
+      "Hospitality Space Planning: Major Components, Types and Classification",
+      "Hospitality Space Planning: Processes, Systems and Relationships",
+      "Hospitality Space Planning: Evidence, Research Questions and Methods",
+      "Hospitality Space Planning: Tools, Techniques and Analytical Approaches",
+      "Hospitality Space Planning: Applications, Professional Practice and Case Studies",
+      "Hospitality Space Planning: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-interior-design-interior-visualization": [
+      "Interior Visualization: Historical Traditions and Critical Context",
+      "Interior Visualization: Elements, Principles and Core Techniques",
+      "Interior Visualization: Forms, Genres and Specialized Practices",
+      "Interior Visualization: Creative Planning and Development Processes",
+      "Interior Visualization: Materials, Tools and Media Technologies",
+      "Interior Visualization: Analysis, Interpretation and Evaluation",
+      "Interior Visualization: Production, Performance and Professional Practice",
+      "Interior Visualization: Innovation and Contemporary Directions"
+    ],
+    "subject-core-interior-design-interior-environmental-psychology": [
+      "Interior Environmental Psychology: Foundational Principles and Scientific Questions",
+      "Interior Environmental Psychology: Structures, Classification and Diversity",
+      "Interior Environmental Psychology: Mechanisms, Processes and Interactions",
+      "Interior Environmental Psychology: Systems, Cycles and Dynamic Relationships",
+      "Interior Environmental Psychology: Observation, Measurement and Instrumentation",
+      "Interior Environmental Psychology: Experimental, Field and Computational Methods",
+      "Interior Environmental Psychology: Models, Applications and Case Studies",
+      "Interior Environmental Psychology: Current Research and Open Problems"
+    ],
+    "subject-core-interior-design-workplace-strategy": [
+      "Workplace Strategy: Foundations, Scope and Disciplinary Vocabulary",
+      "Workplace Strategy: Core Concepts and Explanatory Frameworks",
+      "Workplace Strategy: Major Components, Types and Classification",
+      "Workplace Strategy: Processes, Systems and Relationships",
+      "Workplace Strategy: Evidence, Research Questions and Methods",
+      "Workplace Strategy: Tools, Techniques and Analytical Approaches",
+      "Workplace Strategy: Applications, Professional Practice and Case Studies",
+      "Workplace Strategy: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-interior-design-retail-experience-design": [
+      "Retail Experience Design: Historical Traditions and Critical Context",
+      "Retail Experience Design: Elements, Principles and Core Techniques",
+      "Retail Experience Design: Forms, Genres and Specialized Practices",
+      "Retail Experience Design: Creative Planning and Development Processes",
+      "Retail Experience Design: Materials, Tools and Media Technologies",
+      "Retail Experience Design: Analysis, Interpretation and Evaluation",
+      "Retail Experience Design: Production, Performance and Professional Practice",
+      "Retail Experience Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-interior-design-hospitality-lighting-design": [
+      "Hospitality Lighting Design: Historical Traditions and Critical Context",
+      "Hospitality Lighting Design: Elements, Principles and Core Techniques",
+      "Hospitality Lighting Design: Forms, Genres and Specialized Practices",
+      "Hospitality Lighting Design: Creative Planning and Development Processes",
+      "Hospitality Lighting Design: Materials, Tools and Media Technologies",
+      "Hospitality Lighting Design: Analysis, Interpretation and Evaluation",
+      "Hospitality Lighting Design: Production, Performance and Professional Practice",
+      "Hospitality Lighting Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-interior-design-interior-wayfinding": [
+      "Interior Wayfinding: Historical Traditions and Critical Context",
+      "Interior Wayfinding: Elements, Principles and Core Techniques",
+      "Interior Wayfinding: Forms, Genres and Specialized Practices",
+      "Interior Wayfinding: Creative Planning and Development Processes",
+      "Interior Wayfinding: Materials, Tools and Media Technologies",
+      "Interior Wayfinding: Analysis, Interpretation and Evaluation",
+      "Interior Wayfinding: Production, Performance and Professional Practice",
+      "Interior Wayfinding: Innovation and Contemporary Directions"
+    ],
+    "subject-core-interior-design-healthy-building-interiors": [
+      "Healthy Building Interiors: Historical Traditions and Critical Context",
+      "Healthy Building Interiors: Elements, Principles and Core Techniques",
+      "Healthy Building Interiors: Forms, Genres and Specialized Practices",
+      "Healthy Building Interiors: Creative Planning and Development Processes",
+      "Healthy Building Interiors: Materials, Tools and Media Technologies",
+      "Healthy Building Interiors: Analysis, Interpretation and Evaluation",
+      "Healthy Building Interiors: Production, Performance and Professional Practice",
+      "Healthy Building Interiors: Innovation and Contemporary Directions"
+    ],
+    "subject-core-fashion-design-fashion-illustration": [
+      "Fashion Illustration: Historical Traditions and Critical Context",
+      "Fashion Illustration: Elements, Principles and Core Techniques",
+      "Fashion Illustration: Forms, Genres and Specialized Practices",
+      "Fashion Illustration: Creative Planning and Development Processes",
+      "Fashion Illustration: Materials, Tools and Media Technologies",
+      "Fashion Illustration: Analysis, Interpretation and Evaluation",
+      "Fashion Illustration: Production, Performance and Professional Practice",
+      "Fashion Illustration: Innovation and Contemporary Directions"
+    ],
+    "subject-core-fashion-design-apparel-design": [
+      "Apparel Design: Historical Traditions and Critical Context",
+      "Apparel Design: Elements, Principles and Core Techniques",
+      "Apparel Design: Forms, Genres and Specialized Practices",
+      "Apparel Design: Creative Planning and Development Processes",
+      "Apparel Design: Materials, Tools and Media Technologies",
+      "Apparel Design: Analysis, Interpretation and Evaluation",
+      "Apparel Design: Production, Performance and Professional Practice",
+      "Apparel Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-fashion-design-textile-design": [
+      "Textile Design: Historical Traditions and Critical Context",
+      "Textile Design: Elements, Principles and Core Techniques",
+      "Textile Design: Forms, Genres and Specialized Practices",
+      "Textile Design: Creative Planning and Development Processes",
+      "Textile Design: Materials, Tools and Media Technologies",
+      "Textile Design: Analysis, Interpretation and Evaluation",
+      "Textile Design: Production, Performance and Professional Practice",
+      "Textile Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-fashion-design-fashion-history-and-theory": [
+      "Fashion History and Theory: Disciplinary Foundations and Key Questions",
+      "Fashion History and Theory: Concepts, Schools and Theoretical Perspectives",
+      "Fashion History and Theory: Individuals, Groups and Cultural Contexts",
+      "Fashion History and Theory: Structures, Meaning and Interpretation",
+      "Fashion History and Theory: Sources, Evidence and Research Methods",
+      "Fashion History and Theory: Comparative and Historical Approaches",
+      "Fashion History and Theory: Applied Analysis and Contemporary Debates",
+      "Fashion History and Theory: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-fashion-design-patternmaking-and-garment-construction": [
+      "Patternmaking and Garment Construction: Foundations, Scope and Disciplinary Vocabulary",
+      "Patternmaking and Garment Construction: Core Concepts and Explanatory Frameworks",
+      "Patternmaking and Garment Construction: Major Components, Types and Classification",
+      "Patternmaking and Garment Construction: Processes, Systems and Relationships",
+      "Patternmaking and Garment Construction: Evidence, Research Questions and Methods",
+      "Patternmaking and Garment Construction: Tools, Techniques and Analytical Approaches",
+      "Patternmaking and Garment Construction: Applications, Professional Practice and Case Studies",
+      "Patternmaking and Garment Construction: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-fashion-design-fashion-merchandising": [
+      "Fashion Merchandising: Historical Traditions and Critical Context",
+      "Fashion Merchandising: Elements, Principles and Core Techniques",
+      "Fashion Merchandising: Forms, Genres and Specialized Practices",
+      "Fashion Merchandising: Creative Planning and Development Processes",
+      "Fashion Merchandising: Materials, Tools and Media Technologies",
+      "Fashion Merchandising: Analysis, Interpretation and Evaluation",
+      "Fashion Merchandising: Production, Performance and Professional Practice",
+      "Fashion Merchandising: Innovation and Contemporary Directions"
+    ],
+    "subject-core-fashion-design-fashion-business": [
+      "Fashion Business: Economic and Institutional Foundations",
+      "Fashion Business: Markets, Actors and Incentives",
+      "Fashion Business: Theoretical Models and Analytical Frameworks",
+      "Fashion Business: Resource Allocation and Decision Systems",
+      "Fashion Business: Data, Indicators and Quantitative Analysis",
+      "Fashion Business: Policy Design and Strategic Choices",
+      "Fashion Business: Applied Cases, Practice and Evaluation",
+      "Fashion Business: Structural Change and Emerging Issues"
+    ],
+    "subject-core-fashion-design-sustainable-fashion": [
+      "Sustainable Fashion: Historical Traditions and Critical Context",
+      "Sustainable Fashion: Elements, Principles and Core Techniques",
+      "Sustainable Fashion: Forms, Genres and Specialized Practices",
+      "Sustainable Fashion: Creative Planning and Development Processes",
+      "Sustainable Fashion: Materials, Tools and Media Technologies",
+      "Sustainable Fashion: Analysis, Interpretation and Evaluation",
+      "Sustainable Fashion: Production, Performance and Professional Practice",
+      "Sustainable Fashion: Innovation and Contemporary Directions"
+    ],
+    "subject-core-fashion-design-fashion-technology": [
+      "Fashion Technology: Historical Traditions and Critical Context",
+      "Fashion Technology: Elements, Principles and Core Techniques",
+      "Fashion Technology: Forms, Genres and Specialized Practices",
+      "Fashion Technology: Creative Planning and Development Processes",
+      "Fashion Technology: Materials, Tools and Media Technologies",
+      "Fashion Technology: Analysis, Interpretation and Evaluation",
+      "Fashion Technology: Production, Performance and Professional Practice",
+      "Fashion Technology: Innovation and Contemporary Directions"
+    ],
+    "subject-core-fashion-design-costume-design": [
+      "Costume Design: Historical Traditions and Critical Context",
+      "Costume Design: Elements, Principles and Core Techniques",
+      "Costume Design: Forms, Genres and Specialized Practices",
+      "Costume Design: Creative Planning and Development Processes",
+      "Costume Design: Materials, Tools and Media Technologies",
+      "Costume Design: Analysis, Interpretation and Evaluation",
+      "Costume Design: Production, Performance and Professional Practice",
+      "Costume Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-fashion-design-fashion-draping": [
+      "Fashion Draping: Historical Traditions and Critical Context",
+      "Fashion Draping: Elements, Principles and Core Techniques",
+      "Fashion Draping: Forms, Genres and Specialized Practices",
+      "Fashion Draping: Creative Planning and Development Processes",
+      "Fashion Draping: Materials, Tools and Media Technologies",
+      "Fashion Draping: Analysis, Interpretation and Evaluation",
+      "Fashion Draping: Production, Performance and Professional Practice",
+      "Fashion Draping: Innovation and Contemporary Directions"
+    ],
+    "subject-core-fashion-design-fashion-pattern-engineering": [
+      "Fashion Pattern Engineering: Historical Traditions and Critical Context",
+      "Fashion Pattern Engineering: Elements, Principles and Core Techniques",
+      "Fashion Pattern Engineering: Forms, Genres and Specialized Practices",
+      "Fashion Pattern Engineering: Creative Planning and Development Processes",
+      "Fashion Pattern Engineering: Materials, Tools and Media Technologies",
+      "Fashion Pattern Engineering: Analysis, Interpretation and Evaluation",
+      "Fashion Pattern Engineering: Production, Performance and Professional Practice",
+      "Fashion Pattern Engineering: Innovation and Contemporary Directions"
+    ],
+    "subject-core-fashion-design-knitwear-design": [
+      "Knitwear Design: Historical Traditions and Critical Context",
+      "Knitwear Design: Elements, Principles and Core Techniques",
+      "Knitwear Design: Forms, Genres and Specialized Practices",
+      "Knitwear Design: Creative Planning and Development Processes",
+      "Knitwear Design: Materials, Tools and Media Technologies",
+      "Knitwear Design: Analysis, Interpretation and Evaluation",
+      "Knitwear Design: Production, Performance and Professional Practice",
+      "Knitwear Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-fashion-design-fashion-accessories-design": [
+      "Fashion Accessories Design: Historical Traditions and Critical Context",
+      "Fashion Accessories Design: Elements, Principles and Core Techniques",
+      "Fashion Accessories Design: Forms, Genres and Specialized Practices",
+      "Fashion Accessories Design: Creative Planning and Development Processes",
+      "Fashion Accessories Design: Materials, Tools and Media Technologies",
+      "Fashion Accessories Design: Analysis, Interpretation and Evaluation",
+      "Fashion Accessories Design: Production, Performance and Professional Practice",
+      "Fashion Accessories Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-fashion-design-footwear-design": [
+      "Footwear Design: Historical Traditions and Critical Context",
+      "Footwear Design: Elements, Principles and Core Techniques",
+      "Footwear Design: Forms, Genres and Specialized Practices",
+      "Footwear Design: Creative Planning and Development Processes",
+      "Footwear Design: Materials, Tools and Media Technologies",
+      "Footwear Design: Analysis, Interpretation and Evaluation",
+      "Footwear Design: Production, Performance and Professional Practice",
+      "Footwear Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-fashion-design-fashion-illustration-and-rendering": [
+      "Fashion Illustration and Rendering: Historical Traditions and Critical Context",
+      "Fashion Illustration and Rendering: Elements, Principles and Core Techniques",
+      "Fashion Illustration and Rendering: Forms, Genres and Specialized Practices",
+      "Fashion Illustration and Rendering: Creative Planning and Development Processes",
+      "Fashion Illustration and Rendering: Materials, Tools and Media Technologies",
+      "Fashion Illustration and Rendering: Analysis, Interpretation and Evaluation",
+      "Fashion Illustration and Rendering: Production, Performance and Professional Practice",
+      "Fashion Illustration and Rendering: Innovation and Contemporary Directions"
+    ],
+    "subject-core-fashion-design-fashion-styling": [
+      "Fashion Styling: Historical Traditions and Critical Context",
+      "Fashion Styling: Elements, Principles and Core Techniques",
+      "Fashion Styling: Forms, Genres and Specialized Practices",
+      "Fashion Styling: Creative Planning and Development Processes",
+      "Fashion Styling: Materials, Tools and Media Technologies",
+      "Fashion Styling: Analysis, Interpretation and Evaluation",
+      "Fashion Styling: Production, Performance and Professional Practice",
+      "Fashion Styling: Innovation and Contemporary Directions"
+    ],
+    "subject-core-fashion-design-fashion-communication": [
+      "Fashion Communication: Disciplinary Foundations and Key Questions",
+      "Fashion Communication: Concepts, Schools and Theoretical Perspectives",
+      "Fashion Communication: Individuals, Groups and Cultural Contexts",
+      "Fashion Communication: Structures, Meaning and Interpretation",
+      "Fashion Communication: Sources, Evidence and Research Methods",
+      "Fashion Communication: Comparative and Historical Approaches",
+      "Fashion Communication: Applied Analysis and Contemporary Debates",
+      "Fashion Communication: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-fashion-design-fashion-forecasting": [
+      "Fashion Forecasting: Historical Traditions and Critical Context",
+      "Fashion Forecasting: Elements, Principles and Core Techniques",
+      "Fashion Forecasting: Forms, Genres and Specialized Practices",
+      "Fashion Forecasting: Creative Planning and Development Processes",
+      "Fashion Forecasting: Materials, Tools and Media Technologies",
+      "Fashion Forecasting: Analysis, Interpretation and Evaluation",
+      "Fashion Forecasting: Production, Performance and Professional Practice",
+      "Fashion Forecasting: Innovation and Contemporary Directions"
+    ],
+    "subject-core-fashion-design-fashion-supply-chain": [
+      "Fashion Supply Chain: Economic and Institutional Foundations",
+      "Fashion Supply Chain: Markets, Actors and Incentives",
+      "Fashion Supply Chain: Theoretical Models and Analytical Frameworks",
+      "Fashion Supply Chain: Resource Allocation and Decision Systems",
+      "Fashion Supply Chain: Data, Indicators and Quantitative Analysis",
+      "Fashion Supply Chain: Policy Design and Strategic Choices",
+      "Fashion Supply Chain: Applied Cases, Practice and Evaluation",
+      "Fashion Supply Chain: Structural Change and Emerging Issues"
+    ],
+    "subject-core-fashion-design-fashion-product-development": [
+      "Fashion Product Development: Historical Traditions and Critical Context",
+      "Fashion Product Development: Elements, Principles and Core Techniques",
+      "Fashion Product Development: Forms, Genres and Specialized Practices",
+      "Fashion Product Development: Creative Planning and Development Processes",
+      "Fashion Product Development: Materials, Tools and Media Technologies",
+      "Fashion Product Development: Analysis, Interpretation and Evaluation",
+      "Fashion Product Development: Production, Performance and Professional Practice",
+      "Fashion Product Development: Innovation and Contemporary Directions"
+    ],
+    "subject-core-fashion-design-wearable-technology-design": [
+      "Wearable Technology Design: Historical Traditions and Critical Context",
+      "Wearable Technology Design: Elements, Principles and Core Techniques",
+      "Wearable Technology Design: Forms, Genres and Specialized Practices",
+      "Wearable Technology Design: Creative Planning and Development Processes",
+      "Wearable Technology Design: Materials, Tools and Media Technologies",
+      "Wearable Technology Design: Analysis, Interpretation and Evaluation",
+      "Wearable Technology Design: Production, Performance and Professional Practice",
+      "Wearable Technology Design: Innovation and Contemporary Directions"
+    ],
+    "subject-core-fashion-design-costume-history": [
+      "Costume History: Disciplinary Foundations and Key Questions",
+      "Costume History: Concepts, Schools and Theoretical Perspectives",
+      "Costume History: Individuals, Groups and Cultural Contexts",
+      "Costume History: Structures, Meaning and Interpretation",
+      "Costume History: Sources, Evidence and Research Methods",
+      "Costume History: Comparative and Historical Approaches",
+      "Costume History: Applied Analysis and Contemporary Debates",
+      "Costume History: Critical Perspectives and Interdisciplinary Links"
+    ],
+    "subject-core-fashion-design-fashion-textile-innovation": [
+      "Fashion Textile Innovation: Historical Traditions and Critical Context",
+      "Fashion Textile Innovation: Elements, Principles and Core Techniques",
+      "Fashion Textile Innovation: Forms, Genres and Specialized Practices",
+      "Fashion Textile Innovation: Creative Planning and Development Processes",
+      "Fashion Textile Innovation: Materials, Tools and Media Technologies",
+      "Fashion Textile Innovation: Analysis, Interpretation and Evaluation",
+      "Fashion Textile Innovation: Production, Performance and Professional Practice",
+      "Fashion Textile Innovation: Innovation and Contemporary Directions"
+    ],
+    "subject-core-fashion-design-sustainable-apparel-systems": [
+      "Sustainable Apparel Systems: Foundations, Scope and Disciplinary Vocabulary",
+      "Sustainable Apparel Systems: Core Concepts and Explanatory Frameworks",
+      "Sustainable Apparel Systems: Major Components, Types and Classification",
+      "Sustainable Apparel Systems: Processes, Systems and Relationships",
+      "Sustainable Apparel Systems: Evidence, Research Questions and Methods",
+      "Sustainable Apparel Systems: Tools, Techniques and Analytical Approaches",
+      "Sustainable Apparel Systems: Applications, Professional Practice and Case Studies",
+      "Sustainable Apparel Systems: Critical Issues and Emerging Directions"
+    ],
+    "subject-core-fashion-design-fashion-entrepreneurship": [
+      "Fashion Entrepreneurship: Economic and Institutional Foundations",
+      "Fashion Entrepreneurship: Markets, Actors and Incentives",
+      "Fashion Entrepreneurship: Theoretical Models and Analytical Frameworks",
+      "Fashion Entrepreneurship: Resource Allocation and Decision Systems",
+      "Fashion Entrepreneurship: Data, Indicators and Quantitative Analysis",
+      "Fashion Entrepreneurship: Policy Design and Strategic Choices",
+      "Fashion Entrepreneurship: Applied Cases, Practice and Evaluation",
+      "Fashion Entrepreneurship: Structural Change and Emerging Issues"
+    ],
+    "subject-core-fashion-design-fashion-retail-experience": [
+      "Fashion Retail Experience: Historical Traditions and Critical Context",
+      "Fashion Retail Experience: Elements, Principles and Core Techniques",
+      "Fashion Retail Experience: Forms, Genres and Specialized Practices",
+      "Fashion Retail Experience: Creative Planning and Development Processes",
+      "Fashion Retail Experience: Materials, Tools and Media Technologies",
+      "Fashion Retail Experience: Analysis, Interpretation and Evaluation",
+      "Fashion Retail Experience: Production, Performance and Professional Practice",
+      "Fashion Retail Experience: Innovation and Contemporary Directions"
+    ],
+    "subject-core-fashion-design-fashion-technology-integration": [
+      "Fashion Technology Integration: Historical Traditions and Critical Context",
+      "Fashion Technology Integration: Elements, Principles and Core Techniques",
+      "Fashion Technology Integration: Forms, Genres and Specialized Practices",
+      "Fashion Technology Integration: Creative Planning and Development Processes",
+      "Fashion Technology Integration: Materials, Tools and Media Technologies",
+      "Fashion Technology Integration: Analysis, Interpretation and Evaluation",
+      "Fashion Technology Integration: Production, Performance and Professional Practice",
+      "Fashion Technology Integration: Innovation and Contemporary Directions"
+    ],
+    "subject-core-fashion-design-adaptive-clothing-design": [
+      "Adaptive Clothing Design: Historical Traditions and Critical Context",
+      "Adaptive Clothing Design: Elements, Principles and Core Techniques",
+      "Adaptive Clothing Design: Forms, Genres and Specialized Practices",
+      "Adaptive Clothing Design: Creative Planning and Development Processes",
+      "Adaptive Clothing Design: Materials, Tools and Media Technologies",
+      "Adaptive Clothing Design: Analysis, Interpretation and Evaluation",
+      "Adaptive Clothing Design: Production, Performance and Professional Practice",
+      "Adaptive Clothing Design: Innovation and Contemporary Directions"
     ]
   },
   "sources": [
