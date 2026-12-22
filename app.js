@@ -250,6 +250,7 @@ function showApplication() {
   $("sidebarUser").textContent = name;
   $("userAvatar").textContent = name.charAt(0).toUpperCase();
 
+  if (typeof loadDocumentsForUser === "function") loadDocumentsForUser();
   updateStatistics();
   renderDocuments();
   renderNotes();
@@ -662,135 +663,7 @@ $("catalogSearch").addEventListener("input", event => {
   renderCatalog(event.target.value);
 });
 
-/* =========================================
-   SYSTEM 002 — DOCUMENTS
-========================================= */
-
-function renderDocuments(searchTerm = "") {
-  const container = $("documentsList");
-  const search = searchTerm.toLowerCase();
-
-  const documents = appData.documents.filter(document =>
-    document.title.toLowerCase().includes(search) ||
-    document.content.toLowerCase().includes(search)
-  );
-
-  if (!documents.length) {
-    container.innerHTML =
-      '<p class="empty-state">No documents yet. Create your first document.</p>';
-    return;
-  }
-
-  container.innerHTML = documents.map(document => `
-    <article class="document-item">
-      <h3>${escapeHTML(document.title)}</h3>
-      <p>${escapeHTML(document.content.slice(0, 180))}${document.content.length > 180 ? "..." : ""}</p>
-      <p>Last saved: ${formatDate(document.updatedAt)}</p>
-      <div class="item-actions">
-        <button class="small-button" data-edit-document="${document.id}">Edit</button>
-        <button class="small-button" data-delete-document="${document.id}">Delete</button>
-      </div>
-    </article>
-  `).join("");
-
-  container.querySelectorAll("[data-edit-document]")
-    .forEach(button => {
-      button.addEventListener("click", () => {
-        editDocument(button.dataset.editDocument);
-      });
-    });
-
-  container.querySelectorAll("[data-delete-document]")
-    .forEach(button => {
-      button.addEventListener("click", () => {
-        deleteDocument(button.dataset.deleteDocument);
-      });
-    });
-}
-
-function openDocumentEditor(document = null) {
-  editingDocumentId = document?.id || null;
-
-  $("documentTitle").value = document?.title || "";
-  $("documentContent").value = document?.content || "";
-
-  $("documentEditor").classList.remove("hidden");
-  $("documentTitle").focus();
-}
-
-$("newDocument").addEventListener("click", () => {
-  openDocumentEditor();
-});
-
-$("cancelDocument").addEventListener("click", () => {
-  $("documentEditor").classList.add("hidden");
-  editingDocumentId = null;
-});
-
-$("saveDocument").addEventListener("click", () => {
-  const title = $("documentTitle").value.trim();
-  const content = $("documentContent").value.trim();
-
-  if (!title) {
-    alert("Please enter a document title.");
-    return;
-  }
-
-  if (editingDocumentId) {
-    const document = appData.documents.find(item =>
-      item.id === editingDocumentId
-    );
-
-    if (document) {
-      document.title = title;
-      document.content = content;
-      document.updatedAt = new Date().toISOString();
-    }
-  } else {
-    appData.documents.unshift({
-      id: createId(),
-      title,
-      content,
-      createdAt: new Date().toISOString(),
-      updatedAt: new Date().toISOString()
-    });
-
-    recordActivity("Created document: " + title);
-  }
-
-  renderDocuments();
-  updateStatistics();
-
-  $("documentEditor").classList.add("hidden");
-  editingDocumentId = null;
-});
-
-function editDocument(id) {
-  const document = appData.documents.find(item =>
-    item.id === id
-  );
-
-  if (document) openDocumentEditor(document);
-}
-
-function deleteDocument(id) {
-  const document = appData.documents.find(item =>
-    item.id === id
-  );
-
-  if (!document || !confirm("Delete this document?")) return;
-
-  appData.documents = appData.documents.filter(item =>
-    item.id !== id
-  );
-
-  renderDocuments();
-  updateStatistics();
-}
-
-$("documentSearch").addEventListener("input", event => {
-  renderDocuments(event.target.value);
-});
+/* SYSTEM 002 document functions are implemented in documents.js. */
 
 /* =========================================
    SYSTEM 003 — QUIZZES
