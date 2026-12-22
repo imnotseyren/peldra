@@ -16,34 +16,15 @@ Do not skip levels. Every Subject needs all relevant, distinct, meaningful Core 
 ## Latest merged static audit
 - Core Subjects in base catalog: 160
 - Total Subjects across merged catalog: 4695
-- Subjects with Core Topics present in base data or separate inventory: 2428
-- Subjects still needing Core Topics: 2267
-- Keys in separate Core Topic inventory: 2346
-- Core Topic groups in separate inventory: 21544
+- Subjects with Core Topics present in base data or separate inventory: 2928
+- Subjects still needing Core Topics: 1767
+- Keys in separate Core Topic inventory: 2846
+- Core Topic groups in separate inventory: 25544
 
 The audit checks both `data.json` Subject-level `coreTopics` and `core-topic-inventory.json`, using exact generated IDs `subject-${core.id}-${slug}` for supplementary Subjects. Inventory keys can include subjects that already have embedded base topics, so do not equate inventory key count with covered subject count.
 
 Remaining Subjects by Core Subject at this snapshot:
-- Mobile Computing: 6
-- Cloud Computing: 28
-- Computer Networks: 28
-- Database Systems: 29
-- Algorithms and Complexity: 29
-- Discrete Mathematics: 28
-- Applied Mathematics: 28
-- Pure Mathematics: 26
-- Mathematical Logic: 25
-- Operations Research: 29
-- Actuarial Science: 26
-- Econometrics: 26
-- Quantitative Finance: 26
-- Accounting: 26
-- Auditing: 26
-- Taxation: 26
-- Corporate Finance: 26
-- Banking: 26
-- Economics: 24
-- Development Economics: 26
+- Development Economics: 14
 - International Economics: 26
 - Public Economics: 26
 - Marketing: 29
@@ -119,6 +100,11 @@ Remaining Subjects by Core Subject at this snapshot:
 - Added Core Topic groups for the second 500 previously uncovered Subjects, from Aircraft Propulsion through Mobile App Performance Engineering.
 - Added 4,000 Core Topic groups (8 per Subject), organized under the existing stable Subject IDs.
 - Commit: `08358d07feb622a76098a27b5b2146f0f9e1e216`.
+
+## Latest 500-Subject Core Topic batch
+- Added Core Topic groups for the third 500 previously uncovered Subjects, from Mobile Operating System Architecture through Development Microeconomics.
+- Added 4,000 Core Topic groups (8 per Subject), organized under the existing stable Subject IDs.
+- Commit: `7a8a97076735b0dbf89b15e42fb724090730df1f`.
 
 ## Work committed in latest continuation
 - Architecture and built-environment design/engineering: 20 Subjects / 240 groups — `c2ee7667a5217e2168862bedb24ca41b2f92dc0f`.
