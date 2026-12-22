@@ -403,18 +403,21 @@ function renderCatalog(searchTerm = "") {
               <span class="catalog-core-subject-arrow" aria-hidden="true">⌄</span>
             </button>
             <div class="catalog-core-subject-contents hidden" id="catalog-core-subjects-${coreIndex}">
-              <div class="catalog-subject-grid">
-                ${(core.subjects || []).map((subject, subjectIndex) => `
-                  <button class="catalog-subject-card" type="button"
-                    data-subject-open="${coreIndex}-${subjectIndex}" aria-expanded="false">
-                    <span class="catalog-subject-card-copy">
-                      <strong>${escapeHTML(subject.name)}</strong>
-                      <small>${(subject.coreTopics || []).length} core topic groups</small>
-                    </span>
-                    <span class="catalog-subject-arrow" aria-hidden="true">↗</span>
-                  </button>
-                `).join("")}
-              </div>
+              ${(core.subjects || []).length ? `
+                <div class="catalog-subject-grid">
+                  ${(core.subjects || []).map((subject, subjectIndex) => `
+                    <button class="catalog-subject-card" type="button"
+                      data-subject-open="${coreIndex}-${subjectIndex}" aria-expanded="false">
+                      <span class="catalog-subject-card-copy">
+                        <strong>${escapeHTML(subject.name)}</strong>
+                        <small>${(subject.coreTopics || []).length} core topic groups</small>
+                      </span>
+                      <span class="catalog-subject-arrow" aria-hidden="true">↗</span>
+                    </button>
+                  `).join("")}
+                </div>` : `
+                <p class="catalog-empty-subjects">Subjects for this Core Subject are being organized and will be added in the next catalog expansion.</p>
+              `}
               <div class="catalog-subject-detail hidden" id="catalog-subject-detail-${coreIndex}"></div>
             </div>
           </section>
