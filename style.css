@@ -1,3 +1,4 @@
+
 /* =========================================
    PELDRA — GLOBAL DESIGN SYSTEM
 ========================================= */
@@ -101,12 +102,6 @@ strong {
    AMBIENT BACKGROUND
 ========================================= */
 
-/*
-   IMPORTANT:
-   Background is above the body background,
-   but below all PELDRA interface elements.
-*/
-
 .ambient-background {
   position: fixed;
   inset: 0;
@@ -114,16 +109,19 @@ strong {
   overflow: hidden;
   pointer-events: none;
   isolation: isolate;
+  background: transparent;
 }
 
 .ambient-glow {
   position: absolute;
-  width: 420px;
-  height: 420px;
+  width: 480px;
+  height: 480px;
   border-radius: 50%;
 
-  filter: blur(100px);
-  opacity: .13;
+  filter: blur(110px);
+  opacity: .22;
+
+  will-change: transform;
 
   animation:
     ambientFloat 22s ease-in-out infinite alternate;
@@ -168,7 +166,7 @@ strong {
 .ambient-particles {
   position: absolute;
   inset: 0;
-  opacity: .18;
+  opacity: .24;
 
   background-image:
     radial-gradient(
@@ -213,13 +211,22 @@ strong {
   }
 }
 
-/* Keep all application content above the background */
+/* Keep interface above ambient background */
 
 .intro-screen,
 .auth-screen,
 .app-shell {
   position: relative;
   z-index: 1;
+}
+
+/* Transparent layout layers allow ambient effects through */
+
+.auth-screen,
+.app-shell,
+.main-area,
+.page-container {
+  background: transparent;
 }
 
 /* =========================================
