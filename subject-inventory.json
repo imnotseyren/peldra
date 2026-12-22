@@ -1,7 +1,7 @@
 {
   "system": "001",
   "title": "Universal Knowledge Master Catalog — Subject Inventory",
-  "coverage": "Broad, expanded Subject inventory across all 160 Core Subjects. Ongoing audit continues for recognized disciplines, specializations, applied fields, professional branches, and emerging areas; no arbitrary cap.",
+  "coverage": "Large-scale expansion pass completed; iterative field-by-field audit remains ongoing. No arbitrary cap; retain distinct recognized disciplines, subdisciplines, applied and emerging fields.",
   "subjects": {
     "core-immunology": [
       "Innate Immunology",
@@ -183,7 +183,13 @@
       "Molecular Motors",
       "Biological Membranes",
       "Radiation Dosimetry and Biology",
-      "Biophysical Instrumentation"
+      "Biophysical Instrumentation",
+      "Cellular Mechanics",
+      "Molecular Spectroscopy",
+      "Biological Thermodynamics",
+      "Biological Membrane Transport",
+      "Molecular Biomechanics",
+      "Biophysical Pharmacology"
     ],
     "core-bioinformatics": [
       "Sequence Analysis",
@@ -360,7 +366,13 @@
       "Paleolimnology",
       "Paleoseismology",
       "Paleofire Science",
-      "Paleontological Conservation"
+      "Paleontological Conservation",
+      "Paleoecological Modeling",
+      "Paleontological Field Methods",
+      "Paleoichnology",
+      "Paleobotanical Palynology",
+      "Paleontological Biostratigraphy",
+      "Vertebrate Taphonomy"
     ],
     "core-conservation-biology": [
       "Biodiversity Conservation",
@@ -496,7 +508,13 @@
       "Climate Sensitivity Research",
       "Carbon Cycle Science",
       "Climate Geoengineering Assessment",
-      "Climate Information Services"
+      "Climate Information Services",
+      "Climate System Feedbacks",
+      "Climate Carbon Budgeting",
+      "Climate Observation Networks",
+      "Climate Model Evaluation",
+      "Climate Scenario Analysis",
+      "Climate Services Applications"
     ],
     "core-renewable-energy": [
       "Solar Energy Systems",
@@ -723,7 +741,13 @@
       "Electrical Railway Systems",
       "Electrical Building Services",
       "Smart Metering",
-      "Electrical Grid Protection"
+      "Electrical Grid Protection",
+      "Power Converter Design",
+      "Electric Motor Drives",
+      "Electrical Energy Storage Integration",
+      "Protection Relay Engineering",
+      "Power System Cybersecurity",
+      "Electromagnetic Compatibility"
     ],
     "core-electronics-engineering": [
       "Analog Electronics",
@@ -774,7 +798,13 @@
       "Reconfigurable Computing",
       "Quantum Computer Engineering",
       "Computer Interconnects",
-      "Computer Performance Evaluation"
+      "Computer Performance Evaluation",
+      "Computer Hardware Verification",
+      "Processor Microarchitecture",
+      "Memory System Design",
+      "Hardware Description Languages",
+      "FPGA System Design",
+      "Computer Hardware Prototyping"
     ],
     "core-aerospace-engineering": [
       "Aerodynamics",
@@ -880,7 +910,13 @@
       "Systems Reliability and Maintainability",
       "Systems Human Factors",
       "Systems Lifecycle Costing",
-      "Digital Engineering"
+      "Digital Engineering",
+      "Requirements Traceability",
+      "Systems Trade-Off Analysis",
+      "Architecture Modeling",
+      "Systems Interface Engineering",
+      "Systems Configuration Management",
+      "Systems Operational Analysis"
     ],
     "core-mechatronics": [
       "Mechanical-Electronic Systems",
@@ -904,7 +940,13 @@
       "Human-Robot Interaction",
       "Smart Sensors",
       "Actuator Design",
-      "Mechatronic Product Development"
+      "Mechatronic Product Development",
+      "Precision Motion Systems",
+      "Mechatronic Sensing",
+      "Mechatronic Actuation",
+      "Autonomous Vehicle Systems",
+      "Industrial Inspection Robotics",
+      "Medical Mechatronics"
     ],
     "core-control-engineering": [
       "Classical Control Systems",
@@ -929,7 +971,13 @@
       "Fault Detection and Diagnosis",
       "Industrial Automation Control",
       "Distributed Control Systems",
-      "Cyber-Physical Control"
+      "Cyber-Physical Control",
+      "State-Space Control",
+      "System Identification",
+      "Robust Control Design",
+      "Adaptive Process Control",
+      "Stochastic Control",
+      "Safety-Critical Control"
     ],
     "core-manufacturing-engineering": [
       "Manufacturing Systems Design",
@@ -955,7 +1003,13 @@
       "Tool and Die Engineering",
       "Manufacturing Robotics",
       "Digital Manufacturing",
-      "Manufacturing Sustainability"
+      "Manufacturing Sustainability",
+      "Manufacturing Metrology",
+      "Nontraditional Machining",
+      "Manufacturing Simulation",
+      "Industrial Additive Manufacturing",
+      "Manufacturing Quality Systems",
+      "Manufacturing Resource Planning"
     ],
     "core-software-engineering": [
       "Software Requirements Engineering",
@@ -980,7 +1034,13 @@
       "Continuous Integration and Delivery",
       "Cloud Software Engineering",
       "AI-Assisted Software Engineering",
-      "Software Architecture Evaluation"
+      "Software Architecture Evaluation",
+      "Software Product Management",
+      "API Engineering",
+      "Microservices Engineering",
+      "Software Observability",
+      "Software Architecture Patterns",
+      "Software Supply Chain Security"
     ],
     "core-information-technology": [
       "IT Infrastructure",
@@ -1005,7 +1065,13 @@
       "IT Change Management",
       "Endpoint Management",
       "Virtualization Administration",
-      "IT Capacity Management"
+      "IT Capacity Management",
+      "IT Infrastructure Architecture",
+      "IT Configuration Management",
+      "IT Monitoring and Observability",
+      "IT Continuity Planning",
+      "IT Service Catalog Management",
+      "IT Vendor Management"
     ],
     "core-information-systems": [
       "Business Information Systems",
@@ -1029,7 +1095,13 @@
       "Knowledge Management Systems",
       "Enterprise Content Management",
       "Digital Platform Systems",
-      "Information Systems Project Governance"
+      "Information Systems Project Governance",
+      "Enterprise Data Management",
+      "Business Process Automation",
+      "Digital Workflow Systems",
+      "Enterprise Collaboration Systems",
+      "Information Systems Adoption",
+      "Information Systems Change Management"
     ],
     "core-cybersecurity": [
       "Network Security",
@@ -1164,7 +1236,13 @@
       "Augmented Reality Interaction",
       "Affective Computing",
       "Accessibility Evaluation",
-      "UX Writing and Content Design"
+      "UX Writing and Content Design",
+      "Eye-Tracking Research",
+      "Accessibility Technology",
+      "Usability Testing Methods",
+      "Interaction Design Systems",
+      "Persuasive Technology Design",
+      "Cross-Cultural UX Research"
     ],
     "core-computer-graphics": [
       "Rendering",
@@ -1188,7 +1266,13 @@
       "Image-Based Rendering",
       "Computational Imaging",
       "Visual Effects Technology",
-      "Geometric Processing"
+      "Geometric Processing",
+      "Computational Animation",
+      "Character Rigging",
+      "Procedural Modeling",
+      "Rendering Optimization",
+      "Scientific Rendering",
+      "Immersive Visualization"
     ],
     "core-game-development": [
       "Game Design",
@@ -1213,7 +1297,13 @@
       "Game Accessibility",
       "Game Testing and Quality Assurance",
       "Game Localization",
-      "Virtual Production for Games"
+      "Virtual Production for Games",
+      "Game Systems Design",
+      "Game Economy Design",
+      "Game Narrative Systems",
+      "Game Audio Engineering",
+      "Game Accessibility Engineering",
+      "Game Analytics"
     ],
     "core-web-development": [
       "Frontend Engineering",
@@ -1237,7 +1327,13 @@
       "Web Data Engineering",
       "Web3 Application Engineering",
       "WebAssembly Development",
-      "Web Testing and Reliability"
+      "Web Testing and Reliability",
+      "Web Application Security",
+      "Web Accessibility Standards",
+      "Web Component Systems",
+      "Web Deployment Engineering",
+      "Web Search and Discovery",
+      "Web Content Delivery"
     ],
     "core-mobile-computing": [
       "Mobile Application Development",
@@ -1258,7 +1354,13 @@
       "Mobile Augmented Reality",
       "Mobile Health Computing",
       "Mobile Payment Systems",
-      "Mobile App Performance Engineering"
+      "Mobile App Performance Engineering",
+      "Mobile Operating System Architecture",
+      "Mobile Sensor Systems",
+      "Mobile Wireless Protocols",
+      "Mobile Application Testing",
+      "Mobile Edge AI",
+      "Mobile Privacy Engineering"
     ],
     "core-cloud-computing": [
       "Cloud Architecture",
@@ -1282,7 +1384,13 @@
       "Cloud Workload Security",
       "Cloud Native Security",
       "Cloud FinOps",
-      "Cloud Migration Engineering"
+      "Cloud Migration Engineering",
+      "Cloud Infrastructure Automation",
+      "Cloud Service Reliability",
+      "Cloud Data Security",
+      "Cloud Identity Management",
+      "Cloud Application Modernization",
+      "Cloud Platform Governance"
     ],
     "core-computer-networks": [
       "Network Architecture",
@@ -1306,7 +1414,13 @@
       "Network Measurement",
       "Quality of Service Engineering",
       "Delay-Tolerant Networks",
-      "Next-Generation Internet Architecture"
+      "Next-Generation Internet Architecture",
+      "Network Traffic Engineering",
+      "Network Congestion Control",
+      "Network Security Monitoring",
+      "Wireless Sensor Networks",
+      "Vehicular Networks",
+      "Network Protocol Verification"
     ],
     "core-database-systems": [
       "Relational Database Systems",
@@ -1331,7 +1445,13 @@
       "Database Recovery",
       "Database Indexing",
       "Data Lake Architecture",
-      "Lakehouse Systems"
+      "Lakehouse Systems",
+      "Database Query Languages",
+      "Database Schema Evolution",
+      "Database Performance Tuning",
+      "Distributed Data Consistency",
+      "Database Migration Engineering",
+      "Database Observability"
     ],
     "core-algorithms-and-complexity": [
       "Algorithm Design",
@@ -1356,7 +1476,13 @@
       "Parameterized Complexity",
       "Fine-Grained Complexity",
       "Quantum Algorithms",
-      "Cryptographic Algorithms"
+      "Cryptographic Algorithms",
+      "Approximation Scheme Design",
+      "Graph Optimization Algorithms",
+      "Computational Number Theory",
+      "Geometric Data Structures",
+      "Algorithmic Game Theory",
+      "Algorithm Engineering"
     ],
     "core-discrete-mathematics": [
       "Combinatorics",
@@ -1380,7 +1506,13 @@
       "Automata Theory",
       "Formal Languages",
       "Discrete Structures in Computing",
-      "Graph Algorithms"
+      "Graph Algorithms",
+      "Extremal Graph Theory",
+      "Algebraic Combinatorics",
+      "Probabilistic Combinatorics",
+      "Combinatorial Designs",
+      "Discrete Geometry",
+      "Boolean Functions"
     ],
     "core-applied-mathematics": [
       "Numerical Analysis",
@@ -1404,7 +1536,13 @@
       "Mathematical Image Processing",
       "Uncertainty Quantification",
       "Mathematical Optimization",
-      "Computational Fluid Dynamics Mathematics"
+      "Computational Fluid Dynamics Mathematics",
+      "Mathematical Signal Processing",
+      "Mathematical Optimization in Engineering",
+      "Mathematical Finance Modeling",
+      "Mathematical Population Biology",
+      "Mathematical Image Analysis",
+      "Mathematical Risk Analysis"
     ],
     "core-pure-mathematics": [
       "Algebra",
@@ -1453,7 +1591,13 @@
       "Dynamic Logic",
       "Linear Logic",
       "Constructive Mathematics",
-      "Automated Theorem Proving"
+      "Automated Theorem Proving",
+      "Proof Complexity",
+      "Computability in Analysis",
+      "Logic Programming",
+      "Description Logics",
+      "Substructural Logics",
+      "Formal Semantics"
     ],
     "core-operations-research": [
       "Linear Programming",
@@ -1478,7 +1622,13 @@
       "Healthcare Operations Research",
       "Humanitarian Logistics",
       "Supply Chain Optimization",
-      "Decision Support Modeling"
+      "Decision Support Modeling",
+      "Robust Decision Making",
+      "Stochastic Scheduling",
+      "Supply Chain Network Optimization",
+      "Public Sector Operations Research",
+      "Transportation Optimization",
+      "Energy Systems Optimization"
     ],
     "core-actuarial-science": [
       "Life Contingencies",
@@ -1500,7 +1650,13 @@
       "Predictive Modeling for Insurance",
       "Insurance Capital Modeling",
       "Solvency and Capital Regulation",
-      "Climate Risk Actuarial Science"
+      "Climate Risk Actuarial Science",
+      "Health Insurance Actuarial Models",
+      "Disability Insurance Mathematics",
+      "Workers' Compensation Modeling",
+      "Insurance Reserving Methods",
+      "Insurance Pricing Analytics",
+      "Actuarial Data Science"
     ],
     "core-econometrics": [
       "Cross-Sectional Econometrics",
@@ -1522,7 +1678,13 @@
       "Regression Discontinuity Methods",
       "Instrumental Variables",
       "Structural Econometrics",
-      "Computational Econometrics"
+      "Computational Econometrics",
+      "Panel Cointegration",
+      "Bayesian Time Series",
+      "Causal Machine Learning Econometrics",
+      "Forecast Combination",
+      "Financial Volatility Models",
+      "Spatial Panel Data"
     ],
     "core-quantitative-finance": [
       "Financial Mathematics",
@@ -1544,7 +1706,13 @@
       "Systemic Financial Risk",
       "Financial Machine Learning",
       "Quantitative Credit Analysis",
-      "Liquidity Risk Modeling"
+      "Liquidity Risk Modeling",
+      "Quantitative Asset Allocation",
+      "Algorithmic Execution",
+      "Volatility Surface Modeling",
+      "Counterparty Credit Risk",
+      "Collateral and Margin Modeling",
+      "Financial Network Risk"
     ],
     "core-accounting": [
       "Financial Accounting",
@@ -1566,7 +1734,13 @@
       "Revenue Recognition",
       "Financial Statement Analysis",
       "Accounting for Mergers and Acquisitions",
-      "Accounting Information Systems Audit"
+      "Accounting Information Systems Audit",
+      "Forensic Financial Reporting",
+      "Accounting for Financial Instruments",
+      "Lease Accounting",
+      "Accounting for Government Grants",
+      "Accounting Standards Research",
+      "Integrated Reporting"
     ],
     "core-auditing": [
       "External Auditing",
@@ -1588,7 +1762,13 @@
       "Environmental and Sustainability Assurance",
       "Continuous Auditing",
       "Audit Sampling",
-      "Audit Quality Management"
+      "Audit Quality Management",
+      "Public Company Audit",
+      "Operational Risk Audit",
+      "Regulatory Compliance Audit",
+      "Forensic Digital Audit",
+      "Audit Data Analytics",
+      "Sustainability Reporting Assurance"
     ],
     "core-taxation": [
       "Tax Policy",
@@ -1610,7 +1790,13 @@
       "Tax Incentives",
       "Tax Dispute Resolution",
       "Tax Risk Management",
-      "Tax Technology and Analytics"
+      "Tax Technology and Analytics",
+      "International Tax Planning",
+      "Tax Treaty Interpretation",
+      "Tax Base Design",
+      "Taxpayer Services",
+      "Tax Audit and Investigation",
+      "Tax Administration Digitalization"
     ],
     "core-corporate-finance": [
       "Capital Budgeting",
@@ -1632,7 +1818,13 @@
       "M&A Due Diligence",
       "Corporate Governance",
       "Strategic Financial Management",
-      "Behavioral Corporate Finance"
+      "Behavioral Corporate Finance",
+      "Corporate Liquidity Management",
+      "Capital Markets Strategy",
+      "Financial Risk Hedging",
+      "Corporate Credit Analysis",
+      "Infrastructure Corporate Finance",
+      "M&A Integration Finance"
     ],
     "core-banking": [
       "Retail Banking",
@@ -1654,7 +1846,13 @@
       "Trade Finance",
       "Microfinance",
       "Development Banking",
-      "Banking Technology and Innovation"
+      "Banking Technology and Innovation",
+      "Retail Credit Underwriting",
+      "Corporate Banking",
+      "Bank Resolution and Recovery",
+      "Payment Operations",
+      "Financial Inclusion Banking",
+      "Open Banking Systems"
     ],
     "core-economics": [
       "Microeconomics",
@@ -1678,7 +1876,9 @@
       "Energy Economics",
       "Information Economics",
       "Experimental Economics",
-      "Computational Economics"
+      "Computational Economics",
+      "Agricultural Economics",
+      "Environmental and Resource Economics"
     ],
     "core-development-economics": [
       "Poverty and Inequality",
@@ -1700,7 +1900,13 @@
       "Health and Development",
       "Migration and Development",
       "Conflict and Development",
-      "Climate and Development"
+      "Climate and Development",
+      "Rural Livelihoods and Development",
+      "Development Project Evaluation",
+      "Industrial Development Policy",
+      "Digital Development Economics",
+      "Development and Inequality",
+      "Post-Conflict Economic Reconstruction"
     ],
     "core-international-economics": [
       "International Trade",
@@ -1722,7 +1928,13 @@
       "International Tax Competition",
       "International Migration Economics",
       "Regional Trade Blocs",
-      "Global Economic Policy"
+      "Global Economic Policy",
+      "International Trade Finance",
+      "Global Monetary Cooperation",
+      "International Financial Regulation",
+      "Trade and Climate Policy",
+      "International Development Trade",
+      "Global Investment Policy"
     ],
     "core-public-economics": [
       "Public Finance",
@@ -1744,7 +1956,13 @@
       "Education Finance",
       "Public Investment Management",
       "Debt Sustainability Analysis",
-      "Public Sector Economics"
+      "Public Sector Economics",
+      "Fiscal Incidence Analysis",
+      "Tax Expenditure Analysis",
+      "Public Sector Debt Management",
+      "Public-Private Partnership Finance",
+      "Public Financial Accountability",
+      "Subnational Public Finance"
     ],
     "core-marketing": [
       "Marketing Strategy",
@@ -1769,7 +1987,13 @@
       "Customer Relationship Marketing",
       "Marketing Attribution",
       "Retail Analytics",
-      "International Brand Strategy"
+      "International Brand Strategy",
+      "Retail Marketing Strategy",
+      "B2B Marketing",
+      "Customer Insights",
+      "Marketing Automation",
+      "Marketing Technology",
+      "Marketing Ethics and Regulation"
     ],
     "core-human-resource-management": [
       "Talent Acquisition",
@@ -1792,7 +2016,13 @@
       "Talent Management",
       "HR Information Systems",
       "Global Human Resource Management",
-      "Workforce Diversity Management"
+      "Workforce Diversity Management",
+      "Employee Engagement",
+      "Labor Law for HR",
+      "HR Compensation Strategy",
+      "Workforce Inclusion",
+      "Strategic Talent Development",
+      "HR Risk and Compliance"
     ],
     "core-operations-management": [
       "Process Analysis and Design",
@@ -1814,7 +2044,13 @@
       "Sustainable Operations",
       "Operations Risk Management",
       "Healthcare Operations",
-      "Queueing and Service Systems"
+      "Queueing and Service Systems",
+      "Demand and Capacity Management",
+      "Operations Scheduling",
+      "Service Quality Management",
+      "Business Continuity Operations",
+      "Operations Process Improvement",
+      "Digital Operations Management"
     ],
     "core-supply-chain-management": [
       "Supply Chain Strategy",
@@ -1839,7 +2075,13 @@
       "Supply Chain Finance",
       "Supply Chain Digitalization",
       "Supplier Sustainability",
-      "Resilient Network Design"
+      "Resilient Network Design",
+      "Global Sourcing",
+      "Supplier Quality Management",
+      "Supply Chain Visibility",
+      "Supply Chain Control Towers",
+      "Trade Compliance Logistics",
+      "Supply Chain Carbon Accounting"
     ],
     "core-entrepreneurship": [
       "New Venture Creation",
@@ -1863,7 +2105,13 @@
       "Rural Entrepreneurship",
       "Digital Entrepreneurship",
       "Entrepreneurial Strategy",
-      "Startup Operations"
+      "Startup Operations",
+      "Entrepreneurial Negotiation",
+      "Startup Legal Foundations",
+      "Startup Metrics and Finance",
+      "Venture Scaling",
+      "Entrepreneurship Education",
+      "Entrepreneurial Resilience"
     ],
     "core-business-analytics": [
       "Business Intelligence",
@@ -1886,7 +2134,13 @@
       "Business Forecasting",
       "Process Mining",
       "Decision Intelligence",
-      "Performance Measurement"
+      "Performance Measurement",
+      "Experimentation and A/B Testing",
+      "Customer Segmentation Analytics",
+      "Marketing Mix Modeling",
+      "Business Risk Modeling",
+      "Supply Chain Forecast Analytics",
+      "Business Process Analytics"
     ],
     "core-project-management": [
       "Project Planning and Scheduling",
@@ -1940,7 +2194,13 @@
       "Public Ethics and Integrity",
       "Emergency Public Administration",
       "Intergovernmental Administration",
-      "Public Innovation"
+      "Public Innovation",
+      "Public Sector Human Resources",
+      "Public Sector Digital Services",
+      "Public Sector Innovation Labs",
+      "Public Accountability and Audit",
+      "Public Sector Strategic Planning",
+      "Public Administration in Emergencies"
     ],
     "core-public-policy": [
       "Policy Analysis",
@@ -1962,7 +2222,13 @@
       "Policy Communication",
       "Comparative Public Policy",
       "Policy Learning and Diffusion",
-      "Policy Foresight"
+      "Policy Foresight",
+      "Policy Cost-Benefit Analysis",
+      "Policy Impact Evaluation",
+      "Policy Implementation Networks",
+      "Policy Co-Production",
+      "Policy Design for Innovation",
+      "Policy Monitoring Systems"
     ],
     "core-political-science": [
       "Political Theory",
@@ -1985,7 +2251,13 @@
       "Authoritarianism and Democratization",
       "Subnational Politics",
       "Political Communication",
-      "Political Data Science"
+      "Political Data Science",
+      "Legislative Behavior",
+      "Political Leadership",
+      "Political Institutions Design",
+      "Comparative Electoral Systems",
+      "Political Conflict and Protest",
+      "Political Communication Research"
     ],
     "core-international-relations": [
       "International Security",
@@ -2007,7 +2279,13 @@
       "Regional Security Complexes",
       "Transnational Advocacy",
       "Global Health Governance",
-      "International Political Theory"
+      "International Political Theory",
+      "International Environmental Negotiations",
+      "Global Trade Governance",
+      "International Development Institutions",
+      "Regional Foreign Policy",
+      "International Crisis Management",
+      "Transnational Political Networks"
     ],
     "core-diplomacy": [
       "Diplomatic Practice",
@@ -2029,7 +2307,13 @@
       "Crisis Diplomacy",
       "Diplomatic Mediation",
       "Economic Statecraft",
-      "Diplomatic Security"
+      "Diplomatic Security",
+      "Parliamentary Diplomacy",
+      "Digital Public Diplomacy",
+      "Humanitarian Diplomacy",
+      "Trade Negotiation",
+      "Preventive Diplomacy",
+      "Multilateral Conference Practice"
     ],
     "core-peace-and-conflict-studies": [
       "Conflict Analysis",
@@ -2051,7 +2335,13 @@
       "Climate and Conflict",
       "Peace Economics",
       "Indigenous Peacebuilding",
-      "Humanitarian Negotiation"
+      "Humanitarian Negotiation",
+      "Conflict-Sensitive Development",
+      "Peace and Security Governance",
+      "Community Mediation",
+      "Post-War Institution Building",
+      "Peace Journalism",
+      "Peace and Climate Resilience"
     ],
     "core-security-studies": [
       "Strategic Studies",
@@ -2073,7 +2363,13 @@
       "Environmental Security",
       "Disaster Security and Resilience",
       "Space Security Studies",
-      "Security Sector Governance"
+      "Security Sector Governance",
+      "Critical Infrastructure Protection",
+      "Disaster Risk Governance",
+      "Public Safety Policy",
+      "Maritime Domain Awareness",
+      "Cybersecurity Strategy",
+      "Security Risk Assessment"
     ],
     "core-criminology": [
       "Criminological Theory",
@@ -2095,7 +2391,13 @@
       "Gender and Crime",
       "Crime Mapping",
       "Criminal Careers Research",
-      "Criminology of Technology"
+      "Criminology of Technology",
+      "Crime Prevention Evaluation",
+      "Policing Research",
+      "Criminal Network Analysis",
+      "Comparative Penology",
+      "Cyber-Enabled Crime Studies",
+      "Criminal Justice and Inequality"
     ],
     "core-criminal-justice": [
       "Police Studies",
@@ -2117,7 +2419,13 @@
       "Probation and Parole",
       "Victim Services Administration",
       "Court Administration",
-      "Criminal Justice Data Analysis"
+      "Criminal Justice Data Analysis",
+      "Evidence-Based Policing",
+      "Forensic Evidence Management",
+      "Community Corrections",
+      "Restorative Justice Practice",
+      "Courtroom Processes",
+      "Justice System Performance"
     ],
     "core-legal-studies": [
       "Legal Theory and Jurisprudence",
@@ -2141,7 +2449,13 @@
       "Sports Law",
       "Media and Entertainment Law",
       "Cyberlaw",
-      "Artificial Intelligence Law"
+      "Artificial Intelligence Law",
+      "Intellectual Property Practice",
+      "International Commercial Law",
+      "Digital Evidence Law",
+      "Consumer Financial Law",
+      "Employment and Workplace Law",
+      "Legal Technology Studies"
     ],
     "core-constitutional-law": [
       "Constitutional Structures",
@@ -2161,7 +2475,13 @@
       "Constitutional Remedies",
       "Constitutional Courts",
       "Comparative Federalism",
-      "Constitutional Governance"
+      "Constitutional Governance",
+      "Constitutional Convention Studies",
+      "Constitutional Rights Theory",
+      "Constitutional Emergency Governance",
+      "Constitutional Accountability",
+      "Constitutional Pluralism",
+      "Constitutional Adjudication Methods"
     ],
     "core-international-law": [
       "Public International Law",
@@ -2183,7 +2503,13 @@
       "International Telecommunications Law",
       "International Organizations Law",
       "Transnational Criminal Law",
-      "International Arbitration"
+      "International Arbitration",
+      "International Fisheries Law",
+      "International Cultural Heritage Law",
+      "International Health Law",
+      "International Criminal Procedure",
+      "International Environmental Dispute Resolution",
+      "International Cyber Law"
     ],
     "core-human-rights-studies": [
       "Human Rights Theory",
@@ -2206,7 +2532,13 @@
       "Refugee and Migrant Rights",
       "Digital Rights",
       "Human Rights and Business",
-      "Human Rights Education"
+      "Human Rights Education",
+      "Human Rights and Artificial Intelligence",
+      "Human Rights and Climate Change",
+      "Human Rights in Armed Conflict",
+      "Human Rights and Business Accountability",
+      "National Human Rights Institutions",
+      "Human Rights Impact Assessment"
     ],
     "core-sociology": [
       "Sociological Theory",
@@ -2229,7 +2561,13 @@
       "Sociology of Migration",
       "Sociology of Science",
       "Sociology of Technology",
-      "Digital Inequality Studies"
+      "Digital Inequality Studies",
+      "Sociology of Education Policy",
+      "Sociology of Emotions",
+      "Sociology of Organizations",
+      "Sociology of Consumption",
+      "Sociology of Sport",
+      "Sociology of Disasters"
     ],
     "core-anthropology": [
       "Cultural Anthropology",
@@ -2251,7 +2589,13 @@
       "Anthropology of Development",
       "Anthropology of Migration",
       "Digital Anthropology",
-      "Applied Cultural Heritage"
+      "Applied Cultural Heritage",
+      "Anthropology of Work",
+      "Anthropology of Law",
+      "Anthropology of Science",
+      "Anthropology of Climate Change",
+      "Anthropology of Tourism",
+      "Anthropology of Childhood"
     ],
     "core-archaeology": [
       "Archaeological Theory",
@@ -2274,7 +2618,13 @@
       "Archaeological Materials Science",
       "Archaeological Remote Sensing",
       "Archaeological GIS",
-      "Community Archaeology"
+      "Community Archaeology",
+      "Archaeological Dating Methods",
+      "Archaeological Geophysics",
+      "Archaeological Chemistry",
+      "Archaeological Conservation Science",
+      "Archaeological Heritage Policy",
+      "Archaeological Landscape Survey"
     ],
     "core-psychology": [
       "Biological Psychology",
@@ -2325,7 +2675,13 @@
       "Attention Science",
       "Consciousness Studies",
       "Cognitive Aging",
-      "Decision Neuroscience"
+      "Decision Neuroscience",
+      "Cognitive Semantics",
+      "Cognitive Anthropology of Learning",
+      "Computational Models of Memory",
+      "Cognitive Developmental Neuroscience",
+      "Cognitive Decision Theory",
+      "Cognitive Systems Engineering"
     ],
     "core-behavioral-science": [
       "Behavioral Economics",
@@ -2346,7 +2702,13 @@
       "Behavioral Finance",
       "Behavioral Risk Science",
       "Behavioral Insights Evaluation",
-      "Social Norms Research"
+      "Social Norms Research",
+      "Behavioral Public Administration",
+      "Behavioral Environmental Science",
+      "Behavioral Health Economics",
+      "Behavioral Organizational Research",
+      "Behavioral Risk Communication",
+      "Behavioral Intervention Design"
     ],
     "core-linguistics": [
       "Phonetics",
@@ -2395,7 +2757,13 @@
       "Intercultural Pragmatics",
       "Language Testing and Evaluation",
       "Terminology Studies",
-      "Community Interpreting"
+      "Community Interpreting",
+      "Multilingual Classroom Practice",
+      "Language Teacher Education",
+      "Language Assessment Literacy",
+      "Technology-Enhanced Language Learning",
+      "Language Mediation",
+      "Language and Professional Practice"
     ],
     "core-literature": [
       "Literary Theory",
@@ -2420,7 +2788,13 @@
       "Ecocriticism",
       "Gender and Literature",
       "Literature and Medicine",
-      "Literature and Technology"
+      "Literature and Technology",
+      "Romantic Literature",
+      "Victorian Literature",
+      "Modernist Literature",
+      "Contemporary World Fiction",
+      "Indigenous Literatures",
+      "Literature of Migration"
     ],
     "core-comparative-literature": [
       "Comparative Literary Theory",
@@ -2438,7 +2812,13 @@
       "Literature Across Languages",
       "Postcolonial Comparative Studies",
       "Comparative Literary Historiography",
-      "Comparative Cultural Texts"
+      "Comparative Cultural Texts",
+      "Comparative Literary Ecology",
+      "Comparative Translation History",
+      "Comparative Modernisms",
+      "Comparative Indigenous Literatures",
+      "Comparative Children's Literature",
+      "Comparative Literary Sociology"
     ],
     "core-creative-writing": [
       "Fiction Writing",
@@ -2460,7 +2840,13 @@
       "Graphic Narrative Writing",
       "Documentary Scriptwriting",
       "Genre Fiction Writing",
-      "Literary Translation Practice"
+      "Literary Translation Practice",
+      "Flash Fiction",
+      "Short Story Writing",
+      "Novel Writing",
+      "Poetry Translation",
+      "Creative Documentary Writing",
+      "Writing for Interactive Narratives"
     ],
     "core-communication-studies": [
       "Interpersonal Communication",
@@ -2483,7 +2869,13 @@
       "Nonverbal Communication",
       "Health Risk Communication",
       "Organizational Discourse",
-      "Communication Policy"
+      "Communication Policy",
+      "Communication and Culture",
+      "Communication and Development",
+      "Communication and Social Change",
+      "Digital Rhetoric",
+      "Visual Communication Studies",
+      "Communication and Artificial Intelligence"
     ],
     "core-journalism": [
       "News Reporting",
@@ -2506,7 +2898,13 @@
       "Solutions Journalism",
       "Community Journalism",
       "Newsroom Management",
-      "Fact-Checking and Verification"
+      "Fact-Checking and Verification",
+      "Local and Hyperlocal Journalism",
+      "Environmental Investigative Reporting",
+      "Data Verification",
+      "Multimedia Storytelling",
+      "News Audience Research",
+      "Journalism Innovation"
     ],
     "core-media-studies": [
       "Media Theory",
@@ -2529,7 +2927,13 @@
       "Celebrity Studies",
       "Advertising and Promotional Culture",
       "Media and Gender",
-      "Media and Children"
+      "Media and Children",
+      "Streaming Media Studies",
+      "Video Game Media Studies",
+      "Media and Politics",
+      "Media and Religion",
+      "Media and Migration",
+      "Media Policy and Governance"
     ],
     "core-film-studies": [
       "Film History",
@@ -2551,7 +2955,13 @@
       "Cinema and National Identity",
       "Film and Philosophy",
       "Film Industries",
-      "Film Restoration"
+      "Film Restoration",
+      "Asian Cinema Studies",
+      "Southeast Asian Cinema",
+      "Philippine Cinema Studies",
+      "Film Festivals and Exhibition",
+      "Film Audience Studies",
+      "Digital Cinema Technologies"
     ],
     "core-library-and-information-science": [
       "Information Organization",
@@ -2575,7 +2985,13 @@
       "Scholarly Communication Systems",
       "Information Behavior",
       "Information Architecture",
-      "Records Appraisal"
+      "Records Appraisal",
+      "Information Retrieval Evaluation",
+      "Digital Curation",
+      "Research Library Services",
+      "Community Information Services",
+      "Metadata Interoperability",
+      "Information Ethics"
     ],
     "core-education-studies": [
       "Foundations of Education",
@@ -2597,7 +3013,13 @@
       "Environmental Education",
       "Multicultural Education",
       "Global Education",
-      "Education and Social Change"
+      "Education and Social Change",
+      "Education and Poverty",
+      "Education and Human Rights",
+      "Education in Emergencies",
+      "Indigenous Education",
+      "Peace and Conflict Education",
+      "Education and Digital Society"
     ],
     "core-curriculum-and-instruction": [
       "Curriculum Theory",
@@ -2620,7 +3042,13 @@
       "Vocational Instruction",
       "Differentiated Instruction",
       "Universal Design for Learning",
-      "Inquiry-Based Learning"
+      "Inquiry-Based Learning",
+      "Project-Based Learning",
+      "Problem-Based Learning",
+      "Collaborative Learning",
+      "Experiential Learning",
+      "Culturally Sustaining Pedagogy",
+      "Assessment-Driven Instruction"
     ],
     "core-educational-psychology": [
       "Learning Theories",
@@ -2641,7 +3069,13 @@
       "Classroom Social Dynamics",
       "Teacher Psychology",
       "Academic Emotions",
-      "Educational Neuroscience"
+      "Educational Neuroscience",
+      "Learning Motivation Measurement",
+      "Executive Function and Learning",
+      "Peer Learning and Development",
+      "Educational Resilience",
+      "Teacher-Student Relationships",
+      "Psychology of Academic Achievement"
     ],
     "core-special-education": [
       "Inclusive Education Practice",
@@ -2663,7 +3097,13 @@
       "Transition Education",
       "Early Intervention",
       "Individualized Education Planning",
-      "Universal Design and Accessibility"
+      "Universal Design and Accessibility",
+      "Augmentative and Alternative Communication",
+      "Accessible Curriculum Design",
+      "Sensory Support in Education",
+      "Positive Behavior Support",
+      "Transition to Adulthood Education",
+      "Assistive Communication Technology"
     ],
     "core-educational-technology": [
       "Learning Management Systems",
@@ -2685,7 +3125,13 @@
       "Virtual and Augmented Reality Learning",
       "Learning Experience Design",
       "Online Teaching Practice",
-      "Educational Data Privacy"
+      "Educational Data Privacy",
+      "Digital Learning Accessibility",
+      "Educational Cybersecurity",
+      "Adaptive Learning Systems",
+      "Intelligent Tutoring Systems",
+      "Digital Credentialing",
+      "Learning Technology Evaluation"
     ],
     "core-assessment-and-measurement": [
       "Educational Assessment",
@@ -2708,7 +3154,13 @@
       "Classical Test Theory",
       "Standard Setting",
       "Educational Data Mining",
-      "Assessment Validity and Fairness"
+      "Assessment Validity and Fairness",
+      "Computer-Based Assessment",
+      "Adaptive Testing",
+      "Diagnostic Test Design",
+      "Assessment Accommodations",
+      "Fairness in Educational Testing",
+      "Learning Outcome Measurement"
     ],
     "core-research-methods": [
       "Research Design",
@@ -2733,7 +3185,13 @@
       "Meta-Analysis",
       "Evidence Synthesis",
       "Research Preregistration",
-      "Open Research Methods"
+      "Open Research Methods",
+      "Clinical Research Methods",
+      "Participatory Research",
+      "Comparative Case Studies",
+      "Archival Research Methods",
+      "Digital Research Methods",
+      "Research Translation and Knowledge Mobilization"
     ],
     "core-statistics": [
       "Descriptive Statistics",
@@ -2815,7 +3273,13 @@
       "Military Ethics",
       "Public Administration Ethics",
       "Ethics of Emerging Technologies",
-      "Neuroethics"
+      "Neuroethics",
+      "AI Research Ethics",
+      "Clinical Trial Ethics",
+      "Environmental Research Ethics",
+      "Human Subjects Protection",
+      "Animal Research Ethics",
+      "Ethics of Public Policy"
     ],
     "core-logic": [
       "Formal Logic",
@@ -2840,7 +3304,13 @@
       "Relevance Logic",
       "Probabilistic Logic",
       "Computational Logic",
-      "Argumentation Frameworks"
+      "Argumentation Frameworks",
+      "Computational Argumentation",
+      "Formal Verification",
+      "Automated Deduction",
+      "Proof Theory Applications",
+      "Logic and Knowledge Representation",
+      "Logic of Programs"
     ],
     "core-religious-studies": [
       "Comparative Religion",
@@ -2866,7 +3336,13 @@
       "Religion and Ecology",
       "Religion and Gender",
       "Religion and Migration",
-      "Secularism Studies"
+      "Secularism Studies",
+      "Religion and Education",
+      "Religion and Conflict",
+      "Religion and Human Rights",
+      "Religion and Economics",
+      "Religion and Popular Culture",
+      "Religion and Digital Media"
     ],
     "core-theology": [
       "Biblical Studies",
@@ -2892,7 +3368,13 @@
       "Spiritual Theology",
       "Theological Ethics",
       "Practical Ministry Studies",
-      "Theology and Science"
+      "Theology and Science",
+      "Theology of Mission",
+      "Theology and Public Life",
+      "Theology of Ecology",
+      "Theology of Disability",
+      "Theology and Digital Culture",
+      "Theological Anthropology"
     ],
     "core-cultural-studies": [
       "Cultural Theory",
@@ -2916,7 +3398,13 @@
       "Cultural Sustainability",
       "Cultural Diversity and Inclusion",
       "Cultural Representation",
-      "Cultural Institutions"
+      "Cultural Institutions",
+      "Cultural Policy Analysis",
+      "Cultural Heritage Interpretation",
+      "Cultural Industries",
+      "Cultural Diplomacy Studies",
+      "Cultural Globalization",
+      "Cultural Studies of Technology"
     ],
     "core-gender-studies": [
       "Gender Theory",
@@ -2940,7 +3428,13 @@
       "Gender and Family",
       "Gender and Religion",
       "Gender-Based Violence Prevention Studies",
-      "Masculinities and Social Change"
+      "Masculinities and Social Change",
+      "Gender and Employment",
+      "Gender and Public Policy",
+      "Gender and Digital Cultures",
+      "Gender and Climate Justice",
+      "Gender and Human Rights",
+      "Gender and Social Movements"
     ],
     "core-area-studies": [
       "Asian Studies",
@@ -2965,7 +3459,13 @@
       "Maritime Southeast Asian Studies",
       "Mainland Southeast Asian Studies",
       "Global Indigenous Studies",
-      "Borderlands Studies"
+      "Borderlands Studies",
+      "Indian Ocean Studies",
+      "Mediterranean Studies",
+      "Black Studies",
+      "Indigenous Australian Studies",
+      "Circumpolar Studies",
+      "Transpacific Studies"
     ],
     "core-history": [
       "Historical Methods",
@@ -3015,7 +3515,13 @@
       "World History of Medicine",
       "Global Labor History",
       "Global Intellectual History",
-      "Global History of Cities"
+      "Global History of Cities",
+      "World History of Migration",
+      "Global History of Trade",
+      "World History of Religion",
+      "Global History of Empires",
+      "World History of Environment",
+      "Global History of Technology"
     ],
     "core-ancient-history": [
       "Ancient Near Eastern History",
@@ -3037,7 +3543,13 @@
       "Ancient Andean History",
       "Ancient Indian Ocean History",
       "Ancient Mediterranean History",
-      "Ancient Southeast Asian Archaeohistory"
+      "Ancient Southeast Asian Archaeohistory",
+      "Ancient Central Asian History",
+      "Ancient African Trade Networks",
+      "Ancient Southeast Asian Maritime History",
+      "Ancient Pacific History",
+      "Ancient Eurasian Steppe History",
+      "Ancient Urban History"
     ],
     "core-modern-history": [
       "Early Modern History",
@@ -3060,7 +3572,13 @@
       "History of International Institutions",
       "History of Popular Culture",
       "History of Modern Cities",
-      "Digital Contemporary History"
+      "Digital Contemporary History",
+      "History of Modern Education",
+      "History of Public Health",
+      "History of Modern Science",
+      "History of Media and Communication",
+      "History of Global Development",
+      "History of International Law"
     ],
     "core-art-history": [
       "Prehistoric Art",
@@ -3113,7 +3631,13 @@
       "Experimental Printmaking",
       "Conceptual Art Practice",
       "Socially Engaged Art",
-      "Public Sculpture"
+      "Public Sculpture",
+      "Art Installation Practice",
+      "Ceramic Sculpture",
+      "Public Art Practice",
+      "Performance and Live Art",
+      "Textile Sculpture",
+      "Experimental Drawing"
     ],
     "core-visual-arts": [
       "Illustration",
@@ -3138,7 +3662,13 @@
       "Virtual Photography",
       "Documentary Photography",
       "Fine Art Photography",
-      "Visual Anthropology Practice"
+      "Visual Anthropology Practice",
+      "Visual Anthropology",
+      "Editorial Illustration Practice",
+      "Scientific Visualization Art",
+      "Digital Painting",
+      "Interactive Visual Narrative",
+      "Visual Research Methods"
     ],
     "core-graphic-design": [
       "Typography",
@@ -3162,7 +3692,13 @@
       "Accessible Graphic Communication",
       "Exhibition Graphics",
       "Environmental Graphic Design",
-      "Graphic Design for Social Impact"
+      "Graphic Design for Social Impact",
+      "Editorial Illustration Design",
+      "Digital Typography",
+      "Brand Experience Design",
+      "Packaging Systems",
+      "Motion Graphic Identity",
+      "Information Architecture for Visual Communication"
     ],
     "core-industrial-design": [
       "Product Design",
@@ -3186,7 +3722,13 @@
       "Inclusive Product Design",
       "Design for Disassembly",
       "Industrial Design Engineering",
-      "Product Semantics"
+      "Product Semantics",
+      "Wearable Product Design",
+      "Assistive Product Design",
+      "Connected Product Design",
+      "Circular Product Systems",
+      "Product Interaction Design",
+      "Industrial Design for Healthcare"
     ],
     "core-interior-design": [
       "Residential Interior Design",
@@ -3210,7 +3752,13 @@
       "Biophilic Interior Design",
       "Interior Conservation",
       "Hospitality Space Planning",
-      "Interior Visualization"
+      "Interior Visualization",
+      "Interior Environmental Psychology",
+      "Workplace Strategy",
+      "Retail Experience Design",
+      "Hospitality Lighting Design",
+      "Interior Wayfinding",
+      "Healthy Building Interiors"
     ],
     "core-fashion-design": [
       "Fashion Illustration",
@@ -3235,7 +3783,13 @@
       "Fashion Supply Chain",
       "Fashion Product Development",
       "Wearable Technology Design",
-      "Costume History"
+      "Costume History",
+      "Fashion Textile Innovation",
+      "Sustainable Apparel Systems",
+      "Fashion Entrepreneurship",
+      "Fashion Retail Experience",
+      "Fashion Technology Integration",
+      "Adaptive Clothing Design"
     ],
     "core-mathematics-and-formal-sciences": [
       "Algebra",
@@ -4255,7 +4809,13 @@
       "Evolutionary Game Theory",
       "Evolutionary Morphology",
       "Evolutionary Paleobiology",
-      "Human Origins Research"
+      "Human Origins Research",
+      "Evolutionary Developmental Ecology",
+      "Evolutionary Systems Biology",
+      "Evolutionary Immunology",
+      "Evolutionary Cell Biology",
+      "Evolutionary Genomics of Adaptation",
+      "Experimental Phylogenetics"
     ],
     "core-genetics": [
       "Cytogenetics",
