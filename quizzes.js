@@ -68,10 +68,10 @@
     const count=countValue==="all"?questions.length:Math.min(Number(countValue)||10,questions.length);
     questions=questions.slice(0,count);
     if(selectedMode==="flashcards") questions=shuffle(questions);
-    session={mode:selectedMode,questions,index:0,score:0,answered:0,correct:0,wrong:[],responses:[],explanations:$("quizExplanations").checked,explanationTiming:$("quizExplanationTiming").value,timeLeft:Number($("quizTimeLimit").value),lives:3,masteryRound:1,flashRevealed:false,selected:[],matching:{},startedAt:Date.now(),finished:false};
+    session={mode:selectedMode,title:titleOverride||modeNames[selectedMode],questions,index:0,score:0,answered:0,correct:0,wrong:[],responses:[],explanations:$("quizExplanations").checked,explanationTiming:$("quizExplanationTiming").value,timeLeft:Number($("quizTimeLimit").value),lives:3,masteryRound:1,flashRevealed:false,selected:[],matching:{},startedAt:Date.now(),finished:false};
     $("quizHome").classList.add("hidden");$("quizResults").classList.add("hidden");$("quizRunner").classList.remove("hidden");
     $("quizRunnerMode").textContent=modeNames[selectedMode].toUpperCase();
-    $("quizRunnerTitle").textContent=modeNames[selectedMode];
+    $("quizRunnerTitle").textContent=session.title;
     $("quizRunnerTimer").classList.toggle("hidden",!["timed","speed","exam"].includes(selectedMode));
     $("quizRunnerLives").classList.toggle("hidden",selectedMode!=="survival");
     $("quizSubmitAnswer").classList.toggle("hidden",selectedMode==="flashcards");
