@@ -1909,7 +1909,16 @@
       "Stakeholder Management",
       "Project Change Control",
       "Project Benefits Realization",
-      "Project Risk Quantification"
+      "Project Risk Quantification",
+      "Agile Delivery Management",
+      "Hybrid Project Delivery",
+      "Project Portfolio Selection",
+      "Project Governance Frameworks",
+      "Project Assurance",
+      "Project Benefits Management",
+      "Project Stakeholder Engagement",
+      "Project Communications Management",
+      "Project Resource Optimization"
     ],
     "core-public-administration": [
       "Public Organization Management",
@@ -1921,7 +1930,17 @@
       "Public Sector Leadership",
       "Digital Government",
       "Public Program Administration",
-      "Public Sector Performance"
+      "Public Sector Performance",
+      "Public Institutional Design",
+      "Civil Service Systems",
+      "Public Procurement Administration",
+      "Public Revenue Administration",
+      "Public Records Management",
+      "Public Organization Accountability",
+      "Public Ethics and Integrity",
+      "Emergency Public Administration",
+      "Intergovernmental Administration",
+      "Public Innovation"
     ],
     "core-public-policy": [
       "Policy Analysis",
@@ -1933,7 +1952,17 @@
       "Economic Policy",
       "Environmental Policy",
       "Science and Technology Policy",
-      "Evidence-Based Policymaking"
+      "Evidence-Based Policymaking",
+      "Policy Instruments and Design",
+      "Policy Implementation Analysis",
+      "Policy Process Studies",
+      "Regulatory Impact Assessment",
+      "Policy Experimentation",
+      "Behavioral Public Policy",
+      "Policy Communication",
+      "Comparative Public Policy",
+      "Policy Learning and Diffusion",
+      "Policy Foresight"
     ],
     "core-political-science": [
       "Political Theory",
@@ -1945,7 +1974,18 @@
       "Elections and Representation",
       "Political Methodology",
       "Governance Studies",
-      "Federalism and Decentralization"
+      "Federalism and Decentralization",
+      "Political Parties and Party Systems",
+      "Legislatures and Parliaments",
+      "Executive Politics",
+      "Judicial Politics",
+      "Political Ideologies",
+      "Political Participation",
+      "Political Representation",
+      "Authoritarianism and Democratization",
+      "Subnational Politics",
+      "Political Communication",
+      "Political Data Science"
     ],
     "core-international-relations": [
       "International Security",
@@ -1957,7 +1997,17 @@
       "Global Political Theory",
       "Transnational Relations",
       "International Cooperation",
-      "Globalization and World Order"
+      "Globalization and World Order",
+      "International Political Sociology",
+      "International Law and Politics",
+      "Foreign Policy Decision-Making",
+      "International Regimes",
+      "Global Environmental Politics",
+      "International Development Cooperation",
+      "Regional Security Complexes",
+      "Transnational Advocacy",
+      "Global Health Governance",
+      "International Political Theory"
     ],
     "core-diplomacy": [
       "Diplomatic Practice",
@@ -1969,7 +2019,17 @@
       "Consular Affairs",
       "Negotiation and Mediation",
       "Diplomatic History",
-      "Protocol and International Practice"
+      "Protocol and International Practice",
+      "Climate Diplomacy",
+      "Science Diplomacy",
+      "Health Diplomacy",
+      "Cultural Diplomacy",
+      "Track Two Diplomacy",
+      "Digital Negotiation",
+      "Crisis Diplomacy",
+      "Diplomatic Mediation",
+      "Economic Statecraft",
+      "Diplomatic Security"
     ],
     "core-peace-and-conflict-studies": [
       "Conflict Analysis",
@@ -1981,7 +2041,17 @@
       "Nonviolent Action",
       "Post-Conflict Recovery",
       "Peace Education",
-      "Conflict Prevention"
+      "Conflict Prevention",
+      "Civil War Studies",
+      "Peace Operations",
+      "Conflict Early Warning",
+      "Disarmament and Arms Control Studies",
+      "Transitional Justice",
+      "Gender and Peacebuilding",
+      "Climate and Conflict",
+      "Peace Economics",
+      "Indigenous Peacebuilding",
+      "Humanitarian Negotiation"
     ],
     "core-security-studies": [
       "Strategic Studies",
@@ -1993,7 +2063,17 @@
       "Human Security",
       "Regional Security",
       "Terrorism and Political Violence Studies",
-      "Security Governance"
+      "Security Governance",
+      "Critical Security Studies",
+      "Maritime Strategy",
+      "Aviation Security Studies",
+      "Border Security Studies",
+      "Infrastructure Security",
+      "Energy Security",
+      "Environmental Security",
+      "Disaster Security and Resilience",
+      "Space Security Studies",
+      "Security Sector Governance"
     ],
     "core-criminology": [
       "Criminological Theory",
@@ -2005,7 +2085,17 @@
       "Cybercrime Studies",
       "Comparative Criminology",
       "Crime Prevention",
-      "Criminal Behavior Research"
+      "Criminal Behavior Research",
+      "Comparative Crime Studies",
+      "Organized Crime Studies",
+      "White-Collar Crime",
+      "Corporate Crime",
+      "State Crime",
+      "Environmental Crime",
+      "Gender and Crime",
+      "Crime Mapping",
+      "Criminal Careers Research",
+      "Criminology of Technology"
     ],
     "core-criminal-justice": [
       "Police Studies",
@@ -2017,7 +2107,17 @@
       "Forensic Science Studies",
       "Community Justice",
       "Restorative Justice",
-      "Criminal Justice Policy"
+      "Criminal Justice Policy",
+      "Police Administration",
+      "Policing and Society",
+      "Forensic Psychology",
+      "Forensic Anthropology",
+      "Forensic Pathology Studies",
+      "Correctional Rehabilitation",
+      "Probation and Parole",
+      "Victim Services Administration",
+      "Court Administration",
+      "Criminal Justice Data Analysis"
     ],
     "core-legal-studies": [
       "Legal Theory and Jurisprudence",
@@ -2029,7 +2129,19 @@
       "Commercial Law",
       "Evidence and Procedure",
       "Legal Ethics",
-      "Technology and Law"
+      "Technology and Law",
+      "Contract Law",
+      "Tort Law",
+      "Property and Land Law",
+      "Consumer Protection Law",
+      "Competition Law",
+      "Banking and Finance Law",
+      "Health Law",
+      "Education Law",
+      "Sports Law",
+      "Media and Entertainment Law",
+      "Cyberlaw",
+      "Artificial Intelligence Law"
     ],
     "core-constitutional-law": [
       "Constitutional Structures",
@@ -2040,7 +2152,16 @@
       "Federal and Regional Constitutionalism",
       "Constitutional Litigation",
       "Comparative Constitutional Law",
-      "Constitutional History"
+      "Constitutional History",
+      "Constitutional Rights Adjudication",
+      "Emergency Powers Law",
+      "Constitutional Change and Amendment",
+      "Constitutional Democracy",
+      "Constitutional Design",
+      "Constitutional Remedies",
+      "Constitutional Courts",
+      "Comparative Federalism",
+      "Constitutional Governance"
     ],
     "core-international-law": [
       "Public International Law",
@@ -2052,7 +2173,17 @@
       "International Environmental Law",
       "International Trade Law",
       "International Dispute Settlement",
-      "State Responsibility"
+      "State Responsibility",
+      "International Investment Law",
+      "International Economic Law",
+      "International Refugee Law",
+      "International Migration Law",
+      "International Space Law",
+      "International Aviation Law",
+      "International Telecommunications Law",
+      "International Organizations Law",
+      "Transnational Criminal Law",
+      "International Arbitration"
     ],
     "core-human-rights-studies": [
       "Human Rights Theory",
@@ -2064,7 +2195,18 @@
       "Indigenous Peoples' Rights",
       "Human Rights Monitoring",
       "Business and Human Rights",
-      "Human Rights Advocacy"
+      "Human Rights Advocacy",
+      "Freedom of Expression Studies",
+      "Freedom of Religion and Belief",
+      "Right to Education",
+      "Right to Health",
+      "Right to Housing",
+      "Labor and Workers' Rights",
+      "Disability Rights",
+      "Refugee and Migrant Rights",
+      "Digital Rights",
+      "Human Rights and Business",
+      "Human Rights Education"
     ],
     "core-sociology": [
       "Sociological Theory",
@@ -2077,7 +2219,17 @@
       "Economic Sociology",
       "Sociology of Education",
       "Digital Sociology",
-      "Social Research Methods"
+      "Social Research Methods",
+      "Environmental Sociology",
+      "Sociology of Religion",
+      "Sociology of Health and Illness",
+      "Sociology of Work",
+      "Sociology of Law",
+      "Sociology of Culture",
+      "Sociology of Migration",
+      "Sociology of Science",
+      "Sociology of Technology",
+      "Digital Inequality Studies"
     ],
     "core-anthropology": [
       "Cultural Anthropology",
@@ -2089,7 +2241,17 @@
       "Visual Anthropology",
       "Anthropological Theory",
       "Ethnography",
-      "Applied Anthropology"
+      "Applied Anthropology",
+      "Forensic Anthropology",
+      "Environmental Anthropology",
+      "Economic Anthropology",
+      "Political Anthropology",
+      "Anthropology of Religion",
+      "Anthropology of Food",
+      "Anthropology of Development",
+      "Anthropology of Migration",
+      "Digital Anthropology",
+      "Applied Cultural Heritage"
     ],
     "core-archaeology": [
       "Archaeological Theory",
@@ -2101,7 +2263,18 @@
       "Archaeological Science",
       "Archaeological Survey and Excavation",
       "Cultural Heritage Management",
-      "Bioarchaeology"
+      "Bioarchaeology",
+      "Archaeobotany",
+      "Zooarchaeology",
+      "Geoarchaeology",
+      "Experimental Archaeology",
+      "Industrial Archaeology",
+      "Historical Landscape Archaeology",
+      "Archaeological Conservation",
+      "Archaeological Materials Science",
+      "Archaeological Remote Sensing",
+      "Archaeological GIS",
+      "Community Archaeology"
     ],
     "core-psychology": [
       "Biological Psychology",
@@ -2116,7 +2289,20 @@
       "Industrial and Organizational Psychology",
       "Forensic Psychology",
       "Cultural Psychology",
-      "Psychological Assessment"
+      "Psychological Assessment",
+      "Experimental Psychology",
+      "Comparative Psychology",
+      "Evolutionary Psychology",
+      "Environmental Psychology",
+      "Sports Psychology",
+      "Traffic Psychology",
+      "Military Psychology",
+      "Rehabilitation Psychology",
+      "Community Psychology",
+      "Positive Psychology",
+      "Psychopharmacology",
+      "Psychological Neuroscience",
+      "Quantitative Psychology"
     ],
     "core-cognitive-science": [
       "Cognitive Neuroscience",
@@ -2128,7 +2314,18 @@
       "Memory and Learning",
       "Decision Making",
       "Cognitive Modeling",
-      "Embodied and Situated Cognition"
+      "Embodied and Situated Cognition",
+      "Computational Linguistics and Cognition",
+      "Cognitive Anthropology",
+      "Cognitive Development",
+      "Cognitive Ergonomics",
+      "Cognitive Robotics",
+      "Cognitive Modeling and Simulation",
+      "Cognitive Architecture",
+      "Attention Science",
+      "Consciousness Studies",
+      "Cognitive Aging",
+      "Decision Neuroscience"
     ],
     "core-behavioral-science": [
       "Behavioral Economics",
@@ -2139,7 +2336,17 @@
       "Behavior Change Science",
       "Behavioral Public Policy",
       "Judgment and Decision Making",
-      "Behavioral Research Methods"
+      "Behavioral Research Methods",
+      "Behavioral Medicine",
+      "Behavioral Health Science",
+      "Behavioral Genetics",
+      "Behavioral Ecology",
+      "Consumer Behavior Science",
+      "Organizational Behavior Science",
+      "Behavioral Finance",
+      "Behavioral Risk Science",
+      "Behavioral Insights Evaluation",
+      "Social Norms Research"
     ],
     "core-linguistics": [
       "Phonetics",
@@ -2153,7 +2360,20 @@
       "Psycholinguistics",
       "Language Typology",
       "Corpus Linguistics",
-      "Computational Linguistics"
+      "Computational Linguistics",
+      "Acoustic Phonetics",
+      "Articulatory Phonetics",
+      "Laboratory Phonology",
+      "Morphosyntax",
+      "Lexicology",
+      "Lexicography",
+      "Historical Sociolinguistics",
+      "Language Documentation",
+      "Language Revitalization",
+      "Forensic Linguistics",
+      "Neurolinguistics",
+      "Sign Linguistics",
+      "Corpus-Based Linguistics"
     ],
     "core-applied-linguistics": [
       "Second Language Acquisition",
@@ -2165,7 +2385,17 @@
       "Language Policy and Planning",
       "English for Specific Purposes",
       "Discourse Analysis",
-      "Applied Phonetics"
+      "Applied Phonetics",
+      "Computer-Assisted Language Learning",
+      "English Language Teaching",
+      "Language for Academic Purposes",
+      "Heritage Language Education",
+      "Language Curriculum Development",
+      "Language Program Evaluation",
+      "Intercultural Pragmatics",
+      "Language Testing and Evaluation",
+      "Terminology Studies",
+      "Community Interpreting"
     ],
     "core-literature": [
       "Literary Theory",
@@ -2178,7 +2408,19 @@
       "Children's Literature",
       "Genre Studies",
       "Literature and Society",
-      "Digital Literature"
+      "Digital Literature",
+      "American Literature",
+      "British Literature",
+      "African Literature",
+      "Asian Literature",
+      "Southeast Asian Literature",
+      "Philippine Literature",
+      "Latin American Literature",
+      "Postcolonial Literary Studies",
+      "Ecocriticism",
+      "Gender and Literature",
+      "Literature and Medicine",
+      "Literature and Technology"
     ],
     "core-comparative-literature": [
       "Comparative Literary Theory",
@@ -2188,7 +2430,15 @@
       "Translation and Literary Transfer",
       "Intermedial Studies",
       "Transnational Literature",
-      "Comparative Genre Studies"
+      "Comparative Genre Studies",
+      "Comparative World Literature",
+      "Comparative Mythology and Literature",
+      "Comparative Drama",
+      "Comparative Narrative Studies",
+      "Literature Across Languages",
+      "Postcolonial Comparative Studies",
+      "Comparative Literary Historiography",
+      "Comparative Cultural Texts"
     ],
     "core-creative-writing": [
       "Fiction Writing",
@@ -2200,7 +2450,17 @@
       "Writing for Digital Media",
       "Narrative Craft",
       "Editing and Revision",
-      "Writing Workshop Practice"
+      "Writing Workshop Practice",
+      "Memoir Writing",
+      "Travel Writing",
+      "Science Writing",
+      "Popular Science Writing",
+      "Writing for Games",
+      "Podcast and Audio Scriptwriting",
+      "Graphic Narrative Writing",
+      "Documentary Scriptwriting",
+      "Genre Fiction Writing",
+      "Literary Translation Practice"
     ],
     "core-communication-studies": [
       "Interpersonal Communication",
@@ -2213,7 +2473,17 @@
       "Science Communication",
       "Digital Communication",
       "Communication Theory",
-      "Communication Research Methods"
+      "Communication Research Methods",
+      "Mass Communication",
+      "Communication and Technology",
+      "Environmental Communication",
+      "Risk and Crisis Communication",
+      "Intergroup Communication",
+      "Family Communication",
+      "Nonverbal Communication",
+      "Health Risk Communication",
+      "Organizational Discourse",
+      "Communication Policy"
     ],
     "core-journalism": [
       "News Reporting",
@@ -2226,7 +2496,17 @@
       "Science and Environmental Journalism",
       "Digital Journalism",
       "Journalism Ethics and Law",
-      "News Editing"
+      "News Editing",
+      "Political Reporting",
+      "Business and Financial Journalism",
+      "Court Reporting",
+      "Health Journalism",
+      "Environmental Reporting",
+      "War and Conflict Reporting",
+      "Solutions Journalism",
+      "Community Journalism",
+      "Newsroom Management",
+      "Fact-Checking and Verification"
     ],
     "core-media-studies": [
       "Media Theory",
@@ -2238,7 +2518,18 @@
       "Political Economy of Media",
       "Platform Studies",
       "Media Literacy",
-      "Global Media"
+      "Global Media",
+      "Television Studies",
+      "Radio Studies",
+      "Print Media Studies",
+      "Social Media Studies",
+      "Video Platform Studies",
+      "Media Archaeology",
+      "Fan Studies",
+      "Celebrity Studies",
+      "Advertising and Promotional Culture",
+      "Media and Gender",
+      "Media and Children"
     ],
     "core-film-studies": [
       "Film History",
@@ -2250,7 +2541,17 @@
       "Film Production Studies",
       "Cinematography Studies",
       "Screen Cultures",
-      "Film Preservation"
+      "Film Preservation",
+      "Animation Studies",
+      "Experimental Cinema",
+      "Documentary Film Theory",
+      "Film Sound Studies",
+      "Film Genre History",
+      "Film Exhibition and Distribution",
+      "Cinema and National Identity",
+      "Film and Philosophy",
+      "Film Industries",
+      "Film Restoration"
     ],
     "core-library-and-information-science": [
       "Information Organization",
@@ -2262,7 +2563,19 @@
       "Archives and Records Management",
       "Library Management",
       "Information Literacy",
-      "Information Policy"
+      "Information Policy",
+      "Academic Librarianship",
+      "Public Librarianship",
+      "School Librarianship",
+      "Special Libraries",
+      "Medical Librarianship",
+      "Legal Information Services",
+      "Digital Preservation",
+      "Research Data Management",
+      "Scholarly Communication Systems",
+      "Information Behavior",
+      "Information Architecture",
+      "Records Appraisal"
     ],
     "core-education-studies": [
       "Foundations of Education",
@@ -2274,7 +2587,17 @@
       "Inclusive Education",
       "Lifelong Learning",
       "Teacher Education",
-      "Community Education"
+      "Community Education",
+      "Early Childhood Education Studies",
+      "Primary Education Studies",
+      "Secondary Education Studies",
+      "Higher Education Studies",
+      "Vocational Education Studies",
+      "Adult Education",
+      "Environmental Education",
+      "Multicultural Education",
+      "Global Education",
+      "Education and Social Change"
     ],
     "core-curriculum-and-instruction": [
       "Curriculum Theory",
@@ -2286,7 +2609,18 @@
       "Classroom Assessment",
       "Instructional Supervision",
       "Curriculum Evaluation",
-      "Culturally Responsive Teaching"
+      "Culturally Responsive Teaching",
+      "Literacy Instruction",
+      "Mathematics Education",
+      "Science Education",
+      "Social Studies Education",
+      "Language Arts Education",
+      "Arts Education",
+      "Physical Education Pedagogy",
+      "Vocational Instruction",
+      "Differentiated Instruction",
+      "Universal Design for Learning",
+      "Inquiry-Based Learning"
     ],
     "core-educational-psychology": [
       "Learning Theories",
@@ -2297,7 +2631,17 @@
       "Classroom Behavior",
       "Educational Measurement",
       "Learning Difficulties",
-      "Metacognition and Self-Regulated Learning"
+      "Metacognition and Self-Regulated Learning",
+      "Motivation Theory in Education",
+      "Self-Regulated Learning",
+      "Learning and Memory",
+      "Cognitive Load in Learning",
+      "Adolescent Development and Education",
+      "Child Development and Education",
+      "Classroom Social Dynamics",
+      "Teacher Psychology",
+      "Academic Emotions",
+      "Educational Neuroscience"
     ],
     "core-special-education": [
       "Inclusive Education Practice",
@@ -2309,7 +2653,17 @@
       "Assistive Technology",
       "Behavioral Support",
       "Gifted Education",
-      "Special Education Assessment"
+      "Special Education Assessment",
+      "Deaf Education",
+      "Blind and Low-Vision Education",
+      "Deafblind Education",
+      "Speech and Language Support",
+      "Multiple Disabilities Education",
+      "Emotional and Behavioral Support",
+      "Transition Education",
+      "Early Intervention",
+      "Individualized Education Planning",
+      "Universal Design and Accessibility"
     ],
     "core-educational-technology": [
       "Learning Management Systems",
@@ -2321,7 +2675,17 @@
       "Educational Software Design",
       "Virtual Learning Environments",
       "AI in Education",
-      "Digital Citizenship"
+      "Digital Citizenship",
+      "Instructional Technology",
+      "Open Educational Resources",
+      "Massive Open Online Courses",
+      "Digital Assessment Tools",
+      "Educational Game Design",
+      "Simulation-Based Learning",
+      "Virtual and Augmented Reality Learning",
+      "Learning Experience Design",
+      "Online Teaching Practice",
+      "Educational Data Privacy"
     ],
     "core-assessment-and-measurement": [
       "Educational Assessment",
@@ -2333,7 +2697,18 @@
       "Measurement Theory",
       "Statistical Assessment",
       "Assessment for Learning",
-      "Large-Scale Educational Assessment"
+      "Large-Scale Educational Assessment",
+      "Formative Assessment",
+      "Summative Assessment",
+      "Diagnostic Assessment",
+      "Authentic Assessment",
+      "Portfolio Assessment",
+      "Rubric Design",
+      "Item Response Theory",
+      "Classical Test Theory",
+      "Standard Setting",
+      "Educational Data Mining",
+      "Assessment Validity and Fairness"
     ],
     "core-research-methods": [
       "Research Design",
@@ -2346,7 +2721,19 @@
       "Ethics in Research",
       "Systematic Reviews",
       "Research Data Management",
-      "Reproducibility and Open Science"
+      "Reproducibility and Open Science",
+      "Longitudinal Research",
+      "Cross-Sectional Research",
+      "Ethnographic Research",
+      "Grounded Theory",
+      "Phenomenology",
+      "Narrative Inquiry",
+      "Participatory Action Research",
+      "Delphi Method",
+      "Meta-Analysis",
+      "Evidence Synthesis",
+      "Research Preregistration",
+      "Open Research Methods"
     ],
     "core-statistics": [
       "Descriptive Statistics",
