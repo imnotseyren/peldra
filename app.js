@@ -349,118 +349,141 @@ async function loadCatalog() {
 
 function renderCatalog(searchTerm = "") {
   const container = $("catalogContainer");
-
   if (!container) return;
 
-  const search = searchTerm.toLowerCase();
+  const search = String(searchTerm || "").trim().toLowerCase();
+  const matches = value => String(value || "").toLowerCase().includes(search);
 
   const filtered = catalogData.map(core => {
+    const coreMatch = !search || matches(core.coreSubject);
     const subjects = (core.subjects || []).map(subject => {
-      const matchingTopics = (subject.coreTopics || [])
-        .map(coreTopic => {
-          const topics = (coreTopic.topics || []).filter(topic => {
-            const lessonMatch = (topic.lessons || []).some(lesson =>
-              (lesson.title || "").toLowerCase().includes(search) ||
-              (lesson.description || "").toLowerCase().includes(search)
-            );
-
-            return !search ||
-              (topic.name || "").toLowerCase().includes(search) ||
-              lessonMatch;
-          });
-
-          return {
-            ...coreTopic,
-            topics: topics.filter(topic =>
-              !search ||
-              (coreTopic.name || "").toLowerCase().includes(search) ||
-              (topic.name || "").toLowerCase().includes(search)
+      const subjectMatch = !search || matches(subject.name);
+      const coreTopics = (subject.coreTopics || []).map(coreTopic => {
+        const groupMatch = !search || matches(coreTopic.name);
+        const topics = (coreTopic.topics || []).map(topic => {
+          const topicMatch = !search || matches(topic.name);
+          const lessons = (topic.lessons || []).filter(lesson =>
+            !search || coreMatch || subjectMatch || groupMatch || topicMatch ||
+            matches(lesson.title) || matches(lesson.description) ||
+            (lesson.objectives || []).some(matches) ||
+            (lesson.sections || []).some(section =>
+              matches(section.heading) || matches(section.content)
             )
-          };
-        })
-        .filter(item => item.topics.length);
-
-      return {
-        ...subject,
-        coreTopics: matchingTopics,
-        matchesSubject: (subject.name || "")
-          .toLowerCase().includes(search)
-      };
-    }).filter(subject =>
-      !search ||
-      subject.matchesSubject ||
-      subject.coreTopics.length
-    );
-
+          );
+          return { ...topic, lessons };
+        }).filter(topic => topic.lessons.length);
+        return { ...coreTopic, topics };
+      }).filter(group => group.topics.length);
+      return { ...subject, coreTopics };
+    }).filter(subject => subject.coreTopics.length);
     return { ...core, subjects };
-  }).filter(core =>
-    !search ||
-    (core.coreSubject || "").toLowerCase().includes(search) ||
-    core.subjects.length
-  );
+  }).filter(core => core.subjects.length);
 
   if (!filtered.length) {
-    container.innerHTML =
-      '<p class="empty-state">No matching catalog entries found.</p>';
+    container.innerHTML = '<p class="empty-state">No matching catalog entries found. Try another keyword.</p>';
     return;
   }
 
-  container.innerHTML = filtered.map((core, index) => `
-    <div class="catalog-group">
-      <button class="catalog-toggle" data-catalog-toggle="${index}">
-        ${escapeHTML(core.coreSubject)} <span>＋</span>
-      </button>
-      <div class="catalog-children hidden" id="catalog-group-${index}">
-        ${core.subjects.map(subject => `
-          <div class="catalog-subject">
-            <strong>${escapeHTML(subject.name)}</strong>
-            ${subject.coreTopics.map(coreTopic => `
-              <div class="catalog-topic">
-                <small>Core Topic: ${escapeHTML(coreTopic.name)}</small>
-                ${coreTopic.topics.map(topic => `
-                  <div class="catalog-topic">
-                    <small>Topic: ${escapeHTML(topic.name)}</small>
-                    ${(topic.lessons || []).map(lesson => `
-                      <div class="lesson-row">
-                        <span>Lesson: ${escapeHTML(lesson.title)}</span>
-                        <button class="small-button" data-lesson="${escapeHTML(lesson.title)}">Mark complete</button>
+  const countLessons = core => (core.subjects || []).reduce((total, subject) =>
+    total + (subject.coreTopics || []).reduce((subtotal, group) =>
+      subtotal + (group.topics || []).reduce((topicTotal, topic) =>
+        topicTotal + (topic.lessons || []).length, 0), 0), 0);
+
+  container.innerHTML = filtered.map((core, coreIndex) => {
+    const totalLessons = countLessons(core);
+    return `
+      <section class="catalog-group">
+        <button class="catalog-toggle" type="button" data-catalog-toggle="${coreIndex}" aria-expanded="false">
+          <span class="catalog-toggle-title">${escapeHTML(core.coreSubject)}</span>
+          <span class="catalog-count">${totalLessons} lessons</span>
+          <span class="catalog-chevron" aria-hidden="true">＋</span>
+        </button>
+        <div class="catalog-children hidden" id="catalog-group-${coreIndex}">
+          ${core.subjects.map(subject => `
+            <section class="catalog-subject">
+              <h3>${escapeHTML(subject.name)}</h3>
+              ${subject.coreTopics.map(group => `
+                <section class="catalog-core-topic">
+                  <h4>Core Topic · ${escapeHTML(group.name)}</h4>
+                  ${group.topics.map(topic => `
+                    <section class="catalog-topic-card">
+                      <h5>Topic · ${escapeHTML(topic.name)}</h5>
+                      <div class="catalog-lesson-list">
+                        ${(topic.lessons || []).map(lesson => {
+                          const completed = appData.completedLessons.includes(lesson.id || lesson.title);
+                          return `
+                            <article class="catalog-lesson-card">
+                              <div class="catalog-lesson-heading">
+                                <div>
+                                  <span class="catalog-level-label">LESSON</span>
+                                  <h6>${escapeHTML(lesson.title)}</h6>
+                                  <p>${escapeHTML(lesson.description || "")}</p>
+                                </div>
+                                <button class="small-button catalog-complete-button" type="button"
+                                  data-lesson-id="${escapeHTML(lesson.id || lesson.title)}"
+                                  data-lesson-title="${escapeHTML(lesson.title)}"
+                                  ${completed ? "disabled" : ""}>${completed ? "Completed" : "Mark complete"}</button>
+                              </div>
+                              ${(lesson.objectives || []).length ? `
+                                <div class="catalog-detail-block">
+                                  <strong>Learning objectives</strong>
+                                  <ul>${lesson.objectives.map(item => `<li>${escapeHTML(item)}</li>`).join("")}</ul>
+                                </div>` : ""}
+                              ${(lesson.sections || []).map(section => `
+                                <details class="catalog-lesson-section">
+                                  <summary>${escapeHTML(section.heading)}</summary>
+                                  <p>${escapeHTML(section.content)}</p>
+                                </details>
+                              `).join("")}
+                              ${lesson.example ? `
+                                <details class="catalog-lesson-section">
+                                  <summary>Guided example</summary>
+                                  <p>${escapeHTML(lesson.example)}</p>
+                                </details>` : ""}
+                              ${(lesson.practice || []).length ? `
+                                <details class="catalog-lesson-section">
+                                  <summary>Practice activities</summary>
+                                  <ol>${lesson.practice.map(item => `<li>${escapeHTML(item)}</li>`).join("")}</ol>
+                                </details>` : ""}
+                            </article>
+                          `;
+                        }).join("")}
                       </div>
-                    `).join("")}
-                  </div>
-                `).join("")}
-              </div>
-            `).join("")}
-          </div>
-        `).join("")}
-      </div>
-    </div>
-  `).join("");
+                    </section>
+                  `).join("")}
+                </section>
+              `).join("")}
+            </section>
+          `).join("")}
+        </div>
+      </section>
+    `;
+  }).join("");
 
-  container.querySelectorAll("[data-catalog-toggle]")
-    .forEach(button => {
-      button.addEventListener("click", () => {
-        const target = $("catalog-group-" +
-          button.dataset.catalogToggle);
-
-        target.classList.toggle("hidden");
-      });
+  container.querySelectorAll("[data-catalog-toggle]").forEach(button => {
+    button.addEventListener("click", () => {
+      const target = $("catalog-group-" + button.dataset.catalogToggle);
+      const isOpening = target.classList.contains("hidden");
+      target.classList.toggle("hidden");
+      button.setAttribute("aria-expanded", String(isOpening));
+      const icon = button.querySelector(".catalog-chevron");
+      if (icon) icon.textContent = isOpening ? "−" : "＋";
     });
+  });
 
-  container.querySelectorAll("[data-lesson]")
-    .forEach(button => {
-      button.addEventListener("click", () => {
-        const title = button.dataset.lesson;
-
-        if (!appData.completedLessons.includes(title)) {
-          appData.completedLessons.push(title);
-          recordActivity("Completed lesson: " + title);
-        }
-
-        button.textContent = "Completed";
-        button.disabled = true;
-        updateStatistics();
-      });
+  container.querySelectorAll("[data-lesson-id]").forEach(button => {
+    button.addEventListener("click", () => {
+      const lessonId = button.dataset.lessonId;
+      const title = button.dataset.lessonTitle;
+      if (!appData.completedLessons.includes(lessonId)) {
+        appData.completedLessons.push(lessonId);
+        recordActivity("Completed lesson: " + title);
+      }
+      button.textContent = "Completed";
+      button.disabled = true;
+      updateStatistics();
     });
+  });
 }
 
 $("catalogSearch").addEventListener("input", event => {
