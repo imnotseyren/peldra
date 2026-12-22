@@ -1,8 +1,10 @@
-const STORAGE_KEY = "peldra_data_v1";
-const ACCOUNT_KEY = "peldra_accounts_v1";
-const SESSION_KEY = "peldra_session_v1";
 
-let appData = {
+/* =========================================
+   PELDRA — TEMPORARY TESTING VERSION
+   No permanent browser storage.
+========================================= */
+
+const appData = {
   documents: [],
   notes: [],
   activities: [],
@@ -11,12 +13,15 @@ let appData = {
   user: null
 };
 
+let temporaryAccounts = [];
 let catalogData = [];
 let isRegistering = false;
 let editingDocumentId = null;
 let quizIndex = 0;
 let quizScore = 0;
 let quizAnswered = false;
+
+const $ = id => document.getElementById(id);
 
 const sampleQuestions = [
   {
@@ -39,10 +44,9 @@ const sampleQuestions = [
   }
 ];
 
-const $ = id => document.getElementById(id);
-
 function createId() {
-  return Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
+  return Date.now().toString(36) +
+    Math.random().toString(36).slice(2, 8);
 }
 
 function escapeHTML(value = "") {
@@ -55,29 +59,32 @@ function escapeHTML(value = "") {
   })[char]);
 }
 
+/* =========================================
+   TEMPORARY TESTING STORAGE
+========================================= */
+
+// Data exists only in JavaScript memory.
+// Refreshing or closing the page clears it.
+
 function loadData() {
-  try {
-    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
-    if (saved) appData = { ...appData, ...saved };
-  } catch (error) {
-    console.warn("Could not load saved PELDRA data.");
-  }
+  appData.documents = [];
+  appData.notes = [];
+  appData.activities = [];
+  appData.quizAttempts = [];
+  appData.completedLessons = [];
+  appData.user = null;
 }
 
 function saveData() {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(appData));
+  // Intentionally disabled during testing.
 }
 
 function getAccounts() {
-  try {
-    return JSON.parse(localStorage.getItem(ACCOUNT_KEY)) || [];
-  } catch {
-    return [];
-  }
+  return temporaryAccounts;
 }
 
 function saveAccounts(accounts) {
-  localStorage.setItem(ACCOUNT_KEY, JSON.stringify(accounts));
+  temporaryAccounts = accounts;
 }
 
 function recordActivity(message) {
@@ -88,7 +95,7 @@ function recordActivity(message) {
   });
 
   appData.activities = appData.activities.slice(0, 50);
-  saveData();
+
   renderActivity();
 }
 
@@ -100,7 +107,9 @@ function formatDate(date) {
   });
 }
 
-/* INTRO AND AUTHENTICATION */
+/* =========================================
+   INTRO AND AUTHENTICATION
+========================================= */
 
 function showAuthentication() {
   $("intro").classList.add("hidden");
@@ -115,21 +124,35 @@ function showAuthentication() {
 function setAuthMode(registering) {
   isRegistering = registering;
 
-  $("authTitle").textContent = registering ? "Create your account." : "Welcome back.";
+  $("authTitle").textContent = registering
+    ? "Create your account."
+    : "Welcome back.";
+
   $("authDescription").textContent = registering
-    ? "Create a local prototype account to get started."
+    ? "Create a temporary testing account."
     : "Sign in to continue your learning journey.";
 
   $("nameField").classList.toggle("hidden", !registering);
   $("authName").required = registering;
 
-  $("authSubmit").textContent = registering ? "Create account" : "Sign in";
+  $("termsAgreement").classList.toggle("hidden", !registering);
+  $("acceptTerms").required = registering;
+  $("acceptTerms").checked = false;
+
+  $("authSubmit").textContent = registering
+    ? "Create account"
+    : "Sign in";
+
   $("authSwitchText").textContent = registering
     ? "Already have an account?"
     : "New to PELDRA?";
 
-  $("authSwitch").textContent = registering ? "Sign in" : "Create account";
+  $("authSwitch").textContent = registering
+    ? "Sign in"
+    : "Create account";
+
   $("authMessage").textContent = "";
+  $("googleMessage").textContent = "";
 }
 
 $("authSwitch").addEventListener("click", () => {
@@ -145,48 +168,44 @@ $("authForm").addEventListener("submit", event => {
 
   if (isRegistering) {
     if (!name) {
-      $("authMessage").textContent = "Please enter your display name.";
+      $("authMessage").textContent =
+        "Please enter your display name.";
       return;
     }
 
-    const accounts = getAccounts();
-
-    if (accounts.some(account => account.email === email)) {
-      $("authMessage").textContent = "An account with this email already exists.";
+    if (!$("acceptTerms").checked) {
+      $("authMessage").textContent =
+        "Please accept the Terms and Conditions first.";
       return;
     }
 
-    accounts.push({
+    if (temporaryAccounts.some(account => account.email === email)) {
+      $("authMessage").textContent =
+        "This temporary account already exists in this session.";
+      return;
+    }
+
+    temporaryAccounts.push({
       id: createId(),
       name,
       email,
       password
     });
 
-    saveAccounts(accounts);
+    appData.user = { name, email };
 
-    appData = {
-      documents: [],
-      notes: [],
-      activities: [],
-      quizAttempts: [],
-      completedLessons: [],
-      user: { name, email }
-    };
-
-    saveData();
-    localStorage.setItem(SESSION_KEY, email);
     showApplication();
-    recordActivity("Created a PELDRA account.");
+    recordActivity("Created a temporary PELDRA account.");
     return;
   }
 
-  const account = getAccounts().find(item =>
+  const account = temporaryAccounts.find(item =>
     item.email === email && item.password === password
   );
 
   if (!account) {
-    $("authMessage").textContent = "Incorrect email or password.";
+    $("authMessage").textContent =
+      "Incorrect email or password, or no temporary account exists.";
     return;
   }
 
@@ -195,10 +214,29 @@ $("authForm").addEventListener("submit", event => {
     email: account.email
   };
 
-  saveData();
-  localStorage.setItem(SESSION_KEY, email);
   showApplication();
   recordActivity("Signed in to PELDRA.");
+});
+
+/* GOOGLE SIGN-IN */
+
+$("googleSignIn").addEventListener("click", () => {
+  $("googleMessage").textContent =
+    "Google sign-in is not connected yet. OAuth setup is required before this feature can work.";
+});
+
+/* TERMS LINKS */
+
+document.querySelectorAll("[data-open-terms]").forEach(button => {
+  button.addEventListener("click", () => {
+    if (!$("appShell").classList.contains("hidden")) {
+      showPage("terms");
+    } else {
+      $("authScreen").classList.add("hidden");
+      $("appShell").classList.remove("hidden");
+      showPage("terms");
+    }
+  });
 });
 
 function showApplication() {
@@ -220,17 +258,18 @@ function showApplication() {
 }
 
 $("logoutButton").addEventListener("click", () => {
-  localStorage.removeItem(SESSION_KEY);
   appData.user = null;
-  saveData();
 
   $("appShell").classList.add("hidden");
   $("authScreen").classList.remove("hidden");
+
   $("authForm").reset();
   setAuthMode(false);
 });
 
-/* NAVIGATION */
+/* =========================================
+   NAVIGATION
+========================================= */
 
 function showPage(pageName) {
   document.querySelectorAll(".page").forEach(page => {
@@ -238,7 +277,10 @@ function showPage(pageName) {
   });
 
   document.querySelectorAll(".nav-link").forEach(link => {
-    link.classList.toggle("active", link.dataset.page === pageName);
+    link.classList.toggle(
+      "active",
+      link.dataset.page === pageName
+    );
   });
 
   const target = $("page-" + pageName);
@@ -254,10 +296,12 @@ function showPage(pageName) {
     quizzes: "Quizzes",
     progress: "My Progress",
     notes: "My Notes",
-    about: "About PELDRA"
+    about: "About PELDRA",
+    terms: "Terms and Conditions"
   };
 
-  $("currentPageLabel").textContent = labels[pageName] || pageName;
+  $("currentPageLabel").textContent =
+    labels[pageName] || pageName;
 
   $("sidebar").classList.remove("open");
 
@@ -266,18 +310,24 @@ function showPage(pageName) {
 }
 
 document.querySelectorAll(".nav-link").forEach(button => {
-  button.addEventListener("click", () => showPage(button.dataset.page));
+  button.addEventListener("click", () => {
+    showPage(button.dataset.page);
+  });
 });
 
 document.querySelectorAll("[data-go]").forEach(button => {
-  button.addEventListener("click", () => showPage(button.dataset.go));
+  button.addEventListener("click", () => {
+    showPage(button.dataset.go);
+  });
 });
 
 $("menuButton").addEventListener("click", () => {
   $("sidebar").classList.toggle("open");
 });
 
-/* CATALOG — SYSTEM 001 */
+/* =========================================
+   SYSTEM 001 — CATALOG
+========================================= */
 
 async function loadCatalog() {
   try {
@@ -288,6 +338,7 @@ async function loadCatalog() {
     }
 
     const data = await response.json();
+
     catalogData = data.catalog || [];
     renderCatalog();
   } catch (error) {
@@ -298,40 +349,42 @@ async function loadCatalog() {
 
 function renderCatalog(searchTerm = "") {
   const container = $("catalogContainer");
+
   if (!container) return;
 
   const search = searchTerm.toLowerCase();
 
   const filtered = catalogData.map(core => {
     const subjects = (core.subjects || []).map(subject => {
-      const matchingTopics = (subject.coreTopics || []).map(coreTopic => {
-        const topics = (coreTopic.topics || []).filter(topic => {
-          const lessonMatch = (topic.lessons || []).some(lesson =>
-            lesson.title.toLowerCase().includes(search) ||
-            lesson.description.toLowerCase().includes(search)
-          );
+      const matchingTopics = (subject.coreTopics || [])
+        .map(coreTopic => {
+          const topics = (coreTopic.topics || []).filter(topic => {
+            const lessonMatch = (topic.lessons || []).some(lesson =>
+              (lesson.title || "").toLowerCase().includes(search) ||
+              (lesson.description || "").toLowerCase().includes(search)
+            );
 
-          return !search ||
-            topic.name.toLowerCase().includes(search) ||
-            lessonMatch;
-        });
+            return !search ||
+              (topic.name || "").toLowerCase().includes(search) ||
+              lessonMatch;
+          });
 
-        return {
-          ...coreTopic,
-          topics: topics.filter(topic =>
-            !search ||
-            coreTopic.name.toLowerCase().includes(search) ||
-            topic.name.toLowerCase().includes(search)
-          )
-        };
-      }).filter(item => item.topics.length);
-
-      const matchesSubject = subject.name.toLowerCase().includes(search);
+          return {
+            ...coreTopic,
+            topics: topics.filter(topic =>
+              !search ||
+              (coreTopic.name || "").toLowerCase().includes(search) ||
+              (topic.name || "").toLowerCase().includes(search)
+            )
+          };
+        })
+        .filter(item => item.topics.length);
 
       return {
         ...subject,
         coreTopics: matchingTopics,
-        matchesSubject
+        matchesSubject: (subject.name || "")
+          .toLowerCase().includes(search)
       };
     }).filter(subject =>
       !search ||
@@ -342,12 +395,13 @@ function renderCatalog(searchTerm = "") {
     return { ...core, subjects };
   }).filter(core =>
     !search ||
-    core.coreSubject.toLowerCase().includes(search) ||
+    (core.coreSubject || "").toLowerCase().includes(search) ||
     core.subjects.length
   );
 
   if (!filtered.length) {
-    container.innerHTML = '<p class="empty-state">No matching catalog entries found.</p>';
+    container.innerHTML =
+      '<p class="empty-state">No matching catalog entries found.</p>';
     return;
   }
 
@@ -382,35 +436,40 @@ function renderCatalog(searchTerm = "") {
     </div>
   `).join("");
 
-  container.querySelectorAll("[data-catalog-toggle]").forEach(button => {
-    button.addEventListener("click", () => {
-      const target = $("catalog-group-" + button.dataset.catalogToggle);
-      target.classList.toggle("hidden");
+  container.querySelectorAll("[data-catalog-toggle]")
+    .forEach(button => {
+      button.addEventListener("click", () => {
+        const target = $("catalog-group-" +
+          button.dataset.catalogToggle);
+
+        target.classList.toggle("hidden");
+      });
     });
-  });
 
-  container.querySelectorAll("[data-lesson]").forEach(button => {
-    button.addEventListener("click", () => {
-      const title = button.dataset.lesson;
+  container.querySelectorAll("[data-lesson]")
+    .forEach(button => {
+      button.addEventListener("click", () => {
+        const title = button.dataset.lesson;
 
-      if (!appData.completedLessons.includes(title)) {
-        appData.completedLessons.push(title);
-        saveData();
-        recordActivity("Completed lesson: " + title);
-      }
+        if (!appData.completedLessons.includes(title)) {
+          appData.completedLessons.push(title);
+          recordActivity("Completed lesson: " + title);
+        }
 
-      button.textContent = "Completed";
-      button.disabled = true;
-      updateStatistics();
+        button.textContent = "Completed";
+        button.disabled = true;
+        updateStatistics();
+      });
     });
-  });
 }
 
 $("catalogSearch").addEventListener("input", event => {
   renderCatalog(event.target.value);
 });
 
-/* DOCUMENTS — SYSTEM 002 FOUNDATION */
+/* =========================================
+   SYSTEM 002 — DOCUMENTS
+========================================= */
 
 function renderDocuments(searchTerm = "") {
   const container = $("documentsList");
@@ -422,7 +481,8 @@ function renderDocuments(searchTerm = "") {
   );
 
   if (!documents.length) {
-    container.innerHTML = '<p class="empty-state">No documents yet. Create your first document.</p>';
+    container.innerHTML =
+      '<p class="empty-state">No documents yet. Create your first document.</p>';
     return;
   }
 
@@ -438,13 +498,19 @@ function renderDocuments(searchTerm = "") {
     </article>
   `).join("");
 
-  container.querySelectorAll("[data-edit-document]").forEach(button => {
-    button.addEventListener("click", () => editDocument(button.dataset.editDocument));
-  });
+  container.querySelectorAll("[data-edit-document]")
+    .forEach(button => {
+      button.addEventListener("click", () => {
+        editDocument(button.dataset.editDocument);
+      });
+    });
 
-  container.querySelectorAll("[data-delete-document]").forEach(button => {
-    button.addEventListener("click", () => deleteDocument(button.dataset.deleteDocument));
-  });
+  container.querySelectorAll("[data-delete-document]")
+    .forEach(button => {
+      button.addEventListener("click", () => {
+        deleteDocument(button.dataset.deleteDocument);
+      });
+    });
 }
 
 function openDocumentEditor(document = null) {
@@ -452,11 +518,14 @@ function openDocumentEditor(document = null) {
 
   $("documentTitle").value = document?.title || "";
   $("documentContent").value = document?.content || "";
+
   $("documentEditor").classList.remove("hidden");
   $("documentTitle").focus();
 }
 
-$("newDocument").addEventListener("click", () => openDocumentEditor());
+$("newDocument").addEventListener("click", () => {
+  openDocumentEditor();
+});
 
 $("cancelDocument").addEventListener("click", () => {
   $("documentEditor").classList.add("hidden");
@@ -473,7 +542,9 @@ $("saveDocument").addEventListener("click", () => {
   }
 
   if (editingDocumentId) {
-    const document = appData.documents.find(item => item.id === editingDocumentId);
+    const document = appData.documents.find(item =>
+      item.id === editingDocumentId
+    );
 
     if (document) {
       document.title = title;
@@ -492,24 +563,32 @@ $("saveDocument").addEventListener("click", () => {
     recordActivity("Created document: " + title);
   }
 
-  saveData();
   renderDocuments();
   updateStatistics();
+
   $("documentEditor").classList.add("hidden");
   editingDocumentId = null;
 });
 
 function editDocument(id) {
-  const document = appData.documents.find(item => item.id === id);
+  const document = appData.documents.find(item =>
+    item.id === id
+  );
+
   if (document) openDocumentEditor(document);
 }
 
 function deleteDocument(id) {
-  const document = appData.documents.find(item => item.id === id);
+  const document = appData.documents.find(item =>
+    item.id === id
+  );
+
   if (!document || !confirm("Delete this document?")) return;
 
-  appData.documents = appData.documents.filter(item => item.id !== id);
-  saveData();
+  appData.documents = appData.documents.filter(item =>
+    item.id !== id
+  );
+
   renderDocuments();
   updateStatistics();
 }
@@ -518,7 +597,9 @@ $("documentSearch").addEventListener("input", event => {
   renderDocuments(event.target.value);
 });
 
-/* QUIZZES — SYSTEM 003 FOUNDATION */
+/* =========================================
+   SYSTEM 003 — QUIZZES
+========================================= */
 
 function startQuiz() {
   quizIndex = 0;
@@ -551,13 +632,17 @@ function showQuestion() {
     </button>
   `).join("");
 
-  $("quizChoices").querySelectorAll("[data-answer]").forEach(button => {
-    button.addEventListener("click", () => selectAnswer(Number(button.dataset.answer)));
-  });
+  $("quizChoices").querySelectorAll("[data-answer]")
+    .forEach(button => {
+      button.addEventListener("click", () => {
+        selectAnswer(Number(button.dataset.answer));
+      });
+    });
 }
 
 function selectAnswer(answer) {
   if (quizAnswered) return;
+
   quizAnswered = true;
 
   const question = sampleQuestions[quizIndex];
@@ -565,19 +650,23 @@ function selectAnswer(answer) {
 
   if (correct) quizScore++;
 
-  $("quizChoices").querySelectorAll("button").forEach(button => {
-    button.disabled = true;
+  $("quizChoices").querySelectorAll("button")
+    .forEach(button => {
+      button.disabled = true;
 
-    if (Number(button.dataset.answer) === question.answer) {
-      button.classList.add("selected");
-    }
-  });
+      if (Number(button.dataset.answer) === question.answer) {
+        button.classList.add("selected");
+      }
+    });
 
   $("quizFeedback").textContent =
-    (correct ? "Correct! " : "Not quite. ") + question.explanation;
+    (correct ? "Correct! " : "Not quite. ") +
+    question.explanation;
 
   $("nextQuestion").textContent =
-    quizIndex === sampleQuestions.length - 1 ? "See results" : "Next question";
+    quizIndex === sampleQuestions.length - 1
+      ? "See results"
+      : "Next question";
 
   $("nextQuestion").classList.remove("hidden");
 }
@@ -595,7 +684,9 @@ $("nextQuestion").addEventListener("click", () => {
 });
 
 function finishQuiz() {
-  const percentage = Math.round((quizScore / sampleQuestions.length) * 100);
+  const percentage = Math.round(
+    (quizScore / sampleQuestions.length) * 100
+  );
 
   appData.quizAttempts.unshift({
     id: createId(),
@@ -605,8 +696,9 @@ function finishQuiz() {
     date: new Date().toISOString()
   });
 
-  saveData();
-  recordActivity(`Completed a sample quiz with ${percentage}%.`);
+  recordActivity(
+    `Completed a sample quiz with ${percentage}%.`
+  );
 
   $("quizArea").classList.add("hidden");
   $("quizResult").classList.remove("hidden");
@@ -628,13 +720,16 @@ $("retryQuiz").addEventListener("click", () => {
   $("quizStart").classList.remove("hidden");
 });
 
-/* MY NOTES */
+/* =========================================
+   MY NOTES
+========================================= */
 
 function renderNotes() {
   const container = $("notesList");
 
   if (!appData.notes.length) {
-    container.innerHTML = '<p class="empty-state">Your personal notes will appear here.</p>';
+    container.innerHTML =
+      '<p class="empty-state">Your personal notes will appear here.</p>';
     return;
   }
 
@@ -650,13 +745,19 @@ function renderNotes() {
     </article>
   `).join("");
 
-  container.querySelectorAll("[data-edit-note]").forEach(button => {
-    button.addEventListener("click", () => editNote(button.dataset.editNote));
-  });
+  container.querySelectorAll("[data-edit-note]")
+    .forEach(button => {
+      button.addEventListener("click", () => {
+        editNote(button.dataset.editNote);
+      });
+    });
 
-  container.querySelectorAll("[data-delete-note]").forEach(button => {
-    button.addEventListener("click", () => deleteNote(button.dataset.deleteNote));
-  });
+  container.querySelectorAll("[data-delete-note]")
+    .forEach(button => {
+      button.addEventListener("click", () => {
+        deleteNote(button.dataset.deleteNote);
+      });
+    });
 }
 
 $("addNote").addEventListener("click", () => {
@@ -678,7 +779,6 @@ $("addNote").addEventListener("click", () => {
   $("noteTitle").value = "";
   $("noteContent").value = "";
 
-  saveData();
   renderNotes();
   updateStatistics();
   recordActivity("Created note: " + title);
@@ -686,6 +786,7 @@ $("addNote").addEventListener("click", () => {
 
 function editNote(id) {
   const note = appData.notes.find(item => item.id === id);
+
   if (!note) return;
 
   const title = prompt("Edit note title:", note.title);
@@ -700,35 +801,55 @@ function editNote(id) {
   note.content = content.trim();
   note.updatedAt = new Date().toISOString();
 
-  saveData();
   renderNotes();
 }
 
 function deleteNote(id) {
   if (!confirm("Delete this note?")) return;
 
-  appData.notes = appData.notes.filter(item => item.id !== id);
-  saveData();
+  appData.notes = appData.notes.filter(item =>
+    item.id !== id
+  );
+
   renderNotes();
   updateStatistics();
 }
 
-/* PROGRESS — SYSTEM 004 FOUNDATION */
+/* =========================================
+   SYSTEM 004 — MY PROGRESS
+========================================= */
 
 function updateStatistics() {
-  $("statDocuments").textContent = appData.documents.length;
-  $("statQuizzes").textContent = appData.quizAttempts.length;
-  $("statLessons").textContent = appData.completedLessons.length;
-  $("statNotes").textContent = appData.notes.length;
+  $("statDocuments").textContent =
+    appData.documents.length;
 
-  $("progressLessons").textContent = appData.completedLessons.length;
-  $("progressAttempts").textContent = appData.quizAttempts.length;
-  $("progressDocuments").textContent = appData.documents.length;
+  $("statQuizzes").textContent =
+    appData.quizAttempts.length;
+
+  $("statLessons").textContent =
+    appData.completedLessons.length;
+
+  $("statNotes").textContent =
+    appData.notes.length;
+
+  $("progressLessons").textContent =
+    appData.completedLessons.length;
+
+  $("progressAttempts").textContent =
+    appData.quizAttempts.length;
+
+  $("progressDocuments").textContent =
+    appData.documents.length;
 
   const attempts = appData.quizAttempts;
 
   const average = attempts.length
-    ? Math.round(attempts.reduce((sum, item) => sum + item.percentage, 0) / attempts.length)
+    ? Math.round(
+        attempts.reduce(
+          (sum, item) => sum + item.percentage,
+          0
+        ) / attempts.length
+      )
     : 0;
 
   $("progressAverage").textContent = average + "%";
@@ -756,27 +877,15 @@ function renderProgress() {
   renderActivity();
 }
 
-/* STARTUP */
+/* =========================================
+   STARTUP
+========================================= */
 
 function initializeApp() {
   loadData();
-
-  const sessionEmail = localStorage.getItem(SESSION_KEY);
-
-  if (sessionEmail) {
-    const account = getAccounts().find(item => item.email === sessionEmail);
-
-    if (account) {
-      appData.user = {
-        name: account.name,
-        email: account.email
-      };
-      saveData();
-    }
-  }
-
   loadCatalog();
 
+  // Seven-second introduction.
   setTimeout(showAuthentication, 7000);
 }
 
