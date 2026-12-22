@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -13,6 +14,13 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
+  <div class="ambient-background" aria-hidden="true">
+    <div class="ambient-glow glow-one"></div>
+    <div class="ambient-glow glow-two"></div>
+    <div class="ambient-glow glow-three"></div>
+    <div class="ambient-particles"></div>
+  </div>
+
   <section id="intro" class="intro-screen">
     <div class="intro-content">
       <div class="intro-mark">P</div>
@@ -34,23 +42,45 @@
           <label for="authName">Display name</label>
           <input id="authName" type="text" placeholder="Your name">
         </div>
+
         <div class="field">
           <label for="authEmail">Email</label>
           <input id="authEmail" type="email" placeholder="you@example.com" required>
         </div>
+
         <div class="field">
           <label for="authPassword">Password</label>
           <input id="authPassword" type="password" placeholder="Enter password" required minlength="6">
         </div>
-        <p id="authMessage" class="form-message"></p>
+
+        <div id="termsAgreement" class="terms-agreement hidden">
+          <label class="checkbox-label">
+            <input id="acceptTerms" type="checkbox">
+            <span>I have read and agree to the
+              <button class="inline-link" type="button" data-open-terms>Terms and Conditions</button>.
+            </span>
+          </label>
+        </div>
+
+        <p id="authMessage" class="form-message" aria-live="polite"></p>
         <button class="primary-button full-width" type="submit" id="authSubmit">Sign in</button>
       </form>
+
+      <div class="auth-divider"><span>OR</span></div>
+
+      <button id="googleSignIn" class="google-button full-width" type="button">
+        <span class="google-icon">G</span>
+        Continue with Google
+      </button>
+      <p id="googleMessage" class="form-message" aria-live="polite"></p>
 
       <p class="auth-switch">
         <span id="authSwitchText">New to PELDRA?</span>
         <button id="authSwitch" class="text-button" type="button">Create account</button>
       </p>
-      <p class="tiny muted">Prototype account storage only. Do not use a real or reused password.</p>
+
+      <p class="tiny muted">Testing mode: information is temporary and will disappear when you refresh or close this page. Do not use a real or reused password.</p>
+      <button class="auth-terms-link" type="button" data-open-terms>Terms and Conditions</button>
     </div>
   </section>
 
@@ -77,6 +107,7 @@
       <div class="sidebar-label">INFORMATION</div>
       <nav class="nav-list">
         <button class="nav-link" data-page="about"><span>ⓘ</span> About PELDRA</button>
+        <button class="nav-link" data-page="terms"><span>▣</span> Terms and Conditions</button>
       </nav>
 
       <div class="sidebar-bottom">
@@ -84,7 +115,7 @@
           <div class="avatar" id="userAvatar">S</div>
           <div class="user-mini-info">
             <strong id="sidebarUser">Learner</strong>
-            <span>PELDRA ACCOUNT</span>
+            <span>TEMPORARY TEST ACCOUNT</span>
           </div>
         </div>
         <button id="logoutButton" class="logout-button">↪ Sign out</button>
@@ -97,7 +128,7 @@
         <div class="breadcrumb">PELDRA <span>/</span> <strong id="currentPageLabel">Overview</strong></div>
         <div class="topbar-right">
           <span class="status-dot"></span>
-          <span class="muted small-text">Learning workspace</span>
+          <span class="muted small-text">Temporary testing workspace</span>
         </div>
       </header>
 
@@ -117,10 +148,10 @@
           </div>
 
           <div class="stats-grid">
-            <article class="stat-card"><span class="stat-icon purple">▤</span><p>Documents</p><strong id="statDocuments">0</strong><span class="stat-caption">Saved documents</span></article>
-            <article class="stat-card"><span class="stat-icon blue">▦</span><p>Quiz attempts</p><strong id="statQuizzes">0</strong><span class="stat-caption">Completed attempts</span></article>
-            <article class="stat-card"><span class="stat-icon orange">✓</span><p>Lessons completed</p><strong id="statLessons">0</strong><span class="stat-caption">Learning milestones</span></article>
-            <article class="stat-card"><span class="stat-icon green">✎</span><p>My notes</p><strong id="statNotes">0</strong><span class="stat-caption">Personal notes</span></article>
+            <article class="stat-card"><span class="stat-icon purple">▤</span><p>Documents</p><strong id="statDocuments">0</strong><span class="stat-caption">Temporary documents</span></article>
+            <article class="stat-card"><span class="stat-icon blue">▦</span><p>Quiz attempts</p><strong id="statQuizzes">0</strong><span class="stat-caption">Temporary attempts</span></article>
+            <article class="stat-card"><span class="stat-icon orange">✓</span><p>Lessons completed</p><strong id="statLessons">0</strong><span class="stat-caption">Temporary milestones</span></article>
+            <article class="stat-card"><span class="stat-icon green">✎</span><p>My notes</p><strong id="statNotes">0</strong><span class="stat-caption">Temporary notes</span></article>
           </div>
 
           <div class="content-grid">
@@ -218,6 +249,57 @@
               <p>Its goal is to support understanding, independent learning, and growth.</p>
               <p>PELDRA was created by Seyren Grey under the ZORION working brand. It is being developed as a long-term learning platform focused on making knowledge more organized and accessible.</p>
               <p>The platform is being developed in stages. Its Learning Center, Reviewers, Quizzes, and supporting systems are being built and integrated. A public release date has not yet been confirmed.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="page-terms" class="page">
+          <div class="page-heading">
+            <p class="eyebrow">PLATFORM INFORMATION</p>
+            <h1>Terms and Conditions</h1>
+            <p class="muted">Please read these terms before using PELDRA.</p>
+          </div>
+          <div class="panel terms-panel">
+            <p class="terms-updated">PELDRA testing version · December 2026</p>
+
+            <h3>1. Acceptance of Terms</h3>
+            <p>By accessing or using PELDRA, you acknowledge that you have read and understood these Terms and Conditions. If you do not agree, do not use the platform.</p>
+
+            <h3>2. Purpose of PELDRA</h3>
+            <p>PELDRA is an educational platform being developed to organize learning materials, documents, quizzes, and learning activities. Features may change as development continues.</p>
+
+            <h3>3. Testing Version</h3>
+            <p>This version is a prototype for development and evaluation. Information entered during a testing session is held temporarily in your browser's active memory. It is cleared when the page is refreshed or closed. Do not enter confidential, sensitive, or important personal information.</p>
+
+            <h3>4. Accounts and Access</h3>
+            <p>Accounts in this testing version are temporary demonstrations, not secure production accounts. Passwords are not sent to a secure authentication server. Do not use a real password or a password used on another service.</p>
+
+            <h3>5. Acceptable Use</h3>
+            <p>Use PELDRA responsibly and lawfully. Do not attempt to disrupt the platform, interfere with other users, introduce harmful code, or misuse any feature.</p>
+
+            <h3>6. Educational Content</h3>
+            <p>Learning materials are intended for educational purposes. Users should check important information against reliable sources and use their own judgment. The prototype does not guarantee that every item is complete or error-free.</p>
+
+            <h3>7. Intellectual Property</h3>
+            <p>PELDRA's name, branding, original design, and original platform materials are not granted for unauthorized copying or commercial use. Users must respect the rights of creators and owners of any materials they add or use.</p>
+
+            <h3>8. Availability and Changes</h3>
+            <p>Features may be modified, unavailable, or removed during development. No uninterrupted availability or permanent storage is promised for this testing version.</p>
+
+            <h3>9. Privacy and Data</h3>
+            <p>This prototype uses temporary browser memory for its demonstration features. It does not provide production-grade account security, cloud synchronization, or a complete privacy system. Avoid entering personal or sensitive information.</p>
+
+            <h3>10. Limitation of Responsibility</h3>
+            <p>PELDRA is provided as a development prototype. To the extent permitted by applicable law, its developers do not guarantee uninterrupted operation, accuracy, or suitability for a particular purpose.</p>
+
+            <h3>11. Updates to These Terms</h3>
+            <p>These terms may be updated as PELDRA develops. The version displayed on this page is the version applicable to this prototype session.</p>
+
+            <h3>12. Contact</h3>
+            <p>Questions about these terms may be directed to the PELDRA project creator through the project's official contact channel when one is established.</p>
+
+            <div class="terms-notice">
+              These are prototype terms for the current testing version, not a substitute for a reviewed legal agreement before public commercial release.
             </div>
           </div>
         </section>
