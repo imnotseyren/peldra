@@ -447,45 +447,107 @@
           </div>
         </div>
 
-        <!-- QUIZZES -->
+        <!-- QUIZZES — SYSTEM 003 -->
         <section id="page-quizzes" class="page">
           <div class="page-heading">
             <p class="eyebrow">SYSTEM 003</p>
             <h1>Quizzes</h1>
-            <p class="muted">Practice your knowledge and review your results.</p>
+            <p class="muted">Choose how you want to learn, practice, and challenge your understanding.</p>
           </div>
 
-          <div class="panel">
-            <div id="quizStart">
-              <h3>Sample knowledge check</h3>
-              <p class="muted">
-                A short demonstration quiz. The complete quiz system will support multiple question formats and creation options.
-              </p>
-              <button id="startQuiz" class="primary-button">Start quiz</button>
+          <div id="quizHome" class="quiz-home">
+            <div class="quiz-section-heading">
+              <div><p class="eyebrow">CHOOSE YOUR EXPERIENCE</p><h2>Quiz modes</h2></div>
+              <span class="quiz-demo-note">DEMO CONTENT</span>
+            </div>
+            <div id="quizModeGrid" class="quiz-mode-grid">
+              <button class="quiz-mode-card active" data-quiz-mode="standard"><span class="quiz-mode-icon">▤</span><strong>Standard Quiz</strong><small>Answer questions one at a time.</small></button>
+              <button class="quiz-mode-card" data-quiz-mode="flashcards"><span class="quiz-mode-icon">▱</span><strong>Flashcard Mode</strong><small>Reveal answers and check your recall.</small></button>
+              <button class="quiz-mode-card" data-quiz-mode="timed"><span class="quiz-mode-icon">◷</span><strong>Timed Challenge</strong><small>Finish within a chosen time limit.</small></button>
+              <button class="quiz-mode-card" data-quiz-mode="identification"><span class="quiz-mode-icon">✎</span><strong>Identification</strong><small>Type the answer yourself.</small></button>
+              <button class="quiz-mode-card" data-quiz-mode="matching"><span class="quiz-mode-icon">⇄</span><strong>Matching</strong><small>Connect terms with their meanings.</small></button>
+              <button class="quiz-mode-card" data-quiz-mode="truefalse"><span class="quiz-mode-icon">✓</span><strong>True or False</strong><small>Judge whether statements are correct.</small></button>
+              <button class="quiz-mode-card" data-quiz-mode="mixed"><span class="quiz-mode-icon">▦</span><strong>Mixed Assessment</strong><small>Combine different question types.</small></button>
+              <button class="quiz-mode-card" data-quiz-mode="practice"><span class="quiz-mode-icon">⌁</span><strong>Practice Mode</strong><small>Learn at your own pace with feedback.</small></button>
+              <button class="quiz-mode-card" data-quiz-mode="exam"><span class="quiz-mode-icon">▣</span><strong>Exam Simulation</strong><small>Complete an assessment before seeing results.</small></button>
+              <button class="quiz-mode-card" data-quiz-mode="survival"><span class="quiz-mode-icon">♡</span><strong>Survival Mode</strong><small>Keep going while you have lives left.</small></button>
+              <button class="quiz-mode-card" data-quiz-mode="speed"><span class="quiz-mode-icon">»</span><strong>Speed Round</strong><small>Answer quickly before time runs out.</small></button>
+              <button class="quiz-mode-card" data-quiz-mode="mastery"><span class="quiz-mode-icon">◆</span><strong>Mastery Mode</strong><small>Repeat missed questions until mastered.</small></button>
+              <button class="quiz-mode-card" data-quiz-mode="randomized"><span class="quiz-mode-icon">⤨</span><strong>Randomized Quiz</strong><small>Shuffle questions and answer choices.</small></button>
+              <button class="quiz-mode-card" data-quiz-mode="review"><span class="quiz-mode-icon">↺</span><strong>Review Mistakes</strong><small>Retry questions missed in your last attempt.</small></button>
             </div>
 
-            <div id="quizArea" class="hidden">
-              <div class="quiz-progress">
-                <span id="quizCounter">Question 1 of 3</span>
-                <span id="quizScoreLive"></span>
+            <div class="quiz-setup panel">
+              <div class="quiz-section-heading"><div><p class="eyebrow">PERSONALIZE YOUR ATTEMPT</p><h2>Quiz settings</h2></div></div>
+              <div class="quiz-setup-grid">
+                <label>Number of questions
+                  <select id="quizQuestionCount" class="search-input"><option value="5">5 questions</option><option value="10" selected>10 questions</option><option value="all">All available questions</option></select>
+                </label>
+                <label>Time limit
+                  <select id="quizTimeLimit" class="search-input"><option value="30">30 seconds</option><option value="60" selected>1 minute</option><option value="180">3 minutes</option><option value="300">5 minutes</option></select>
+                </label>
+                <label>Explanation timing
+                  <select id="quizExplanationTiming" class="search-input"><option value="immediate">After each question</option><option value="end">At the end of the quiz</option></select>
+                </label>
               </div>
+              <div class="quiz-setting-row">
+                <div><strong>Show explanations</strong><small>Choose whether answer explanations appear during your attempt or in the final review.</small></div>
+                <label class="quiz-switch"><input type="checkbox" id="quizExplanations" checked><span></span></label>
+              </div>
+              <div class="quiz-question-type-setting">
+                <strong>Question types</strong>
+                <p class="muted">Choose the formats you want included. Some modes use a specific format.</p>
+                <div class="quiz-type-options">
+                  <label><input type="checkbox" name="quizType" value="single" checked> Multiple choice</label>
+                  <label><input type="checkbox" name="quizType" value="multiple" checked> Select all that apply</label>
+                  <label><input type="checkbox" name="quizType" value="identification" checked> Identification</label>
+                  <label><input type="checkbox" name="quizType" value="truefalse" checked> True or false</label>
+                  <label><input type="checkbox" name="quizType" value="matching" checked> Matching</label>
+                </div>
+              </div>
+              <p id="quizSetupMessage" class="form-message" role="status"></p>
+              <button id="beginQuizSession" class="primary-button">Start selected quiz</button>
+            </div>
+          </div>
 
-              <h3 id="quizQuestion"></h3>
-              <div id="quizChoices" class="quiz-choices"></div>
-              <p id="quizFeedback" class="form-message"></p>
-              <button id="nextQuestion" class="primary-button hidden">Next question</button>
+          <div id="quizRunner" class="quiz-runner panel hidden">
+            <div class="quiz-runner-top">
+              <div><p class="eyebrow" id="quizRunnerMode">STANDARD QUIZ</p><h2 id="quizRunnerTitle">Quiz in progress</h2></div>
+              <button id="exitQuizSession" class="secondary-button">Exit quiz</button>
             </div>
+            <div class="quiz-runner-stats">
+              <span id="quizRunnerCounter">Question 1</span>
+              <span id="quizRunnerScore">Score: 0</span>
+              <span id="quizRunnerTimer" class="hidden">Time: 01:00</span>
+              <span id="quizRunnerLives" class="hidden">Lives: 3</span>
+            </div>
+            <div class="quiz-runner-progress"><span id="quizRunnerProgressBar"></span></div>
+            <div id="quizRunnerBody" class="quiz-runner-body"></div>
+            <div class="quiz-runner-actions">
+              <button id="quizSubmitAnswer" class="primary-button">Submit answer</button>
+              <button id="quizNextQuestion" class="primary-button hidden">Next question</button>
+              <button id="quizRevealFlashcard" class="primary-button hidden">Reveal answer</button>
+              <div id="quizFlashcardRating" class="hidden">
+                <button id="quizFlashcardAgain" class="secondary-button">Review again</button>
+                <button id="quizFlashcardKnown" class="primary-button">I knew it</button>
+              </div>
+            </div>
+            <div id="quizRunnerFeedback" class="quiz-runner-feedback hidden" aria-live="polite"></div>
+          </div>
 
-            <div id="quizResult" class="hidden">
-              <p class="eyebrow">QUIZ COMPLETE</p>
-              <h2 id="quizFinalScore"></h2>
-              <p id="quizFinalMessage" class="muted"></p>
-              <button id="retryQuiz" class="primary-button">Try again</button>
-            </div>
-            <div id="documentQuizLibrary" class="docs-quiz-library">
-              <h3>Quizzes from your documents</h3>
-              <p class="empty-state">Quizzes you create from documents will appear here.</p>
-            </div>
+          <div id="quizResults" class="quiz-results panel hidden">
+            <p class="eyebrow">ATTEMPT COMPLETE</p>
+            <h2 id="quizResultTitle">Your results</h2>
+            <div class="quiz-result-score" id="quizResultScore">0%</div>
+            <p id="quizResultMessage" class="muted"></p>
+            <div class="quiz-result-stats" id="quizResultStats"></div>
+            <div id="quizEndExplanations" class="quiz-end-explanations"></div>
+            <div class="quiz-result-actions"><button id="quizReviewMistakes" class="secondary-button hidden">Review mistakes</button><button id="quizBackHome" class="primary-button">Back to quiz modes</button></div>
+          </div>
+
+          <div class="quiz-library-section">
+            <div class="quiz-section-heading"><div><p class="eyebrow">YOUR QUIZ LIBRARY</p><h2>Document quizzes</h2></div></div>
+            <div id="documentQuizLibrary" class="docs-quiz-library"><p class="empty-state">Quizzes created from documents will appear here.</p></div>
           </div>
         </section>
 
@@ -631,5 +693,6 @@
 
   <script src="app.js"></script>
   <script src="documents.js"></script>
+  <script src="quizzes.js"></script>
 </body>
 </html>
