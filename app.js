@@ -331,22 +331,52 @@ $("menuButton").addEventListener("click", () => {
 
 async function loadCatalog() {
   try {
-    const response = await fetch("data.json");
+    const [catalogResponse, subjectResponse] = await Promise.all([
+      fetch("data.json"),
+      fetch("subject-inventory.json")
+    ]);
 
-    if (!response.ok) {
-      throw new Error("Catalog could not be loaded.");
+    if (!catalogResponse.ok || !subjectResponse.ok) {
+      throw new Error("Catalog data could not be loaded.");
     }
 
-    const data = await response.json();
+    const [data, inventoryData] = await Promise.all([
+      catalogResponse.json(),
+      subjectResponse.json()
+    ]);
 
     catalogData = data.catalog || [];
+
+    // Merge the independently maintained Subject inventory into the
+    // matching Core Subjects without replacing existing hierarchy data.
+    const subjectInventory = inventoryData.subjects || {};
+    catalogData.forEach(core => {
+      const names = subjectInventory[core.id] || [];
+      const existing = new Set((core.subjects || []).map(subject =>
+        String(subject.name || "").trim().toLowerCase()
+      ));
+
+      names.forEach(name => {
+        const cleanName = String(name || "").trim();
+        const key = cleanName.toLowerCase();
+        if (!cleanName || existing.has(key)) return;
+
+        const id = "subject-" + key
+          .replace(/[^a-z0-9]+/g, "-")
+          .replace(/^-|-$/g, "");
+
+        core.subjects = core.subjects || [];
+        core.subjects.push({ id, name: cleanName, coreTopics: [] });
+        existing.add(key);
+      });
+    });
+
     renderCatalog();
   } catch (error) {
     $("catalogContainer").innerHTML =
       '<p class="empty-state">The catalog could not be loaded. Open this website through GitHub Pages or a local web server.</p>';
   }
 }
-
 function renderCatalog(searchTerm = "") {
   const container = $("catalogContainer");
   if (!container) return;
