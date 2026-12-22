@@ -32575,6 +32575,736 @@
           ]
         }
       ]
+    },
+    {
+      "id": "core-astronomy-and-space-science",
+      "coreSubject": "Astronomy and Space Science",
+      "subjects": []
+    },
+    {
+      "id": "core-astrophysics",
+      "coreSubject": "Astrophysics",
+      "subjects": []
+    },
+    {
+      "id": "core-planetary-science",
+      "coreSubject": "Planetary Science",
+      "subjects": []
+    },
+    {
+      "id": "core-earth-science",
+      "coreSubject": "Earth Science",
+      "subjects": []
+    },
+    {
+      "id": "core-geology",
+      "coreSubject": "Geology",
+      "subjects": []
+    },
+    {
+      "id": "core-geophysics",
+      "coreSubject": "Geophysics",
+      "subjects": []
+    },
+    {
+      "id": "core-meteorology",
+      "coreSubject": "Meteorology",
+      "subjects": []
+    },
+    {
+      "id": "core-climatology",
+      "coreSubject": "Climatology",
+      "subjects": []
+    },
+    {
+      "id": "core-oceanography",
+      "coreSubject": "Oceanography",
+      "subjects": []
+    },
+    {
+      "id": "core-hydrology",
+      "coreSubject": "Hydrology",
+      "subjects": []
+    },
+    {
+      "id": "core-ecology",
+      "coreSubject": "Ecology",
+      "subjects": []
+    },
+    {
+      "id": "core-evolutionary-biology",
+      "coreSubject": "Evolutionary Biology",
+      "subjects": []
+    },
+    {
+      "id": "core-genetics",
+      "coreSubject": "Genetics",
+      "subjects": []
+    },
+    {
+      "id": "core-molecular-biology",
+      "coreSubject": "Molecular Biology",
+      "subjects": []
+    },
+    {
+      "id": "core-cell-biology",
+      "coreSubject": "Cell Biology",
+      "subjects": []
+    },
+    {
+      "id": "core-microbiology",
+      "coreSubject": "Microbiology",
+      "subjects": []
+    },
+    {
+      "id": "core-immunology",
+      "coreSubject": "Immunology",
+      "subjects": []
+    },
+    {
+      "id": "core-neuroscience",
+      "coreSubject": "Neuroscience",
+      "subjects": []
+    },
+    {
+      "id": "core-physiology",
+      "coreSubject": "Physiology",
+      "subjects": []
+    },
+    {
+      "id": "core-anatomy",
+      "coreSubject": "Anatomy",
+      "subjects": []
+    },
+    {
+      "id": "core-biochemistry",
+      "coreSubject": "Biochemistry",
+      "subjects": []
+    },
+    {
+      "id": "core-biophysics",
+      "coreSubject": "Biophysics",
+      "subjects": []
+    },
+    {
+      "id": "core-bioinformatics",
+      "coreSubject": "Bioinformatics",
+      "subjects": []
+    },
+    {
+      "id": "core-biotechnology",
+      "coreSubject": "Biotechnology",
+      "subjects": []
+    },
+    {
+      "id": "core-zoology",
+      "coreSubject": "Zoology",
+      "subjects": []
+    },
+    {
+      "id": "core-botany",
+      "coreSubject": "Botany",
+      "subjects": []
+    },
+    {
+      "id": "core-marine-biology",
+      "coreSubject": "Marine Biology",
+      "subjects": []
+    },
+    {
+      "id": "core-paleontology",
+      "coreSubject": "Paleontology",
+      "subjects": []
+    },
+    {
+      "id": "core-conservation-biology",
+      "coreSubject": "Conservation Biology",
+      "subjects": []
+    },
+    {
+      "id": "core-environmental-science",
+      "coreSubject": "Environmental Science",
+      "subjects": []
+    },
+    {
+      "id": "core-environmental-engineering",
+      "coreSubject": "Environmental Engineering",
+      "subjects": []
+    },
+    {
+      "id": "core-sustainability-studies",
+      "coreSubject": "Sustainability Studies",
+      "subjects": []
+    },
+    {
+      "id": "core-climate-science",
+      "coreSubject": "Climate Science",
+      "subjects": []
+    },
+    {
+      "id": "core-renewable-energy",
+      "coreSubject": "Renewable Energy",
+      "subjects": []
+    },
+    {
+      "id": "core-energy-systems",
+      "coreSubject": "Energy Systems",
+      "subjects": []
+    },
+    {
+      "id": "core-materials-science",
+      "coreSubject": "Materials Science",
+      "subjects": []
+    },
+    {
+      "id": "core-nanotechnology",
+      "coreSubject": "Nanotechnology",
+      "subjects": []
+    },
+    {
+      "id": "core-chemical-engineering",
+      "coreSubject": "Chemical Engineering",
+      "subjects": []
+    },
+    {
+      "id": "core-civil-engineering",
+      "coreSubject": "Civil Engineering",
+      "subjects": []
+    },
+    {
+      "id": "core-mechanical-engineering",
+      "coreSubject": "Mechanical Engineering",
+      "subjects": []
+    },
+    {
+      "id": "core-electrical-engineering",
+      "coreSubject": "Electrical Engineering",
+      "subjects": []
+    },
+    {
+      "id": "core-electronics-engineering",
+      "coreSubject": "Electronics Engineering",
+      "subjects": []
+    },
+    {
+      "id": "core-computer-engineering",
+      "coreSubject": "Computer Engineering",
+      "subjects": []
+    },
+    {
+      "id": "core-aerospace-engineering",
+      "coreSubject": "Aerospace Engineering",
+      "subjects": []
+    },
+    {
+      "id": "core-biomedical-engineering",
+      "coreSubject": "Biomedical Engineering",
+      "subjects": []
+    },
+    {
+      "id": "core-industrial-engineering",
+      "coreSubject": "Industrial Engineering",
+      "subjects": []
+    },
+    {
+      "id": "core-systems-engineering",
+      "coreSubject": "Systems Engineering",
+      "subjects": []
+    },
+    {
+      "id": "core-mechatronics",
+      "coreSubject": "Mechatronics",
+      "subjects": []
+    },
+    {
+      "id": "core-control-engineering",
+      "coreSubject": "Control Engineering",
+      "subjects": []
+    },
+    {
+      "id": "core-manufacturing-engineering",
+      "coreSubject": "Manufacturing Engineering",
+      "subjects": []
+    },
+    {
+      "id": "core-software-engineering",
+      "coreSubject": "Software Engineering",
+      "subjects": []
+    },
+    {
+      "id": "core-information-technology",
+      "coreSubject": "Information Technology",
+      "subjects": []
+    },
+    {
+      "id": "core-information-systems",
+      "coreSubject": "Information Systems",
+      "subjects": []
+    },
+    {
+      "id": "core-cybersecurity",
+      "coreSubject": "Cybersecurity",
+      "subjects": []
+    },
+    {
+      "id": "core-data-science",
+      "coreSubject": "Data Science",
+      "subjects": []
+    },
+    {
+      "id": "core-artificial-intelligence",
+      "coreSubject": "Artificial Intelligence",
+      "subjects": []
+    },
+    {
+      "id": "core-machine-learning",
+      "coreSubject": "Machine Learning",
+      "subjects": []
+    },
+    {
+      "id": "core-human-computer-interaction",
+      "coreSubject": "Human-Computer Interaction",
+      "subjects": []
+    },
+    {
+      "id": "core-computer-graphics",
+      "coreSubject": "Computer Graphics",
+      "subjects": []
+    },
+    {
+      "id": "core-game-development",
+      "coreSubject": "Game Development",
+      "subjects": []
+    },
+    {
+      "id": "core-web-development",
+      "coreSubject": "Web Development",
+      "subjects": []
+    },
+    {
+      "id": "core-mobile-computing",
+      "coreSubject": "Mobile Computing",
+      "subjects": []
+    },
+    {
+      "id": "core-cloud-computing",
+      "coreSubject": "Cloud Computing",
+      "subjects": []
+    },
+    {
+      "id": "core-computer-networks",
+      "coreSubject": "Computer Networks",
+      "subjects": []
+    },
+    {
+      "id": "core-database-systems",
+      "coreSubject": "Database Systems",
+      "subjects": []
+    },
+    {
+      "id": "core-algorithms-and-complexity",
+      "coreSubject": "Algorithms and Complexity",
+      "subjects": []
+    },
+    {
+      "id": "core-discrete-mathematics",
+      "coreSubject": "Discrete Mathematics",
+      "subjects": []
+    },
+    {
+      "id": "core-applied-mathematics",
+      "coreSubject": "Applied Mathematics",
+      "subjects": []
+    },
+    {
+      "id": "core-pure-mathematics",
+      "coreSubject": "Pure Mathematics",
+      "subjects": []
+    },
+    {
+      "id": "core-mathematical-logic",
+      "coreSubject": "Mathematical Logic",
+      "subjects": []
+    },
+    {
+      "id": "core-operations-research",
+      "coreSubject": "Operations Research",
+      "subjects": []
+    },
+    {
+      "id": "core-actuarial-science",
+      "coreSubject": "Actuarial Science",
+      "subjects": []
+    },
+    {
+      "id": "core-econometrics",
+      "coreSubject": "Econometrics",
+      "subjects": []
+    },
+    {
+      "id": "core-quantitative-finance",
+      "coreSubject": "Quantitative Finance",
+      "subjects": []
+    },
+    {
+      "id": "core-accounting",
+      "coreSubject": "Accounting",
+      "subjects": []
+    },
+    {
+      "id": "core-auditing",
+      "coreSubject": "Auditing",
+      "subjects": []
+    },
+    {
+      "id": "core-taxation",
+      "coreSubject": "Taxation",
+      "subjects": []
+    },
+    {
+      "id": "core-corporate-finance",
+      "coreSubject": "Corporate Finance",
+      "subjects": []
+    },
+    {
+      "id": "core-banking",
+      "coreSubject": "Banking",
+      "subjects": []
+    },
+    {
+      "id": "core-economics",
+      "coreSubject": "Economics",
+      "subjects": []
+    },
+    {
+      "id": "core-development-economics",
+      "coreSubject": "Development Economics",
+      "subjects": []
+    },
+    {
+      "id": "core-international-economics",
+      "coreSubject": "International Economics",
+      "subjects": []
+    },
+    {
+      "id": "core-public-economics",
+      "coreSubject": "Public Economics",
+      "subjects": []
+    },
+    {
+      "id": "core-marketing",
+      "coreSubject": "Marketing",
+      "subjects": []
+    },
+    {
+      "id": "core-human-resource-management",
+      "coreSubject": "Human Resource Management",
+      "subjects": []
+    },
+    {
+      "id": "core-operations-management",
+      "coreSubject": "Operations Management",
+      "subjects": []
+    },
+    {
+      "id": "core-supply-chain-management",
+      "coreSubject": "Supply Chain Management",
+      "subjects": []
+    },
+    {
+      "id": "core-entrepreneurship",
+      "coreSubject": "Entrepreneurship",
+      "subjects": []
+    },
+    {
+      "id": "core-business-analytics",
+      "coreSubject": "Business Analytics",
+      "subjects": []
+    },
+    {
+      "id": "core-project-management",
+      "coreSubject": "Project Management",
+      "subjects": []
+    },
+    {
+      "id": "core-public-administration",
+      "coreSubject": "Public Administration",
+      "subjects": []
+    },
+    {
+      "id": "core-public-policy",
+      "coreSubject": "Public Policy",
+      "subjects": []
+    },
+    {
+      "id": "core-political-science",
+      "coreSubject": "Political Science",
+      "subjects": []
+    },
+    {
+      "id": "core-international-relations",
+      "coreSubject": "International Relations",
+      "subjects": []
+    },
+    {
+      "id": "core-diplomacy",
+      "coreSubject": "Diplomacy",
+      "subjects": []
+    },
+    {
+      "id": "core-peace-and-conflict-studies",
+      "coreSubject": "Peace and Conflict Studies",
+      "subjects": []
+    },
+    {
+      "id": "core-security-studies",
+      "coreSubject": "Security Studies",
+      "subjects": []
+    },
+    {
+      "id": "core-criminology",
+      "coreSubject": "Criminology",
+      "subjects": []
+    },
+    {
+      "id": "core-criminal-justice",
+      "coreSubject": "Criminal Justice",
+      "subjects": []
+    },
+    {
+      "id": "core-legal-studies",
+      "coreSubject": "Legal Studies",
+      "subjects": []
+    },
+    {
+      "id": "core-constitutional-law",
+      "coreSubject": "Constitutional Law",
+      "subjects": []
+    },
+    {
+      "id": "core-international-law",
+      "coreSubject": "International Law",
+      "subjects": []
+    },
+    {
+      "id": "core-human-rights-studies",
+      "coreSubject": "Human Rights Studies",
+      "subjects": []
+    },
+    {
+      "id": "core-sociology",
+      "coreSubject": "Sociology",
+      "subjects": []
+    },
+    {
+      "id": "core-anthropology",
+      "coreSubject": "Anthropology",
+      "subjects": []
+    },
+    {
+      "id": "core-archaeology",
+      "coreSubject": "Archaeology",
+      "subjects": []
+    },
+    {
+      "id": "core-psychology",
+      "coreSubject": "Psychology",
+      "subjects": []
+    },
+    {
+      "id": "core-cognitive-science",
+      "coreSubject": "Cognitive Science",
+      "subjects": []
+    },
+    {
+      "id": "core-behavioral-science",
+      "coreSubject": "Behavioral Science",
+      "subjects": []
+    },
+    {
+      "id": "core-linguistics",
+      "coreSubject": "Linguistics",
+      "subjects": []
+    },
+    {
+      "id": "core-applied-linguistics",
+      "coreSubject": "Applied Linguistics",
+      "subjects": []
+    },
+    {
+      "id": "core-literature",
+      "coreSubject": "Literature",
+      "subjects": []
+    },
+    {
+      "id": "core-comparative-literature",
+      "coreSubject": "Comparative Literature",
+      "subjects": []
+    },
+    {
+      "id": "core-creative-writing",
+      "coreSubject": "Creative Writing",
+      "subjects": []
+    },
+    {
+      "id": "core-communication-studies",
+      "coreSubject": "Communication Studies",
+      "subjects": []
+    },
+    {
+      "id": "core-journalism",
+      "coreSubject": "Journalism",
+      "subjects": []
+    },
+    {
+      "id": "core-media-studies",
+      "coreSubject": "Media Studies",
+      "subjects": []
+    },
+    {
+      "id": "core-film-studies",
+      "coreSubject": "Film Studies",
+      "subjects": []
+    },
+    {
+      "id": "core-library-and-information-science",
+      "coreSubject": "Library and Information Science",
+      "subjects": []
+    },
+    {
+      "id": "core-education-studies",
+      "coreSubject": "Education Studies",
+      "subjects": []
+    },
+    {
+      "id": "core-curriculum-and-instruction",
+      "coreSubject": "Curriculum and Instruction",
+      "subjects": []
+    },
+    {
+      "id": "core-educational-psychology",
+      "coreSubject": "Educational Psychology",
+      "subjects": []
+    },
+    {
+      "id": "core-special-education",
+      "coreSubject": "Special Education",
+      "subjects": []
+    },
+    {
+      "id": "core-educational-technology",
+      "coreSubject": "Educational Technology",
+      "subjects": []
+    },
+    {
+      "id": "core-assessment-and-measurement",
+      "coreSubject": "Assessment and Measurement",
+      "subjects": []
+    },
+    {
+      "id": "core-research-methods",
+      "coreSubject": "Research Methods",
+      "subjects": []
+    },
+    {
+      "id": "core-statistics",
+      "coreSubject": "Statistics",
+      "subjects": []
+    },
+    {
+      "id": "core-philosophy",
+      "coreSubject": "Philosophy",
+      "subjects": []
+    },
+    {
+      "id": "core-ethics",
+      "coreSubject": "Ethics",
+      "subjects": []
+    },
+    {
+      "id": "core-logic",
+      "coreSubject": "Logic",
+      "subjects": []
+    },
+    {
+      "id": "core-religious-studies",
+      "coreSubject": "Religious Studies",
+      "subjects": []
+    },
+    {
+      "id": "core-theology",
+      "coreSubject": "Theology",
+      "subjects": []
+    },
+    {
+      "id": "core-cultural-studies",
+      "coreSubject": "Cultural Studies",
+      "subjects": []
+    },
+    {
+      "id": "core-gender-studies",
+      "coreSubject": "Gender Studies",
+      "subjects": []
+    },
+    {
+      "id": "core-area-studies",
+      "coreSubject": "Area Studies",
+      "subjects": []
+    },
+    {
+      "id": "core-history",
+      "coreSubject": "History",
+      "subjects": []
+    },
+    {
+      "id": "core-world-history",
+      "coreSubject": "World History",
+      "subjects": []
+    },
+    {
+      "id": "core-ancient-history",
+      "coreSubject": "Ancient History",
+      "subjects": []
+    },
+    {
+      "id": "core-modern-history",
+      "coreSubject": "Modern History",
+      "subjects": []
+    },
+    {
+      "id": "core-art-history",
+      "coreSubject": "Art History",
+      "subjects": []
+    },
+    {
+      "id": "core-fine-arts",
+      "coreSubject": "Fine Arts",
+      "subjects": []
+    },
+    {
+      "id": "core-visual-arts",
+      "coreSubject": "Visual Arts",
+      "subjects": []
+    },
+    {
+      "id": "core-graphic-design",
+      "coreSubject": "Graphic Design",
+      "subjects": []
+    },
+    {
+      "id": "core-industrial-design",
+      "coreSubject": "Industrial Design",
+      "subjects": []
+    },
+    {
+      "id": "core-interior-design",
+      "coreSubject": "Interior Design",
+      "subjects": []
+    },
+    {
+      "id": "core-fashion-design",
+      "coreSubject": "Fashion Design",
+      "subjects": []
     }
   ]
 }
