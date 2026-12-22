@@ -138,3 +138,13 @@ A future conversation continuing PELDRA should read this file first, then fetch 
 - Application integration: `app.js` now loads the Topic inventory and merges its entries into matching Subject/Core Topic groups while preserving existing Topics and Lessons.
 - Commits: Topic inventory `01338fc40c816d467ba3acdc961ebea8162bf659`; application integration `fec514ff66f16af4e266317087cc200c8f67623d`.
 - No tests were run, in accordance with the project instruction.
+
+
+## Topic expansion — Immunology batch 002
+- Date: 2026-12-22
+- Subject expanded: Immunology.
+- Core Topic groups covered: 30.
+- New Topic entries added to `topic-inventory.json`: 500 (17 entries in each of the first 20 groups and 16 in each of the remaining 10 groups).
+- Topics are stored under the Immunology Subject and keyed by the existing stable Core Topic group IDs.
+- Topic inventory commit: `727f9f5e4ddd91146fc4b64d1da258c605ea4425`.
+- No tests were run. Runtime integration remains subject to the planned final testing phase.
