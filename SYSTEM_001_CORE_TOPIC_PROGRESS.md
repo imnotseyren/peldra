@@ -175,3 +175,13 @@ A future conversation continuing PELDRA should read this file first, then fetch 
 - Subjects remaining: 267.
 - Total Core Topic groups in separate inventory: 37,544.
 - Core Topic inventory commit: `85e35565bb9c21b4e5ca2244ad17d96460895798`.
+
+
+## Initial full-catalog Core Topic coverage reached
+- Final coverage batch: added Core Topic groups for all 267 remaining previously uncovered Subjects, from World Environmental History through Adaptive Clothing Design.
+- Added 2,136 Core Topic groups (8 per Subject), organized under existing stable Subject IDs.
+- Static coverage audit: 4,695 / 4,695 Subjects now have at least one Core Topic group in base data or the separate inventory (100% initial coverage).
+- Subjects remaining without Core Topics: 0.
+- Total Core Topic groups in separate inventory: 39,680.
+- Core Topic inventory commit: `72e46a1bbd4a18081fcc4f127608ff7a3147cb3d`.
+- Important: 100% means every Subject has Core Topic entries; it does not mean every discipline's taxonomy is fully exhaustive or quality-reviewed. Continue with a discipline-specific refinement and duplicate/coverage audit before expanding Topics and Lessons.
