@@ -13,83 +13,23 @@ Last updated: 2026-12-22
 Core Subject → Subject → Core Topics → Topic → Lessons.
 Do not skip levels. Every Subject needs all relevant, distinct, meaningful Core Topic groups. There is no fixed number of Core Topics per Subject. Avoid padding with synonyms or generic filler. Complete and audit Core Topics before expanding Topics and Lessons. Preserve separate-screen navigation at every level. No tests until all planned components and integrations are complete; static inspections and inventory audits are allowed.
 
-## Latest merged static audit
+## Latest verified merged static audit — 2026-12-22
 - Core Subjects in base catalog: 160
-- Total Subjects across merged catalog: 4695
-- Subjects with Core Topics present in base data or separate inventory: 2928
-- Subjects still needing Core Topics: 1767
-- Keys in separate Core Topic inventory: 2846
-- Core Topic groups in separate inventory: 25544
+- Total unique Subjects across the merged catalog: 4,695
+- Subjects with at least one Core Topic group: 4,695
+- Subjects still needing initial Core Topic coverage: 0
+- Core Topic groups embedded in `data.json`: 284
+- Core Topic groups in `core-topic-inventory.json`: 39,680
+- Combined Core Topic groups: 39,964
+- Separate inventory keys: 4,613
+- The audit combines embedded Subject records with supplementary entries in `subject-inventory.json`, deduplicates by Subject ID, and checks both embedded and separate Core Topic entries.
 
-The audit checks both `data.json` Subject-level `coreTopics` and `core-topic-inventory.json`, using exact generated IDs `subject-${core.id}-${slug}` for supplementary Subjects. Inventory keys can include subjects that already have embedded base topics, so do not equate inventory key count with covered subject count.
-
-Remaining Subjects by Core Subject at this snapshot:
-- Development Economics: 14
-- International Economics: 26
-- Public Economics: 26
-- Marketing: 29
-- Human Resource Management: 27
-- Operations Management: 26
-- Supply Chain Management: 29
-- Entrepreneurship: 28
-- Business Analytics: 27
-- Project Management: 30
-- Public Administration: 26
-- Public Policy: 26
-- Political Science: 27
-- International Relations: 26
-- Diplomacy: 26
-- Peace and Conflict Studies: 26
-- Security Studies: 26
-- Criminology: 26
-- Criminal Justice: 26
-- Legal Studies: 28
-- Constitutional Law: 24
-- International Law: 26
-- Human Rights Studies: 27
-- Sociology: 27
-- Anthropology: 26
-- Archaeology: 27
-- Psychology: 26
-- Cognitive Science: 27
-- Behavioral Science: 25
-- Linguistics: 25
-- Applied Linguistics: 26
-- Literature: 29
-- Comparative Literature: 22
-- Creative Writing: 26
-- Communication Studies: 27
-- Journalism: 27
-- Media Studies: 27
-- Film Studies: 26
-- Library and Information Science: 28
-- Education Studies: 26
-- Curriculum and Instruction: 27
-- Educational Psychology: 25
-- Special Education: 26
-- Educational Technology: 26
-- Assessment and Measurement: 27
-- Research Methods: 29
-- Statistics: 27
-- Philosophy: 25
-- Ethics: 30
-- Logic: 29
-- Religious Studies: 30
-- Theology: 30
-- Cultural Studies: 28
-- Gender Studies: 28
-- Area Studies: 29
-- History: 25
-- World History: 27
-- Ancient History: 26
-- Modern History: 27
-- Art History: 25
-- Fine Arts: 30
-- Visual Arts: 29
-- Graphic Design: 28
-- Industrial Design: 28
-- Interior Design: 28
-- Fashion Design: 29
+## Topic and Lesson expansion baseline
+- Existing Topics embedded in `data.json`: 707
+- Existing Lessons embedded in `data.json`: 2,121
+- These counts are only the current embedded baseline. The separate Core Topic inventory contains group names, not completed Topic and Lesson trees.
+- Do not set a target count for Topics or Lessons in advance. Audit each Core Topic group, identify its distinct subtopics, and add only meaningful Topics and Lessons needed for adequate learning coverage.
+- Next work: quality-review Core Topic groups for generic labels, duplicates, and missing discipline-specific coverage; then expand each group into Topics and Lessons while preserving the required hierarchy.
 
 ## Latest 500-Subject Core Topic batch
 - Added Core Topic groups for 500 previously uncovered Subjects, from Land Use Law through Aircraft Performance.
