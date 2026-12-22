@@ -1,7 +1,7 @@
 {
   "system": "001",
   "title": "Universal Knowledge Master Catalog — Core Topic Inventory",
-  "coverage": "Curated expansion batches include Immunology, Neuroscience, Physiology, Anatomy, Biochemistry, Biophysics, Bioinformatics, Biotechnology, Zoology, and Botany. Each included Subject has multiple distinct Core Topic groups. Remaining Core Subjects continue through field-by-field expansion and duplicate review. Taxonomy cross-checks include UNESCO ISCED-F and OECD Frascati Fields of Science and Technology classifications.",
+  "coverage": "Curated expansion batches include Immunology, Neuroscience, Physiology, Anatomy, Biochemistry, Biophysics, Bioinformatics, Biotechnology, Zoology, Botany, Marine Biology, Paleontology, Conservation Biology, Environmental Science, and Environmental Engineering. Each included Subject has multiple distinct Core Topic groups. Remaining Core Subjects continue through field-by-field expansion and duplicate review. Taxonomy cross-checks include UNESCO ISCED-F and OECD Frascati Fields of Science and Technology classifications.",
   "coreTopics": {
     "subject-core-immunology-innate-immunology": [
       "Physical and chemical barriers",
@@ -2314,6 +2314,1094 @@
       "Molecular breeding tools",
       "Variety testing and release",
       "Seed systems and breeding ethics"
+    ],
+    "subject-core-marine-biology-marine-ecology": [
+      "Marine ecosystem structure",
+      "Primary production and food webs",
+      "Marine population and community dynamics",
+      "Pelagic and benthic processes",
+      "Ocean change and ecosystem responses",
+      "Marine ecological monitoring"
+    ],
+    "subject-core-marine-biology-marine-biodiversity": [
+      "Marine species diversity",
+      "Taxonomy and species identification",
+      "Biogeographic patterns",
+      "Genetic and functional diversity",
+      "Biodiversity assessment methods",
+      "Threats and conservation priorities"
+    ],
+    "subject-core-marine-biology-marine-microbiology": [
+      "Marine microbial diversity",
+      "Microbial metabolism in the ocean",
+      "Marine microbial food webs",
+      "Microbial roles in biogeochemical cycles",
+      "Marine pathogens and symbioses",
+      "Marine microbial sampling and genomics"
+    ],
+    "subject-core-marine-biology-marine-botany-and-phycology": [
+      "Marine plant and algal diversity",
+      "Seaweed structure and physiology",
+      "Seagrass biology",
+      "Marine primary production",
+      "Algal blooms and ecosystem effects",
+      "Marine plant conservation and cultivation"
+    ],
+    "subject-core-marine-biology-marine-zoology": [
+      "Marine animal diversity",
+      "Marine invertebrate biology",
+      "Marine vertebrate biology",
+      "Adaptations to marine environments",
+      "Marine animal behavior",
+      "Marine zoological survey methods"
+    ],
+    "subject-core-marine-biology-coral-reef-biology": [
+      "Coral biology and symbiosis",
+      "Reef community structure",
+      "Reef formation and geomorphology",
+      "Reproduction and recruitment",
+      "Bleaching, disease, and disturbance",
+      "Reef restoration and conservation"
+    ],
+    "subject-core-marine-biology-deep-sea-biology": [
+      "Deep-sea habitats and zonation",
+      "Adaptations to pressure and darkness",
+      "Deep-sea food webs",
+      "Hydrothermal vents and seeps",
+      "Deep-sea biodiversity and discovery",
+      "Impacts and conservation"
+    ],
+    "subject-core-marine-biology-fisheries-biology": [
+      "Fish population biology",
+      "Stock assessment principles",
+      "Reproductive and life-history traits",
+      "Recruitment and population dynamics",
+      "Fishing impacts and ecosystem effects",
+      "Science-based fisheries management"
+    ],
+    "subject-core-marine-biology-marine-conservation-biology": [
+      "Marine threat assessment",
+      "Species and habitat protection",
+      "Marine protected area science",
+      "Conservation genetics",
+      "Restoration and recovery",
+      "Community and policy dimensions"
+    ],
+    "subject-core-marine-biology-estuarine-biology": [
+      "Estuarine circulation and gradients",
+      "Salinity and organism adaptation",
+      "Estuarine food webs",
+      "Wetland and mangrove connections",
+      "Pollution and nutrient dynamics",
+      "Estuarine monitoring and management"
+    ],
+    "subject-core-marine-biology-marine-mammal-science": [
+      "Marine mammal diversity and evolution",
+      "Physiology and diving adaptations",
+      "Acoustics and communication",
+      "Feeding ecology and migration",
+      "Population assessment and health",
+      "Marine mammal conservation"
+    ],
+    "subject-core-marine-biology-aquaculture-biology": [
+      "Aquatic species biology",
+      "Reproduction and hatchery biology",
+      "Nutrition and growth",
+      "Aquatic animal health",
+      "Culture environments and welfare",
+      "Ecological sustainability of aquaculture"
+    ],
+    "subject-core-marine-biology-marine-mammalogy": [
+      "Marine mammal classification",
+      "Cetacean and pinniped anatomy",
+      "Marine mammal behavior",
+      "Population ecology",
+      "Health and disease monitoring",
+      "Conservation and human interactions"
+    ],
+    "subject-core-marine-biology-marine-ornithology": [
+      "Seabird diversity and adaptations",
+      "Foraging and feeding ecology",
+      "Breeding colonies and life histories",
+      "Migration and movement ecology",
+      "Seabird monitoring",
+      "Threats and conservation"
+    ],
+    "subject-core-marine-biology-marine-herpetology": [
+      "Marine reptile diversity",
+      "Sea turtle biology and life cycles",
+      "Marine snake ecology",
+      "Reproduction and migration",
+      "Marine reptile health",
+      "Conservation and bycatch mitigation"
+    ],
+    "subject-core-marine-biology-marine-invertebrate-biology": [
+      "Marine invertebrate diversity",
+      "Body plans and functional adaptations",
+      "Larval development and dispersal",
+      "Reproduction and life histories",
+      "Invertebrate ecological roles",
+      "Identification and monitoring"
+    ],
+    "subject-core-marine-biology-marine-ichthyology": [
+      "Marine fish diversity and taxonomy",
+      "Fish anatomy and physiology",
+      "Reproductive strategies",
+      "Feeding and trophic ecology",
+      "Movement and population dynamics",
+      "Marine fish conservation"
+    ],
+    "subject-core-marine-biology-marine-microbial-ecology": [
+      "Microbial community structure",
+      "Microbe-environment interactions",
+      "Marine microbial networks",
+      "Biogeochemical transformations",
+      "Microbial responses to ocean change",
+      "Molecular ecology methods"
+    ],
+    "subject-core-marine-biology-marine-parasitology": [
+      "Marine parasite diversity",
+      "Host-parasite relationships",
+      "Parasite life cycles in marine food webs",
+      "Disease ecology",
+      "Parasite detection and monitoring",
+      "Aquaculture and wildlife health"
+    ],
+    "subject-core-marine-biology-marine-biotechnology": [
+      "Marine bioactive compounds",
+      "Marine microbial biotechnology",
+      "Algal biotechnology",
+      "Marine biomaterials",
+      "Bioprospecting and discovery",
+      "Sustainable use and biosafety"
+    ],
+    "subject-core-marine-biology-marine-natural-products": [
+      "Marine natural product diversity",
+      "Biosynthesis and ecological function",
+      "Compound isolation and characterization",
+      "Bioactivity screening",
+      "Chemical ecology",
+      "Sustainable discovery and stewardship"
+    ],
+    "subject-core-marine-biology-marine-protected-area-science": [
+      "Marine protected area design",
+      "Biodiversity and habitat baselines",
+      "Connectivity and ecological networks",
+      "Monitoring and effectiveness",
+      "Governance and community participation",
+      "Adaptive management"
+    ],
+    "subject-core-marine-biology-ocean-acidification-biology": [
+      "Carbonate chemistry and ocean change",
+      "Organismal responses to acidification",
+      "Calcification and shell formation",
+      "Food-web and ecosystem effects",
+      "Adaptation and acclimation",
+      "Experimental methods and monitoring"
+    ],
+    "subject-core-marine-biology-polar-marine-biology": [
+      "Polar ocean environments",
+      "Sea-ice ecosystems",
+      "Polar plankton and food webs",
+      "Cold adaptation and physiology",
+      "Seasonal dynamics",
+      "Climate change and polar conservation"
+    ],
+    "subject-core-marine-biology-seagrass-ecology": [
+      "Seagrass species and habitats",
+      "Meadow structure and productivity",
+      "Carbon storage and nutrient cycling",
+      "Faunal communities and nursery functions",
+      "Stressors and habitat loss",
+      "Restoration and monitoring"
+    ],
+    "subject-core-marine-biology-mangrove-ecology": [
+      "Mangrove species and zonation",
+      "Adaptations to salinity and tides",
+      "Mangrove food webs",
+      "Blue carbon and biogeochemistry",
+      "Coastal protection and livelihoods",
+      "Restoration and conservation"
+    ],
+    "subject-core-marine-biology-coral-reef-ecology": [
+      "Reef biodiversity and interactions",
+      "Coral-algal symbiosis",
+      "Herbivory and trophic dynamics",
+      "Disturbance and resilience",
+      "Reef connectivity",
+      "Monitoring and restoration"
+    ],
+    "subject-core-marine-biology-deep-sea-ecology": [
+      "Deep-sea ecosystem types",
+      "Energy sources and food-web structure",
+      "Community assembly and adaptation",
+      "Seafloor disturbance and recovery",
+      "Deep-sea resource impacts",
+      "Observation and sampling methods"
+    ],
+    "subject-core-marine-biology-marine-population-genetics": [
+      "Marine genetic diversity",
+      "Population connectivity",
+      "Larval dispersal and gene flow",
+      "Genetic structure and adaptation",
+      "Conservation genomics",
+      "Sampling and analytical methods"
+    ],
+    "subject-core-paleontology-invertebrate-paleontology": [
+      "Invertebrate fossil groups",
+      "Fossil morphology and identification",
+      "Evolution and diversification",
+      "Biostratigraphy and correlation",
+      "Paleoecological reconstruction",
+      "Collection and preparation methods"
+    ],
+    "subject-core-paleontology-vertebrate-paleontology": [
+      "Vertebrate fossil anatomy",
+      "Major vertebrate evolutionary transitions",
+      "Functional morphology",
+      "Vertebrate biostratigraphy",
+      "Paleoecology and behavior",
+      "Fossil preparation and analysis"
+    ],
+    "subject-core-paleontology-micropaleontology": [
+      "Microfossil groups and morphology",
+      "Foraminifera and radiolarians",
+      "Calcareous and siliceous microfossils",
+      "Microfossil biostratigraphy",
+      "Paleoenvironmental proxies",
+      "Sample processing and microscopy"
+    ],
+    "subject-core-paleontology-paleobotany": [
+      "Fossil plant groups",
+      "Plant fossil anatomy",
+      "Evolution of ancient vegetation",
+      "Pollen and spore records",
+      "Paleobotanical biostratigraphy",
+      "Ancient plant-environment relationships"
+    ],
+    "subject-core-paleontology-paleoecology": [
+      "Fossil communities and ecosystems",
+      "Ecological interactions in deep time",
+      "Paleoenvironment reconstruction",
+      "Community change and extinction",
+      "Quantitative paleoecology",
+      "Proxy integration and uncertainty"
+    ],
+    "subject-core-paleontology-paleobiogeography": [
+      "Fossil distribution patterns",
+      "Continental drift and biotic exchange",
+      "Dispersal and vicariance",
+      "Biogeographic provinces",
+      "Paleogeographic reconstruction",
+      "Spatial analysis of fossil records"
+    ],
+    "subject-core-paleontology-taphonomy": [
+      "Decay and disarticulation",
+      "Transport and burial",
+      "Fossilization pathways",
+      "Preservation bias",
+      "Trace fossils and behavioral evidence",
+      "Taphonomic analysis methods"
+    ],
+    "subject-core-paleontology-paleoclimatology": [
+      "Climate proxies in the fossil record",
+      "Stable isotopes and geochemical records",
+      "Past temperature and precipitation",
+      "Glacial-interglacial change",
+      "Ancient climate modeling",
+      "Proxy calibration and uncertainty"
+    ],
+    "subject-core-paleontology-human-paleontology": [
+      "Human fossil record",
+      "Hominin anatomy and variation",
+      "Human evolutionary relationships",
+      "Dating and archaeological context",
+      "Paleoenvironment and adaptation",
+      "Ethics and stewardship of human fossils"
+    ],
+    "subject-core-paleontology-evolutionary-paleontology": [
+      "Evolutionary patterns in the fossil record",
+      "Speciation and morphological change",
+      "Adaptive radiations",
+      "Extinction and recovery",
+      "Macroevolutionary methods",
+      "Fossil evidence and evolutionary theory"
+    ],
+    "subject-core-paleontology-paleohistology": [
+      "Fossil bone microstructure",
+      "Growth and life-history signals",
+      "Histological sampling and imaging",
+      "Ontogenetic reconstruction",
+      "Physiological interpretation",
+      "Preservation and diagenesis"
+    ],
+    "subject-core-paleontology-vertebrate-ichnology": [
+      "Vertebrate trace fossil types",
+      "Trackway morphology and measurement",
+      "Locomotion and behavior inference",
+      "Tracksite paleoecology",
+      "Ichnotaxonomy and classification",
+      "Field documentation and preservation"
+    ],
+    "subject-core-paleontology-invertebrate-ichnology": [
+      "Trace fossil classification",
+      "Burrow and boring structures",
+      "Feeding and dwelling traces",
+      "Ichnofacies and environments",
+      "Behavioral interpretation",
+      "Ichnological field methods"
+    ],
+    "subject-core-paleontology-paleoanthropology": [
+      "Human origins and hominin diversity",
+      "Fossil and archaeological evidence",
+      "Primate and hominin evolution",
+      "Ancient environments and adaptation",
+      "Chronology and dating methods",
+      "Ethics and interpretation"
+    ],
+    "subject-core-paleontology-paleoparasitology": [
+      "Parasite traces in ancient remains",
+      "Fossil parasite identification",
+      "Ancient host-parasite relationships",
+      "Paleopathology and disease ecology",
+      "Sampling and contamination control",
+      "Interpreting ancient infection"
+    ],
+    "subject-core-paleontology-paleomagnetism": [
+      "Geomagnetic field history",
+      "Magnetic minerals in rocks and fossils",
+      "Magnetostratigraphy",
+      "Polarity reversals and timescales",
+      "Paleogeographic applications",
+      "Sampling and laboratory methods"
+    ],
+    "subject-core-paleontology-paleobiochemistry": [
+      "Preservation of ancient biomolecules",
+      "Molecular diagenesis",
+      "Stable isotope analysis",
+      "Organic geochemical signatures",
+      "Contamination and authenticity",
+      "Biochemical interpretation of fossils"
+    ],
+    "subject-core-paleontology-paleoproteomics": [
+      "Ancient protein preservation",
+      "Protein extraction and identification",
+      "Mass spectrometry in paleontology",
+      "Phylogenetic information in proteins",
+      "Contamination and authentication",
+      "Ethics and data interpretation"
+    ],
+    "subject-core-paleontology-paleoceanography": [
+      "Marine sediment archives",
+      "Ocean circulation in deep time",
+      "Marine temperature and chemistry proxies",
+      "Productivity and carbon cycling",
+      "Ocean anoxic events",
+      "Proxy integration and modeling"
+    ],
+    "subject-core-paleontology-paleolimnology": [
+      "Lake sediment archives",
+      "Fossil aquatic organisms",
+      "Past lake chemistry and hydrology",
+      "Climate and ecosystem reconstruction",
+      "Sediment chronology",
+      "Paleolimnological monitoring"
+    ],
+    "subject-core-paleontology-paleoseismology": [
+      "Geological evidence of past earthquakes",
+      "Active fault records",
+      "Seismic event deposits",
+      "Earthquake recurrence and chronology",
+      "Paleoseismic trench methods",
+      "Uncertainty in seismic hazard histories"
+    ],
+    "subject-core-paleontology-paleofire-science": [
+      "Charcoal and fire proxies",
+      "Ancient fire regimes",
+      "Vegetation-fire interactions",
+      "Climate and human influences",
+      "Fire reconstruction methods",
+      "Long-term fire ecology"
+    ],
+    "subject-core-paleontology-paleontological-conservation": [
+      "Fossil site assessment",
+      "Geoconservation principles",
+      "Fossil collection ethics",
+      "Site management and monitoring",
+      "Legal frameworks and public access",
+      "Community engagement and education"
+    ],
+    "subject-core-paleontology-paleoecological-modeling": [
+      "Quantitative reconstruction methods",
+      "Species distribution through time",
+      "Ecological niche models",
+      "Community and food-web models",
+      "Model validation and uncertainty",
+      "Data integration and visualization"
+    ],
+    "subject-core-paleontology-paleontological-field-methods": [
+      "Survey and site selection",
+      "Stratigraphic logging",
+      "Fossil excavation documentation",
+      "Sampling and contextual recording",
+      "Specimen handling and conservation",
+      "Field safety and research ethics"
+    ],
+    "subject-core-paleontology-paleoichnology": [
+      "Trace fossil evidence and classification",
+      "Behavioral interpretation",
+      "Ichnofacies and depositional settings",
+      "Trackways and movement",
+      "Bioturbation and ecosystem engineering",
+      "Analytical and field methods"
+    ],
+    "subject-core-paleontology-paleobotanical-palynology": [
+      "Pollen and spore morphology",
+      "Palynological preparation",
+      "Pollen-based vegetation reconstruction",
+      "Palynostratigraphy",
+      "Climate and land-use signals",
+      "Counting, identification, and quality"
+    ],
+    "subject-core-paleontology-paleontological-biostratigraphy": [
+      "Biostratigraphic principles",
+      "Index fossils and biozones",
+      "Correlation and geological timescales",
+      "Fossil succession and range data",
+      "Integrated stratigraphy",
+      "Uncertainty and resolution"
+    ],
+    "subject-core-paleontology-vertebrate-taphonomy": [
+      "Vertebrate carcass histories",
+      "Bone modification and weathering",
+      "Transport and depositional processes",
+      "Burial and fossilization",
+      "Accumulation agents and bias",
+      "Taphonomic reconstruction"
+    ],
+    "subject-core-conservation-biology-biodiversity-conservation": [
+      "Biodiversity values and patterns",
+      "Threat assessment",
+      "Conservation priorities and planning",
+      "Protected areas and governance",
+      "Monitoring and evaluation",
+      "Community participation and equity"
+    ],
+    "subject-core-conservation-biology-species-conservation": [
+      "Species status assessment",
+      "Population viability",
+      "Threat reduction and recovery",
+      "Genetic diversity and resilience",
+      "Reintroduction and translocation",
+      "Recovery monitoring"
+    ],
+    "subject-core-conservation-biology-habitat-conservation": [
+      "Habitat assessment and mapping",
+      "Habitat fragmentation and connectivity",
+      "Critical habitat identification",
+      "Restoration and rehabilitation",
+      "Land-use pressures",
+      "Habitat monitoring and management"
+    ],
+    "subject-core-conservation-biology-landscape-ecology": [
+      "Landscape structure and pattern",
+      "Connectivity and corridors",
+      "Landscape change and fragmentation",
+      "Scale and spatial processes",
+      "Landscape modeling",
+      "Conservation planning"
+    ],
+    "subject-core-conservation-biology-conservation-genetics": [
+      "Genetic diversity and inbreeding",
+      "Population structure and gene flow",
+      "Genetic risks in small populations",
+      "Molecular tools for conservation",
+      "Genetic rescue and translocation",
+      "Conservation genomics and ethics"
+    ],
+    "subject-core-conservation-biology-protected-area-management": [
+      "Protected area design and categories",
+      "Management planning",
+      "Ecological monitoring",
+      "Governance and enforcement",
+      "Community rights and participation",
+      "Effectiveness assessment"
+    ],
+    "subject-core-conservation-biology-restoration-ecology": [
+      "Reference ecosystems and goals",
+      "Ecological succession and recovery",
+      "Soil, water, and vegetation restoration",
+      "Species reintroduction",
+      "Restoration monitoring",
+      "Adaptive restoration management"
+    ],
+    "subject-core-conservation-biology-wildlife-conservation": [
+      "Wildlife population ecology",
+      "Habitat and movement requirements",
+      "Threats and conflict reduction",
+      "Wildlife health and disease",
+      "Management interventions",
+      "Community-based conservation"
+    ],
+    "subject-core-conservation-biology-freshwater-conservation": [
+      "Freshwater biodiversity",
+      "River and lake connectivity",
+      "Wetland and watershed protection",
+      "Water quality and flow regimes",
+      "Invasive species and habitat pressures",
+      "Freshwater restoration"
+    ],
+    "subject-core-conservation-biology-marine-conservation": [
+      "Marine biodiversity assessment",
+      "Marine habitat protection",
+      "Fisheries and bycatch impacts",
+      "Marine protected areas",
+      "Coastal community stewardship",
+      "Marine restoration and monitoring"
+    ],
+    "subject-core-conservation-biology-conservation-planning": [
+      "Conservation goals and targets",
+      "Systematic conservation planning",
+      "Spatial prioritization",
+      "Resource allocation",
+      "Stakeholder engagement",
+      "Plan implementation and review"
+    ],
+    "subject-core-conservation-biology-conservation-behavior": [
+      "Behavioral responses to disturbance",
+      "Habitat selection and movement",
+      "Reproductive and social behavior",
+      "Human-wildlife interactions",
+      "Behavior-informed management",
+      "Behavioral monitoring"
+    ],
+    "subject-core-conservation-biology-conservation-decision-science": [
+      "Decision frameworks and objectives",
+      "Evidence synthesis",
+      "Uncertainty and risk",
+      "Multi-criteria decision analysis",
+      "Adaptive management",
+      "Transparent decision processes"
+    ],
+    "subject-core-conservation-biology-conservation-planning-and-prioritization": [
+      "Biodiversity features and targets",
+      "Threat and feasibility mapping",
+      "Systematic reserve design",
+      "Prioritization algorithms",
+      "Trade-offs and optimization",
+      "Implementation and effectiveness"
+    ],
+    "subject-core-conservation-biology-conservation-social-science": [
+      "Human dimensions of conservation",
+      "Values, attitudes, and behavior",
+      "Institutions and collective action",
+      "Indigenous and local knowledge",
+      "Equity and environmental justice",
+      "Participatory research methods"
+    ],
+    "subject-core-conservation-biology-community-based-conservation": [
+      "Community rights and tenure",
+      "Local stewardship institutions",
+      "Co-management and participation",
+      "Livelihoods and conservation",
+      "Benefit sharing and conflict resolution",
+      "Monitoring community outcomes"
+    ],
+    "subject-core-conservation-biology-translocation-biology": [
+      "Translocation planning and objectives",
+      "Source population assessment",
+      "Release strategies and habitat suitability",
+      "Animal welfare and disease risk",
+      "Post-release monitoring",
+      "Adaptive management and ethics"
+    ],
+    "subject-core-conservation-biology-reintroduction-science": [
+      "Reintroduction feasibility",
+      "Species and habitat readiness",
+      "Founder selection and genetics",
+      "Release and acclimation approaches",
+      "Survival and establishment monitoring",
+      "Long-term evaluation"
+    ],
+    "subject-core-conservation-biology-invasive-species-biology": [
+      "Invasion pathways and introduction",
+      "Establishment and spread",
+      "Impacts on native ecosystems",
+      "Risk assessment and early detection",
+      "Prevention and management",
+      "Restoration after control"
+    ],
+    "subject-core-conservation-biology-wildlife-population-viability": [
+      "Population models and assumptions",
+      "Demographic and environmental variation",
+      "Extinction risk estimation",
+      "Genetic and catastrophic risks",
+      "Sensitivity and scenario analysis",
+      "Management applications and limitations"
+    ],
+    "subject-core-conservation-biology-conservation-paleobiology": [
+      "Long-term biodiversity baselines",
+      "Extinction and recovery patterns",
+      "Historical ecosystem change",
+      "Fossil evidence for resilience",
+      "Conservation reference conditions",
+      "Integrating past and present data"
+    ],
+    "subject-core-conservation-biology-genetic-rescue": [
+      "Genetic load and inbreeding",
+      "Outbreeding considerations",
+      "Donor population selection",
+      "Gene flow and fitness outcomes",
+      "Monitoring genetic rescue",
+      "Ethics and management"
+    ],
+    "subject-core-conservation-biology-conservation-economics": [
+      "Economic values of biodiversity",
+      "Ecosystem services",
+      "Incentives and policy instruments",
+      "Cost-effectiveness analysis",
+      "Conservation finance",
+      "Equity and distributional impacts"
+    ],
+    "subject-core-conservation-biology-human-wildlife-coexistence": [
+      "Drivers of human-wildlife conflict",
+      "Risk and coexistence assessment",
+      "Prevention and mitigation",
+      "Community attitudes and livelihoods",
+      "Compensation and governance",
+      "Monitoring coexistence outcomes"
+    ],
+    "subject-core-conservation-biology-freshwater-biodiversity-conservation": [
+      "Freshwater species and endemism",
+      "River basin planning",
+      "Flow and connectivity needs",
+      "Threats to freshwater taxa",
+      "Species and habitat recovery",
+      "Freshwater conservation monitoring"
+    ],
+    "subject-core-conservation-biology-island-conservation": [
+      "Island biogeography and endemism",
+      "Invasive species and extinction risk",
+      "Biosecurity and prevention",
+      "Habitat restoration",
+      "Species recovery and reintroduction",
+      "Community governance"
+    ],
+    "subject-core-environmental-science-environmental-chemistry": [
+      "Environmental chemical cycles",
+      "Contaminant fate and transport",
+      "Water and soil chemistry",
+      "Atmospheric chemistry",
+      "Chemical monitoring methods",
+      "Exposure and risk interpretation"
+    ],
+    "subject-core-environmental-science-environmental-biology": [
+      "Organism responses to environmental change",
+      "Environmental microbiology",
+      "Population and community effects",
+      "Ecotoxicological responses",
+      "Biodiversity indicators",
+      "Biological monitoring"
+    ],
+    "subject-core-environmental-science-environmental-geology": [
+      "Geological controls on environmental systems",
+      "Soil and sediment processes",
+      "Groundwater and aquifer systems",
+      "Geological hazards and contamination",
+      "Land-use and resource impacts",
+      "Environmental site assessment"
+    ],
+    "subject-core-environmental-science-environmental-monitoring": [
+      "Monitoring design and indicators",
+      "Field sampling strategies",
+      "Sensor and laboratory methods",
+      "Quality assurance and quality control",
+      "Data analysis and reporting",
+      "Long-term monitoring networks"
+    ],
+    "subject-core-environmental-science-pollution-science": [
+      "Pollutant sources and pathways",
+      "Air pollution",
+      "Water and marine pollution",
+      "Soil and land contamination",
+      "Noise, light, and emerging pollutants",
+      "Pollution prevention and assessment"
+    ],
+    "subject-core-environmental-science-environmental-toxicology": [
+      "Toxicant exposure and dose",
+      "Toxicokinetics and toxicodynamics",
+      "Organism and ecosystem effects",
+      "Mixtures and cumulative exposure",
+      "Biomarkers and bioassays",
+      "Ecological risk assessment"
+    ],
+    "subject-core-environmental-science-environmental-impact-assessment": [
+      "Project screening and scoping",
+      "Baseline environmental studies",
+      "Impact prediction and significance",
+      "Alternatives and mitigation",
+      "Public participation",
+      "Monitoring and compliance"
+    ],
+    "subject-core-environmental-science-environmental-risk-assessment": [
+      "Hazard identification",
+      "Exposure assessment",
+      "Dose-response analysis",
+      "Risk characterization",
+      "Uncertainty and sensitivity",
+      "Risk communication and management"
+    ],
+    "subject-core-environmental-science-waste-management-science": [
+      "Waste characterization",
+      "Waste prevention and minimization",
+      "Collection and material recovery",
+      "Treatment and disposal systems",
+      "Circularity and resource recovery",
+      "Waste monitoring and governance"
+    ],
+    "subject-core-environmental-science-environmental-modeling": [
+      "Environmental system representation",
+      "Model inputs and boundary conditions",
+      "Water, air, and contaminant models",
+      "Scenario and uncertainty analysis",
+      "Calibration and validation",
+      "Model communication and decision support"
+    ],
+    "subject-core-environmental-science-environmental-management": [
+      "Environmental management systems",
+      "Resource and land-use planning",
+      "Compliance and auditing",
+      "Environmental performance indicators",
+      "Stakeholder engagement",
+      "Adaptive management"
+    ],
+    "subject-core-environmental-science-environmental-microbiology": [
+      "Environmental microbial communities",
+      "Microbial nutrient cycling",
+      "Biodegradation and bioremediation",
+      "Microbial indicators and pathogens",
+      "Molecular environmental methods",
+      "Microbial responses to pollutants"
+    ],
+    "subject-core-environmental-science-environmental-genomics": [
+      "Environmental DNA and RNA methods",
+      "Metagenomics and community profiling",
+      "Population and biodiversity genomics",
+      "Functional gene analysis",
+      "Bioinformatics and data interpretation",
+      "Ethics and monitoring applications"
+    ],
+    "subject-core-environmental-science-environmental-epidemiology": [
+      "Environmental exposure assessment",
+      "Population health patterns",
+      "Study design and causal inference",
+      "Environmental disease pathways",
+      "Spatial and temporal analysis",
+      "Risk communication and prevention"
+    ],
+    "subject-core-environmental-science-environmental-geochemistry": [
+      "Element cycling and speciation",
+      "Soil and sediment geochemistry",
+      "Groundwater geochemistry",
+      "Isotopes and environmental tracers",
+      "Contaminant mobility",
+      "Geochemical sampling and modeling"
+    ],
+    "subject-core-environmental-science-environmental-hydrology": [
+      "Catchment water balance",
+      "Surface and groundwater interactions",
+      "Hydrological extremes",
+      "Water quality processes",
+      "Land-use and climate effects",
+      "Watershed monitoring and modeling"
+    ],
+    "subject-core-environmental-science-environmental-physics": [
+      "Energy and mass transfer in environments",
+      "Radiation and atmospheric processes",
+      "Soil and water physical properties",
+      "Environmental acoustics",
+      "Physical pollutant dispersion",
+      "Environmental measurement methods"
+    ],
+    "subject-core-environmental-science-environmental-sociology": [
+      "Society-environment relationships",
+      "Environmental values and behavior",
+      "Environmental inequality and justice",
+      "Social movements and institutions",
+      "Community adaptation",
+      "Environmental research methods"
+    ],
+    "subject-core-environmental-science-environmental-economics": [
+      "Environmental externalities",
+      "Natural resource economics",
+      "Ecosystem service valuation",
+      "Environmental policy instruments",
+      "Cost-benefit and cost-effectiveness",
+      "Sustainable development economics"
+    ],
+    "subject-core-environmental-science-environmental-policy-science": [
+      "Environmental governance systems",
+      "Policy design and instruments",
+      "Regulatory institutions",
+      "Policy implementation and evaluation",
+      "International environmental agreements",
+      "Science-policy communication"
+    ],
+    "subject-core-environmental-science-ecotoxicology": [
+      "Ecotoxicant exposure pathways",
+      "Toxicity across biological levels",
+      "Aquatic and terrestrial ecotoxicology",
+      "Bioaccumulation and biomagnification",
+      "Ecological effect testing",
+      "Environmental risk and remediation"
+    ],
+    "subject-core-environmental-science-environmental-forensics": [
+      "Environmental evidence and sampling",
+      "Chemical fingerprinting",
+      "Source attribution",
+      "Contaminant transport reconstruction",
+      "Data integrity and chain of custody",
+      "Forensic reporting and legal context"
+    ],
+    "subject-core-environmental-science-environmental-data-science": [
+      "Environmental data sources and formats",
+      "Spatial and temporal data processing",
+      "Statistical and machine-learning methods",
+      "Remote sensing and sensor integration",
+      "Uncertainty and reproducibility",
+      "Decision-support visualization"
+    ],
+    "subject-core-environmental-science-environmental-remote-sensing": [
+      "Remote sensing platforms and sensors",
+      "Spectral signatures and resolution",
+      "Land-cover and change mapping",
+      "Atmospheric and water observations",
+      "Image classification and validation",
+      "Environmental applications and limitations"
+    ],
+    "subject-core-environmental-science-environmental-risk-modeling": [
+      "Conceptual site and system models",
+      "Exposure and transport models",
+      "Ecological and human risk models",
+      "Scenario and uncertainty analysis",
+      "Model calibration and validation",
+      "Risk-based decision support"
+    ],
+    "subject-core-environmental-science-contaminated-land-science": [
+      "Site investigation and conceptual models",
+      "Soil and groundwater contaminants",
+      "Exposure pathways and receptors",
+      "Remediation options",
+      "Verification and long-term monitoring",
+      "Land reuse and stewardship"
+    ],
+    "subject-core-environmental-science-noise-and-light-pollution-studies": [
+      "Environmental noise sources and propagation",
+      "Sound measurement and indicators",
+      "Artificial light at night",
+      "Ecological and human impacts",
+      "Exposure mapping and assessment",
+      "Mitigation and planning"
+    ],
+    "subject-core-environmental-engineering-water-and-wastewater-engineering": [
+      "Water supply and demand systems",
+      "Physical and chemical treatment",
+      "Biological wastewater treatment",
+      "Disinfection and advanced treatment",
+      "Sludge processing and resource recovery",
+      "Plant design and operational control"
+    ],
+    "subject-core-environmental-engineering-air-pollution-control-engineering": [
+      "Air pollutant sources and characterization",
+      "Particulate matter control",
+      "Gas absorption and adsorption",
+      "Combustion and emission control",
+      "Air quality systems and monitoring",
+      "Control technology design and evaluation"
+    ],
+    "subject-core-environmental-engineering-solid-waste-engineering": [
+      "Waste characterization and planning",
+      "Collection and transfer systems",
+      "Material recovery and recycling",
+      "Biological and thermal treatment",
+      "Landfill design and management",
+      "Resource recovery and circular systems"
+    ],
+    "subject-core-environmental-engineering-hazardous-waste-engineering": [
+      "Hazard identification and classification",
+      "Containment and handling systems",
+      "Treatment and stabilization",
+      "Hazardous waste facility design",
+      "Environmental monitoring and closure",
+      "Regulatory and safety management"
+    ],
+    "subject-core-environmental-engineering-environmental-remediation": [
+      "Site characterization and risk",
+      "Physical and chemical remediation",
+      "Biological remediation systems",
+      "Groundwater and soil treatment",
+      "Remediation design and performance",
+      "Verification and long-term stewardship"
+    ],
+    "subject-core-environmental-engineering-industrial-pollution-prevention": [
+      "Industrial process assessment",
+      "Cleaner production methods",
+      "Waste and emission minimization",
+      "Process substitution and redesign",
+      "Environmental management integration",
+      "Performance measurement and economics"
+    ],
+    "subject-core-environmental-engineering-environmental-process-engineering": [
+      "Environmental process fundamentals",
+      "Mass and energy balances",
+      "Separation and reaction processes",
+      "Process design and optimization",
+      "Instrumentation and process control",
+      "Scale-up and lifecycle evaluation"
+    ],
+    "subject-core-environmental-engineering-sustainable-infrastructure": [
+      "Infrastructure lifecycle planning",
+      "Low-impact design principles",
+      "Resilient water and energy systems",
+      "Materials and resource efficiency",
+      "Nature-based infrastructure",
+      "Performance and lifecycle assessment"
+    ],
+    "subject-core-environmental-engineering-environmental-systems-modeling": [
+      "Environmental system dynamics",
+      "Water and contaminant transport models",
+      "Air dispersion and process models",
+      "Coupled system simulation",
+      "Calibration and uncertainty",
+      "Decision support and scenario analysis"
+    ],
+    "subject-core-environmental-engineering-environmental-health-engineering": [
+      "Environmental exposure pathways",
+      "Water, sanitation, and hygiene systems",
+      "Indoor and outdoor air quality",
+      "Waste and vector control",
+      "Risk reduction engineering",
+      "Public health design and evaluation"
+    ],
+    "subject-core-environmental-engineering-drinking-water-treatment": [
+      "Raw water quality and characterization",
+      "Coagulation and clarification",
+      "Filtration and membrane systems",
+      "Disinfection and by-product control",
+      "Distribution system safety",
+      "Treatment monitoring and optimization"
+    ],
+    "subject-core-environmental-engineering-advanced-wastewater-treatment": [
+      "Nutrient removal processes",
+      "Membrane bioreactors",
+      "Advanced oxidation processes",
+      "Adsorption and ion exchange",
+      "Micropollutant removal",
+      "Reuse and resource recovery"
+    ],
+    "subject-core-environmental-engineering-stormwater-engineering": [
+      "Urban runoff processes",
+      "Stormwater collection and conveyance",
+      "Green infrastructure and retention",
+      "Flood control and drainage design",
+      "Water quality treatment",
+      "Monitoring and climate resilience"
+    ],
+    "subject-core-environmental-engineering-water-reuse-engineering": [
+      "Reuse objectives and standards",
+      "Treatment trains and barriers",
+      "Membrane and advanced processes",
+      "Distribution and storage systems",
+      "Risk management and monitoring",
+      "Integrated water reuse planning"
+    ],
+    "subject-core-environmental-engineering-membrane-treatment-engineering": [
+      "Membrane materials and transport",
+      "Microfiltration and ultrafiltration",
+      "Nanofiltration and reverse osmosis",
+      "Fouling and cleaning",
+      "Module and system design",
+      "Performance monitoring and lifecycle"
+    ],
+    "subject-core-environmental-engineering-industrial-wastewater-engineering": [
+      "Industrial wastewater characterization",
+      "Source reduction and segregation",
+      "Physicochemical treatment",
+      "Biological and advanced treatment",
+      "Process integration and reuse",
+      "Compliance and operational control"
+    ],
+    "subject-core-environmental-engineering-air-quality-engineering": [
+      "Air quality measurement and standards",
+      "Emission inventories",
+      "Dispersion and exposure modeling",
+      "Indoor air systems",
+      "Control equipment selection",
+      "Air quality planning and evaluation"
+    ],
+    "subject-core-environmental-engineering-indoor-air-quality-engineering": [
+      "Indoor pollutant sources",
+      "Ventilation and air exchange",
+      "Filtration and air cleaning",
+      "Moisture and biological contaminants",
+      "Indoor exposure assessment",
+      "Building design and operation"
+    ],
+    "subject-core-environmental-engineering-soil-and-groundwater-remediation": [
+      "Contaminant fate and transport",
+      "Soil treatment technologies",
+      "Groundwater extraction and treatment",
+      "In-situ remediation",
+      "Monitoring and performance verification",
+      "Risk-based site closure"
+    ],
+    "subject-core-environmental-engineering-bioremediation-engineering": [
+      "Microbial degradation pathways",
+      "Biostimulation and bioaugmentation",
+      "Bioreactor systems",
+      "Phytoremediation and natural attenuation",
+      "Field implementation and monitoring",
+      "Performance and risk evaluation"
+    ],
+    "subject-core-environmental-engineering-environmental-nanotechnology": [
+      "Environmental nanomaterial properties",
+      "Nanoscale sensing and detection",
+      "Nanomaterial-based treatment",
+      "Fate and transport of nanoparticles",
+      "Ecotoxicity and exposure",
+      "Responsible design and regulation"
+    ],
+    "subject-core-environmental-engineering-resource-recovery-engineering": [
+      "Resource recovery from waste streams",
+      "Nutrient recovery",
+      "Energy recovery",
+      "Water and material reuse",
+      "Process integration and economics",
+      "Circular system design"
+    ],
+    "subject-core-environmental-engineering-landfill-engineering": [
+      "Site selection and geotechnical design",
+      "Liners and leachate systems",
+      "Landfill gas collection",
+      "Waste placement and stability",
+      "Closure and post-closure care",
+      "Environmental monitoring"
+    ],
+    "subject-core-environmental-engineering-environmental-fluid-mechanics": [
+      "Fluid properties and conservation laws",
+      "Open-channel and pipe flow",
+      "Environmental mixing and dispersion",
+      "Buoyancy and stratified flows",
+      "Sediment and pollutant transport",
+      "Numerical and physical modeling"
+    ],
+    "subject-core-environmental-engineering-environmental-process-modeling": [
+      "Process mass and energy balances",
+      "Reaction and transport models",
+      "Biological process kinetics",
+      "Numerical simulation and optimization",
+      "Model calibration and validation",
+      "Uncertainty and design applications"
     ]
   }
 }
