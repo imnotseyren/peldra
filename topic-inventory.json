@@ -1,7 +1,7 @@
 {
   "system": "001",
   "title": "PELDRA Topic Inventory",
-  "coverage": "Incremental Topic expansion. This batch adds 100 Topic entries across 10 Neuroscience Core Topic groups. Entries are organized as Subject ID → Core Topic group → Topics.",
+  "coverage": "Mathematics foundations plus ongoing discipline-specific Topic expansion. This batch adds 100 detailed Immunology Topics across 10 existing Core Topic groups; further Subjects and Core Topic groups remain to be expanded.",
   "topics": {
     "mathematics": {
       "Number and Quantity": [
@@ -1707,27 +1707,77 @@
       "Cancer-immune interactions": [
         "Cancer-immune interactions: Tumor-immune signaling and recognition",
         "Cancer-immune interactions: Therapy mechanisms, response and resistance",
-        "Cancer-immune interactions: Biomarkers and outcome evaluation"
+        "Cancer-immune interactions: Biomarkers and outcome evaluation",
+        "Tumor antigen generation, processing and presentation",
+        "Tumor immunoediting: elimination, equilibrium and escape",
+        "Innate immune recognition of malignant cells",
+        "T-cell recognition of tumor-associated and tumor-specific antigens",
+        "Natural killer cell surveillance in cancer",
+        "Myeloid cells and suppressive tumor microenvironments",
+        "Stromal barriers and immune-cell exclusion",
+        "Tumor heterogeneity and variation in immune recognition",
+        "Mechanisms of immune-mediated tumor control",
+        "Experimental models for studying cancer-immune interactions"
       ],
       "Checkpoint signaling": [
         "Checkpoint signaling: Tumor-immune signaling and recognition",
         "Checkpoint signaling: Therapy mechanisms, response and resistance",
-        "Checkpoint signaling: Biomarkers and outcome evaluation"
+        "Checkpoint signaling: Biomarkers and outcome evaluation",
+        "PD-1 and PD-L1 pathway biology",
+        "CTLA-4 regulation of T-cell activation",
+        "LAG-3, TIM-3 and emerging inhibitory receptors",
+        "Co-stimulatory receptors in antitumor immunity",
+        "Checkpoint expression across immune-cell populations",
+        "Spatial patterns of checkpoint activity in tumors",
+        "Primary and acquired resistance to checkpoint blockade",
+        "Immune-related adverse events and mechanisms",
+        "Biomarkers for checkpoint inhibitor response",
+        "Combination strategies targeting complementary checkpoints"
       ],
       "Therapeutic antibodies": [
         "Therapeutic antibodies: Tumor-immune signaling and recognition",
         "Therapeutic antibodies: Therapy mechanisms, response and resistance",
-        "Therapeutic antibodies: Biomarkers and outcome evaluation"
+        "Therapeutic antibodies: Biomarkers and outcome evaluation",
+        "Antibody structure and engineering for cancer therapy",
+        "Antibody-dependent cellular cytotoxicity",
+        "Antibody-dependent cellular phagocytosis",
+        "Complement activation by therapeutic antibodies",
+        "Antibody-drug conjugate design and payload delivery",
+        "Bispecific antibodies and redirected immune-cell killing",
+        "Fc receptor interactions and effector function",
+        "Antibody pharmacokinetics and tumor penetration",
+        "Antigen escape and resistance to antibody therapies",
+        "Immunogenicity, safety and clinical evaluation of antibodies"
       ],
       "Adoptive cell therapy": [
         "Adoptive cell therapy: Tumor-immune signaling and recognition",
         "Adoptive cell therapy: Therapy mechanisms, response and resistance",
-        "Adoptive cell therapy: Biomarkers and outcome evaluation"
+        "Adoptive cell therapy: Biomarkers and outcome evaluation",
+        "Tumor-infiltrating lymphocyte isolation and characterization",
+        "T-cell expansion and functional preservation",
+        "T-cell receptor-engineered cell therapy principles",
+        "Chimeric antigen receptor design concepts",
+        "CAR-T cell activation, persistence and exhaustion",
+        "Target antigen selection and on-target off-tumor effects",
+        "Allogeneic cell therapy and graft-related considerations",
+        "Natural killer cell-based adoptive immunotherapy",
+        "Manufacturing quality and cell-product characterization",
+        "Clinical response, relapse and long-term monitoring"
       ],
       "Cancer vaccines and immune priming": [
         "Cancer vaccines and immune priming: Tumor-immune signaling and recognition",
         "Cancer vaccines and immune priming: Therapy mechanisms, response and resistance",
-        "Cancer vaccines and immune priming: Biomarkers and outcome evaluation"
+        "Cancer vaccines and immune priming: Biomarkers and outcome evaluation",
+        "Tumor antigen selection for therapeutic vaccination",
+        "Dendritic-cell activation and antigen cross-presentation",
+        "Peptide and protein cancer vaccine platforms",
+        "Nucleic-acid vaccine platforms in oncology",
+        "Personalized neoantigen vaccine design principles",
+        "Adjuvants and innate immune activation",
+        "Vaccine-induced T-cell priming and memory",
+        "Tumor immune suppression and vaccine responsiveness",
+        "Therapeutic vaccine combinations with checkpoint blockade",
+        "Clinical endpoints and immune monitoring in cancer vaccines"
       ],
       "Biomarkers and treatment response": [
         "Biomarkers and treatment response: Tumor-immune signaling and recognition"
@@ -1737,17 +1787,47 @@
       "Immune gene expression": [
         "Immune gene expression: Gene regulation and molecular signaling",
         "Immune gene expression: Protein interactions and cellular control",
-        "Immune gene expression: Molecular methods and interpretation"
+        "Immune gene expression: Molecular methods and interpretation",
+        "Transcriptional control of innate immune genes",
+        "Transcription factors governing lymphocyte identity",
+        "Enhancers and promoters in immune-cell activation",
+        "Chromatin accessibility during immune differentiation",
+        "Epigenetic memory in activated immune cells",
+        "MicroRNA regulation of immune responses",
+        "Long noncoding RNAs in immune-cell function",
+        "Post-transcriptional control of cytokine production",
+        "Single-cell transcriptomics of immune-cell states",
+        "Interpreting gene-expression signatures in immunology"
       ],
       "Receptor and ligand structure": [
         "Receptor and ligand structure: Gene regulation and molecular signaling",
         "Receptor and ligand structure: Protein interactions and cellular control",
-        "Receptor and ligand structure: Molecular methods and interpretation"
+        "Receptor and ligand structure: Molecular methods and interpretation",
+        "Immunoglobulin domain architecture and diversity",
+        "T-cell receptor structure and peptide-MHC recognition",
+        "B-cell receptor assembly and antigen binding",
+        "Major histocompatibility complex structure and function",
+        "Pattern-recognition receptor ligand specificity",
+        "Cytokine receptor families and shared subunits",
+        "Co-receptors and accessory molecules in immune recognition",
+        "Receptor clustering and membrane organization",
+        "Affinity, avidity and binding kinetics in immune interactions",
+        "Structural methods for analyzing immune receptor complexes"
       ],
       "Cytokine signaling pathways": [
         "Cytokine signaling pathways: Gene regulation and molecular signaling",
         "Cytokine signaling pathways: Protein interactions and cellular control",
-        "Cytokine signaling pathways: Molecular methods and interpretation"
+        "Cytokine signaling pathways: Molecular methods and interpretation",
+        "JAK-STAT signaling in immune regulation",
+        "NF-kappa-B pathways in inflammation and host defense",
+        "MAP kinase signaling in immune-cell activation",
+        "Interferon receptor signaling and antiviral states",
+        "Interleukin signaling in lymphocyte differentiation",
+        "TNF receptor signaling and cell-fate control",
+        "TGF-beta signaling in immune suppression and repair",
+        "Chemokine receptors and directed cell migration",
+        "Signal crosstalk and pathway feedback in immunity",
+        "Cytokine network analysis and pathway interpretation"
       ],
       "Molecular control of lymphocytes": [
         "Molecular control of lymphocytes: Gene regulation and molecular signaling",
@@ -1917,12 +1997,32 @@
       "Allergen biology and exposure": [
         "Allergen biology and exposure: Clinical features and underlying mechanisms",
         "Allergen biology and exposure: Diagnostic approaches and interpretation",
-        "Allergen biology and exposure: Management principles and outcome monitoring"
+        "Allergen biology and exposure: Management principles and outcome monitoring",
+        "Protein properties associated with allergenicity",
+        "Allergen sources in indoor and outdoor environments",
+        "Routes of allergen exposure and barrier interactions",
+        "Cross-reactive allergen families and shared epitopes",
+        "Environmental factors affecting allergen exposure",
+        "Allergen stability during food processing and digestion",
+        "Occupational allergen exposure and sensitization",
+        "Seasonal patterns and geographic variation in allergens",
+        "Exposure assessment and allergen measurement",
+        "Evidence appraisal in allergen avoidance strategies"
       ],
       "IgE-mediated mechanisms": [
         "IgE-mediated mechanisms: Clinical features and underlying mechanisms",
         "IgE-mediated mechanisms: Diagnostic approaches and interpretation",
-        "IgE-mediated mechanisms: Management principles and outcome monitoring"
+        "IgE-mediated mechanisms: Management principles and outcome monitoring",
+        "B-cell class switching to immunoglobulin E",
+        "Fc-epsilon-RI structure and mast-cell sensitization",
+        "Mast-cell activation and mediator release",
+        "Basophil activation in immediate hypersensitivity",
+        "Early-phase and late-phase allergic responses",
+        "Eosinophil recruitment and type 2 inflammation",
+        "Th2 cells and type 2 innate lymphoid cells",
+        "Epithelial alarmins in allergic inflammation",
+        "Regulatory mechanisms limiting IgE responses",
+        "Molecular mechanisms of allergen-specific desensitization"
       ],
       "Non-IgE hypersensitivity": [
         "Non-IgE hypersensitivity: Clinical features and underlying mechanisms",
