@@ -148,3 +148,11 @@ A future conversation continuing PELDRA should read this file first, then fetch 
 - Topics are stored under the Immunology Subject and keyed by the existing stable Core Topic group IDs.
 - Topic inventory commit: `727f9f5e4ddd91146fc4b64d1da258c605ea4425`.
 - No tests were run. Runtime integration remains subject to the planned final testing phase.
+
+
+## Topic expansion — first 500-topic batch
+- Added 500 Topic entries across 50 Core Topic groups.
+- Coverage spans 9 neuroscience Subjects, with Topics nested under their actual Core Topic group names.
+- Inventory file: `topic-inventory.json`.
+- The entries remain an initial structured expansion and require discipline-specific quality review before being treated as final.
+- No tests were run.
