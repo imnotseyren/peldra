@@ -551,41 +551,29 @@
           </div>
         </section>
 
-        <!-- PROGRESS -->
+        <!-- SYSTEM 004 — MY PROGRESS -->
         <section id="page-progress" class="page">
-          <div class="page-heading">
-            <p class="eyebrow">SYSTEM 004</p>
-            <h1>My Progress</h1>
-            <p class="muted">Keep track of your learning activity and achievements.</p>
+          <div class="page-heading progress-page-heading"><div><p class="eyebrow">SYSTEM 004</p><h1>My Progress</h1><p class="muted">Understand your learning journey, review your performance, and see how far you have come.</p></div><span class="progress-session-label">TEMPORARY SESSION</span></div>
+          <div class="progress-overview-grid">
+            <article class="progress-overview-card"><span class="progress-card-icon">✓</span><div><small>Lessons completed</small><strong id="progressLessons">0</strong></div><p>Completed learning milestones</p></article>
+            <article class="progress-overview-card"><span class="progress-card-icon">▦</span><div><small>Quiz attempts</small><strong id="progressAttempts">0</strong></div><p>Total completed attempts</p></article>
+            <article class="progress-overview-card"><span class="progress-card-icon">◎</span><div><small>Average score</small><strong id="progressAverage">0%</strong></div><p>Across completed quizzes</p></article>
+            <article class="progress-overview-card"><span class="progress-card-icon">⌘</span><div><small>Subjects explored</small><strong id="progressSubjects">0</strong></div><p>Distinct subjects opened</p></article>
+            <article class="progress-overview-card"><span class="progress-card-icon">↗</span><div><small>Learning activity</small><strong id="progressActivity">0</strong></div><p>Recorded actions this session</p></article>
+            <article class="progress-overview-card"><span class="progress-card-icon">▤</span><div><small>Documents created</small><strong id="progressDocuments">0</strong></div><p>Temporary documents in this session</p></article>
           </div>
-
-          <div class="stats-grid">
-            <article class="stat-card">
-              <p>Lessons completed</p>
-              <strong id="progressLessons">0</strong>
+          <div class="progress-main-grid">
+            <article class="panel progress-panel"><div class="progress-panel-heading"><div><p class="eyebrow">QUIZ PERFORMANCE</p><h2>Scores and accuracy</h2></div><span id="progressAccuracy" class="progress-highlight">0% accuracy</span></div>
+              <div class="progress-performance-summary"><div><small>Best score</small><strong id="progressBestScore">—</strong></div><div><small>Latest score</small><strong id="progressLatestScore">—</strong></div><div><small>Improvement</small><strong id="progressImprovement">—</strong></div></div>
+              <div class="progress-chart-heading"><strong>Recent quiz scores</strong><small>Most recent attempts first</small></div><div id="progressScoreChart" class="progress-score-chart"><p class="empty-state">Complete a quiz to see your score history.</p></div>
             </article>
-
-            <article class="stat-card">
-              <p>Quiz attempts</p>
-              <strong id="progressAttempts">0</strong>
-            </article>
-
-            <article class="stat-card">
-              <p>Average score</p>
-              <strong id="progressAverage">0%</strong>
-            </article>
-
-            <article class="stat-card">
-              <p>Documents saved</p>
-              <strong id="progressDocuments">0</strong>
+            <article class="panel progress-panel"><div class="progress-panel-heading"><div><p class="eyebrow">LEARNING STATISTICS</p><h2>Your learning activity</h2></div></div>
+              <div class="progress-stat-list"><div><span>Lessons completed</span><strong id="progressLessonStat">0</strong></div><div><span>Subjects explored</span><strong id="progressSubjectStat">0</strong></div><div><span>Quiz questions answered</span><strong id="progressQuestionsAnswered">0</strong></div><div><span>Correct answers</span><strong id="progressCorrectAnswers">0</strong></div></div>
+              <div class="progress-session-note">Your activity is held only in the current demo session and clears when you refresh or leave.</div>
             </article>
           </div>
-
-          <div class="panel">
-            <p class="eyebrow">LEARNING HISTORY</p>
-            <h3>Recent activity</h3>
-            <div id="progressHistory" class="activity-list"></div>
-          </div>
+          <article class="panel progress-panel progress-history-panel"><div class="progress-panel-heading"><div><p class="eyebrow">LEARNING HISTORY</p><h2>Recently opened and completed</h2><p class="muted">Lessons and learning actions recorded during this session.</p></div></div><div id="progressLearningHistory" class="progress-learning-history"><p class="empty-state">Your learning history will appear here as you explore PELDRA.</p></div></article>
+          <article class="panel progress-panel progress-history-panel"><div class="progress-panel-heading"><div><p class="eyebrow">ACTIVITY FEED</p><h2>Recent activity</h2></div></div><div id="progressHistory" class="activity-list"></div></article>
         </section>
 
         <!-- NOTES -->
