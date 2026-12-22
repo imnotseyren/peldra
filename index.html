@@ -122,6 +122,7 @@
         <button class="nav-link" data-page="documents"><span>▤</span> Documents</button>
         <button class="nav-link" data-page="quizzes"><span>▦</span> Quizzes</button>
         <button class="nav-link" data-page="progress"><span>↗</span> My Progress</button>
+        <button class="nav-link" data-page="tasks"><span>☑</span> Tasks & Checklist</button>
         <button class="nav-link" data-page="notes"><span>✎</span> My Notes</button>
       </nav>
 
@@ -246,6 +247,15 @@
                   <span>
                     <strong>Quizzes</strong>
                     <small>Practice what you learn</small>
+                  </span>
+                  <b>→</b>
+                </button>
+
+                <button data-go="tasks" class="quick-link">
+                  <span class="quick-icon green">☑</span>
+                  <span>
+                    <strong>Tasks & Checklist</strong>
+                    <small>Plan subjects, projects, and deadlines</small>
                   </span>
                   <b>→</b>
                 </button>
@@ -574,6 +584,74 @@
           </div>
           <article class="panel progress-panel progress-history-panel"><div class="progress-panel-heading"><div><p class="eyebrow">LEARNING HISTORY</p><h2>Recently opened and completed</h2><p class="muted">Lessons and learning actions recorded during this session.</p></div></div><div id="progressLearningHistory" class="progress-learning-history"><p class="empty-state">Your learning history will appear here as you explore PELDRA.</p></div></article>
           <article class="panel progress-panel progress-history-panel"><div class="progress-panel-heading"><div><p class="eyebrow">ACTIVITY FEED</p><h2>Recent activity</h2></div></div><div id="progressHistory" class="activity-list"></div></article>
+        </section>
+
+        <!-- SYSTEM 005 — TASKS & CHECKLIST -->
+        <section id="page-tasks" class="page">
+          <div class="page-heading tasks-page-heading">
+            <div>
+              <p class="eyebrow">SYSTEM 005</p>
+              <h1>Tasks &amp; Checklist</h1>
+              <p class="muted">Organize subjects, schoolwork, projects, and deadlines in one place.</p>
+            </div>
+            <span class="progress-session-label">TEMPORARY SESSION</span>
+          </div>
+
+          <div class="tasks-summary-grid">
+            <article class="tasks-summary-card"><span>☑</span><div><small>Completed</small><strong id="taskCompletedCount">0</strong></div></article>
+            <article class="tasks-summary-card"><span>◷</span><div><small>To do</small><strong id="taskPendingCount">0</strong></div></article>
+            <article class="tasks-summary-card"><span>⚑</span><div><small>Upcoming deadlines</small><strong id="taskUpcomingCount">0</strong></div></article>
+            <article class="tasks-summary-card"><span>▤</span><div><small>Subjects</small><strong id="taskSubjectCount">0</strong></div></article>
+          </div>
+
+          <div class="tasks-main-grid">
+            <section class="panel tasks-subject-panel">
+              <div class="tasks-section-heading"><div><p class="eyebrow">YOUR CLASSES</p><h2>Subject checklist</h2></div></div>
+              <form id="taskSubjectForm" class="tasks-inline-form">
+                <input id="taskSubjectName" class="search-input" maxlength="90" placeholder="Add a subject..." required>
+                <button class="primary-button" type="submit">＋ Add</button>
+              </form>
+              <div id="taskSubjectList" class="task-subject-list"><p class="empty-state">Add the subjects you are currently studying.</p></div>
+            </section>
+
+            <section class="panel tasks-create-panel">
+              <div class="tasks-section-heading"><div><p class="eyebrow">PLAN YOUR WORK</p><h2>Add a task</h2></div></div>
+              <form id="taskCreateForm" class="tasks-create-form">
+                <label for="taskTitle">Task name</label>
+                <input id="taskTitle" class="search-input" maxlength="140" placeholder="e.g. Finish Science research" required>
+                <div class="tasks-form-row">
+                  <div><label for="taskType">Category</label><select id="taskType" class="search-input"><option value="task">Task / Assignment</option><option value="project">Project</option><option value="study">Study / Review</option></select></div>
+                  <div><label for="taskSubjectSelect">Subject</label><select id="taskSubjectSelect" class="search-input"><option value="">No subject</option></select></div>
+                </div>
+                <div class="tasks-form-row">
+                  <div><label for="taskDeadline">Deadline</label><input id="taskDeadline" class="search-input" type="datetime-local"></div>
+                  <div><label for="taskPriority">Priority</label><select id="taskPriority" class="search-input"><option value="normal">Normal</option><option value="high">High</option><option value="low">Low</option></select></div>
+                </div>
+                <label for="taskDetails">Notes (optional)</label>
+                <textarea id="taskDetails" class="tasks-details-input" rows="2" maxlength="500" placeholder="What needs to be done?"></textarea>
+                <button class="primary-button" type="submit">＋ Add to checklist</button>
+              </form>
+            </section>
+          </div>
+
+          <section class="panel tasks-list-panel">
+            <div class="tasks-section-heading tasks-list-heading">
+              <div><p class="eyebrow">YOUR WORKLOAD</p><h2>Tasks &amp; projects</h2></div>
+              <select id="taskFilter" class="search-input tasks-filter" aria-label="Filter tasks"><option value="all">All items</option><option value="pending">To do</option><option value="completed">Completed</option><option value="project">Projects</option><option value="overdue">Overdue</option></select>
+            </div>
+            <div id="taskList" class="task-list"><p class="empty-state">Your assignments and projects will appear here.</p></div>
+          </section>
+
+          <section class="panel tasks-reminder-panel">
+            <div class="tasks-reminder-copy"><p class="eyebrow">STAY ON TRACK</p><h2>Reminder settings</h2><p class="muted">PELDRA can show gentle reminders while this demo is open. Choose how often you want a nudge about unfinished work.</p></div>
+            <div class="tasks-reminder-controls">
+              <label for="taskReminderInterval">Remind me every</label>
+              <select id="taskReminderInterval" class="search-input"><option value="15">15 minutes</option><option value="30" selected>30 minutes</option><option value="60">1 hour</option><option value="180">3 hours</option></select>
+              <button id="enableTaskNotifications" class="secondary-button" type="button">Enable browser notifications</button>
+              <span id="taskReminderStatus" class="muted small-text" aria-live="polite">In-app reminders are active while PELDRA is open.</span>
+            </div>
+          </section>
+          <div id="taskReminderToast" class="task-reminder-toast hidden" role="status" aria-live="polite"></div>
         </section>
 
         <!-- NOTES -->
