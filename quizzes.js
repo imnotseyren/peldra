@@ -35,6 +35,15 @@
   modes.forEach(card=>card.addEventListener("click",()=>chooseMode(card.dataset.quizMode)));
   function chosenTypes(){return Array.from(document.querySelectorAll('input[name="quizType"]:checked')).map(input=>input.value);}
   function typeFor(q){return q.type==="single"?"single":q.type;}
+  function filterPoolForMode(source){
+    const selected=chosenTypes();
+    let allowed=selected.length?selected:["single","multiple","identification","truefalse","matching"];
+    if(selectedMode==="identification") allowed=["identification"];
+    if(selectedMode==="matching") allowed=["matching"];
+    if(selectedMode==="truefalse") allowed=["truefalse"];
+    if(selectedMode==="standard" && allowed.includes("single")) allowed=["single"];
+    return source.filter(q=>allowed.includes(typeFor(q)));
+  }
   function poolForMode(){
     const selected=chosenTypes();
     let allowed=selected.length?selected:["single","multiple","identification","truefalse","matching"];
@@ -48,8 +57,8 @@
     if(selectedMode==="standard" && allowed.length===1 && allowed[0]==="single") pool=bank.filter(q=>q.type==="single");
     return pool;
   }
-  function start(){
-    const pool=poolForMode();
+  function start(poolOverride,titleOverride){
+    const pool=poolOverride ? filterPoolForMode(poolOverride) : poolForMode();
     const message=$("quizSetupMessage");
     if(!pool.length){message.textContent=selectedMode==="review"?"There are no missed questions to review yet. Complete a quiz first.":"No questions match the selected question types. Choose another type.";return;}
     message.textContent="";
@@ -220,7 +229,7 @@
     appData.quizAttempts.unshift(attempt);
     if(typeof recordActivity==="function")recordActivity("Completed "+modeNames[session.mode]+" with "+percentage+"%.");
     $("quizRunner").classList.add("hidden");$("quizResults").classList.remove("hidden");
-    $("quizResultTitle").textContent=modeNames[session.mode]+" complete";
+    $("quizResultTitle").textContent=(session.title||modeNames[session.mode])+" complete";
     $("quizResultScore").textContent=percentage+"%";
     $("quizResultMessage").textContent=percentage>=80?"Strong work! Keep building your understanding.":"Keep practicing. Review the questions and try another mode.";
     $("quizResultStats").innerHTML='<span>Correct: '+session.score+'</span><span>Questions answered: '+total+'</span><span>Mode: '+escape(modeNames[session.mode])+'</span>';
@@ -230,6 +239,24 @@
     if(typeof updateStatistics==="function")updateStatistics();if(typeof renderProgress==="function")renderProgress();
   }
   function backHome(){clearInterval(timerId);session=null;$("quizResults").classList.add("hidden");$("quizRunner").classList.add("hidden");$("quizHome").classList.remove("hidden");}
+  // Route document-created quizzes through the System 003 runner so they can use its modes and explanation settings.
+  const documentQuizHost=$("documentQuizLibrary");
+  if(documentQuizHost){
+    documentQuizHost.addEventListener("click",event=>{
+      const button=event.target.closest("[data-play-document-quiz]");
+      if(!button)return;
+      event.preventDefault();event.stopPropagation();event.stopImmediatePropagation();
+      const saved=(appData.documentQuizzes||[]).find(q=>q.id===button.dataset.playDocumentQuiz);
+      if(!saved)return;
+      const imported=(saved.questions||[]).map((q,i)=>{
+        const base={id:q.id||("doc-"+i),prompt:q.question||"Question",explanation:q.explanation||"Review the related information in your source document."};
+        if(q.type==="multiple")return {...base,type:"single",choices:q.choices||[],answer:Number(q.answer)||0};
+        if(q.type==="truefalse")return {...base,type:"truefalse",answer:String(q.answer)==="true"};
+        return {...base,type:"identification",answer:String(q.answer||""),accepted:[String(q.answer||"")]};
+      });
+      start(imported,saved.title+" · "+modeNames[selectedMode]);
+    },true);
+  }
   $("beginQuizSession").addEventListener("click",start);
   $("quizSubmitAnswer").addEventListener("click",submit);
   $("quizNextQuestion").addEventListener("click",next);
