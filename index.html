@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#090b14">
-
+<meta name="description" content="PELDRA — Learn. Develop. Discover. Achieve.">
 <title>PELDRA — Learn. Develop. Discover. Achieve.</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,1028 +14,635 @@
 
 <style>
 :root {
-  --bg: #090b14;
-  --surface: #101321;
-  --surface2: #15192a;
-  --surface3: #1c2135;
-  --border: rgba(255,255,255,.075);
-  --text: #f4f3fa;
-  --muted: #9295aa;
-  --blue: #648bff;
-  --purple: #a47aff;
-  --orange: #ff9c63;
-  --green: #69d6ad;
-  --sidebar: 255px;
+  --bg:#090b14;
+  --surface:#101321;
+  --surface2:#15192a;
+  --surface3:#1c2135;
+  --border:rgba(255,255,255,.075);
+  --text:#f4f3fa;
+  --muted:#9295aa;
+  --blue:#648bff;
+  --purple:#a47aff;
+  --orange:#ff9c63;
+  --green:#69d6ad;
+  --sidebar:255px;
 }
 
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
+* {box-sizing:border-box;margin:0;padding:0}
 
 body {
-  min-height: 100vh;
-  background: var(--bg);
-  color: var(--text);
-  font-family: 'DM Sans', sans-serif;
-  overflow-x: hidden;
+  min-height:100vh;
+  background:var(--bg);
+  color:var(--text);
+  font-family:'DM Sans',sans-serif;
+  overflow-x:hidden;
 }
 
-button, input {
-  font: inherit;
-}
-
-button {
-  cursor: pointer;
-  color: inherit;
-}
-
-button:focus-visible,
-input:focus-visible {
-  outline: 2px solid var(--purple);
-  outline-offset: 3px;
+button,input {font:inherit}
+button {cursor:pointer;color:inherit}
+button:focus-visible,input:focus-visible {
+  outline:2px solid var(--purple);
+  outline-offset:3px;
 }
 
 .background-glow {
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: -1;
-  overflow: hidden;
+  position:fixed;inset:0;pointer-events:none;
+  z-index:-1;overflow:hidden;
 }
-
 .glow {
-  position: absolute;
-  width: 420px;
-  height: 420px;
-  border-radius: 50%;
-  filter: blur(120px);
-  opacity: .12;
+  position:absolute;width:420px;height:420px;
+  border-radius:50%;filter:blur(120px);opacity:.12;
 }
-
-.glow.one {
-  background: var(--blue);
-  top: -220px;
-  left: 20%;
-}
-
-.glow.two {
-  background: var(--purple);
-  top: 35%;
-  right: -260px;
-}
-
+.glow.one {background:var(--blue);top:-220px;left:20%}
+.glow.two {background:var(--purple);top:35%;right:-260px}
 .glow.three {
-  background: var(--orange);
-  bottom: -300px;
-  left: 25%;
-  opacity: .07;
+  background:var(--orange);bottom:-300px;left:25%;opacity:.07;
 }
 
-/* =================================
-   MAIN WEBSITE
-================================= */
+/* MAIN WEBSITE */
 
 .sidebar {
-  width: var(--sidebar);
-  height: 100vh;
-  position: fixed;
-  left: 0;
-  top: 0;
-  padding: 27px 17px;
-  background: rgba(12,14,25,.91);
-  border-right: 1px solid var(--border);
-  display: flex;
-  flex-direction: column;
-  z-index: 20;
-  backdrop-filter: blur(20px);
-  transition: transform .3s ease;
+  width:var(--sidebar);height:100vh;position:fixed;
+  left:0;top:0;padding:27px 17px;
+  background:rgba(12,14,25,.91);
+  border-right:1px solid var(--border);
+  display:flex;flex-direction:column;z-index:20;
+  backdrop-filter:blur(20px);
+  transition:transform .3s ease;
 }
 
 .brand {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 2px 10px 32px;
+  display:flex;align-items:center;gap:12px;
+  padding:2px 10px 32px;
 }
-
 .brand-symbol {
-  width: 39px;
-  height: 39px;
-  border-radius: 13px;
-  display: grid;
-  place-items: center;
-  font-family: 'Manrope', sans-serif;
-  font-size: 20px;
-  font-weight: 800;
-  background: linear-gradient(140deg, var(--blue), var(--purple));
-  box-shadow: 0 5px 25px rgba(100,139,255,.25);
-  flex-shrink: 0;
+  width:39px;height:39px;border-radius:13px;
+  display:grid;place-items:center;
+  font-family:'Manrope',sans-serif;font-size:20px;
+  font-weight:800;
+  background:linear-gradient(140deg,var(--blue),var(--purple));
+  box-shadow:0 5px 25px rgba(100,139,255,.25);
+  flex-shrink:0;
 }
-
 .brand-name {
-  font-family: 'Manrope', sans-serif;
-  font-weight: 800;
-  font-size: 21px;
-  letter-spacing: 2px;
+  font-family:'Manrope',sans-serif;font-weight:800;
+  font-size:21px;letter-spacing:2px;
 }
-
 .brand-subtitle {
-  font-size: 9px;
-  color: var(--muted);
-  letter-spacing: 1.4px;
-  margin-top: 3px;
+  font-size:9px;color:var(--muted);
+  letter-spacing:1.4px;margin-top:3px;
 }
-
 .nav-label {
-  color: #696d83;
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 1.8px;
-  padding: 12px 12px 10px;
-  text-transform: uppercase;
+  color:#696d83;font-size:10px;font-weight:700;
+  letter-spacing:1.8px;padding:12px 12px 10px;
+  text-transform:uppercase;
 }
-
-.navigation {
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-}
-
+.navigation {display:flex;flex-direction:column;gap:5px}
 .nav-item {
-  width: 100%;
-  display: flex;
-  align-items: center;
-  gap: 13px;
-  padding: 12px 13px;
-  border: 1px solid transparent;
-  background: transparent;
-  border-radius: 12px;
-  color: #a5a7b9;
-  font-size: 13px;
-  font-weight: 600;
-  text-align: left;
-  transition: .22s ease;
+  width:100%;display:flex;align-items:center;gap:13px;
+  padding:12px 13px;border:1px solid transparent;
+  background:transparent;border-radius:12px;
+  color:#a5a7b9;font-size:13px;font-weight:600;
+  text-align:left;transition:.22s ease;
 }
-
 .nav-item:hover {
-  background: rgba(255,255,255,.045);
-  color: white;
-  transform: translateX(3px);
+  background:rgba(255,255,255,.045);
+  color:white;transform:translateX(3px);
 }
-
 .nav-item.active {
-  color: white;
-  background: linear-gradient(110deg, rgba(100,139,255,.18), rgba(164,122,255,.10));
-  border-color: rgba(135,139,255,.16);
+  color:white;
+  background:linear-gradient(110deg,rgba(100,139,255,.18),rgba(164,122,255,.10));
+  border-color:rgba(135,139,255,.16);
 }
-
-.nav-icon {
-  width: 23px;
-  text-align: center;
-  font-size: 17px;
-}
-
-.sidebar-bottom {
-  margin-top: auto;
-}
-
+.nav-icon {width:23px;text-align:center;font-size:17px}
+.sidebar-bottom {margin-top:auto}
 .sidebar-note {
-  margin: 15px 3px;
-  padding: 15px;
-  border-radius: 14px;
-  background: linear-gradient(145deg, rgba(100,139,255,.12), rgba(164,122,255,.08));
-  border: 1px solid rgba(164,122,255,.13);
+  margin:15px 3px;padding:15px;border-radius:14px;
+  background:linear-gradient(145deg,rgba(100,139,255,.12),rgba(164,122,255,.08));
+  border:1px solid rgba(164,122,255,.13);
 }
+.sidebar-note-title {font-size:12px;font-weight:700;margin-bottom:6px}
+.sidebar-note p {font-size:11px;line-height:1.6;color:var(--muted)}
 
-.sidebar-note-title {
-  font-size: 12px;
-  font-weight: 700;
-  margin-bottom: 6px;
-}
-
-.sidebar-note p {
-  font-size: 11px;
-  line-height: 1.6;
-  color: var(--muted);
-}
-
-.main {
-  margin-left: var(--sidebar);
-  min-height: 100vh;
-}
-
+.main {margin-left:var(--sidebar);min-height:100vh}
 .topbar {
-  height: 76px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 0 42px;
-  border-bottom: 1px solid var(--border);
-  background: rgba(9,11,20,.5);
-  backdrop-filter: blur(16px);
-  position: sticky;
-  top: 0;
-  z-index: 10;
+  height:76px;display:flex;align-items:center;
+  justify-content:space-between;padding:0 42px;
+  border-bottom:1px solid var(--border);
+  background:rgba(9,11,20,.5);
+  backdrop-filter:blur(16px);
+  position:sticky;top:0;z-index:10;
 }
-
-.breadcrumb {
-  color: var(--muted);
-  font-size: 12px;
-}
-
-.breadcrumb strong {
-  color: white;
-  font-weight: 600;
-}
-
-.topbar-right {
-  display: flex;
-  align-items: center;
-  gap: 13px;
-}
-
+.breadcrumb {color:var(--muted);font-size:12px}
+.breadcrumb strong {color:white;font-weight:600}
+.topbar-right {display:flex;align-items:center;gap:13px}
 .status-pill {
-  border: 1px solid rgba(105,214,173,.2);
-  background: rgba(105,214,173,.07);
-  color: var(--green);
-  border-radius: 30px;
-  padding: 7px 12px;
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: .5px;
+  border:1px solid rgba(105,214,173,.2);
+  background:rgba(105,214,173,.07);color:var(--green);
+  border-radius:30px;padding:7px 12px;
+  font-size:10px;font-weight:700;letter-spacing:.5px;
 }
-
 .menu-button {
-  display: none;
-  border: 1px solid var(--border);
-  background: var(--surface);
-  width: 38px;
-  height: 38px;
-  border-radius: 11px;
-  font-size: 18px;
+  display:none;border:1px solid var(--border);
+  background:var(--surface);width:38px;height:38px;
+  border-radius:11px;font-size:18px;
 }
-
-.content {
-  width: min(1250px, 100%);
-  margin: auto;
-  padding: 43px 42px 65px;
-}
-
-.page {
-  animation: pageIn .38s ease both;
-}
-
+.content {width:min(1250px,100%);margin:auto;padding:43px 42px 65px}
+.page {animation:pageIn .38s ease both}
 @keyframes pageIn {
-  from {
-    opacity: 0;
-    transform: translateY(12px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+  from {opacity:0;transform:translateY(12px)}
+  to {opacity:1;transform:translateY(0)}
 }
-
 .eyebrow {
-  font-size: 10px;
-  font-weight: 800;
-  letter-spacing: 2.3px;
-  color: var(--purple);
-  text-transform: uppercase;
-  margin-bottom: 14px;
+  font-size:10px;font-weight:800;letter-spacing:2.3px;
+  color:var(--purple);text-transform:uppercase;margin-bottom:14px;
 }
-
-h1, h2, h3 {
-  font-family: 'Manrope', sans-serif;
-}
-
+h1,h2,h3 {font-family:'Manrope',sans-serif}
 .page-title {
-  font-size: clamp(28px, 4vw, 39px);
-  line-height: 1.2;
-  font-weight: 800;
-  letter-spacing: -1.5px;
+  font-size:clamp(28px,4vw,39px);
+  line-height:1.2;font-weight:800;letter-spacing:-1.5px;
 }
-
 .page-description {
-  color: var(--muted);
-  font-size: 13px;
-  line-height: 1.8;
-  margin-top: 11px;
-  max-width: 620px;
+  color:var(--muted);font-size:13px;line-height:1.8;
+  margin-top:11px;max-width:620px;
 }
-
 .gradient-text {
-  background: linear-gradient(100deg, #80a4ff, #b48bff 55%, #ffad78);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  background:linear-gradient(100deg,#80a4ff,#b48bff 55%,#ffad78);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
 }
 
 /* OVERVIEW */
 
 .hero {
-  position: relative;
-  overflow: hidden;
-  min-height: 285px;
-  padding: 43px;
-  border: 1px solid rgba(155,151,255,.15);
-  border-radius: 23px;
+  position:relative;overflow:hidden;min-height:285px;padding:43px;
+  border:1px solid rgba(155,151,255,.15);border-radius:23px;
   background:
-    radial-gradient(ellipse at 88% 20%, rgba(164,122,255,.23), transparent 40%),
-    radial-gradient(ellipse at 65% 100%, rgba(255,156,99,.10), transparent 45%),
-    linear-gradient(115deg, #171d37, #151529 65%, #211b35);
-  margin-bottom: 32px;
+    radial-gradient(ellipse at 88% 20%,rgba(164,122,255,.23),transparent 40%),
+    radial-gradient(ellipse at 65% 100%,rgba(255,156,99,.10),transparent 45%),
+    linear-gradient(115deg,#171d37,#151529 65%,#211b35);
+  margin-bottom:32px;
 }
-
 .hero::after {
-  content: "P";
-  position: absolute;
-  right: 55px;
-  top: -60px;
-  font-family: 'Playfair Display', serif;
-  font-size: 310px;
-  font-weight: 700;
-  color: rgba(255,255,255,.035);
-  pointer-events: none;
+  content:"P";position:absolute;right:55px;top:-60px;
+  font-family:'Playfair Display',serif;font-size:310px;
+  font-weight:700;color:rgba(255,255,255,.035);
+  pointer-events:none;
 }
-
-.hero-content {
-  position: relative;
-  z-index: 1;
-  max-width: 600px;
-}
-
-.hero .eyebrow {
-  color: #b5a1ff;
-}
-
+.hero-content {position:relative;z-index:1;max-width:600px}
+.hero .eyebrow {color:#b5a1ff}
 .hero h1 {
-  font-size: clamp(33px, 5vw, 51px);
-  letter-spacing: -2.5px;
-  line-height: 1.12;
-  margin-bottom: 16px;
+  font-size:clamp(33px,5vw,51px);letter-spacing:-2.5px;
+  line-height:1.12;margin-bottom:16px;
 }
-
-.hero p {
-  color: #b9bad0;
-  font-size: 13px;
-  line-height: 1.9;
-  max-width: 440px;
+.hero p {color:#b9bad0;font-size:13px;line-height:1.9;max-width:440px}
+.hero-actions {display:flex;flex-wrap:wrap;gap:11px;margin-top:26px}
+.primary-button,.secondary-button {
+  border:none;border-radius:11px;padding:12px 18px;
+  font-size:12px;font-weight:700;transition:.2s ease;
 }
-
-.hero-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 11px;
-  margin-top: 26px;
-}
-
-.primary-button,
-.secondary-button {
-  border: none;
-  border-radius: 11px;
-  padding: 12px 18px;
-  font-size: 12px;
-  font-weight: 700;
-  transition: .2s ease;
-}
-
 .primary-button {
-  color: white;
-  background: linear-gradient(110deg, #638aff, #9476f4);
-  box-shadow: 0 7px 23px rgba(100,139,255,.22);
+  color:white;background:linear-gradient(110deg,#638aff,#9476f4);
+  box-shadow:0 7px 23px rgba(100,139,255,.22);
 }
-
-.primary-button:hover {
-  transform: translateY(-2px);
-}
-
+.primary-button:hover {transform:translateY(-2px)}
 .secondary-button {
-  background: rgba(255,255,255,.055);
-  border: 1px solid rgba(255,255,255,.12);
-  color: #e2e2ef;
+  background:rgba(255,255,255,.055);
+  border:1px solid rgba(255,255,255,.12);color:#e2e2ef;
 }
-
-.secondary-button:hover {
-  background: rgba(255,255,255,.1);
-}
-
+.secondary-button:hover {background:rgba(255,255,255,.1)}
 .section-heading {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 15px;
-  margin: 35px 0 17px;
+  display:flex;align-items:center;justify-content:space-between;
+  gap:15px;margin:35px 0 17px;
 }
-
-.section-heading h2 {
-  font-size: 17px;
-}
-
-.section-heading span {
-  color: var(--muted);
-  font-size: 11px;
-}
-
+.section-heading h2 {font-size:17px}
+.section-heading span {color:var(--muted);font-size:11px}
 .foundation-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0,1fr));
-  gap: 15px;
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;
 }
-
 .foundation-card {
-  position: relative;
-  padding: 21px;
-  min-height: 174px;
-  background: linear-gradient(145deg, rgba(25,29,48,.95), rgba(16,19,33,.95));
-  border: 1px solid var(--border);
-  border-radius: 18px;
-  transition: .25s ease;
-  cursor: pointer;
+  position:relative;padding:21px;min-height:174px;
+  background:linear-gradient(145deg,rgba(25,29,48,.95),rgba(16,19,33,.95));
+  border:1px solid var(--border);border-radius:18px;
+  transition:.25s ease;cursor:pointer;
 }
-
 .foundation-card:hover {
-  transform: translateY(-4px);
-  border-color: rgba(150,143,255,.28);
-  background: linear-gradient(145deg, #202640, #171a2d);
+  transform:translateY(-4px);
+  border-color:rgba(150,143,255,.28);
+  background:linear-gradient(145deg,#202640,#171a2d);
 }
-
 .card-icon {
-  width: 39px;
-  height: 39px;
-  display: grid;
-  place-items: center;
-  border-radius: 12px;
-  margin-bottom: 17px;
-  font-size: 17px;
+  width:39px;height:39px;display:grid;place-items:center;
+  border-radius:12px;margin-bottom:17px;font-size:17px;
 }
-
-.icon-blue {
-  background: rgba(100,139,255,.14);
-  color: #8caaff;
-}
-
-.icon-purple {
-  background: rgba(164,122,255,.14);
-  color: #b99bff;
-}
-
-.icon-orange {
-  background: rgba(255,156,99,.13);
-  color: #ffb182;
-}
-
-.card-arrow {
-  position: absolute;
-  top: 20px;
-  right: 20px;
-  color: #777b94;
-}
-
-.foundation-card h3 {
-  font-size: 13px;
-  margin-bottom: 7px;
-}
-
-.foundation-card p {
-  color: var(--muted);
-  font-size: 11px;
-  line-height: 1.7;
-}
-
+.icon-blue {background:rgba(100,139,255,.14);color:#8caaff}
+.icon-purple {background:rgba(164,122,255,.14);color:#b99bff}
+.icon-orange {background:rgba(255,156,99,.13);color:#ffb182}
+.card-arrow {position:absolute;top:20px;right:20px;color:#777b94}
+.foundation-card h3 {font-size:13px;margin-bottom:7px}
+.foundation-card p {color:var(--muted);font-size:11px;line-height:1.7}
 .brand-strip {
-  margin-top: 29px;
-  padding: 21px 24px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-  border-radius: 16px;
-  border: 1px solid var(--border);
-  background: rgba(255,255,255,.018);
+  margin-top:29px;padding:21px 24px;display:flex;
+  align-items:center;justify-content:space-between;gap:20px;
+  border-radius:16px;border:1px solid var(--border);
+  background:rgba(255,255,255,.018);
 }
-
-.brand-strip strong {
-  font-family: 'Playfair Display', serif;
-  font-size: 18px;
-}
-
-.brand-strip p {
-  font-size: 11px;
-  color: var(--muted);
-  margin-top: 5px;
-}
-
+.brand-strip strong {font-family:'Playfair Display',serif;font-size:18px}
+.brand-strip p {font-size:11px;color:var(--muted);margin-top:5px}
 .brand-strip-mark {
-  font-size: 10px;
-  color: var(--orange);
-  font-weight: 800;
-  letter-spacing: 2px;
-  white-space: nowrap;
+  font-size:10px;color:var(--orange);font-weight:800;
+  letter-spacing:2px;white-space:nowrap;
 }
 
-/* MODULE PLACEHOLDERS */
+/* MODULES */
 
-.module-header {
-  margin-bottom: 30px;
-}
-
+.module-header {margin-bottom:30px}
 .module-banner {
-  border: 1px solid var(--border);
-  border-radius: 20px;
+  border:1px solid var(--border);border-radius:20px;
   background:
-    radial-gradient(ellipse at 95% 10%, rgba(164,122,255,.13), transparent 45%),
-    linear-gradient(120deg, #151a2c, #111321);
-  padding: 29px;
-  margin-bottom: 24px;
+    radial-gradient(ellipse at 95% 10%,rgba(164,122,255,.13),transparent 45%),
+    linear-gradient(120deg,#151a2c,#111321);
+  padding:29px;margin-bottom:24px;
 }
-
 .module-banner p {
-  max-width: 650px;
-  color: var(--muted);
-  font-size: 12px;
-  line-height: 1.8;
-  margin-top: 10px;
+  max-width:650px;color:var(--muted);font-size:12px;
+  line-height:1.8;margin-top:10px;
 }
-
 .module-tag {
-  display: inline-flex;
-  border: 1px solid rgba(164,122,255,.22);
-  background: rgba(164,122,255,.08);
-  color: #c0a7ff;
-  border-radius: 30px;
-  padding: 6px 11px;
-  font-size: 9px;
-  font-weight: 800;
-  letter-spacing: 1px;
-  margin-bottom: 15px;
+  display:inline-flex;border:1px solid rgba(164,122,255,.22);
+  background:rgba(164,122,255,.08);color:#c0a7ff;
+  border-radius:30px;padding:6px 11px;font-size:9px;
+  font-weight:800;letter-spacing:1px;margin-bottom:15px;
 }
-
 .empty-state {
-  min-height: 275px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  padding: 35px;
-  border: 1px dashed rgba(255,255,255,.13);
-  border-radius: 20px;
-  background: rgba(255,255,255,.012);
+  min-height:275px;display:flex;flex-direction:column;
+  justify-content:center;align-items:center;text-align:center;
+  padding:35px;border:1px dashed rgba(255,255,255,.13);
+  border-radius:20px;background:rgba(255,255,255,.012);
 }
-
 .empty-symbol {
-  width: 59px;
-  height: 59px;
-  display: grid;
-  place-items: center;
-  border-radius: 18px;
-  font-size: 24px;
-  margin-bottom: 18px;
-  color: #b49bff;
-  background: linear-gradient(135deg, rgba(100,139,255,.15), rgba(164,122,255,.16));
+  width:59px;height:59px;display:grid;place-items:center;
+  border-radius:18px;font-size:24px;margin-bottom:18px;
+  color:#b49bff;
+  background:linear-gradient(135deg,rgba(100,139,255,.15),rgba(164,122,255,.16));
 }
-
-.empty-state h2 {
-  font-size: 17px;
-  margin-bottom: 9px;
-}
-
-.empty-state p {
-  max-width: 410px;
-  color: var(--muted);
-  font-size: 12px;
-  line-height: 1.8;
-}
-
+.empty-state h2 {font-size:17px;margin-bottom:9px}
+.empty-state p {max-width:410px;color:var(--muted);font-size:12px;line-height:1.8}
 .about-panel {
-  padding: 30px;
-  border: 1px solid var(--border);
-  border-radius: 19px;
-  background: linear-gradient(145deg, #171c31, #111421);
-  margin-top: 25px;
+  padding:30px;border:1px solid var(--border);
+  border-radius:19px;background:linear-gradient(145deg,#171c31,#111421);
+  margin-top:25px;
 }
-
 .about-panel h2 {
-  font-family: 'Playfair Display', serif;
-  font-size: 25px;
-  margin-bottom: 12px;
+  font-family:'Playfair Display',serif;font-size:25px;margin-bottom:12px;
 }
-
-.about-panel p {
-  color: #a8aabd;
-  font-size: 13px;
-  line-height: 2;
-  max-width: 750px;
-}
-
+.about-panel p {color:#a8aabd;font-size:13px;line-height:2;max-width:750px}
 .about-motto {
-  margin-top: 22px;
-  color: #b9a3ff;
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 1.5px;
+  margin-top:22px;color:#b9a3ff;font-size:11px;
+  font-weight:800;letter-spacing:1.5px;
 }
-
 .footer {
-  margin-top: 55px;
-  border-top: 1px solid var(--border);
-  padding-top: 21px;
-  display: flex;
-  justify-content: space-between;
-  gap: 12px;
-  color: #666b82;
-  font-size: 10px;
+  margin-top:55px;border-top:1px solid var(--border);
+  padding-top:21px;display:flex;justify-content:space-between;
+  gap:12px;color:#666b82;font-size:10px;
 }
 
-/* =================================
-   AUTHENTICATION DESIGN
-================================= */
+/* AUTHENTICATION */
 
 .auth-screen {
-  position: fixed;
-  inset: 0;
-  z-index: 1000;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  overflow-y: auto;
-  padding: 30px 16px;
-  background: #090b14;
+  position:fixed;inset:0;z-index:1000;
+  display:flex;justify-content:center;align-items:center;
+  overflow-y:auto;padding:30px 16px;background:#090b14;
 }
-
-.auth-screen.hidden {
-  display: none;
-}
-
+.auth-screen.hidden {display:none}
 .auth-container {
-  width: 100%;
-  max-width: 430px;
-  position: relative;
-  z-index: 2;
-  animation: pageIn .5s ease both;
+  width:100%;max-width:430px;position:relative;
+  z-index:2;animation:pageIn .5s ease both;
 }
-
 .auth-brand {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  margin-bottom: 27px;
-  font-family: 'Manrope', sans-serif;
-  font-weight: 800;
-  font-size: 23px;
-  letter-spacing: 3px;
+  display:flex;align-items:center;justify-content:center;
+  gap:12px;margin-bottom:27px;font-family:'Manrope',sans-serif;
+  font-weight:800;font-size:23px;letter-spacing:3px;
 }
-
 .auth-card {
-  background: linear-gradient(145deg, #171b2c, #101321);
-  border: 1px solid rgba(164,122,255,.16);
-  border-radius: 23px;
-  padding: 34px;
-  box-shadow: 0 25px 90px rgba(0,0,0,.4);
+  background:linear-gradient(145deg,#171b2c,#101321);
+  border:1px solid rgba(164,122,255,.16);
+  border-radius:23px;padding:34px;
+  box-shadow:0 25px 90px rgba(0,0,0,.4);
 }
-
-.auth-heading {
-  margin-bottom: 28px;
-}
-
-.auth-heading .eyebrow {
-  font-size: 9px;
-  line-height: 1.7;
-}
-
-.auth-heading h1 {
-  font-size: 32px;
-  letter-spacing: -1.5px;
-  margin-bottom: 9px;
-}
-
-.auth-heading p {
-  color: var(--muted);
-  font-size: 12px;
-  line-height: 1.7;
-}
-
-.auth-field {
-  margin-bottom: 19px;
-}
-
+.auth-heading {margin-bottom:28px}
+.auth-heading .eyebrow {font-size:9px;line-height:1.7}
+.auth-heading h1 {font-size:32px;letter-spacing:-1.5px;margin-bottom:9px}
+.auth-heading p {color:var(--muted);font-size:12px;line-height:1.7}
+.auth-field {margin-bottom:19px}
 .auth-field label {
-  display: block;
-  font-size: 11px;
-  font-weight: 700;
-  margin-bottom: 9px;
-  color: #d8d7e5;
+  display:block;font-size:11px;font-weight:700;
+  margin-bottom:9px;color:#d8d7e5;
 }
-
 .auth-field input {
-  width: 100%;
-  height: 48px;
-  background: #0c0f1c;
-  border: 1px solid rgba(255,255,255,.1);
-  border-radius: 11px;
-  padding: 0 14px;
-  color: white;
-  font-size: 12px;
-  outline: none;
-  transition: .2s;
+  width:100%;height:48px;background:#0c0f1c;
+  border:1px solid rgba(255,255,255,.1);
+  border-radius:11px;padding:0 14px;color:white;
+  font-size:12px;outline:none;transition:.2s;
 }
-
 .auth-field input:focus {
-  border-color: var(--purple);
-  box-shadow: 0 0 0 3px rgba(164,122,255,.1);
+  border-color:var(--purple);
+  box-shadow:0 0 0 3px rgba(164,122,255,.1);
 }
-
-.auth-field input::placeholder {
-  color: #62667c;
-}
-
-.password-wrapper {
-  position: relative;
-}
-
-.password-wrapper input {
-  padding-right: 65px;
-}
-
+.auth-field input::placeholder {color:#62667c}
+.password-wrapper {position:relative}
+.password-wrapper input {padding-right:65px}
 .password-wrapper button {
-  position: absolute;
-  right: 12px;
-  top: 50%;
-  transform: translateY(-50%);
-  border: none;
-  background: transparent;
-  color: #a997ff;
-  font-size: 10px;
-  font-weight: 700;
+  position:absolute;right:12px;top:50%;
+  transform:translateY(-50%);border:none;
+  background:transparent;color:#a997ff;
+  font-size:10px;font-weight:700;
 }
-
 .auth-options {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 10px;
-  margin: 3px 0 21px;
-  font-size: 10px;
-  color: var(--muted);
+  display:flex;justify-content:space-between;align-items:center;
+  gap:10px;margin:3px 0 21px;font-size:10px;color:var(--muted);
 }
-
-.auth-options button,
-.auth-switch button {
-  border: none;
-  background: none;
-  color: #b99bff;
-  font-size: 10px;
-  font-weight: 700;
+.auth-options button,.auth-switch button {
+  border:none;background:none;color:#b99bff;
+  font-size:10px;font-weight:700;
 }
-
 .auth-submit {
-  width: 100%;
-  height: 48px;
-  border: none;
-  border-radius: 11px;
-  background: linear-gradient(110deg, #638aff, #9875ed);
-  color: white;
-  font-weight: 800;
-  font-size: 12px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 13px;
-  box-shadow: 0 8px 25px rgba(100,139,255,.2);
-  transition: .2s;
+  width:100%;height:48px;border:none;border-radius:11px;
+  background:linear-gradient(110deg,#638aff,#9875ed);
+  color:white;font-weight:800;font-size:12px;
+  display:flex;align-items:center;justify-content:center;
+  gap:13px;box-shadow:0 8px 25px rgba(100,139,255,.2);
+  transition:.2s;
 }
-
-.auth-submit:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 12px 30px rgba(100,139,255,.3);
-}
-
+.auth-submit:hover {transform:translateY(-2px)}
 .auth-divider {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  margin: 23px 0;
-  color: #74788d;
-  font-size: 9px;
+  display:flex;align-items:center;gap:12px;
+  margin:23px 0;color:#74788d;font-size:9px;
 }
-
-.auth-divider::before,
-.auth-divider::after {
-  content: "";
-  height: 1px;
-  background: var(--border);
-  flex: 1;
+.auth-divider::before,.auth-divider::after {
+  content:"";height:1px;background:var(--border);flex:1;
 }
-
 .google-preview {
-  width: 100%;
-  height: 46px;
-  border-radius: 11px;
-  border: 1px solid rgba(255,255,255,.1);
-  background: rgba(255,255,255,.035);
-  color: #e5e4ed;
-  font-size: 11px;
-  font-weight: 700;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  transition: .2s;
+  width:100%;height:46px;border-radius:11px;
+  border:1px solid rgba(255,255,255,.1);
+  background:rgba(255,255,255,.035);color:#e5e4ed;
+  font-size:11px;font-weight:700;display:flex;
+  align-items:center;justify-content:center;gap:12px;
 }
-
-.google-preview:hover {
-  background: rgba(255,255,255,.075);
-}
-
-.google-preview span {
-  font-size: 17px;
-  font-weight: 800;
-  color: #8caaff;
-}
-
-.auth-switch {
-  text-align: center;
-  margin-top: 24px;
-  color: var(--muted);
-  font-size: 11px;
-}
-
-.auth-switch button {
-  margin-left: 4px;
-}
-
+.google-preview span {font-size:17px;font-weight:800;color:#8caaff}
+.auth-switch {text-align:center;margin-top:24px;color:var(--muted);font-size:11px}
+.auth-switch button {margin-left:4px}
 .auth-demo {
-  margin-top: 24px;
-  padding: 13px;
-  background: rgba(100,139,255,.07);
-  border: 1px solid rgba(100,139,255,.12);
-  border-radius: 11px;
-  text-align: center;
-  color: #aeb5d2;
-  font-size: 10px;
-  line-height: 1.8;
+  margin-top:24px;padding:13px;background:rgba(100,139,255,.07);
+  border:1px solid rgba(100,139,255,.12);
+  border-radius:11px;text-align:center;color:#aeb5d2;
+  font-size:10px;line-height:1.8;
 }
-
-.auth-demo span {
-  color: var(--orange);
-  margin-right: 4px;
-}
-
+.auth-demo span {color:var(--orange);margin-right:4px}
 .auth-demo button {
-  display: block;
-  margin: 7px auto 0;
-  border: none;
-  background: none;
-  color: #b99bff;
-  font-size: 10px;
-  font-weight: 800;
+  display:block;margin:7px auto 0;border:none;
+  background:none;color:#b99bff;font-size:10px;font-weight:800;
 }
-
 .auth-message {
-  min-height: 16px;
-  text-align: center;
-  margin-top: 13px;
-  font-size: 10px;
-  color: var(--orange);
-  line-height: 1.6;
+  min-height:16px;text-align:center;margin-top:13px;
+  font-size:10px;color:var(--orange);line-height:1.6;
 }
-
 .auth-footer {
-  text-align: center;
-  margin-top: 24px;
-  font-size: 9px;
-  letter-spacing: 2px;
-  color: #777b91;
+  text-align:center;margin-top:24px;
+  font-size:9px;letter-spacing:2px;color:#777b91;
 }
-
 .auth-glow {
-  position: fixed;
-  width: 330px;
-  height: 330px;
-  filter: blur(110px);
-  border-radius: 50%;
-  opacity: .16;
-  pointer-events: none;
+  position:fixed;width:330px;height:330px;
+  filter:blur(110px);border-radius:50%;
+  opacity:.16;pointer-events:none;
 }
+.auth-glow-blue {background:var(--blue);top:-170px;left:-100px}
+.auth-glow-purple {background:var(--purple);bottom:-170px;right:-100px}
+.hidden {display:none!important}
 
-.auth-glow-blue {
-  background: var(--blue);
-  top: -170px;
-  left: -100px;
+/* FIRST ENCOUNTER INTRODUCTION */
+
+#peldra-intro {
+  position:fixed;inset:0;z-index:2000;
+  background:#090b14;color:#f4f3fa;
+  font-family:'DM Sans',sans-serif;
+  overflow-y:auto;
 }
-
-.auth-glow-purple {
-  background: var(--purple);
-  bottom: -170px;
-  right: -100px;
+.pi-background {
+  position:absolute;inset:0;overflow:hidden;
+  pointer-events:none;
+  background:
+    radial-gradient(ellipse at 20% 20%,rgba(100,139,255,.13),transparent 40%),
+    radial-gradient(ellipse at 85% 80%,rgba(164,122,255,.12),transparent 45%);
 }
-
-.hidden {
-  display: none !important;
+.pi-orb {
+  position:absolute;width:360px;height:360px;
+  border-radius:50%;filter:blur(110px);opacity:.19;
+  animation:piFloat 12s ease-in-out infinite alternate;
 }
-
-/* RESPONSIVE */
-
-@media (max-width: 1050px) {
-  .foundation-grid {
-    grid-template-columns: repeat(2, minmax(0,1fr));
-  }
-
-  .content {
-    padding: 34px 27px 50px;
-  }
-
-  .topbar {
-    padding: 0 27px;
-  }
+.pi-orb.one {background:#648bff;top:-200px;left:10%}
+.pi-orb.two {background:#a47aff;bottom:-210px;right:5%;animation-delay:-5s}
+@keyframes piFloat {
+  from {transform:translate(0,0) scale(1)}
+  to {transform:translate(50px,35px) scale(1.2)}
 }
+.pi-shell {
+  min-height:100vh;position:relative;z-index:1;
+  display:flex;flex-direction:column;
+  max-width:1200px;margin:auto;padding:25px 35px;
+}
+.pi-topbar {
+  display:flex;justify-content:space-between;
+  align-items:center;gap:15px;
+}
+.pi-brand {
+  font-family:'Manrope',sans-serif;font-weight:800;
+  letter-spacing:4px;font-size:19px;
+}
+.pi-controls {display:flex;align-items:center;gap:10px}
+.pi-control {
+  border:1px solid rgba(255,255,255,.13);
+  background:rgba(255,255,255,.045);
+  color:#dddced;border-radius:9px;
+  padding:9px 13px;font-size:10px;font-weight:700;
+}
+.pi-volume {width:75px;accent-color:#a47aff}
+.pi-main {
+  flex:1;display:flex;align-items:center;
+  justify-content:center;min-height:530px;
+  padding:35px 0;
+}
+.pi-scenes {
+  width:100%;max-width:760px;min-height:350px;
+  display:flex;align-items:center;justify-content:center;
+  text-align:center;
+}
+.pi-scene {
+  width:100%;animation:piFadeIn .9s ease both;
+}
+.pi-scene.exit {animation:piFadeOut .5s ease both}
+@keyframes piFadeIn {
+  from {opacity:0;transform:translateY(22px)}
+  to {opacity:1;transform:translateY(0)}
+}
+@keyframes piFadeOut {
+  from {opacity:1;transform:translateY(0)}
+  to {opacity:0;transform:translateY(-15px)}
+}
+.pi-eyebrow {
+  color:#b99bff;font-size:10px;font-weight:800;
+  letter-spacing:3px;text-transform:uppercase;
+  margin-bottom:22px;
+}
+.pi-logo {
+  font-family:'Manrope',sans-serif;font-size:clamp(65px,12vw,115px);
+  font-weight:800;letter-spacing:12px;
+  background:linear-gradient(110deg,#80a4ff,#b48bff 55%,#ffad78);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 10px 35px rgba(164,122,255,.17));
+}
+.pi-motto {
+  margin-top:20px;color:#b9bad0;
+  font-size:11px;letter-spacing:4px;font-weight:700;
+}
+.pi-title {
+  font-family:'Manrope',sans-serif;
+  font-size:clamp(31px,5vw,55px);
+  letter-spacing:-2px;line-height:1.18;
+  margin-bottom:20px;
+}
+.pi-copy {
+  color:#aeb0c5;font-size:14px;
+  line-height:2;max-width:650px;margin:0 auto;
+}
+.pi-accent {color:#c0a7ff;font-weight:800}
+.pi-feature-list {
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:13px;text-align:left;margin-top:30px;
+}
+.pi-feature {
+  padding:19px;border-radius:15px;
+  background:rgba(255,255,255,.035);
+  border:1px solid rgba(255,255,255,.09);
+}
+.pi-feature strong {
+  display:block;font-size:13px;margin-bottom:7px;
+}
+.pi-feature span {
+  color:#a3a6bb;font-size:11px;line-height:1.7;
+}
+.pi-progress-area {margin-top:auto;padding:0 0 14px}
+.pi-progress-meta {
+  display:flex;justify-content:space-between;
+  color:#8589a0;font-size:10px;margin-bottom:10px;
+  letter-spacing:1px;
+}
+.pi-progress-track {
+  height:3px;background:rgba(255,255,255,.09);
+  border-radius:5px;overflow:hidden;
+}
+.pi-progress-fill {
+  height:100%;width:0%;
+  background:linear-gradient(90deg,#648bff,#a47aff,#ff9c63);
+  transition:width .1s linear;
+}
+.pi-footer {
+  display:flex;justify-content:space-between;gap:15px;
+  color:#676b81;font-size:10px;
+  padding-top:15px;border-top:1px solid rgba(255,255,255,.07);
+}
+.pi-demo {
+  width:100%;max-width:760px;
+  animation:piFadeIn .8s ease both;
+}
+.pi-demo-heading {text-align:center;margin-bottom:24px}
+.pi-demo-heading .pi-title {font-size:36px}
+.pi-demo-card {
+  padding:21px;margin-bottom:13px;border-radius:16px;
+  border:1px solid rgba(255,255,255,.09);
+  background:rgba(255,255,255,.035);
+}
+.pi-demo-card h3 {font-size:16px;margin-bottom:10px}
+.pi-demo-card p {
+  color:#aeb0c5;font-size:12px;line-height:1.8;
+}
+.pi-demo-card .pi-eyebrow {margin-bottom:10px;font-size:9px}
+.pi-demo-options {
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:8px;margin-top:15px;
+}
+.pi-option {
+  border:1px solid rgba(255,255,255,.1);
+  background:rgba(255,255,255,.035);
+  color:#e8e7f2;padding:12px;border-radius:9px;
+  text-align:left;font-size:11px;
+}
+.pi-option:hover {background:rgba(164,122,255,.12)}
+.pi-option:disabled {cursor:default;opacity:.8}
+.pi-option.correct {
+  border-color:#69d6ad;background:rgba(105,214,173,.12);
+}
+.pi-option.wrong {border-color:#ff9c63}
+.pi-feedback {
+  margin-top:13px;min-height:20px;
+  color:#b9a3ff;font-size:11px;line-height:1.6;
+}
+.pi-demo-actions {
+  display:flex;justify-content:center;gap:12px;
+  flex-wrap:wrap;margin:22px 0 5px;
+}
+.pi-button,.pi-primary {
+  padding:13px 20px;border-radius:10px;
+  font-size:11px;font-weight:800;
+}
+.pi-button {
+  border:1px solid rgba(255,255,255,.13);
+  background:rgba(255,255,255,.05);
+}
+.pi-primary {
+  border:0;background:linear-gradient(110deg,#638aff,#9875ed);
+  box-shadow:0 8px 25px rgba(100,139,255,.2);
+}
+.pi-hidden {display:none!important}
 
-@media (max-width: 760px) {
-  :root {
-    --sidebar: 0px;
-  }
-
+@media(max-width:760px) {
+  :root {--sidebar:0px}
   .sidebar {
-    width: 265px;
-    transform: translateX(-100%);
-    box-shadow: 15px 0 50px rgba(0,0,0,.3);
+    width:265px;transform:translateX(-100%);
+    box-shadow:15px 0 50px rgba(0,0,0,.3);
   }
-
-  .sidebar.open {
-    transform: translateX(0);
-  }
-
-  .main {
-    margin-left: 0;
-  }
-
-  .topbar {
-    height: 66px;
-    padding: 0 18px;
-  }
-
-  .menu-button {
-    display: block;
-  }
-
-  .topbar-left {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-  }
-
-  .content {
-    padding: 26px 17px 40px;
-  }
-
-  .hero {
-    padding: 29px 23px;
-    min-height: 300px;
-  }
-
-  .hero::after {
-    right: -20px;
-    top: 50px;
-    font-size: 210px;
-  }
-
-  .foundation-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .brand-strip {
-    align-items: flex-start;
-    flex-direction: column;
-  }
-
-  .status-pill {
-    display: none;
-  }
-
-  .footer {
-    flex-direction: column;
-  }
+  .sidebar.open {transform:translateX(0)}
+  .main {margin-left:0}
+  .topbar {height:66px;padding:0 18px}
+  .menu-button {display:block}
+  .topbar-left {display:flex;align-items:center;gap:12px}
+  .content {padding:26px 17px 40px}
+  .hero {padding:29px 23px;min-height:300px}
+  .hero::after {right:-20px;top:50px;font-size:210px}
+  .foundation-grid {grid-template-columns:1fr}
+  .brand-strip {align-items:flex-start;flex-direction:column}
+  .status-pill {display:none}
+  .footer {flex-direction:column}
+  .pi-shell {padding:20px 17px}
+  .pi-main {min-height:500px;padding:25px 0}
+  .pi-feature-list {grid-template-columns:1fr}
+  .pi-logo {letter-spacing:6px}
+  .pi-motto {letter-spacing:2px;font-size:9px}
+  .pi-controls {gap:6px}
+  .pi-volume {width:55px}
+  .pi-demo-options {grid-template-columns:1fr}
 }
-
-@media(max-width: 480px) {
-  .auth-card {
-    padding: 25px 21px;
-  }
-
-  .auth-heading h1 {
-    font-size: 29px;
-  }
+@media(max-width:480px) {
+  .auth-card {padding:25px 21px}
+  .auth-heading h1 {font-size:29px}
+  .pi-topbar {align-items:flex-start}
+  .pi-controls {flex-wrap:wrap;justify-content:flex-end}
+  .pi-control {padding:8px}
 }
-
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    animation-duration: .01ms !important;
-    transition-duration: .01ms !important;
-    scroll-behavior: auto !important;
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    animation-duration:.01ms!important;
+    transition-duration:.01ms!important;
+    scroll-behavior:auto!important;
   }
 }
 </style>
@@ -1043,20 +650,15 @@ h1, h2, h3 {
 
 <body>
 
-<!-- BACKGROUND -->
-
 <div class="background-glow">
   <div class="glow one"></div>
   <div class="glow two"></div>
   <div class="glow three"></div>
 </div>
 
-<!-- =================================
-     MAIN WEBSITE
-================================= -->
+<!-- MAIN WEBSITE -->
 
 <aside class="sidebar" id="sidebar">
-
   <div class="brand">
     <div class="brand-symbol">P</div>
     <div>
@@ -1068,46 +670,31 @@ h1, h2, h3 {
   <div class="nav-label">Workspace</div>
 
   <nav class="navigation" aria-label="Main navigation">
-
     <button class="nav-item active" data-page="overview">
-      <span class="nav-icon">⌂</span>
-      Overview
+      <span class="nav-icon">⌂</span> Overview
     </button>
-
     <button class="nav-item" data-page="learning">
-      <span class="nav-icon">◈</span>
-      Learning Center
+      <span class="nav-icon">◈</span> Learning Center
     </button>
-
     <button class="nav-item" data-page="reviewers">
-      <span class="nav-icon">▤</span>
-      Reviewers
+      <span class="nav-icon">▤</span> Reviewers
     </button>
-
     <button class="nav-item" data-page="quizzes">
-      <span class="nav-icon">✳</span>
-      Quizzes
+      <span class="nav-icon">✳</span> Quizzes
     </button>
 
     <div class="nav-label">Personal</div>
-
     <button class="nav-item" data-page="progress">
-      <span class="nav-icon">◷</span>
-      My Progress
+      <span class="nav-icon">◷</span> My Progress
     </button>
-
     <button class="nav-item" data-page="notes">
-      <span class="nav-icon">✎</span>
-      My Notes
+      <span class="nav-icon">✎</span> My Notes
     </button>
 
     <div class="nav-label">Information</div>
-
     <button class="nav-item" data-page="about">
-      <span class="nav-icon">ⓘ</span>
-      About PELDRA
+      <span class="nav-icon">ⓘ</span> About PELDRA
     </button>
-
   </nav>
 
   <div class="sidebar-bottom">
@@ -1116,13 +703,10 @@ h1, h2, h3 {
       <p>Learning is more than remembering. It's about understanding, developing, and discovering.</p>
     </div>
   </div>
-
 </aside>
 
 <main class="main">
-
   <header class="topbar">
-
     <div class="topbar-left">
       <button class="menu-button" id="menuButton" aria-label="Open navigation">☰</button>
       <div class="breadcrumb" id="breadcrumb">
@@ -1134,31 +718,24 @@ h1, h2, h3 {
       <div class="status-pill">● FOUNDATION</div>
       <button class="secondary-button" id="logoutButton" style="display:none" onclick="logout()">Log out</button>
     </div>
-
   </header>
 
   <div class="content" id="pageContent"></div>
-
 </main>
 
-<!-- =================================
-     AUTHENTICATION SCREEN
-================================= -->
+<!-- AUTHENTICATION PREVIEW -->
 
 <div class="auth-screen" id="authScreen">
-
   <div class="auth-glow auth-glow-blue"></div>
   <div class="auth-glow auth-glow-purple"></div>
 
   <div class="auth-container">
-
     <div class="auth-brand">
       <div class="brand-symbol">P</div>
       <span>PELDRA</span>
     </div>
 
     <div class="auth-card">
-
       <div class="auth-heading">
         <div class="eyebrow">YOUR LEARNING JOURNEY STARTS HERE</div>
         <h1 id="authTitle">Welcome <span class="gradient-text">back.</span></h1>
@@ -1166,7 +743,6 @@ h1, h2, h3 {
       </div>
 
       <form id="authForm">
-
         <div id="nameField" class="auth-field hidden">
           <label for="authName">Full name</label>
           <input id="authName" type="text" placeholder="Your full name" autocomplete="off">
@@ -1193,12 +769,9 @@ h1, h2, h3 {
         <button type="submit" class="auth-submit" id="authSubmit">
           Sign In <span>→</span>
         </button>
-
       </form>
 
-      <div class="auth-divider" id="authDivider">
-        <span>OR</span>
-      </div>
+      <div class="auth-divider" id="authDivider"><span>OR</span></div>
 
       <button class="google-preview" id="googlePreview" type="button" onclick="previewNotice()">
         <span>G</span> Continue with Google
@@ -1216,16 +789,100 @@ h1, h2, h3 {
       </div>
 
       <p class="auth-message" id="authMessage" aria-live="polite"></p>
-
     </div>
 
     <p class="auth-footer">LEARN. DEVELOP. DISCOVER. ACHIEVE.</p>
+  </div>
+</div>
 
+<!-- FIRST ENCOUNTER INTRODUCTION -->
+
+<div id="peldra-intro">
+  <div class="pi-background">
+    <div class="pi-orb one"></div>
+    <div class="pi-orb two"></div>
   </div>
 
+  <div class="pi-shell">
+    <header class="pi-topbar">
+      <div class="pi-brand">PELDRA</div>
+      <div class="pi-controls">
+        <button class="pi-control" id="piSound">Sound off</button>
+        <input class="pi-volume" id="piVolume" type="range" min="0" max="100" value="35" aria-label="Sound volume">
+        <button class="pi-control" id="piSkip">Skip</button>
+      </div>
+    </header>
+
+    <main class="pi-main">
+      <div class="pi-scenes" id="piScenes"></div>
+
+      <section class="pi-demo pi-hidden" id="piDemo">
+        <div class="pi-demo-heading">
+          <div class="pi-eyebrow">Interactive preview</div>
+          <h1 class="pi-title">Explore PELDRA.</h1>
+          <p class="pi-copy">
+            Try a small demonstration of the learning experience.
+            This is sample content, and your activity is temporary.
+          </p>
+        </div>
+
+        <div class="pi-demo-card">
+          <div class="pi-eyebrow">Sample subject</div>
+          <h3>Science</h3>
+          <p>Science is the systematic study of the natural world through observation, investigation, and evidence.</p>
+          <p><strong>Sample topic:</strong> The Solar System</p>
+        </div>
+
+        <div class="pi-demo-card">
+          <div class="pi-eyebrow">Sample lesson</div>
+          <h3>What is the Solar System?</h3>
+          <p>The Solar System consists of the Sun and the objects that orbit it, including planets, moons, asteroids, and comets.</p>
+          <p><strong>Key idea:</strong> The Sun's gravity keeps the planets in orbit.</p>
+        </div>
+
+        <div class="pi-demo-card">
+          <div class="pi-eyebrow">Try a sample quiz</div>
+          <h3>Which object is at the center of our Solar System?</h3>
+
+          <div class="pi-demo-options">
+            <button class="pi-option" data-answer="wrong">A. Earth</button>
+            <button class="pi-option" data-answer="correct">B. The Sun</button>
+            <button class="pi-option" data-answer="wrong">C. The Moon</button>
+            <button class="pi-option" data-answer="wrong">D. Jupiter</button>
+            <button class="pi-option" data-answer="wrong">E. Mars</button>
+          </div>
+
+          <div class="pi-feedback" id="piFeedback" aria-live="polite">
+            Choose an answer to see the explanation.
+          </div>
+        </div>
+
+        <div class="pi-demo-actions">
+          <button class="pi-button" id="piReplay">Replay introduction</button>
+          <button class="pi-primary" id="piEnter">Enter PELDRA</button>
+        </div>
+      </section>
+    </main>
+
+    <div class="pi-progress-area" id="piProgressArea">
+      <div class="pi-progress-meta">
+        <span id="piStatus">INTRODUCTION</span>
+        <span id="piTime">00:00 / 01:00</span>
+      </div>
+      <div class="pi-progress-track">
+        <div class="pi-progress-fill" id="piProgress"></div>
+      </div>
+    </div>
+
+    <footer class="pi-footer" id="piFooter">
+      <span>PELDRA · Learn. Develop. Discover. Achieve.</span>
+      <span id="piSceneCount">01 / 08</span>
+    </footer>
+  </div>
 </div>
 
 <script>
+"use strict";
 
 /* ==========================================
    PELDRA FOUNDATION
@@ -1236,13 +893,13 @@ const breadcrumb = document.getElementById("breadcrumb");
 const sidebar = document.getElementById("sidebar");
 
 const pageNames = {
-  overview: "Overview",
-  learning: "Learning Center",
-  reviewers: "Reviewers",
-  quizzes: "Quizzes",
-  progress: "My Progress",
-  notes: "My Notes",
-  about: "About PELDRA"
+  overview:"Overview",
+  learning:"Learning Center",
+  reviewers:"Reviewers",
+  quizzes:"Quizzes",
+  progress:"My Progress",
+  notes:"My Notes",
+  about:"About PELDRA"
 };
 
 /* ==========================================
@@ -1250,36 +907,17 @@ const pageNames = {
 ========================================== */
 
 const pages = {
-
-  overview: () => `
+  overview:() => `
     <section class="page">
-
       <div class="hero">
         <div class="hero-content">
-
           <div class="eyebrow">WELCOME TO PELDRA</div>
-
-          <h1>
-            Education without<br>
-            <span class="gradient-text">boundaries.</span>
-          </h1>
-
-          <p>
-            A learning environment designed to help people
-            understand more, develop their abilities, discover
-            new ideas, and achieve their goals.
-          </p>
-
+          <h1>Education without<br><span class="gradient-text">boundaries.</span></h1>
+          <p>A learning environment designed to help people understand more, develop their abilities, discover new ideas, and achieve their goals.</p>
           <div class="hero-actions">
-            <button class="primary-button" onclick="navigate('learning')">
-              Explore Learning Center →
-            </button>
-
-            <button class="secondary-button" onclick="navigate('about')">
-              Discover PELDRA
-            </button>
+            <button class="primary-button" onclick="navigate('learning')">Explore Learning Center →</button>
+            <button class="secondary-button" onclick="navigate('about')">Discover PELDRA</button>
           </div>
-
         </div>
       </div>
 
@@ -1289,28 +927,24 @@ const pages = {
       </div>
 
       <div class="foundation-grid">
-
         <article class="foundation-card" onclick="navigate('learning')">
           <div class="card-icon icon-blue">◈</div>
           <span class="card-arrow">↗</span>
           <h3>Learning Center</h3>
           <p>A dedicated space for structured educational content and learning materials.</p>
         </article>
-
         <article class="foundation-card" onclick="navigate('reviewers')">
           <div class="card-icon icon-purple">▤</div>
           <span class="card-arrow">↗</span>
           <h3>Reviewers</h3>
-          <p>A future workspace for organizing, creating, and managing study reviewers.</p>
+          <p>A workspace for organizing, creating, and managing study reviewers.</p>
         </article>
-
         <article class="foundation-card" onclick="navigate('quizzes')">
           <div class="card-icon icon-orange">✳</div>
           <span class="card-arrow">↗</span>
           <h3>Quizzes</h3>
           <p>A dedicated assessment area for checking knowledge and understanding.</p>
         </article>
-
       </div>
 
       <div class="brand-strip">
@@ -1325,157 +959,107 @@ const pages = {
         <span>© 2026 PELDRA. All rights reserved.</span>
         <span>Platform for Education, Learning, Development, Research & Achievement.</span>
       </footer>
-
     </section>
   `,
 
-  learning: () => `
+  learning:() => `
     <section class="page">
-
       <div class="module-header">
         <div class="eyebrow">MODULE 001</div>
         <h1 class="page-title">Learning <span class="gradient-text">Center.</span></h1>
-        <p class="page-description">
-          A structured learning environment designed to organize
-          educational content into subjects, topics, and individual lessons.
-        </p>
+        <p class="page-description">A structured learning environment designed to organize educational content into subjects, topics, and individual lessons.</p>
       </div>
 
       <div class="module-banner">
         <div class="module-tag">MODULE 001 · LEARNING CENTER</div>
         <h2>Knowledge starts here.</h2>
-        <p>
-          This is the designated home of the PELDRA learning catalogue.
-          Subjects, topics, and lessons will be introduced as part of
-          Module 001 development.
-        </p>
+        <p>The Learning Center uses a five-level structure: Core Subjects → Subjects → Core Topics → Topics → Individual Lessons.</p>
       </div>
 
       <div class="empty-state">
         <div class="empty-symbol">◈</div>
-        <h2>Learning Center is not built yet.</h2>
-        <p>
-          No subjects or learning materials are loaded in the foundation.
-          The complete Subject → Topic → Individual Lessons structure
-          will be developed in Module 001.
-        </p>
+        <h2>Catalog integration pending.</h2>
+        <p>The Learning Center interface and catalog systems are being connected. No unverified subjects or lessons are being displayed here yet.</p>
       </div>
-
     </section>
   `,
 
-  reviewers: () => `
+  reviewers:() => `
     <section class="page">
-
       <div class="module-header">
         <div class="eyebrow">MODULE 002</div>
         <h1 class="page-title">Your <span class="gradient-text">Reviewers.</span></h1>
-        <p class="page-description">
-          A dedicated space for creating, organizing, and managing
-          educational reviewers.
-        </p>
+        <p class="page-description">A dedicated space for creating, organizing, and managing educational reviewers.</p>
       </div>
-
       <div class="module-banner">
         <div class="module-tag">MODULE 002 · REVIEWERS</div>
         <h2>Organize your learning materials.</h2>
-        <p>
-          The reviewer creation and management system will be
-          developed in its designated module.
-        </p>
+        <p>The reviewer creation and management system will be developed in its designated module.</p>
       </div>
-
       <div class="empty-state">
         <div class="empty-symbol">▤</div>
         <h2>Reviewer workspace coming later.</h2>
         <p>No example reviewers or documents are included in this foundation version.</p>
       </div>
-
     </section>
   `,
 
-  quizzes: () => `
+  quizzes:() => `
     <section class="page">
-
       <div class="module-header">
         <div class="eyebrow">MODULE 003</div>
         <h1 class="page-title">Knowledge <span class="gradient-text">Check.</span></h1>
-        <p class="page-description">
-          An assessment environment for testing knowledge,
-          practicing concepts, and understanding progress.
-        </p>
+        <p class="page-description">An assessment environment for testing knowledge, practicing concepts, and understanding progress.</p>
       </div>
-
       <div class="module-banner">
         <div class="module-tag">MODULE 003 · QUIZZES</div>
         <h2>Understanding goes beyond memorization.</h2>
-        <p>
-          The quiz engine, question management, scoring,
-          and explanations will be developed in Module 003.
-        </p>
+        <p>The quiz engine, question management, scoring, and explanations will be developed in Module 003.</p>
       </div>
-
       <div class="empty-state">
         <div class="empty-symbol">✳</div>
         <h2>Quiz system not available yet.</h2>
         <p>The complete assessment system will be implemented separately.</p>
       </div>
-
     </section>
   `,
 
-  progress: () => `
+  progress:() => `
     <section class="page">
-
       <div class="module-header">
         <div class="eyebrow">PERSONAL WORKSPACE</div>
         <h1 class="page-title">My <span class="gradient-text">Progress.</span></h1>
-        <p class="page-description">
-          A future space for tracking learning activity,
-          achievements, and educational development.
-        </p>
+        <p class="page-description">A future space for tracking learning activity, achievements, and educational development.</p>
       </div>
-
       <div class="empty-state">
         <div class="empty-symbol">◷</div>
         <h2>Progress tracking is not available yet.</h2>
         <p>No progress data is being collected or stored in this foundation version.</p>
       </div>
-
     </section>
   `,
 
-  notes: () => `
+  notes:() => `
     <section class="page">
-
       <div class="module-header">
         <div class="eyebrow">PERSONAL WORKSPACE</div>
         <h1 class="page-title">My <span class="gradient-text">Notes.</span></h1>
-        <p class="page-description">
-          A future workspace for personal learning notes,
-          written materials, and organized documents.
-        </p>
+        <p class="page-description">A future workspace for personal learning notes, written materials, and organized documents.</p>
       </div>
-
       <div class="empty-state">
         <div class="empty-symbol">✎</div>
         <h2>Your notes workspace is coming later.</h2>
         <p>The document editor and note management features have not been implemented.</p>
       </div>
-
     </section>
   `,
 
-  about: () => `
+  about:() => `
     <section class="page">
-
       <div class="module-header">
         <div class="eyebrow">OUR PURPOSE</div>
         <h1 class="page-title">About <span class="gradient-text">PELDRA.</span></h1>
-        <p class="page-description">
-          A platform built around the belief that education
-          should help people develop real understanding.
-        </p>
+        <p class="page-description">A platform built around the belief that education should help people develop real understanding.</p>
       </div>
 
       <div class="about-panel">
@@ -1484,20 +1068,36 @@ const pages = {
         <p>
           PELDRA stands for Platform for Education, Learning,
           Development, Research & Achievement.
-
+          <br><br>
           It is an educational platform concept designed to bring
           structured learning, educational resources, and knowledge
           development into one organized environment.
-
+          <br><br>
           Its goal is not simply to provide information, but to
           encourage understanding, independent learning, and growth.
         </p>
-
-        <div class="about-motto">
-          LEARN. DEVELOP. DISCOVER. ACHIEVE.
-        </div>
+        <div class="about-motto">LEARN. DEVELOP. DISCOVER. ACHIEVE.</div>
       </div>
 
+      <div class="about-panel">
+        <div class="eyebrow">CREATOR & DEVELOPMENT</div>
+        <h2>Built from an idea.</h2>
+        <p>
+          PELDRA was created by Seyren Grey under the ZORION working
+          brand. It is being developed as a long-term learning platform
+          focused on making knowledge more organized and accessible.
+        </p>
+      </div>
+
+      <div class="about-panel">
+        <div class="eyebrow">CURRENT STATUS</div>
+        <h2>Under development.</h2>
+        <p>
+          The platform is being developed in stages. Its Learning Center,
+          Reviewers, Quizzes, and supporting systems are being built and
+          integrated. A public release date has not yet been confirmed.
+        </p>
+      </div>
     </section>
   `
 };
@@ -1507,54 +1107,34 @@ const pages = {
 ========================================== */
 
 function navigate(page) {
-
   if (!pages[page]) return;
 
   document.querySelectorAll(".nav-item").forEach(item => {
-    item.classList.toggle(
-      "active",
-      item.dataset.page === page
-    );
+    item.classList.toggle("active",item.dataset.page === page);
   });
 
-  breadcrumb.innerHTML =
-    `Workspace / <strong>${pageNames[page]}</strong>`;
-
+  breadcrumb.innerHTML = `Workspace / <strong>${pageNames[page]}</strong>`;
   pageContent.innerHTML = pages[page]();
 
   sidebar.classList.remove("open");
-
-  window.scrollTo({
-    top: 0,
-    behavior: "smooth"
-  });
+  window.scrollTo({top:0,behavior:"smooth"});
 }
 
-/* ==========================================
-   NAVIGATION EVENTS
-========================================== */
-
 document.querySelectorAll(".nav-item").forEach(item => {
-
-  item.addEventListener("click", () => {
-    navigate(item.dataset.page);
-  });
-
+  item.addEventListener("click",() => navigate(item.dataset.page));
 });
 
-document.getElementById("menuButton").addEventListener("click", () => {
+document.getElementById("menuButton").addEventListener("click",() => {
   sidebar.classList.toggle("open");
 });
 
-document.addEventListener("click", event => {
-
+document.addEventListener("click",event => {
   const clickedInsideSidebar = sidebar.contains(event.target);
   const clickedMenuButton = event.target.closest("#menuButton");
 
   if (!clickedInsideSidebar && !clickedMenuButton) {
     sidebar.classList.remove("open");
   }
-
 });
 
 /* ==========================================
@@ -1566,11 +1146,9 @@ let authMode = "login";
 const authScreen = document.getElementById("authScreen");
 const authForm = document.getElementById("authForm");
 const authMessage = document.getElementById("authMessage");
-
 const logoutButton = document.getElementById("logoutButton");
 
 function showAuthPage(mode) {
-
   authMode = mode;
   authMessage.textContent = "";
 
@@ -1587,83 +1165,57 @@ function showAuthPage(mode) {
   const name = document.getElementById("authName");
 
   authForm.reset();
-
   password.type = "password";
   document.getElementById("togglePassword").textContent = "Show";
 
   if (mode === "login") {
-
     title.innerHTML = 'Welcome <span class="gradient-text">back.</span>';
     description.textContent = "Sign in to enter your learning space.";
     submit.innerHTML = 'Sign In <span>→</span>';
-
     nameField.classList.add("hidden");
     passwordField.classList.remove("hidden");
     options.classList.remove("hidden");
     divider.classList.remove("hidden");
     google.classList.remove("hidden");
-
-    switchText.innerHTML =
-      `Don't have an account?
-       <button type="button" onclick="showAuthPage('register')">Create one</button>`;
-
+    switchText.innerHTML = `Don't have an account? <button type="button" onclick="showAuthPage('register')">Create one</button>`;
     password.required = true;
     name.required = false;
+  }
 
-  } else if (mode === "register") {
-
+  if (mode === "register") {
     title.innerHTML = 'Create your <span class="gradient-text">account.</span>';
     description.textContent = "Start your PELDRA learning journey.";
     submit.innerHTML = 'Create Account <span>→</span>';
-
     nameField.classList.remove("hidden");
     passwordField.classList.remove("hidden");
     options.classList.add("hidden");
     divider.classList.add("hidden");
     google.classList.add("hidden");
-
-    switchText.innerHTML =
-      `Already have an account?
-       <button type="button" onclick="showAuthPage('login')">Sign in</button>`;
-
+    switchText.innerHTML = `Already have an account? <button type="button" onclick="showAuthPage('login')">Sign in</button>`;
     password.required = true;
     name.required = true;
+  }
 
-  } else if (mode === "forgot") {
-
+  if (mode === "forgot") {
     title.innerHTML = 'Reset your <span class="gradient-text">password.</span>';
-    description.textContent =
-      "Password recovery will be available after backend integration.";
-
+    description.textContent = "Password recovery will be available after backend integration.";
     submit.innerHTML = 'Continue <span>→</span>';
-
     nameField.classList.add("hidden");
     passwordField.classList.add("hidden");
     options.classList.add("hidden");
     divider.classList.add("hidden");
     google.classList.add("hidden");
-
-    switchText.innerHTML =
-      `<button type="button" onclick="showAuthPage('login')">← Back to sign in</button>`;
-
+    switchText.innerHTML = `<button type="button" onclick="showAuthPage('login')">← Back to sign in</button>`;
     password.required = false;
     name.required = false;
   }
 }
 
-/* ==========================================
-   FORM SUBMISSION
-========================================== */
-
-authForm.addEventListener("submit", function(event) {
-
+authForm.addEventListener("submit",event => {
   event.preventDefault();
 
   if (authMode === "forgot") {
-
-    authMessage.textContent =
-      "Password recovery requires the future PELDRA backend.";
-
+    authMessage.textContent = "Password recovery requires the future PELDRA backend.";
     return;
   }
 
@@ -1681,17 +1233,10 @@ authForm.addEventListener("submit", function(event) {
     return;
   }
 
-  authMessage.textContent =
-    "Preview only: no account was created or authenticated. Use Explore PELDRA instead.";
-
+  authMessage.textContent = "Preview only: no account was created or authenticated. Use Explore PELDRA instead.";
 });
 
-/* ==========================================
-   PASSWORD VISIBILITY
-========================================== */
-
-document.getElementById("togglePassword").addEventListener("click", function() {
-
+document.getElementById("togglePassword").addEventListener("click",function() {
   const password = document.getElementById("authPassword");
 
   if (password.type === "password") {
@@ -1701,42 +1246,373 @@ document.getElementById("togglePassword").addEventListener("click", function() {
     password.type = "password";
     this.textContent = "Show";
   }
-
 });
 
-/* ==========================================
-   PREVIEW ACCESS
-========================================== */
-
 function enterPreview() {
-
   authScreen.classList.add("hidden");
-
   logoutButton.style.display = "inline-block";
-
   navigate("overview");
 }
 
 function logout() {
-
   authScreen.classList.remove("hidden");
-
   logoutButton.style.display = "none";
-
   showAuthPage("login");
-
-  window.scrollTo({
-    top: 0,
-    behavior: "smooth"
-  });
+  window.scrollTo({top:0,behavior:"smooth"});
 }
 
 function previewNotice() {
-
-  authMessage.textContent =
-    "Google sign-in will be connected when real authentication is implemented.";
-
+  authMessage.textContent = "Google sign-in will be connected when real authentication is implemented.";
 }
+
+/* ==========================================
+   FIRST ENCOUNTER — 60 SECOND INTRODUCTION
+========================================== */
+
+const intro = document.getElementById("peldra-intro");
+const piScenes = document.getElementById("piScenes");
+const piDemo = document.getElementById("piDemo");
+const piProgress = document.getElementById("piProgress");
+const piTime = document.getElementById("piTime");
+const piStatus = document.getElementById("piStatus");
+const piSceneCount = document.getElementById("piSceneCount");
+
+const introScenes = [
+  {
+    duration:5000,
+    eyebrow:"A new way to explore knowledge",
+    html:`<div class="pi-logo">PELDRA</div>
+          <div class="pi-motto">LEARN. DEVELOP. DISCOVER. ACHIEVE.</div>`
+  },
+  {
+    duration:10000,
+    eyebrow:"Introducing PELDRA",
+    title:"Knowledge deserves a place to grow.",
+    copy:"PELDRA is a learning platform designed to bring education, learning, development, research, and achievement together in one organized environment."
+  },
+  {
+    duration:10000,
+    eyebrow:"Our purpose",
+    title:"Learning should go beyond memorization.",
+    copy:"Our goal is to make knowledge easier to explore, understand, organize, and apply — helping learners develop skills and discover new ideas."
+  },
+  {
+    duration:7000,
+    eyebrow:"The creator",
+    title:"An idea brought to life.",
+    copy:'PELDRA was created by <span class="pi-accent">Seyren Grey</span>, under the ZORION working brand, with the ambition of building a more connected learning experience.'
+  },
+  {
+    duration:11000,
+    eyebrow:"Explore the platform",
+    title:"A place for learning and discovery.",
+    html:`
+      <div class="pi-feature-list">
+        <div class="pi-feature"><strong>Learning Center</strong><span>Explore subjects, topics, and lessons.</span></div>
+        <div class="pi-feature"><strong>Reviewers</strong><span>Organize study materials and notes.</span></div>
+        <div class="pi-feature"><strong>Quizzes</strong><span>Practice and check your understanding.</span></div>
+        <div class="pi-feature"><strong>Future developments</strong><span>More tools and learning experiences are planned.</span></div>
+      </div>`
+  },
+  {
+    duration:7000,
+    eyebrow:"The road ahead",
+    title:"Still growing. Still developing.",
+    copy:"PELDRA is currently under development. Features are being built and connected. The public release date will be announced when the platform is ready."
+  },
+  {
+    duration:7000,
+    eyebrow:"A first look",
+    title:"Discover what PELDRA can become.",
+    copy:"Explore a preview of the learning experience. Try sample content and interact with a demonstration before entering the platform."
+  },
+  {
+    duration:3000,
+    eyebrow:"",
+    html:`<div class="pi-logo">PELDRA</div>
+          <h1 class="pi-title" style="margin-top:25px">Welcome to PELDRA.</h1>
+          <p class="pi-copy">Your journey starts here.</p>`
+  }
+];
+
+const INTRO_TOTAL = 60000;
+let introIndex = 0;
+let introElapsed = 0;
+let introStartedAt = 0;
+let introSceneTimer = null;
+let introProgressTimer = null;
+let introAudio = null;
+let introMasterGain = null;
+let introSoundOn = false;
+let introFinished = false;
+let demoAnswered = false;
+
+function renderIntroScene(index) {
+  const scene = introScenes[index];
+  const previous = piScenes.querySelector(".pi-scene");
+
+  if (previous) {
+    previous.classList.add("exit");
+    setTimeout(() => previous.remove(),500);
+  }
+
+  const section = document.createElement("section");
+  section.className = "pi-scene";
+
+  let html = "";
+
+  if (scene.eyebrow) {
+    html += `<div class="pi-eyebrow">${scene.eyebrow}</div>`;
+  }
+
+  if (scene.title) {
+    html += `<h1 class="pi-title">${scene.title}</h1>`;
+  }
+
+  if (scene.copy) {
+    html += `<p class="pi-copy">${scene.copy}</p>`;
+  }
+
+  if (scene.html) html += scene.html;
+
+  section.innerHTML = html;
+  piScenes.appendChild(section);
+
+  piSceneCount.textContent =
+    `${String(index+1).padStart(2,"0")} / 08`;
+}
+
+function updateIntroProgress() {
+  if (introFinished) return;
+
+  const elapsed = Math.min(
+    INTRO_TOTAL,
+    introElapsed + Date.now() - introStartedAt
+  );
+
+  piProgress.style.width = `${elapsed/INTRO_TOTAL*100}%`;
+
+  const seconds = Math.floor(elapsed/1000);
+  piTime.textContent =
+    `00:${String(seconds).padStart(2,"0")} / 01:00`;
+}
+
+function scheduleIntroScene() {
+  if (introIndex >= introScenes.length-1) {
+    showIntroDemo();
+    return;
+  }
+
+  introSceneTimer = setTimeout(() => {
+    introIndex++;
+    renderIntroScene(introIndex);
+    playIntroTransition();
+    scheduleIntroScene();
+  },introScenes[introIndex].duration);
+}
+
+function startIntro() {
+  clearTimeout(introSceneTimer);
+  clearInterval(introProgressTimer);
+
+  introFinished = false;
+  introIndex = 0;
+  introElapsed = 0;
+  introStartedAt = Date.now();
+  demoAnswered = false;
+
+  piScenes.innerHTML = "";
+  piDemo.classList.add("pi-hidden");
+  piScenes.classList.remove("pi-hidden");
+  document.getElementById("piProgressArea").classList.remove("pi-hidden");
+  document.getElementById("piFooter").classList.remove("pi-hidden");
+
+  document.getElementById("piSkip").textContent = "Skip";
+  piStatus.textContent = "INTRODUCTION";
+  piProgress.style.width = "0%";
+
+  renderIntroScene(0);
+  playIntroTransition();
+  scheduleIntroScene();
+
+  introProgressTimer = setInterval(updateIntroProgress,100);
+}
+
+function showIntroDemo() {
+  clearTimeout(introSceneTimer);
+  clearInterval(introProgressTimer);
+
+  introFinished = true;
+
+  piScenes.classList.add("pi-hidden");
+  piDemo.classList.remove("pi-hidden");
+  document.getElementById("piProgressArea").classList.add("pi-hidden");
+  document.getElementById("piFooter").classList.add("pi-hidden");
+
+  piStatus.textContent = "DEMO";
+  piTime.textContent = "COMPLETE";
+  document.getElementById("piSkip").textContent = "Close";
+}
+
+function skipIntro() {
+  if (!introFinished) {
+    showIntroDemo();
+  } else {
+    closeIntro();
+  }
+}
+
+/* ORIGINAL SYNTHESIZED AMBIENT SOUND */
+
+function enableIntroSound() {
+  const AudioContextClass =
+    window.AudioContext || window.webkitAudioContext;
+
+  if (!AudioContextClass) {
+    document.getElementById("piSound").textContent = "Unavailable";
+    return;
+  }
+
+  if (!introAudio) {
+    introAudio = new AudioContextClass();
+    introMasterGain = introAudio.createGain();
+    introMasterGain.gain.value = 0;
+    introMasterGain.connect(introAudio.destination);
+
+    [110,164.81,220].forEach((frequency,index) => {
+      const oscillator = introAudio.createOscillator();
+      const gain = introAudio.createGain();
+
+      oscillator.type = "sine";
+      oscillator.frequency.value = frequency;
+      gain.gain.value = index === 0 ? .18 : .07;
+
+      oscillator.connect(gain);
+      gain.connect(introMasterGain);
+      oscillator.start();
+    });
+  }
+
+  introAudio.resume();
+
+  const volume =
+    Number(document.getElementById("piVolume").value)/100;
+
+  introMasterGain.gain.setTargetAtTime(
+    volume*.22,introAudio.currentTime,.8
+  );
+
+  introSoundOn = true;
+  document.getElementById("piSound").textContent = "Sound on";
+}
+
+function disableIntroSound() {
+  if (introAudio && introMasterGain) {
+    introMasterGain.gain.setTargetAtTime(
+      0,introAudio.currentTime,.3
+    );
+  }
+
+  introSoundOn = false;
+  document.getElementById("piSound").textContent = "Sound off";
+}
+
+function playIntroTransition() {
+  if (!introSoundOn || !introAudio || !introMasterGain) return;
+
+  const oscillator = introAudio.createOscillator();
+  const gain = introAudio.createGain();
+
+  oscillator.type = "sine";
+  oscillator.frequency.setValueAtTime(440,introAudio.currentTime);
+  oscillator.frequency.exponentialRampToValueAtTime(
+    660,introAudio.currentTime+.25
+  );
+
+  gain.gain.setValueAtTime(.0001,introAudio.currentTime);
+  gain.gain.exponentialRampToValueAtTime(
+    .055,introAudio.currentTime+.04
+  );
+  gain.gain.exponentialRampToValueAtTime(
+    .0001,introAudio.currentTime+.35
+  );
+
+  oscillator.connect(gain);
+  gain.connect(introMasterGain);
+  oscillator.start();
+  oscillator.stop(introAudio.currentTime+.4);
+}
+
+function updateIntroVolume(value) {
+  if (!introSoundOn || !introAudio || !introMasterGain) return;
+
+  introMasterGain.gain.setTargetAtTime(
+    Number(value)/100*.22,introAudio.currentTime,.15
+  );
+}
+
+/* INTERACTIVE DEMO */
+
+piDemo.addEventListener("click",event => {
+  const button = event.target.closest("[data-answer]");
+  if (!button || demoAnswered) return;
+
+  demoAnswered = true;
+
+  const correct = button.dataset.answer === "correct";
+
+  button.classList.add(correct ? "correct" : "wrong");
+
+  document.getElementById("piFeedback").textContent =
+    correct
+      ? "Correct! The Sun is at the center of our Solar System."
+      : "Not quite. The correct answer is B: The Sun.";
+
+  piDemo.querySelectorAll("[data-answer]").forEach(option => {
+    option.disabled = true;
+    if (option.dataset.answer === "correct") {
+      option.classList.add("correct");
+    }
+  });
+});
+
+/* INTRO BUTTONS */
+
+document.getElementById("piSound").addEventListener("click",() => {
+  introSoundOn ? disableIntroSound() : enableIntroSound();
+});
+
+document.getElementById("piVolume").addEventListener("input",event => {
+  updateIntroVolume(event.target.value);
+});
+
+document.getElementById("piSkip").addEventListener("click",skipIntro);
+
+document.getElementById("piReplay").addEventListener("click",() => {
+  startIntro();
+});
+
+document.getElementById("piEnter").addEventListener("click",closeIntro);
+
+function closeIntro() {
+  clearTimeout(introSceneTimer);
+  clearInterval(introProgressTimer);
+
+  if (introAudio) {
+    disableIntroSound();
+    introAudio.close().catch(() => {});
+    introAudio = null;
+    introMasterGain = null;
+  }
+
+  intro.remove();
+}
+
+document.addEventListener("keydown",event => {
+  if (event.key === "Escape" && document.getElementById("peldra-intro")) {
+    skipIntro();
+  }
+});
 
 /* ==========================================
    INITIALIZE
@@ -1744,8 +1620,8 @@ function previewNotice() {
 
 navigate("overview");
 showAuthPage("login");
+startIntro();
 
 </script>
-
 </body>
 </html>
