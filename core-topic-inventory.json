@@ -1,7 +1,7 @@
 {
   "system": "001",
   "title": "Universal Knowledge Master Catalog — Core Topic Inventory",
-  "coverage": "Curated expansion batches include Immunology, Neuroscience, Physiology, Anatomy, Biochemistry, Biophysics, and Bioinformatics. Each included Subject has multiple distinct Core Topic groups. Remaining Core Subjects continue through field-by-field expansion and duplicate review. Taxonomy cross-checks include UNESCO ISCED-F and OECD Frascati Fields of Science and Technology classifications.",
+  "coverage": "Curated expansion batches include Immunology, Neuroscience, Physiology, Anatomy, Biochemistry, Biophysics, Bioinformatics, Biotechnology, Zoology, and Botany. Each included Subject has multiple distinct Core Topic groups. Remaining Core Subjects continue through field-by-field expansion and duplicate review. Taxonomy cross-checks include UNESCO ISCED-F and OECD Frascati Fields of Science and Technology classifications.",
   "coreTopics": {
     "subject-core-immunology-innate-immunology": [
       "Physical and chemical barriers",
@@ -1618,6 +1618,702 @@
       "Data and code provenance",
       "Benchmarking and validation",
       "Open science and research reporting"
+    ],
+    "subject-core-biotechnology-medical-biotechnology": [
+      "Medical biotechnology platforms",
+      "Molecular diagnostics",
+      "Biotherapeutic discovery and development",
+      "Cell and gene-based technologies",
+      "Clinical translation and regulation",
+      "Quality, safety, and bioethics"
+    ],
+    "subject-core-biotechnology-agricultural-biotechnology": [
+      "Crop genetic improvement",
+      "Plant tissue and cell culture",
+      "Molecular breeding and selection",
+      "Crop protection biotechnology",
+      "Livestock and animal biotechnology",
+      "Agricultural biosafety and regulation"
+    ],
+    "subject-core-biotechnology-industrial-biotechnology": [
+      "Industrial microorganisms and hosts",
+      "Biocatalysis and enzyme processes",
+      "Fermentation and bioprocessing",
+      "Bioproduct and biomaterial production",
+      "Process scale-up and optimization",
+      "Industrial biosafety and sustainability"
+    ],
+    "subject-core-biotechnology-environmental-biotechnology": [
+      "Bioremediation systems",
+      "Wastewater and waste treatment",
+      "Microbial environmental processes",
+      "Biosensors and environmental monitoring",
+      "Resource recovery and bioenergy",
+      "Environmental risk and biosafety"
+    ],
+    "subject-core-biotechnology-food-biotechnology": [
+      "Food fermentation systems",
+      "Food enzymes and biocatalysis",
+      "Food preservation biotechnology",
+      "Food cultures and probiotics",
+      "Food quality and safety testing",
+      "Food biotechnology regulation"
+    ],
+    "subject-core-biotechnology-pharmaceutical-biotechnology": [
+      "Biopharmaceutical discovery",
+      "Therapeutic proteins and antibodies",
+      "Vaccine and biologics production",
+      "Cell culture and expression systems",
+      "Downstream purification and formulation",
+      "Biopharmaceutical quality and regulation"
+    ],
+    "subject-core-biotechnology-molecular-biotechnology": [
+      "Molecular cloning and vectors",
+      "Gene expression systems",
+      "Genome editing technologies",
+      "Nucleic acid analysis",
+      "Protein engineering",
+      "Molecular biotechnology applications"
+    ],
+    "subject-core-biotechnology-synthetic-biology": [
+      "Biological design principles",
+      "Genetic circuits and control",
+      "Genome engineering",
+      "Metabolic pathway design",
+      "Cell-free and minimal systems",
+      "Biosafety and responsible design"
+    ],
+    "subject-core-biotechnology-bioprocess-engineering": [
+      "Bioreactor design and operation",
+      "Upstream process development",
+      "Cell growth and process kinetics",
+      "Downstream separation and purification",
+      "Process monitoring and control",
+      "Scale-up and manufacturing"
+    ],
+    "subject-core-biotechnology-tissue-engineering": [
+      "Cell sources and biomaterials",
+      "Scaffold design and fabrication",
+      "Cell-material interactions",
+      "Tissue development and maturation",
+      "Bioreactors and tissue models",
+      "Translational and regulatory considerations"
+    ],
+    "subject-core-biotechnology-regulatory-biotechnology": [
+      "Biotechnology regulatory frameworks",
+      "Product characterization and evidence",
+      "Biosafety assessment",
+      "Quality management systems",
+      "Clinical and environmental oversight",
+      "Ethics and public engagement"
+    ],
+    "subject-core-biotechnology-biopharmaceutical-biotechnology": [
+      "Biologic drug platforms",
+      "Protein expression and production",
+      "Purification and analytical characterization",
+      "Formulation and stability",
+      "Manufacturing controls",
+      "Regulatory pathways and lifecycle management"
+    ],
+    "subject-core-biotechnology-bioprocess-development": [
+      "Process design and screening",
+      "Host and strain selection",
+      "Media and feed optimization",
+      "Process analytical technologies",
+      "Tech transfer and scale-up",
+      "Process validation and comparability"
+    ],
+    "subject-core-biotechnology-industrial-enzyme-technology": [
+      "Enzyme discovery and screening",
+      "Enzyme kinetics and stability",
+      "Immobilization and reuse",
+      "Industrial enzyme formulation",
+      "Biocatalytic process design",
+      "Enzyme process economics and sustainability"
+    ],
+    "subject-core-biotechnology-microbial-biotechnology": [
+      "Microbial strain development",
+      "Microbial fermentation",
+      "Microbial metabolites and products",
+      "Genetic tools for microorganisms",
+      "Microbial process scale-up",
+      "Containment and biosafety"
+    ],
+    "subject-core-biotechnology-animal-biotechnology": [
+      "Animal cell culture",
+      "Reproductive and embryo technologies",
+      "Transgenic animal models",
+      "Animal vaccines and biologics",
+      "Genetic improvement and welfare",
+      "Ethics and regulatory oversight"
+    ],
+    "subject-core-biotechnology-plant-tissue-culture": [
+      "Plant cell and tissue fundamentals",
+      "Aseptic culture techniques",
+      "Media and growth regulator design",
+      "Micropropagation and regeneration",
+      "Somatic embryogenesis",
+      "Acclimatization and genetic fidelity"
+    ],
+    "subject-core-biotechnology-plant-genetic-engineering": [
+      "Plant genome organization",
+      "Transformation and delivery systems",
+      "Transgene and edited-trait design",
+      "Molecular characterization",
+      "Trait evaluation and field assessment",
+      "Biosafety and stewardship"
+    ],
+    "subject-core-biotechnology-gene-therapy-technology": [
+      "Therapeutic gene delivery",
+      "Viral and nonviral vectors",
+      "Genome editing in therapy",
+      "Target tissue and cell selection",
+      "Manufacturing and quality controls",
+      "Clinical safety and regulation"
+    ],
+    "subject-core-biotechnology-cell-therapy-technology": [
+      "Therapeutic cell sources",
+      "Cell isolation and expansion",
+      "Cell modification and characterization",
+      "Potency and functional assays",
+      "Cryopreservation and manufacturing",
+      "Clinical translation and oversight"
+    ],
+    "subject-core-biotechnology-biomanufacturing": [
+      "Biomanufacturing systems",
+      "Facility and cleanroom principles",
+      "Single-use and continuous processing",
+      "Process automation and monitoring",
+      "Quality by design",
+      "Supply chains and regulatory compliance"
+    ],
+    "subject-core-biotechnology-bioremediation-technology": [
+      "Biodegradation pathways",
+      "Microbial and plant remediation",
+      "Contaminant bioavailability",
+      "Bioreactor and field treatment systems",
+      "Remediation monitoring",
+      "Risk assessment and site restoration"
+    ],
+    "subject-core-biotechnology-diagnostic-biotechnology": [
+      "Molecular diagnostic platforms",
+      "Immunodiagnostic technologies",
+      "Biosensor design",
+      "Point-of-care testing",
+      "Analytical validation and quality",
+      "Clinical implementation and ethics"
+    ],
+    "subject-core-biotechnology-biomaterials-technology": [
+      "Biomaterial classes and properties",
+      "Biocompatibility and host response",
+      "Surface modification and functionalization",
+      "Degradation and resorption",
+      "Manufacturing and characterization",
+      "Medical and industrial applications"
+    ],
+    "subject-core-biotechnology-regenerative-medicine-technology": [
+      "Stem cell technologies",
+      "Tissue repair and regeneration",
+      "Organoid and tissue models",
+      "Biomaterial-guided regeneration",
+      "Cell and gene-based repair",
+      "Clinical translation and governance"
+    ],
+    "subject-core-biotechnology-omics-technologies": [
+      "Genomics and sequencing platforms",
+      "Transcriptomics and single-cell methods",
+      "Proteomics and mass spectrometry",
+      "Metabolomics and lipidomics",
+      "Multi-omics data integration",
+      "Quality, standards, and reproducibility"
+    ],
+    "subject-core-biotechnology-biotechnology-quality-systems": [
+      "Good laboratory and manufacturing practices",
+      "Quality risk management",
+      "Process and product validation",
+      "Analytical method validation",
+      "Documentation and traceability",
+      "Deviation, change, and continuous improvement"
+    ],
+    "subject-core-zoology-animal-diversity": [
+      "Animal body plans and organization",
+      "Major animal lineages",
+      "Evolutionary relationships",
+      "Animal classification and identification",
+      "Biodiversity patterns",
+      "Animal diversity research methods"
+    ],
+    "subject-core-zoology-vertebrate-zoology": [
+      "Vertebrate origins and evolution",
+      "Fish diversity and biology",
+      "Amphibians and reptiles",
+      "Birds and mammals",
+      "Vertebrate anatomy and physiology",
+      "Vertebrate conservation"
+    ],
+    "subject-core-zoology-invertebrate-zoology": [
+      "Invertebrate body plans",
+      "Major invertebrate phyla",
+      "Invertebrate physiology",
+      "Invertebrate development and life cycles",
+      "Invertebrate ecology",
+      "Invertebrate identification and classification"
+    ],
+    "subject-core-zoology-animal-taxonomy": [
+      "Principles of biological classification",
+      "Species concepts and delimitation",
+      "Nomenclature and type specimens",
+      "Morphological and molecular characters",
+      "Phylogenetic classification",
+      "Taxonomic databases and collections"
+    ],
+    "subject-core-zoology-animal-behavior": [
+      "Behavioral mechanisms and development",
+      "Foraging and resource use",
+      "Communication and signaling",
+      "Social organization",
+      "Reproductive and parental behavior",
+      "Behavioral ecology and research design"
+    ],
+    "subject-core-zoology-comparative-anatomy": [
+      "Comparative skeletal systems",
+      "Muscular and locomotor structures",
+      "Organ-system diversity",
+      "Nervous and sensory anatomy",
+      "Functional morphology",
+      "Evolutionary interpretation"
+    ],
+    "subject-core-zoology-animal-physiology": [
+      "Homeostasis and regulation",
+      "Circulation and gas exchange",
+      "Nutrition and digestion",
+      "Neural and sensory function",
+      "Reproduction and development",
+      "Physiological adaptation"
+    ],
+    "subject-core-zoology-animal-ecology": [
+      "Population ecology",
+      "Community interactions",
+      "Habitat use and niches",
+      "Food webs and ecosystem roles",
+      "Landscape and movement ecology",
+      "Ecological monitoring and conservation"
+    ],
+    "subject-core-zoology-entomology": [
+      "Insect diversity and classification",
+      "Insect morphology and development",
+      "Insect physiology and behavior",
+      "Insect ecology and interactions",
+      "Medical and agricultural entomology",
+      "Insect identification and management"
+    ],
+    "subject-core-zoology-parasitology": [
+      "Parasite diversity and life cycles",
+      "Host-parasite interactions",
+      "Pathogenesis and disease",
+      "Parasite ecology and transmission",
+      "Diagnosis and surveillance",
+      "Prevention and control principles"
+    ],
+    "subject-core-zoology-wildlife-biology": [
+      "Wildlife population assessment",
+      "Habitat and landscape requirements",
+      "Movement and migration",
+      "Human-wildlife interactions",
+      "Wildlife health and disease",
+      "Conservation and management"
+    ],
+    "subject-core-zoology-evolutionary-zoology": [
+      "Animal evolutionary history",
+      "Adaptation and natural selection",
+      "Speciation and diversification",
+      "Evolution of body plans",
+      "Behavioral and ecological evolution",
+      "Phylogenetic comparative methods"
+    ],
+    "subject-core-zoology-mammalogy": [
+      "Mammalian origins and diversity",
+      "Mammalian anatomy and physiology",
+      "Mammalian behavior and ecology",
+      "Reproduction and life histories",
+      "Mammal survey and identification",
+      "Mammal conservation"
+    ],
+    "subject-core-zoology-ornithology": [
+      "Bird classification and diversity",
+      "Avian anatomy and physiology",
+      "Flight and locomotion",
+      "Bird behavior and communication",
+      "Migration and population ecology",
+      "Bird monitoring and conservation"
+    ],
+    "subject-core-zoology-herpetology": [
+      "Amphibian and reptile diversity",
+      "Comparative anatomy and physiology",
+      "Reproduction and development",
+      "Behavior and ecological interactions",
+      "Herpetofaunal survey methods",
+      "Conservation and disease"
+    ],
+    "subject-core-zoology-ichthyology": [
+      "Fish diversity and classification",
+      "Fish anatomy and physiology",
+      "Reproduction and early development",
+      "Fish ecology and behavior",
+      "Freshwater and marine fish systems",
+      "Fisheries and conservation"
+    ],
+    "subject-core-zoology-malacology": [
+      "Molluscan diversity and classification",
+      "Shell and soft-body morphology",
+      "Molluscan physiology",
+      "Reproduction and development",
+      "Molluscan ecology",
+      "Identification and conservation"
+    ],
+    "subject-core-zoology-carcinology": [
+      "Crustacean diversity and evolution",
+      "Crustacean morphology",
+      "Growth, molting, and reproduction",
+      "Crustacean physiology",
+      "Ecology and fisheries",
+      "Crustacean identification and conservation"
+    ],
+    "subject-core-zoology-arachnology": [
+      "Arachnid diversity and classification",
+      "Spider and scorpion morphology",
+      "Venom and silk biology",
+      "Arachnid behavior and ecology",
+      "Reproduction and development",
+      "Arachnid survey and conservation"
+    ],
+    "subject-core-zoology-nematology": [
+      "Nematode diversity and anatomy",
+      "Nematode life cycles",
+      "Plant-parasitic nematodes",
+      "Animal and human parasitic nematodes",
+      "Soil and aquatic nematode ecology",
+      "Sampling and diagnostic methods"
+    ],
+    "subject-core-zoology-helminthology": [
+      "Helminth groups and classification",
+      "Complex life cycles",
+      "Host invasion and immune interaction",
+      "Helminth disease mechanisms",
+      "Epidemiology and diagnosis",
+      "Control and prevention"
+    ],
+    "subject-core-zoology-protozoology": [
+      "Protozoan diversity and classification",
+      "Cell structure and locomotion",
+      "Protozoan nutrition and reproduction",
+      "Free-living protozoa",
+      "Protozoan parasites and disease",
+      "Microscopy and identification"
+    ],
+    "subject-core-zoology-cetology": [
+      "Cetacean evolution and diversity",
+      "Marine mammal anatomy and physiology",
+      "Acoustic communication and sensing",
+      "Social behavior and migration",
+      "Population monitoring",
+      "Cetacean conservation"
+    ],
+    "subject-core-zoology-primatology": [
+      "Primate origins and classification",
+      "Primate anatomy and locomotion",
+      "Social behavior and cognition",
+      "Feeding and ecological adaptation",
+      "Primate field methods",
+      "Conservation and ethics"
+    ],
+    "subject-core-zoology-animal-cognition": [
+      "Learning and memory in animals",
+      "Problem-solving and innovation",
+      "Communication and social cognition",
+      "Navigation and spatial cognition",
+      "Comparative cognition methods",
+      "Cognition, welfare, and evolution"
+    ],
+    "subject-core-zoology-animal-communication": [
+      "Signals and communication channels",
+      "Acoustic communication",
+      "Visual and chemical signals",
+      "Information and signal evolution",
+      "Social communication networks",
+      "Communication research methods"
+    ],
+    "subject-core-zoology-animal-reproductive-biology": [
+      "Reproductive anatomy and physiology",
+      "Gamete production and fertilization",
+      "Mating systems and sexual selection",
+      "Pregnancy, development, and parental care",
+      "Reproductive strategies across taxa",
+      "Population and conservation implications"
+    ],
+    "subject-core-zoology-systematic-zoology": [
+      "Systematics and evolutionary relationships",
+      "Character selection and coding",
+      "Phylogenetic reconstruction",
+      "Species delimitation",
+      "Taxonomic revision and nomenclature",
+      "Collections and data stewardship"
+    ],
+    "subject-core-zoology-zoogeography": [
+      "Biogeographic regions and patterns",
+      "Dispersal and barriers",
+      "Historical biogeography",
+      "Island and continental patterns",
+      "Climate and range shifts",
+      "Spatial analysis and conservation"
+    ],
+    "subject-core-zoology-veterinary-zoology": [
+      "Animal parasite and vector biology",
+      "Wildlife and domestic animal disease",
+      "Zoonoses and transmission ecology",
+      "Veterinary-relevant animal diversity",
+      "Surveillance and diagnosis",
+      "One Health and conservation"
+    ],
+    "subject-core-botany-plant-diversity": [
+      "Major plant lineages",
+      "Plant life cycles and generations",
+      "Plant structural diversity",
+      "Plant reproductive diversity",
+      "Plant distribution and habitats",
+      "Plant diversity assessment"
+    ],
+    "subject-core-botany-plant-taxonomy": [
+      "Plant classification systems",
+      "Species concepts and nomenclature",
+      "Diagnostic morphological characters",
+      "Herbarium methods and collections",
+      "Molecular systematics",
+      "Taxonomic keys and identification"
+    ],
+    "subject-core-botany-plant-anatomy": [
+      "Meristem and tissue organization",
+      "Root anatomy",
+      "Stem and vascular anatomy",
+      "Leaf anatomy",
+      "Reproductive structures",
+      "Anatomical adaptations"
+    ],
+    "subject-core-botany-plant-morphology": [
+      "Plant body plans",
+      "Root and shoot architecture",
+      "Leaf form and variation",
+      "Flowers and inflorescences",
+      "Fruits and seeds",
+      "Morphological adaptation and development"
+    ],
+    "subject-core-botany-plant-physiology": [
+      "Water relations and transport",
+      "Mineral nutrition",
+      "Photosynthesis and respiration",
+      "Plant hormones and signaling",
+      "Growth and development",
+      "Environmental stress responses"
+    ],
+    "subject-core-botany-plant-ecology": [
+      "Plant populations and communities",
+      "Plant-environment interactions",
+      "Competition and facilitation",
+      "Plant succession and disturbance",
+      "Plant functional traits",
+      "Conservation and restoration ecology"
+    ],
+    "subject-core-botany-plant-genetics": [
+      "Plant genome organization",
+      "Mendelian and quantitative inheritance",
+      "Cytogenetics and chromosome variation",
+      "Molecular markers",
+      "Plant breeding genetics",
+      "Genetic diversity and conservation"
+    ],
+    "subject-core-botany-plant-pathology": [
+      "Plant pathogens and disease cycles",
+      "Host-pathogen interactions",
+      "Disease diagnosis",
+      "Epidemiology and forecasting",
+      "Integrated disease management",
+      "Plant disease resistance"
+    ],
+    "subject-core-botany-phycology": [
+      "Algal diversity and classification",
+      "Algal cell structure and physiology",
+      "Photosynthesis and primary production",
+      "Algal ecology and blooms",
+      "Algal biotechnology",
+      "Sampling and identification"
+    ],
+    "subject-core-botany-bryology": [
+      "Mosses, liverworts, and hornworts",
+      "Bryophyte structure and life cycles",
+      "Water relations and physiology",
+      "Bryophyte ecology and habitats",
+      "Reproduction and dispersal",
+      "Bryophyte diversity and conservation"
+    ],
+    "subject-core-botany-pteridology": [
+      "Ferns and lycophyte diversity",
+      "Vascular plant evolution",
+      "Sporophyte and gametophyte biology",
+      "Fern anatomy and physiology",
+      "Reproduction and spore dispersal",
+      "Pteridophyte ecology and conservation"
+    ],
+    "subject-core-botany-economic-botany": [
+      "Useful plant resources",
+      "Medicinal and aromatic plants",
+      "Fiber, timber, and industrial plants",
+      "Food and beverage plants",
+      "Ethnobotanical knowledge",
+      "Sustainable plant resource use"
+    ],
+    "subject-core-botany-plant-systematics": [
+      "Plant phylogeny and classification",
+      "Morphological and molecular evidence",
+      "Species delimitation",
+      "Phylogenetic methods",
+      "Nomenclature and taxonomic revision",
+      "Plant biodiversity databases"
+    ],
+    "subject-core-botany-plant-evolution": [
+      "Origins of land plants",
+      "Evolution of vascular tissues",
+      "Evolution of seeds and flowers",
+      "Plant diversification and speciation",
+      "Plant adaptation and selection",
+      "Fossil evidence and phylogenetics"
+    ],
+    "subject-core-botany-plant-developmental-biology": [
+      "Embryogenesis and meristems",
+      "Organ initiation and patterning",
+      "Flower development",
+      "Seed and fruit development",
+      "Developmental signaling networks",
+      "Environmental control of development"
+    ],
+    "subject-core-botany-plant-molecular-biology": [
+      "Plant gene expression",
+      "Molecular signaling pathways",
+      "Plant genome regulation",
+      "RNA biology and gene silencing",
+      "Plant-microbe molecular interactions",
+      "Molecular research methods"
+    ],
+    "subject-core-botany-plant-cell-biology": [
+      "Plant cell structure and organelles",
+      "Cell walls and membranes",
+      "Plastids and chloroplasts",
+      "Cell division and differentiation",
+      "Vesicle trafficking and signaling",
+      "Plant cell imaging and analysis"
+    ],
+    "subject-core-botany-plant-pathology-epidemiology": [
+      "Disease occurrence and spread",
+      "Pathogen population dynamics",
+      "Environmental drivers of epidemics",
+      "Disease surveillance and forecasting",
+      "Epidemiological modeling",
+      "Regional disease management"
+    ],
+    "subject-core-botany-plant-physiology-under-stress": [
+      "Drought and water deficit",
+      "Salinity and ionic stress",
+      "Heat and cold stress",
+      "Flooding and oxygen limitation",
+      "Oxidative stress and defense",
+      "Stress acclimation and resilience"
+    ],
+    "subject-core-botany-plant-ecophysiology": [
+      "Plant responses to environmental gradients",
+      "Water and carbon exchange",
+      "Light and temperature responses",
+      "Nutrient-use strategies",
+      "Functional traits and adaptation",
+      "Field measurement and modeling"
+    ],
+    "subject-core-botany-plant-microbe-interactions": [
+      "Root microbiomes",
+      "Symbiosis and mutualism",
+      "Plant-pathogen interactions",
+      "Rhizosphere signaling",
+      "Microbial effects on plant nutrition",
+      "Microbiome analysis and applications"
+    ],
+    "subject-core-botany-plant-pollinator-biology": [
+      "Floral traits and pollination systems",
+      "Pollinator diversity and behavior",
+      "Plant-pollinator networks",
+      "Reproductive success and pollen transfer",
+      "Pollination ecology and evolution",
+      "Pollinator conservation"
+    ],
+    "subject-core-botany-seed-biology": [
+      "Seed development and maturation",
+      "Dormancy and germination",
+      "Seed structure and reserves",
+      "Seed dispersal and ecology",
+      "Seed storage and viability",
+      "Seed technology and conservation"
+    ],
+    "subject-core-botany-paleobotany": [
+      "Plant fossil preservation",
+      "Fossil plant identification",
+      "Evolution of ancient floras",
+      "Paleobotanical reconstruction",
+      "Fossil pollen and spores",
+      "Paleoclimate and paleoecology"
+    ],
+    "subject-core-botany-dendrology": [
+      "Tree identification and classification",
+      "Woody plant anatomy",
+      "Tree growth and architecture",
+      "Forest tree ecology",
+      "Tree health and pathology",
+      "Urban and conservation dendrology"
+    ],
+    "subject-core-botany-plant-conservation": [
+      "Threat assessment and red lists",
+      "Rare plant population biology",
+      "Habitat protection and restoration",
+      "Seed banks and living collections",
+      "Genetic conservation",
+      "Conservation planning and policy"
+    ],
+    "subject-core-botany-ethnobotany": [
+      "Human-plant relationships",
+      "Traditional plant knowledge",
+      "Medicinal and food plant use",
+      "Cultural landscapes and practices",
+      "Ethnobotanical field methods",
+      "Knowledge rights and ethical research"
+    ],
+    "subject-core-botany-plant-biotechnology": [
+      "Plant tissue culture",
+      "Molecular breeding and selection",
+      "Plant transformation and genome editing",
+      "Trait development and evaluation",
+      "Plant biotechnology applications",
+      "Biosafety and regulation"
+    ],
+    "subject-core-botany-weed-science": [
+      "Weed identification and biology",
+      "Weed ecology and competition",
+      "Weed seed banks and dispersal",
+      "Herbicide modes of action and resistance",
+      "Integrated weed management",
+      "Weed risk and environmental impacts"
+    ],
+    "subject-core-botany-plant-breeding": [
+      "Breeding goals and germplasm",
+      "Selection and hybridization",
+      "Quantitative genetics in breeding",
+      "Molecular breeding tools",
+      "Variety testing and release",
+      "Seed systems and breeding ethics"
     ]
   }
 }
