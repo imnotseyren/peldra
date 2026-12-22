@@ -156,3 +156,10 @@ A future conversation continuing PELDRA should read this file first, then fetch 
 - Inventory file: `topic-inventory.json`.
 - The entries remain an initial structured expansion and require discipline-specific quality review before being treated as final.
 - No tests were run.
+
+
+## Topic expansion — Immunology batch 002 (structure correction)
+- The 500 Topic entries cover 30 Immunology subdiscipline Subjects, each keyed by its stable Subject ID and nested under the exact matching Core Topic group name, as required by the application merge logic.
+- The Topic inventory was corrected after inspecting `app.js`; the earlier draft's nesting would not have matched the runtime merge keys. The corrected inventory is the source of truth.
+- Corrected Topic inventory commit: `f47b6e5dd978a9432097f0c18e150632a897df09`.
+- Total entries in this batch remain 500. No tests were run.
