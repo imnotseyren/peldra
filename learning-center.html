@@ -1,0 +1,310 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090b13">
+  <meta name="description" content="PELDRA Learning Center — Learn. Develop. Discover. Achieve.">
+  <title>Learning Center | PELDRA</title>
+  <link rel="stylesheet" href="learning-center.css">
+</head>
+<body>
+  <div class="lc-app">
+
+    <aside class="lc-sidebar" id="sidebar">
+      <a class="lc-brand" href="index.html">
+        <span class="lc-brand-mark">P</span>
+        <span class="lc-brand-copy">
+          <strong>PELDRA</strong>
+          <small>LEARNING ENVIRONMENT</small>
+        </span>
+      </a>
+
+      <div class="lc-sidebar-label">WORKSPACE</div>
+
+      <nav class="lc-nav">
+        <button class="lc-nav-item active" data-view="home">
+          <span class="lc-nav-icon">⌂</span>
+          <span>Overview</span>
+        </button>
+        <button class="lc-nav-item" data-view="explore">
+          <span class="lc-nav-icon">⌕</span>
+          <span>Explore catalog</span>
+        </button>
+        <button class="lc-nav-item" data-view="bookmarks">
+          <span class="lc-nav-icon">◇</span>
+          <span>Bookmarks</span>
+          <span class="lc-nav-count" id="bookmarkCount">0</span>
+        </button>
+        <button class="lc-nav-item" data-view="recent">
+          <span class="lc-nav-icon">◷</span>
+          <span>Recently viewed</span>
+        </button>
+      </nav>
+
+      <div class="lc-sidebar-label lc-sidebar-label-spaced">YOUR LEARNING</div>
+
+      <nav class="lc-nav">
+        <button class="lc-nav-item" data-view="progress">
+          <span class="lc-nav-icon">◩</span>
+          <span>Learning progress</span>
+        </button>
+      </nav>
+
+      <div class="lc-sidebar-bottom">
+        <div class="lc-sidebar-status">
+          <span class="lc-status-dot"></span>
+          <span>Learning Center</span>
+          <small>001</small>
+        </div>
+        <a class="lc-back-link" href="index.html">← Back to PELDRA</a>
+      </div>
+    </aside>
+
+    <main class="lc-main">
+      <header class="lc-topbar">
+        <button class="lc-mobile-menu" id="mobileMenu" aria-label="Open navigation">☰</button>
+
+        <div class="lc-topbar-context">
+          <span class="lc-topbar-overline">PELDRA / 001</span>
+          <strong id="topbarTitle">Learning Center</strong>
+        </div>
+
+        <div class="lc-topbar-actions">
+          <button class="lc-icon-button" id="topSearchButton" title="Search">⌕</button>
+          <div class="lc-profile-chip">
+            <span class="lc-profile-avatar">L</span>
+            <span>Learning</span>
+          </div>
+        </div>
+      </header>
+
+      <div class="lc-content">
+
+        <section class="lc-view active" id="view-home">
+          <div class="lc-hero">
+            <div class="lc-hero-grid"></div>
+            <div class="lc-hero-content">
+              <span class="lc-eyebrow"><span></span> KNOWLEDGE STARTS HERE</span>
+              <h1>Explore what<br><em>you can become.</em></h1>
+              <p>A structured space to discover subjects, understand ideas, and build knowledge one lesson at a time.</p>
+              <button class="lc-primary-button" data-go="explore">
+                Explore the catalog <span>↗</span>
+              </button>
+            </div>
+            <div class="lc-hero-decoration" aria-hidden="true">
+              <div class="lc-orbit lc-orbit-one"></div>
+              <div class="lc-orbit lc-orbit-two"></div>
+              <div class="lc-orbit-core">P</div>
+              <span class="lc-orbit-label">KNOWLEDGE<br>IN MOTION</span>
+            </div>
+            <div class="lc-hero-index">01 — LEARNING CENTER</div>
+          </div>
+
+          <div class="lc-section-heading">
+            <div>
+              <span class="lc-section-kicker">YOUR ENVIRONMENT</span>
+              <h2>Learning at a glance</h2>
+            </div>
+            <span class="lc-muted-label">SESSION OVERVIEW</span>
+          </div>
+
+          <div class="lc-stat-grid">
+            <article class="lc-stat-card">
+              <span class="lc-stat-icon purple">⌘</span>
+              <span class="lc-stat-label">Catalog entries</span>
+              <strong id="statCatalog">0</strong>
+              <small>Across five levels</small>
+            </article>
+            <article class="lc-stat-card">
+              <span class="lc-stat-icon blue">▤</span>
+              <span class="lc-stat-label">Available lessons</span>
+              <strong id="statLessons">0</strong>
+              <small>Published catalog entries</small>
+            </article>
+            <article class="lc-stat-card">
+              <span class="lc-stat-icon orange">◇</span>
+              <span class="lc-stat-label">Bookmarked</span>
+              <strong id="statBookmarks">0</strong>
+              <small>Saved this session</small>
+            </article>
+            <article class="lc-stat-card">
+              <span class="lc-stat-icon green">◷</span>
+              <span class="lc-stat-label">Recently viewed</span>
+              <strong id="statRecent">0</strong>
+              <small>Pages opened this session</small>
+            </article>
+          </div>
+
+          <div class="lc-section-heading lc-section-heading-gap">
+            <div>
+              <span class="lc-section-kicker">DISCOVER</span>
+              <h2>Explore the knowledge structure</h2>
+            </div>
+            <button class="lc-text-button" data-go="explore">View full catalog →</button>
+          </div>
+
+          <div class="lc-level-grid" id="homeLevels">
+            <div class="lc-empty-card">
+              <span class="lc-empty-symbol">◇</span>
+              <strong>Your catalog is being prepared</strong>
+              <p>Once verified catalog entries are added, they will appear here.</p>
+            </div>
+          </div>
+
+          <div class="lc-section-heading lc-section-heading-gap">
+            <div>
+              <span class="lc-section-kicker">CONTINUE EXPLORING</span>
+              <h2>Recently viewed</h2>
+            </div>
+            <button class="lc-text-button" data-go="recent">View history →</button>
+          </div>
+          <div class="lc-card-grid" id="homeRecent"></div>
+        </section>
+
+        <section class="lc-view" id="view-explore">
+          <div class="lc-page-heading">
+            <span class="lc-section-kicker">KNOWLEDGE DIRECTORY / 001</span>
+            <h1>Explore the catalog<span>.</span></h1>
+            <p>Move through the knowledge structure from broad fields to individual lessons.</p>
+          </div>
+
+          <div class="lc-search-panel">
+            <span class="lc-search-symbol">⌕</span>
+            <input id="catalogSearch" type="search" placeholder="Search subjects, topics, lessons, keywords..." autocomplete="off">
+            <kbd>SEARCH</kbd>
+          </div>
+
+          <div class="lc-breadcrumbs" id="breadcrumbs">
+            <button data-level="coreSubjects">All Core Subjects</button>
+          </div>
+
+          <div class="lc-explore-layout">
+            <aside class="lc-filter-panel">
+              <div class="lc-filter-title">CATALOG LEVEL</div>
+              <div id="levelFilters"></div>
+              <div class="lc-filter-divider"></div>
+              <div class="lc-filter-title">CONTENT STATUS</div>
+              <select id="statusFilter" class="lc-select">
+                <option value="active">Active entries</option>
+                <option value="all">All statuses</option>
+                <option value="verified">Human verified</option>
+                <option value="draft">Draft</option>
+                <option value="researching">Researching</option>
+                <option value="under-review">Under review</option>
+                <option value="needs-revision">Needs revision</option>
+                <option value="archived">Archived</option>
+              </select>
+            </aside>
+
+            <div class="lc-results-area">
+              <div class="lc-results-header">
+                <div>
+                  <h2 id="resultsTitle">Core Subjects</h2>
+                  <span id="resultsDescription">Start with a broad field of knowledge.</span>
+                </div>
+                <span class="lc-result-count" id="resultCount">0 entries</span>
+              </div>
+              <div class="lc-results-grid" id="catalogResults"></div>
+              <div class="lc-pagination" id="catalogPagination"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="lc-view" id="view-bookmarks">
+          <div class="lc-page-heading">
+            <span class="lc-section-kicker">YOUR COLLECTION</span>
+            <h1>Bookmarks<span>.</span></h1>
+            <p>Lessons and knowledge entries you have saved during this session.</p>
+          </div>
+          <div class="lc-card-grid" id="bookmarkResults"></div>
+        </section>
+
+        <section class="lc-view" id="view-recent">
+          <div class="lc-page-heading">
+            <span class="lc-section-kicker">YOUR ACTIVITY</span>
+            <h1>Recently viewed<span>.</span></h1>
+            <p>Return to entries you opened during this session.</p>
+          </div>
+          <div class="lc-card-grid" id="recentResults"></div>
+        </section>
+
+        <section class="lc-view" id="view-progress">
+          <div class="lc-page-heading">
+            <span class="lc-section-kicker">YOUR DEVELOPMENT</span>
+            <h1>Learning progress<span>.</span></h1>
+            <p>Track the lessons you mark as completed in this session.</p>
+          </div>
+          <div class="lc-progress-overview">
+            <div class="lc-progress-number">
+              <span>COMPLETED LESSONS</span>
+              <strong id="progressCompleted">0</strong>
+              <small id="progressTotal">0 available lessons</small>
+            </div>
+            <div class="lc-progress-track">
+              <div id="progressBar"></div>
+            </div>
+            <span id="progressPercent">0% complete</span>
+          </div>
+          <div class="lc-card-grid" id="progressResults"></div>
+        </section>
+
+        <section class="lc-view" id="view-lesson">
+          <div class="lc-lesson-toolbar">
+            <button class="lc-back-button" id="lessonBack">← Back to catalog</button>
+            <div class="lc-lesson-actions">
+              <button class="lc-secondary-button" id="lessonBookmark">◇ Bookmark</button>
+              <button class="lc-secondary-button" id="lessonComplete">Mark complete</button>
+            </div>
+          </div>
+
+          <div class="lc-lesson-layout">
+            <article class="lc-lesson-main">
+              <div class="lc-breadcrumbs" id="lessonBreadcrumbs"></div>
+              <span class="lc-section-kicker" id="lessonLevel">LESSON</span>
+              <h1 id="lessonTitle">Lesson title</h1>
+              <p class="lc-lesson-description" id="lessonDescription"></p>
+              <div class="lc-lesson-meta" id="lessonMeta"></div>
+
+              <div class="lc-lesson-content" id="lessonContent"></div>
+
+              <div class="lc-lesson-navigation">
+                <button id="previousLesson" class="lc-secondary-button">← Previous</button>
+                <button id="nextLesson" class="lc-primary-button">Next lesson →</button>
+              </div>
+            </article>
+
+            <aside class="lc-lesson-aside">
+              <div class="lc-aside-card">
+                <span class="lc-section-kicker">LESSON OUTLINE</span>
+                <nav id="lessonOutline"></nav>
+              </div>
+              <div class="lc-aside-card">
+                <span class="lc-section-kicker">RELATED KNOWLEDGE</span>
+                <div id="relatedLessons"></div>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+      </div>
+
+      <footer class="lc-footer">
+        <span>PELDRA <i>001</i></span>
+        <span>LEARN. DEVELOP. DISCOVER. ACHIEVE.</span>
+        <span>KNOWLEDGE ENVIRONMENT</span>
+      </footer>
+    </main>
+  </div>
+
+  <div class="lc-toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="learning-catalog-data.js"></script>
+  <script src="learning-catalog-engine.js"></script>
+  <script src="learning-catalog-manager.js"></script>
+  <script src="learning-catalog-research.js"></script>
+  <script src="learning-catalog-expansion.js"></script>
+  <script src="learning-center.js"></script>
+</body>
+</html>
