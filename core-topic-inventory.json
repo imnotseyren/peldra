@@ -1,7 +1,7 @@
 {
   "system": "001",
   "title": "Universal Knowledge Master Catalog — Core Topic Inventory",
-  "coverage": "Curated expansion batches include Immunology, Neuroscience, and Physiology. Each Subject is expanded into distinct Core Topic groups; remaining Core Subjects continue through audited batches. Taxonomy cross-checks include UNESCO ISCED-F and OECD Frascati Fields of Science and Technology classifications.",
+  "coverage": "Curated expansion batches include Immunology, Neuroscience, Physiology, Anatomy, and Biochemistry. Every included Subject has multiple distinct Core Topic groups. Remaining Core Subjects continue through field-by-field expansion and duplicate review. Taxonomy cross-checks include UNESCO ISCED-F and OECD Frascati Fields of Science and Technology classifications.",
   "coreTopics": {
     "subject-core-immunology-innate-immunology": [
       "Physical and chemical barriers",
@@ -722,6 +722,454 @@
       "Oxidative stress and defense",
       "Stress signaling and gene regulation",
       "Acclimation and crop resilience"
+    ],
+    "subject-core-anatomy-gross-anatomy": [
+      "Regional organization of the body",
+      "Musculoskeletal structures",
+      "Thoracic and abdominal organs",
+      "Head, neck, and neurovascular structures",
+      "Anatomical relationships and spaces",
+      "Clinical surface and sectional anatomy"
+    ],
+    "subject-core-anatomy-regional-anatomy": [
+      "Upper limb",
+      "Lower limb",
+      "Thorax",
+      "Abdomen and pelvis",
+      "Head and neck",
+      "Back and vertebral regions"
+    ],
+    "subject-core-anatomy-systemic-anatomy": [
+      "Skeletal system",
+      "Muscular system",
+      "Nervous system",
+      "Cardiovascular and lymphatic systems",
+      "Respiratory and digestive systems",
+      "Urinary and reproductive systems"
+    ],
+    "subject-core-anatomy-microscopic-anatomy": [
+      "Tissue organization",
+      "Epithelial and connective tissues",
+      "Muscle and nervous tissues",
+      "Organ microarchitecture",
+      "Histological staining and microscopy",
+      "Tissue remodeling and pathology"
+    ],
+    "subject-core-anatomy-histology": [
+      "Cell and tissue preparation",
+      "Epithelial tissue",
+      "Connective and supporting tissues",
+      "Muscle and nervous tissue",
+      "Organ histology",
+      "Histological interpretation and diagnostics"
+    ],
+    "subject-core-anatomy-developmental-anatomy": [
+      "Early embryonic organization",
+      "Germ layers and body axes",
+      "Organogenesis",
+      "Development of body regions",
+      "Congenital variation and anomalies",
+      "Developmental imaging and models"
+    ],
+    "subject-core-anatomy-neuroanatomy": [
+      "Central nervous system organization",
+      "Brain regions and functional pathways",
+      "Cranial nerves and brainstem",
+      "Spinal cord and peripheral nerves",
+      "Autonomic nervous system",
+      "Neuroanatomical imaging and localization"
+    ],
+    "subject-core-anatomy-surface-anatomy": [
+      "Surface landmarks",
+      "Palpable anatomical structures",
+      "Regional surface mapping",
+      "Projection of internal organs",
+      "Clinical examination landmarks",
+      "Surface anatomy in imaging and procedures"
+    ],
+    "subject-core-anatomy-clinical-anatomy": [
+      "Anatomy for physical examination",
+      "Anatomical basis of symptoms",
+      "Anatomical variation",
+      "Clinical imaging correlations",
+      "Procedural and surgical relationships",
+      "Applied anatomy case interpretation"
+    ],
+    "subject-core-anatomy-comparative-anatomy": [
+      "Comparative body plans",
+      "Vertebrate skeletal systems",
+      "Comparative organ systems",
+      "Evolutionary anatomical adaptations",
+      "Functional morphology",
+      "Comparative anatomical methods"
+    ],
+    "subject-core-anatomy-functional-anatomy": [
+      "Structure-function relationships",
+      "Joint and muscle mechanics",
+      "Neurovascular functional pathways",
+      "Organ system integration",
+      "Movement and posture",
+      "Functional assessment and modeling"
+    ],
+    "subject-core-anatomy-radiological-anatomy": [
+      "Radiographic anatomy",
+      "Computed tomography anatomy",
+      "Magnetic resonance anatomy",
+      "Ultrasound anatomy",
+      "Cross-sectional planes and landmarks",
+      "Image interpretation and anatomical variants"
+    ],
+    "subject-core-anatomy-anatomical-pathology": [
+      "Tissue injury and cellular adaptation",
+      "Inflammation and repair",
+      "Neoplasia and tumor morphology",
+      "Organ-specific pathological patterns",
+      "Biopsy and specimen examination",
+      "Pathology reporting and diagnostic correlation"
+    ],
+    "subject-core-anatomy-surgical-anatomy": [
+      "Surgical planes and spaces",
+      "Anatomical approaches and access",
+      "Neurovascular relationships",
+      "Organ and regional surgical anatomy",
+      "Anatomical risks and variants",
+      "Surgical imaging and planning"
+    ],
+    "subject-core-anatomy-dental-anatomy": [
+      "Tooth morphology and identification",
+      "Oral cavity and supporting structures",
+      "Dental pulp and periodontal tissues",
+      "Head and neck neurovascular anatomy",
+      "Occlusion and temporomandibular structures",
+      "Dental imaging and clinical correlations"
+    ],
+    "subject-core-anatomy-veterinary-anatomy": [
+      "Comparative domestic animal anatomy",
+      "Species-specific skeletal anatomy",
+      "Muscular and locomotor systems",
+      "Thoracic and abdominal organs",
+      "Neurovascular organization",
+      "Veterinary imaging and applied anatomy"
+    ],
+    "subject-core-anatomy-comparative-vertebrate-anatomy": [
+      "Vertebrate skeletal evolution",
+      "Axial and appendicular structures",
+      "Comparative organ systems",
+      "Circulatory and respiratory adaptations",
+      "Nervous system comparisons",
+      "Functional and evolutionary morphology"
+    ],
+    "subject-core-anatomy-embryology": [
+      "Gamete formation and fertilization",
+      "Early cleavage and implantation",
+      "Germ layer formation",
+      "Neurulation and body folding",
+      "Organ formation and fetal development",
+      "Developmental anomalies and clinical embryology"
+    ],
+    "subject-core-anatomy-developmental-morphology": [
+      "Morphogenetic processes",
+      "Pattern formation and body axes",
+      "Tissue growth and differentiation",
+      "Organ shape and remodeling",
+      "Evolution of developmental form",
+      "Quantitative morphology and imaging"
+    ],
+    "subject-core-anatomy-anatomical-imaging": [
+      "Anatomical planes and orientation",
+      "Radiography and fluoroscopy",
+      "CT and MRI anatomy",
+      "Ultrasound and Doppler anatomy",
+      "Three-dimensional reconstruction",
+      "Image-guided anatomical interpretation"
+    ],
+    "subject-core-anatomy-neurohistology": [
+      "Neurons and glial cells",
+      "Nervous tissue organization",
+      "Synapses and neural circuits",
+      "Peripheral nerve structure",
+      "Neurovascular units and barriers",
+      "Neural tissue staining and microscopy"
+    ],
+    "subject-core-anatomy-cytology": [
+      "Cell structure and organelles",
+      "Membranes and intracellular compartments",
+      "Cytoskeleton and cell movement",
+      "Cell division and differentiation",
+      "Cellular inclusions and specialization",
+      "Cytological preparation and analysis"
+    ],
+    "subject-core-anatomy-anatomical-anthropology": [
+      "Human skeletal variation",
+      "Anatomical diversity and population history",
+      "Human growth and development",
+      "Functional skeletal morphology",
+      "Evolutionary anatomy",
+      "Ethics and methods in human remains research"
+    ],
+    "subject-core-anatomy-functional-neuroanatomy": [
+      "Ascending sensory pathways",
+      "Descending motor pathways",
+      "Cortical functional organization",
+      "Basal ganglia and cerebellar circuits",
+      "Limbic and autonomic pathways",
+      "Clinical localization and lesion analysis"
+    ],
+    "subject-core-anatomy-musculoskeletal-anatomy": [
+      "Bone and joint structure",
+      "Skeletal muscle compartments",
+      "Tendons, ligaments, and fascia",
+      "Spinal column and posture",
+      "Limb biomechanics",
+      "Musculoskeletal imaging and clinical anatomy"
+    ],
+    "subject-core-anatomy-visceral-anatomy": [
+      "Thoracic viscera",
+      "Abdominal viscera",
+      "Pelvic organs",
+      "Serous membranes and body cavities",
+      "Visceral neurovascular supply",
+      "Organ topography and clinical relationships"
+    ],
+    "subject-core-anatomy-clinical-embryology": [
+      "Developmental timelines",
+      "Congenital malformations",
+      "Placental and fetal development",
+      "Developmental screening and imaging",
+      "Embryological basis of clinical conditions",
+      "Counseling and ethical considerations"
+    ],
+    "subject-core-biochemistry-structural-biochemistry": [
+      "Chemical foundations of biomolecules",
+      "Protein structure and folding",
+      "Nucleic acid structure",
+      "Carbohydrate and lipid structures",
+      "Macromolecular interactions",
+      "Structural analysis methods"
+    ],
+    "subject-core-biochemistry-enzymology": [
+      "Enzyme structure and classification",
+      "Catalytic mechanisms",
+      "Enzyme kinetics",
+      "Enzyme regulation and inhibition",
+      "Cofactors and coenzymes",
+      "Enzyme assays and applications"
+    ],
+    "subject-core-biochemistry-metabolism": [
+      "Metabolic pathways and energy flow",
+      "Carbohydrate metabolism",
+      "Lipid metabolism",
+      "Amino acid and nitrogen metabolism",
+      "Nucleotide metabolism",
+      "Metabolic integration and regulation"
+    ],
+    "subject-core-biochemistry-molecular-biochemistry": [
+      "DNA and RNA chemistry",
+      "Protein synthesis and processing",
+      "Molecular recognition and binding",
+      "Cellular signaling chemistry",
+      "Gene regulation at the molecular level",
+      "Molecular biochemical techniques"
+    ],
+    "subject-core-biochemistry-clinical-biochemistry": [
+      "Clinical analytes and reference intervals",
+      "Carbohydrate and lipid disorders",
+      "Renal and liver function markers",
+      "Enzymes and cardiac biomarkers",
+      "Endocrine and electrolyte testing",
+      "Laboratory quality and interpretation"
+    ],
+    "subject-core-biochemistry-nutritional-biochemistry": [
+      "Macronutrient digestion and metabolism",
+      "Vitamins and coenzymes",
+      "Minerals and trace elements",
+      "Nutrient regulation of gene expression",
+      "Energy balance and metabolic health",
+      "Nutritional biomarkers and assessment"
+    ],
+    "subject-core-biochemistry-plant-biochemistry": [
+      "Plant carbohydrates and storage",
+      "Photosynthetic biochemistry",
+      "Plant lipid and membrane chemistry",
+      "Nitrogen assimilation",
+      "Plant secondary metabolites",
+      "Biochemical responses to stress"
+    ],
+    "subject-core-biochemistry-bioenergetics": [
+      "Thermodynamics of biological systems",
+      "ATP synthesis and energy coupling",
+      "Mitochondrial energy conversion",
+      "Photosynthetic energy conversion",
+      "Electron transport and redox chemistry",
+      "Energy balance in cells and organisms"
+    ],
+    "subject-core-biochemistry-protein-biochemistry": [
+      "Amino acids and peptide chemistry",
+      "Protein folding and stability",
+      "Protein purification and characterization",
+      "Protein-protein interactions",
+      "Post-translational modifications",
+      "Protein function and regulation"
+    ],
+    "subject-core-biochemistry-lipid-biochemistry": [
+      "Lipid classes and molecular structure",
+      "Fatty acid synthesis and oxidation",
+      "Membrane lipid organization",
+      "Lipid signaling",
+      "Lipoproteins and transport",
+      "Lipid metabolism disorders"
+    ],
+    "subject-core-biochemistry-nucleic-acid-biochemistry": [
+      "Nucleotide chemistry",
+      "DNA structure and topology",
+      "RNA structure and function",
+      "Replication and repair chemistry",
+      "Transcription and RNA processing",
+      "Nucleic acid analysis methods"
+    ],
+    "subject-core-biochemistry-chemical-biology": [
+      "Chemical probes and molecular tools",
+      "Biomolecular recognition",
+      "Bioorthogonal chemistry",
+      "Chemical control of cellular processes",
+      "Small-molecule target discovery",
+      "Chemical biology methods and ethics"
+    ],
+    "subject-core-biochemistry-clinical-enzymology": [
+      "Diagnostic enzyme principles",
+      "Enzyme release and tissue specificity",
+      "Clinical enzyme assays",
+      "Isoenzymes and biomarkers",
+      "Preanalytical and analytical variables",
+      "Interpretation of enzyme profiles"
+    ],
+    "subject-core-biochemistry-metabolic-biochemistry": [
+      "Central carbon metabolism",
+      "Mitochondrial metabolism",
+      "Lipid and amino acid pathways",
+      "Metabolic regulation and signaling",
+      "Metabolic flux analysis",
+      "Metabolic disease mechanisms"
+    ],
+    "subject-core-biochemistry-molecular-endocrinology": [
+      "Hormone chemistry and biosynthesis",
+      "Receptors and intracellular signaling",
+      "Steroid and peptide hormone action",
+      "Endocrine feedback networks",
+      "Molecular endocrine disorders",
+      "Hormone measurement and research methods"
+    ],
+    "subject-core-biochemistry-immunochemistry": [
+      "Antigen and antibody molecular structure",
+      "Antibody binding and affinity",
+      "Immune protein chemistry",
+      "Immunoassay design",
+      "Molecular detection and labeling",
+      "Analytical validation of immune assays"
+    ],
+    "subject-core-biochemistry-neurochemistry": [
+      "Neurotransmitter synthesis and breakdown",
+      "Neuropeptides and neuromodulators",
+      "Neural energy metabolism",
+      "Synaptic molecular chemistry",
+      "Neurochemical signaling pathways",
+      "Neurochemical measurement methods"
+    ],
+    "subject-core-biochemistry-pharmacological-biochemistry": [
+      "Drug-target molecular interactions",
+      "Biochemical mechanisms of drug action",
+      "Drug metabolism and biotransformation",
+      "Enzyme and transporter pharmacology",
+      "Molecular toxicity mechanisms",
+      "Biochemical assays in drug research"
+    ],
+    "subject-core-biochemistry-bioorganic-chemistry": [
+      "Organic chemistry of biomolecules",
+      "Stereochemistry in biological systems",
+      "Biocatalysis and enzyme mechanisms",
+      "Natural product biosynthesis",
+      "Bioactive molecule synthesis",
+      "Bioorganic analytical methods"
+    ],
+    "subject-core-biochemistry-biochemical-genetics": [
+      "Molecular basis of inherited variation",
+      "Gene-enzyme relationships",
+      "Biochemical pathways in genetic disease",
+      "Molecular diagnostics",
+      "Functional variant analysis",
+      "Genetic and biochemical counseling contexts"
+    ],
+    "subject-core-biochemistry-membrane-biochemistry": [
+      "Membrane lipid and protein composition",
+      "Membrane structure and dynamics",
+      "Transport proteins and channels",
+      "Membrane-associated enzymes",
+      "Signal transduction at membranes",
+      "Membrane isolation and analysis"
+    ],
+    "subject-core-biochemistry-redox-biochemistry": [
+      "Oxidation-reduction principles",
+      "Cellular redox couples",
+      "Reactive oxygen and nitrogen species",
+      "Antioxidant systems",
+      "Redox signaling",
+      "Oxidative stress measurement"
+    ],
+    "subject-core-biochemistry-metabolite-analysis": [
+      "Metabolite extraction and preparation",
+      "Chromatographic separation",
+      "Mass spectrometry and spectroscopy",
+      "Targeted metabolite quantification",
+      "Untargeted metabolomics",
+      "Data processing and quality control"
+    ],
+    "subject-core-biochemistry-food-biochemistry": [
+      "Food macromolecule chemistry",
+      "Food enzymes and reactions",
+      "Flavor and aroma chemistry",
+      "Food pigments and bioactive compounds",
+      "Processing-related biochemical changes",
+      "Food quality and nutritional chemistry"
+    ],
+    "subject-core-biochemistry-agricultural-biochemistry": [
+      "Crop biochemical composition",
+      "Plant nutrient metabolism",
+      "Biochemistry of growth and yield",
+      "Agricultural product quality",
+      "Plant-microbe biochemical interactions",
+      "Biochemical methods in agriculture"
+    ],
+    "subject-core-biochemistry-environmental-biochemistry": [
+      "Biochemical pollutant transformation",
+      "Environmental enzyme systems",
+      "Microbial biogeochemical processes",
+      "Biomarkers of environmental exposure",
+      "Biochemical ecotoxicology",
+      "Bioremediation mechanisms"
+    ],
+    "subject-core-biochemistry-biochemical-toxicology": [
+      "Molecular mechanisms of toxicity",
+      "Xenobiotic metabolism",
+      "Oxidative and cellular stress",
+      "Organ-specific biochemical injury",
+      "Toxicity biomarkers",
+      "Risk interpretation and laboratory methods"
+    ],
+    "subject-core-biochemistry-structural-proteomics": [
+      "Protein identification and quantification",
+      "Protein complex analysis",
+      "Structural mass spectrometry",
+      "Protein interaction networks",
+      "Proteome-wide structural mapping",
+      "Data integration and reproducibility"
+    ],
+    "subject-core-biochemistry-glycobiology": [
+      "Monosaccharides and glycan structures",
+      "Glycoproteins and glycolipids",
+      "Glycosylation pathways",
+      "Glycan recognition and signaling",
+      "Glycobiology in disease",
+      "Glycan analysis technologies"
     ]
   }
 }
