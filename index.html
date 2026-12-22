@@ -295,26 +295,91 @@
           <div class="page-heading">
             <p class="eyebrow">SYSTEM 002</p>
             <h1>Documents</h1>
-            <p class="muted">Create and organize your learning documents.</p>
+            <p class="muted">A focused workspace for writing, organizing, and studying.</p>
           </div>
 
-          <div class="panel">
-            <div class="toolbar">
-              <input id="documentSearch" class="search-input" placeholder="Search documents...">
-              <button id="newDocument" class="primary-button">＋ New document</button>
-            </div>
+          <div class="documents-workspace">
+            <aside class="documents-sidebar panel">
+              <div class="documents-sidebar-heading">
+                <div><span class="eyebrow">YOUR WORKSPACE</span><h3>My documents</h3></div>
+                <button id="newFolder" class="small-button" type="button">＋ Folder</button>
+              </div>
+              <button class="folder-nav active" type="button" data-folder-id="all">▤ <span>All documents</span></button>
+              <button class="folder-nav" type="button" data-folder-id="starred">☆ <span>Starred</span></button>
+              <button class="folder-nav" type="button" data-folder-id="recent">◷ <span>Recently edited</span></button>
+              <div class="folder-tree-heading">FOLDERS</div>
+              <div id="folderTree" class="folder-tree"></div>
+            </aside>
 
-            <div id="documentEditor" class="editor-box hidden">
-              <input id="documentTitle" class="editor-title" placeholder="Document title">
-              <textarea id="documentContent" class="document-content" placeholder="Start writing..."></textarea>
+            <div class="documents-main panel">
+              <div id="documentLibraryView">
+                <div class="documents-library-heading">
+                  <div><span class="eyebrow">DOCUMENT LIBRARY</span><h2 id="documentFolderTitle">All documents</h2></div>
+                  <button id="newDocument" class="primary-button" type="button">＋ New document</button>
+                </div>
+                <div class="toolbar documents-toolbar">
+                  <input id="documentSearch" class="search-input" type="search" placeholder="Search documents and folders...">
+                  <select id="documentSort" class="document-sort" aria-label="Sort documents">
+                    <option value="updated">Last modified</option>
+                    <option value="created">Date created</option>
+                    <option value="name">Name</option>
+                  </select>
+                </div>
+                <div id="documentBreadcrumb" class="document-breadcrumb"></div>
+                <div id="documentsList" class="document-list"></div>
+              </div>
 
-              <div class="editor-actions">
-                <button id="saveDocument" class="primary-button">Save document</button>
-                <button id="cancelDocument" class="secondary-button">Cancel</button>
+              <div id="documentEditor" class="document-editor-view hidden">
+                <div class="document-editor-topbar">
+                  <button id="backToDocuments" class="secondary-button" type="button">← Library</button>
+                  <div class="document-save-state" id="documentSaveState" aria-live="polite">All changes saved</div>
+                  <button id="convertDocumentQuiz" class="secondary-button" type="button">▦ Create quiz</button>
+                  <button id="saveDocument" class="primary-button" type="button">Save</button>
+                </div>
+                <input id="documentTitle" class="editor-title" placeholder="Untitled document" aria-label="Document title">
+                <div class="document-format-toolbar" role="toolbar" aria-label="Document formatting">
+                  <select id="documentBlockStyle" aria-label="Text style">
+                    <option value="p">Normal text</option><option value="h1">Title</option><option value="h2">Heading 1</option><option value="h3">Heading 2</option>
+                  </select>
+                  <select id="documentFontSize" aria-label="Font size">
+                    <option value="3">11 pt</option><option value="4">12 pt</option><option value="5">14 pt</option><option value="6">18 pt</option><option value="7">24 pt</option>
+                  </select>
+                  <button type="button" data-doc-command="bold" title="Bold"><strong>B</strong></button>
+                  <button type="button" data-doc-command="italic" title="Italic"><em>I</em></button>
+                  <button type="button" data-doc-command="underline" title="Underline"><u>U</u></button>
+                  <button type="button" data-doc-command="strikeThrough" title="Strikethrough"><s>S</s></button>
+                  <span class="toolbar-divider"></span>
+                  <button type="button" data-doc-command="insertUnorderedList" title="Bulleted list">• List</button>
+                  <button type="button" data-doc-command="insertOrderedList" title="Numbered list">1. List</button>
+                  <button type="button" data-doc-command="justifyLeft" title="Align left">≡</button>
+                  <button type="button" data-doc-command="justifyCenter" title="Center">☰</button>
+                  <button type="button" data-doc-command="justifyRight" title="Align right">≡</button>
+                  <button type="button" data-doc-command="removeFormat" title="Clear formatting">Tx</button>
+                  <label class="doc-color-control" title="Text color">A <input id="documentTextColor" type="color" value="#202124" aria-label="Text color"></label>
+                  <label class="doc-color-control" title="Highlight">▰ <input id="documentHighlight" type="color" value="#fff2a8" aria-label="Highlight color"></label>
+                </div>
+                <div class="document-page-wrap">
+                  <article id="documentContent" class="document-page" contenteditable="true" spellcheck="true" aria-label="Document content"><p>Start writing your notes here...</p></article>
+                </div>
+                <div class="document-editor-footer"><span id="documentWordCount">0 words</span><span>Changes save in this session</span></div>
+              </div>
+
+              <div id="documentQuizBuilder" class="document-quiz-builder hidden">
+                <div class="document-editor-topbar">
+                  <button id="backToDocumentEditor" class="secondary-button" type="button">← Back to document</button>
+                  <span class="document-save-state">Quiz builder</span>
+                </div>
+                <span class="eyebrow">DOCUMENT-BASED QUIZ</span>
+                <h2 id="quizBuilderTitle">Create a quiz</h2>
+                <p class="muted quiz-builder-source" id="quizBuilderSource"></p>
+                <p class="quiz-builder-note">AI question generation is not enabled yet. Write your questions using the source document, then add answer choices and explanations.</p>
+                <div id="quizQuestionBuilder"></div>
+                <div class="quiz-builder-actions">
+                  <button id="addQuizQuestion" class="secondary-button" type="button">＋ Add question</button>
+                  <button id="saveDocumentQuiz" class="primary-button" type="button">Save quiz to Quiz Library</button>
+                </div>
               </div>
             </div>
-
-            <div id="documentsList" class="document-list"></div>
           </div>
         </section>
 
@@ -324,6 +389,11 @@
             <p class="eyebrow">SYSTEM 003</p>
             <h1>Quizzes</h1>
             <p class="muted">Practice your knowledge and review your results.</p>
+          </div>
+
+          <div class="panel quiz-library-panel">
+            <div class="panel-heading"><div><p class="eyebrow">YOUR QUIZ LIBRARY</p><h3>Quizzes from your documents</h3></div></div>
+            <div id="createdQuizList" class="created-quiz-list"><p class="empty-state">Quizzes you create from documents will appear here.</p></div>
           </div>
 
           <div class="panel">
