@@ -16,33 +16,15 @@ Do not skip levels. Every Subject needs all relevant, distinct, meaningful Core 
 ## Latest merged static audit
 - Core Subjects in base catalog: 160
 - Total Subjects across merged catalog: 4695
-- Subjects with Core Topics present in base data or separate inventory: 1928
-- Subjects still needing Core Topics: 2767
-- Keys in separate Core Topic inventory: 1846
-- Core Topic groups in separate inventory: 17544
+- Subjects with Core Topics present in base data or separate inventory: 2428
+- Subjects still needing Core Topics: 2267
+- Keys in separate Core Topic inventory: 2346
+- Core Topic groups in separate inventory: 21544
 
 The audit checks both `data.json` Subject-level `coreTopics` and `core-topic-inventory.json`, using exact generated IDs `subject-${core.id}-${slug}` for supplementary Subjects. Inventory keys can include subjects that already have embedded base topics, so do not equate inventory key count with covered subject count.
 
 Remaining Subjects by Core Subject at this snapshot:
-- Aerospace Engineering: 14
-- Biomedical Engineering: 25
-- Industrial Engineering: 25
-- Systems Engineering: 28
-- Mechatronics: 28
-- Control Engineering: 29
-- Manufacturing Engineering: 30
-- Software Engineering: 29
-- Information Technology: 29
-- Information Systems: 28
-- Cybersecurity: 26
-- Data Science: 25
-- Artificial Intelligence: 25
-- Machine Learning: 26
-- Human-Computer Interaction: 29
-- Computer Graphics: 28
-- Game Development: 29
-- Web Development: 28
-- Mobile Computing: 25
+- Mobile Computing: 6
 - Cloud Computing: 28
 - Computer Networks: 28
 - Database Systems: 29
@@ -132,6 +114,11 @@ Remaining Subjects by Core Subject at this snapshot:
 - Added Core Topic groups for 500 previously uncovered Subjects, from Land Use Law through Aircraft Performance.
 - Added 4,000 Core Topic groups (8 per Subject), organized under the existing stable Subject IDs.
 - Commit: `a37e97ef62cae34624f291d4ee0b362d03505bbf`.
+
+## Latest 500-Subject Core Topic batch
+- Added Core Topic groups for the second 500 previously uncovered Subjects, from Aircraft Propulsion through Mobile App Performance Engineering.
+- Added 4,000 Core Topic groups (8 per Subject), organized under the existing stable Subject IDs.
+- Commit: `08358d07feb622a76098a27b5b2146f0f9e1e216`.
 
 ## Work committed in latest continuation
 - Architecture and built-environment design/engineering: 20 Subjects / 240 groups — `c2ee7667a5217e2168862bedb24ca41b2f92dc0f`.
