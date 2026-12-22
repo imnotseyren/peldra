@@ -423,9 +423,9 @@
     var host = el("documentQuizLibrary");
     if (!host) return;
     var quizzes = appData.documentQuizzes || [];
-    host.innerHTML = '<h3>Quizzes from your documents</h3>' + (quizzes.length ? '<div class="docs-quiz-library-list">' + quizzes.map(function(quiz){
+    host.innerHTML = quizzes.length ? '<div class="docs-quiz-library-list">' + quizzes.map(function(quiz){
       return '<article class="docs-saved-quiz"><strong>' + escapeHTML(quiz.title) + '</strong><p>From: ' + escapeHTML(quiz.sourceTitle || "Document") + ' · ' + quiz.questions.length + ' questions</p><button class="small-button" data-play-document-quiz="' + escapeHTML(quiz.id) + '">Start quiz</button><button class="small-button" data-delete-document-quiz="' + escapeHTML(quiz.id) + '">Delete</button></article>';
-    }).join("") + '</div>' : '<p class="empty-state">Quizzes you create from documents will appear here.</p>');
+    }).join("") + '</div>' : '<p class="empty-state">Quizzes you create from documents will appear here.</p>';
     host.querySelectorAll("[data-play-document-quiz]").forEach(function(button){
       button.addEventListener("click",function(){ startDocumentQuiz(button.dataset.playDocumentQuiz); });
     });
