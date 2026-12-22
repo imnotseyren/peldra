@@ -1,0 +1,247 @@
+{
+  "system": "001",
+  "title": "Universal Knowledge Master Catalog — Core Topic Inventory",
+  "coverage": "Curated first expansion batch for Immunology. Each Subject is expanded into distinct Core Topic groups; additional Core Subjects will be added in subsequent audited batches. Taxonomy cross-checks include UNESCO ISCED-F and OECD Frascati Fields of Science and Technology classifications.",
+  "coreTopics": {
+    "subject-core-immunology-innate-immunology": [
+      "Physical and chemical barriers",
+      "Pattern-recognition receptors",
+      "Innate immune cells",
+      "Inflammation and inflammatory mediators",
+      "Complement and antimicrobial defense",
+      "Innate immune memory and regulation"
+    ],
+    "subject-core-immunology-adaptive-immunology": [
+      "Antigen recognition and presentation",
+      "T-cell development and activation",
+      "B-cell development and antibody responses",
+      "Clonal selection and expansion",
+      "Immunological memory",
+      "Adaptive immune regulation and tolerance"
+    ],
+    "subject-core-immunology-cellular-immunology": [
+      "Immune cell lineages and development",
+      "Lymphocyte biology",
+      "Myeloid cell biology",
+      "Cell-cell communication",
+      "Immune synapses and migration",
+      "Cellular effector mechanisms"
+    ],
+    "subject-core-immunology-humoral-immunology": [
+      "Antibody structure and classes",
+      "B-cell activation and differentiation",
+      "Antibody effector functions",
+      "Complement pathways",
+      "Antigen-antibody interactions",
+      "Humoral immune disorders and testing"
+    ],
+    "subject-core-immunology-mucosal-immunology": [
+      "Mucosal barrier tissues",
+      "Gut-associated lymphoid tissue",
+      "Respiratory and oral immunity",
+      "Mucosal antibodies and secretions",
+      "Microbiome-immune interactions",
+      "Mucosal tolerance and inflammation"
+    ],
+    "subject-core-immunology-clinical-immunology": [
+      "Clinical immune assessment",
+      "Primary immunodeficiency",
+      "Secondary immunodeficiency",
+      "Autoimmune and inflammatory disorders",
+      "Allergy and hypersensitivity",
+      "Immunotherapy and clinical management"
+    ],
+    "subject-core-immunology-transplantation-immunology": [
+      "Histocompatibility and HLA",
+      "Allorecognition pathways",
+      "Graft rejection mechanisms",
+      "Graft-versus-host disease",
+      "Transplant tolerance",
+      "Immune monitoring and suppression"
+    ],
+    "subject-core-immunology-tumor-immunology": [
+      "Tumor antigens and recognition",
+      "Tumor microenvironment",
+      "Cancer immune evasion",
+      "Tumor-infiltrating lymphocytes",
+      "Cancer vaccines",
+      "Immune checkpoint and cellular therapies"
+    ],
+    "subject-core-immunology-autoimmunity": [
+      "Mechanisms of self-tolerance",
+      "Genetic and environmental susceptibility",
+      "Autoantibodies and autoreactive cells",
+      "Organ-specific autoimmunity",
+      "Systemic autoimmune disease",
+      "Autoimmune diagnostics and monitoring"
+    ],
+    "subject-core-immunology-immunogenetics": [
+      "MHC and HLA genetics",
+      "Immune receptor gene organization",
+      "Cytokine and immune signaling genes",
+      "Genetic variation and susceptibility",
+      "Population immunogenetics",
+      "Genomic methods in immune research"
+    ],
+    "subject-core-immunology-immunopathology": [
+      "Immune-mediated tissue injury",
+      "Hypersensitivity mechanisms",
+      "Autoimmune pathology",
+      "Immunodeficiency pathology",
+      "Transplant pathology",
+      "Pathological analysis of immune tissues"
+    ],
+    "subject-core-immunology-vaccine-immunology": [
+      "Vaccine antigen design",
+      "Innate sensing and adjuvants",
+      "Antibody and cellular responses",
+      "Immune memory and durability",
+      "Mucosal and therapeutic vaccines",
+      "Vaccine evaluation and correlates of protection"
+    ],
+    "subject-core-immunology-immunochemistry": [
+      "Antigen and antibody chemistry",
+      "Molecular binding and affinity",
+      "Immunoassay principles",
+      "Labeling and detection systems",
+      "Protein interactions in immunity",
+      "Analytical validation and quality"
+    ],
+    "subject-core-immunology-immunobiology": [
+      "Immune system organization",
+      "Immune development and homeostasis",
+      "Antigen recognition",
+      "Immune signaling networks",
+      "Host-microbe interactions",
+      "Immune evolution and regulation"
+    ],
+    "subject-core-immunology-immunopharmacology": [
+      "Immune-active drug targets",
+      "Immunosuppressive agents",
+      "Immunostimulatory agents",
+      "Biologic and antibody therapeutics",
+      "Pharmacodynamics and immune response",
+      "Safety and monitoring of immune therapies"
+    ],
+    "subject-core-immunology-immunohematology": [
+      "Blood group antigens",
+      "Red cell antibodies",
+      "Compatibility testing principles",
+      "Transfusion-related immune reactions",
+      "Hematopoietic cell antigens",
+      "Laboratory methods and quality systems"
+    ],
+    "subject-core-immunology-immunodermatology": [
+      "Skin immune architecture",
+      "Cutaneous innate and adaptive responses",
+      "Inflammatory skin disorders",
+      "Autoimmune and blistering dermatoses",
+      "Cutaneous allergy and hypersensitivity",
+      "Skin-directed immunotherapy"
+    ],
+    "subject-core-immunology-neuroimmunology": [
+      "Neuroimmune interfaces",
+      "Microglia and CNS immunity",
+      "Blood-brain and blood-CSF barriers",
+      "Neuroinflammation",
+      "Autoimmune and infectious neurological disease",
+      "Neuroimmune signaling and repair"
+    ],
+    "subject-core-immunology-reproductive-immunology": [
+      "Immune function in reproductive tissues",
+      "Maternal-fetal immune tolerance",
+      "Placental immunology",
+      "Reproductive tract mucosal defense",
+      "Infertility and immune factors",
+      "Pregnancy-related immune disorders"
+    ],
+    "subject-core-immunology-ocular-immunology": [
+      "Immune privilege in the eye",
+      "Ocular surface immunity",
+      "Intraocular inflammation",
+      "Autoimmune eye disease",
+      "Infection and ocular immune defense",
+      "Ocular immunodiagnostics and therapy"
+    ],
+    "subject-core-immunology-immuno-oncology": [
+      "Cancer-immune interactions",
+      "Checkpoint signaling",
+      "Therapeutic antibodies",
+      "Adoptive cell therapy",
+      "Cancer vaccines and immune priming",
+      "Biomarkers and treatment response"
+    ],
+    "subject-core-immunology-molecular-immunology": [
+      "Immune gene expression",
+      "Receptor and ligand structure",
+      "Cytokine signaling pathways",
+      "Molecular control of lymphocytes",
+      "Immune-cell epigenetics",
+      "Molecular methods and analysis"
+    ],
+    "subject-core-immunology-systems-immunology": [
+      "Immune networks and feedback",
+      "Multi-omics of immune responses",
+      "Quantitative immune modeling",
+      "Single-cell immune analysis",
+      "Systems biomarkers",
+      "Integrated host-response analysis"
+    ],
+    "subject-core-immunology-computational-immunology": [
+      "Immune sequence analysis",
+      "Repertoire and clonotype analysis",
+      "Epitope prediction",
+      "Immune network modeling",
+      "Machine learning in immunology",
+      "Reproducible computational workflows"
+    ],
+    "subject-core-immunology-evolutionary-immunology": [
+      "Origins of immune defense",
+      "Evolution of innate immunity",
+      "Evolution of adaptive immunity",
+      "Host-pathogen coevolution",
+      "Immune diversity across species",
+      "Evolutionary trade-offs and disease"
+    ],
+    "subject-core-immunology-comparative-immunology": [
+      "Immune systems across taxa",
+      "Invertebrate immune defense",
+      "Vertebrate immune diversity",
+      "Comparative lymphoid organs",
+      "Species-specific host-pathogen interactions",
+      "Comparative methods and model organisms"
+    ],
+    "subject-core-immunology-immunodiagnostics": [
+      "Immunoassay platforms",
+      "Flow cytometry and cell phenotyping",
+      "Autoantibody testing",
+      "Allergy and hypersensitivity testing",
+      "Immune function testing",
+      "Diagnostic interpretation and quality assurance"
+    ],
+    "subject-core-immunology-clinical-allergy": [
+      "Allergen biology and exposure",
+      "IgE-mediated mechanisms",
+      "Non-IgE hypersensitivity",
+      "Allergic respiratory and skin disease",
+      "Food and drug allergy",
+      "Allergy testing and evidence-based care"
+    ],
+    "subject-core-immunology-auto-inflammatory-disease-studies": [
+      "Innate immune dysregulation",
+      "Inflammasomes and cytokine pathways",
+      "Monogenic autoinflammatory syndromes",
+      "Polygenic inflammatory disorders",
+      "Biomarkers and diagnostic frameworks",
+      "Targeted therapies and long-term monitoring"
+    ],
+    "subject-core-immunology-immune-tolerance-research": [
+      "Central tolerance",
+      "Peripheral tolerance",
+      "Regulatory T-cell biology",
+      "Immune checkpoints and anergy",
+      "Tolerance in transplantation and pregnancy",
+      "Tolerance restoration and therapeutic research"
+    ]
+  }
+}
