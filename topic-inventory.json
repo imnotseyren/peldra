@@ -1,7 +1,7 @@
 {
   "system": "001",
   "title": "PELDRA Topic Inventory",
-  "coverage": "Initial curated Topic expansion for Mathematics plus a 500-entry Immunology batch. Further discipline-specific review and expansion remain ongoing.",
+  "coverage": "Incremental Topic expansion. This batch adds 100 Topic entries across 10 Neuroscience Core Topic groups. Entries are organized as Subject ID → Core Topic group → Topics.",
   "topics": {
     "mathematics": {
       "Number and Quantity": [
@@ -2001,6 +2001,128 @@
       ],
       "Tolerance restoration and therapeutic research": [
         "Tolerance restoration and therapeutic research: Central and peripheral tolerance mechanisms"
+      ]
+    },
+    "neuroscience": {
+      "Neuronal and glial molecular architecture": [
+        "Neuronal membrane and cytoskeletal proteins",
+        "Axonal and dendritic molecular specialization",
+        "Glial structural and support proteins",
+        "Myelin-associated molecules and organization",
+        "Neuronal adhesion molecules and cell recognition",
+        "Molecular organization of neural compartments",
+        "Protein trafficking in neurons and glia",
+        "Molecular maintenance of neuronal structure",
+        "Cell-type-specific molecular signatures",
+        "Molecular interactions between neurons and glia"
+      ],
+      "Neurotransmitters and neuromodulators": [
+        "Classical neurotransmitter systems",
+        "Neuropeptides and peptide signaling",
+        "Neuromodulators and diffuse signaling",
+        "Synthesis and metabolism of neurotransmitters",
+        "Vesicular storage and neurotransmitter release",
+        "Reuptake transporters and clearance mechanisms",
+        "Co-transmission and transmitter interactions",
+        "Volume transmission and extrasynaptic signaling",
+        "Developmental changes in neurotransmitter systems",
+        "Neurotransmitter system measurement and interpretation"
+      ],
+      "Molecular signaling pathways": [
+        "G-protein-coupled receptor signaling in the nervous system",
+        "Ionotropic receptor signaling pathways",
+        "Second-messenger systems in neural cells",
+        "Kinase and phosphatase signaling cascades",
+        "Calcium-dependent intracellular signaling",
+        "Neurotrophin and growth-factor signaling",
+        "Activity-dependent transcriptional signaling",
+        "Signal integration across neural pathways",
+        "Feedback regulation and signal termination",
+        "Molecular signaling changes in neural disorders"
+      ],
+      "Gene expression and epigenetic regulation": [
+        "Transcriptional control in neurons",
+        "RNA processing and alternative splicing in neural cells",
+        "Non-coding RNA in nervous-system regulation",
+        "DNA methylation in neural development and function",
+        "Histone modification and chromatin remodeling",
+        "Activity-dependent gene expression",
+        "Epigenetic regulation in learning and memory",
+        "Gene-expression differences across neural cell types",
+        "Environmental influences on neural epigenetics",
+        "Methods for profiling neural gene regulation"
+      ],
+      "Synaptic proteins and plasticity": [
+        "Presynaptic active-zone proteins",
+        "Synaptic vesicle proteins and cycling",
+        "Postsynaptic density organization",
+        "Scaffold proteins and receptor anchoring",
+        "Adhesion molecules at synapses",
+        "Molecular basis of long-term potentiation",
+        "Molecular basis of long-term depression",
+        "Homeostatic synaptic plasticity mechanisms",
+        "Synaptic protein turnover and remodeling",
+        "Synaptic plasticity across development and aging"
+      ],
+      "Molecular mechanisms of neurological disease": [
+        "Protein misfolding and aggregation in neural disease",
+        "Mitochondrial dysfunction in neurons",
+        "Axonal transport defects and neuronal vulnerability",
+        "Ion-channel dysfunction and channelopathies",
+        "Neuroinflammatory molecular pathways",
+        "Oxidative stress and cellular damage",
+        "Genetic and molecular causes of neural disorders",
+        "Cellular stress responses and neural survival",
+        "Molecular biomarkers of neurological disease",
+        "Therapeutic targeting of disease-related pathways"
+      ],
+      "Neuronal cell types and morphology": [
+        "Excitatory and inhibitory neuron classes",
+        "Pyramidal neurons and projection systems",
+        "Interneurons and local circuit organization",
+        "Sensory and motor neuron morphology",
+        "Dendritic branching and spine diversity",
+        "Axonal structure and projection patterns",
+        "Neuronal polarity and compartment identity",
+        "Morphological variation across brain regions",
+        "Neuronal classification by structure and function",
+        "Methods for neuronal labeling and reconstruction"
+      ],
+      "Glial cell biology": [
+        "Astrocyte structure and physiological roles",
+        "Oligodendrocyte development and myelination",
+        "Schwann cells and peripheral myelin",
+        "Microglial development and surveillance",
+        "Ependymal cells and cerebrospinal fluid interfaces",
+        "Glial metabolic support of neurons",
+        "Glial regulation of synaptic function",
+        "Glial responses to neural activity",
+        "Glial diversity across central and peripheral systems",
+        "Glial contributions to neural repair and disease"
+      ],
+      "Membrane excitability": [
+        "Ionic gradients and membrane equilibrium",
+        "Resting membrane potential",
+        "Voltage-gated sodium and potassium channels",
+        "Calcium and other conductances in excitability",
+        "Action-potential initiation and propagation",
+        "Refractory periods and repetitive firing",
+        "Electrical properties of dendrites",
+        "Intrinsic excitability and neuronal firing patterns",
+        "Modulation of ion channels by intracellular signals",
+        "Electrophysiological analysis of membrane properties"
+      ],
+      "Synaptic transmission": [
+        "Chemical and electrical synapse organization",
+        "Presynaptic calcium entry and vesicle fusion",
+        "Quantal neurotransmitter release",
+        "Postsynaptic receptor activation",
+        "Excitatory and inhibitory postsynaptic potentials",
+        "Synaptic integration and summation",
+        "Short-term facilitation and depression",
+        "Synaptic transmission at neuromuscular junctions",
+        "Neuromodulatory control of synaptic efficacy",
+        "Experimental measurement of synaptic transmission"
       ]
     }
   }
