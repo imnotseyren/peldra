@@ -166,3 +166,12 @@ A future conversation continuing PELDRA should read this file first, then fetch 
 - Subjects remaining: 767.
 - Total Core Topic groups in separate inventory: 33,544.
 - Core Topic inventory commit: `880564115cb840cf82171152a5797da5ac5db18b`.
+
+
+## Latest 500-Subject Core Topic batch
+- Batch 006: added Core Topic groups for 500 previously uncovered Subjects, from Digital Libraries through Transnational History.
+- Added 4,000 Core Topic groups (8 per Subject), organized under existing stable Subject IDs.
+- Subjects covered after batch: 4,428 / 4,695 (94.3%).
+- Subjects remaining: 267.
+- Total Core Topic groups in separate inventory: 37,544.
+- Core Topic inventory commit: `85e35565bb9c21b4e5ca2244ad17d96460895798`.
