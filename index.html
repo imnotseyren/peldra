@@ -1,73 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090b13">
+  <meta name="description" content="PELDRA — Platform for Education, Learning, Development, Research & Achievement.">
+  <title>PELDRA — Learning Platform</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-<div class="background-glow"><div class="glow one"></div><div class="glow two"></div><div class="glow three"></div></div>
-<aside class="sidebar" id="sidebar">
-  <div class="brand"><div class="brand-symbol">P</div><div><div class="brand-name">PELDRA</div><div class="brand-subtitle">LEARNING PLATFORM</div></div></div>
-  <div class="nav-label">Workspace</div>
-  <nav class="navigation" aria-label="Main navigation">
-    <button class="nav-item active" data-page="overview"><span class="nav-icon">⌂</span> Overview</button>
-    <button class="nav-item" data-page="learning"><span class="nav-icon">◈</span> Learning Center</button>
-    <button class="nav-item" data-page="reviewers"><span class="nav-icon">▤</span> Reviewers</button>
-    <button class="nav-item" data-page="quizzes"><span class="nav-icon">✳</span> Quizzes</button>
-    <div class="nav-label">Personal</div>
-    <button class="nav-item" data-page="progress"><span class="nav-icon">◷</span> My Progress</button>
-    <button class="nav-item" data-page="notes"><span class="nav-icon">✎</span> My Notes</button>
-    <div class="nav-label">Information</div>
-    <button class="nav-item" data-page="about"><span class="nav-icon">ⓘ</span> About PELDRA</button>
-  </nav>
-  <div class="sidebar-bottom"><div class="sidebar-note"><div class="sidebar-note-title">A space to grow.</div><p>Learning is more than remembering. It's about understanding, developing, and discovering.</p></div></div>
-</aside>
-<main class="main">
-  <header class="topbar"><div class="topbar-left"><button class="menu-button" id="menuButton" aria-label="Open navigation">☰</button><div class="breadcrumb" id="breadcrumb">Workspace / <strong>Overview</strong></div></div><div class="topbar-right"><div class="status-pill">● FOUNDATION</div><button class="secondary-button" id="logoutButton" style="display:none" onclick="logout()">Log out</button></div></header>
-  <div class="content" id="pageContent"></div>
-</main>
-
-<div class="auth-screen" id="authScreen">
-  <div class="auth-glow auth-glow-blue"></div><div class="auth-glow auth-glow-purple"></div>
-  <div class="auth-container">
-    <div class="auth-brand"><div class="brand-symbol">P</div><span>PELDRA</span></div>
-    <div class="auth-card">
-      <div class="auth-heading"><div class="eyebrow">YOUR LEARNING JOURNEY STARTS HERE</div><h1 id="authTitle">Welcome <span class="gradient-text">back.</span></h1><p id="authDescription">Sign in to enter your learning space.</p></div>
-      <form id="authForm">
-        <div id="nameField" class="auth-field hidden"><label for="authName">Full name</label><input id="authName" type="text" placeholder="Your full name" autocomplete="off"></div>
-        <div class="auth-field"><label for="authEmail">Email address</label><input id="authEmail" type="email" placeholder="you@example.com" autocomplete="off" required></div>
-        <div class="auth-field" id="passwordField"><label for="authPassword">Password</label><div class="password-wrapper"><input id="authPassword" type="password" placeholder="Enter your password" autocomplete="off" required><button type="button" id="togglePassword">Show</button></div></div>
-        <div class="auth-options" id="authOptions"><span>Preview authentication</span><button type="button" onclick="showAuthPage('forgot')">Forgot password?</button></div>
-        <button type="submit" class="auth-submit" id="authSubmit">Sign In <span>→</span></button>
-      </form>
-      <div class="auth-divider" id="authDivider"><span>OR</span></div>
-      <button class="google-preview" id="googlePreview" type="button" onclick="previewNotice()"><span>G</span> Continue with Google</button>
-      <p class="auth-switch" id="authSwitch">Don't have an account? <button type="button" onclick="showAuthPage('register')">Create one</button></p>
-      <div class="auth-demo"><span>✦</span> Preview version — no real account required.<button type="button" onclick="enterPreview()">Explore PELDRA →</button></div>
-      <p class="auth-message" id="authMessage" aria-live="polite"></p>
+  <section id="intro" class="intro-screen">
+    <div class="intro-content">
+      <div class="intro-mark">P</div>
+      <h1>PELDRA</h1>
+      <p>Platform for Education, Learning, Development, Research &amp; Achievement</p>
+      <span>Created by: Seyren</span>
     </div>
-    <p class="auth-footer">LEARN. DEVELOP. DISCOVER. ACHIEVE.</p>
+  </section>
+
+  <section id="authScreen" class="auth-screen hidden">
+    <div class="auth-card">
+      <div class="brand-small">PELDRA</div>
+      <p class="eyebrow">YOUR LEARNING ENVIRONMENT</p>
+      <h2 id="authTitle">Welcome back.</h2>
+      <p class="muted" id="authDescription">Sign in to continue your learning journey.</p>
+
+      <form id="authForm">
+        <div id="nameField" class="field hidden">
+          <label for="authName">Display name</label>
+          <input id="authName" type="text" placeholder="Your name">
+        </div>
+        <div class="field">
+          <label for="authEmail">Email</label>
+          <input id="authEmail" type="email" placeholder="you@example.com" required>
+        </div>
+        <div class="field">
+          <label for="authPassword">Password</label>
+          <input id="authPassword" type="password" placeholder="Enter password" required minlength="6">
+        </div>
+        <p id="authMessage" class="form-message"></p>
+        <button class="primary-button full-width" type="submit" id="authSubmit">Sign in</button>
+      </form>
+
+      <p class="auth-switch">
+        <span id="authSwitchText">New to PELDRA?</span>
+        <button id="authSwitch" class="text-button" type="button">Create account</button>
+      </p>
+      <p class="tiny muted">Prototype account storage only. Do not use a real or reused password.</p>
+    </div>
+  </section>
+
+  <div id="appShell" class="app-shell hidden">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-symbol">P</div>
+        <div>
+          <strong>PELDRA</strong>
+          <span>LEARNING PLATFORM</span>
+        </div>
+      </div>
+
+      <div class="sidebar-label">WORKSPACE</div>
+      <nav class="nav-list">
+        <button class="nav-link active" data-page="overview"><span>◈</span> Overview</button>
+        <button class="nav-link" data-page="learning"><span>⌘</span> Learning Center</button>
+        <button class="nav-link" data-page="documents"><span>▤</span> Documents</button>
+        <button class="nav-link" data-page="quizzes"><span>▦</span> Quizzes</button>
+        <button class="nav-link" data-page="progress"><span>↗</span> My Progress</button>
+        <button class="nav-link" data-page="notes"><span>✎</span> My Notes</button>
+      </nav>
+
+      <div class="sidebar-label">INFORMATION</div>
+      <nav class="nav-list">
+        <button class="nav-link" data-page="about"><span>ⓘ</span> About PELDRA</button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="user-mini">
+          <div class="avatar" id="userAvatar">S</div>
+          <div class="user-mini-info">
+            <strong id="sidebarUser">Learner</strong>
+            <span>PELDRA ACCOUNT</span>
+          </div>
+        </div>
+        <button id="logoutButton" class="logout-button">↪ Sign out</button>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button id="menuButton" class="icon-button" aria-label="Open navigation">☰</button>
+        <div class="breadcrumb">PELDRA <span>/</span> <strong id="currentPageLabel">Overview</strong></div>
+        <div class="topbar-right">
+          <span class="status-dot"></span>
+          <span class="muted small-text">Learning workspace</span>
+        </div>
+      </header>
+
+      <div class="page-container">
+        <section id="page-overview" class="page active-page">
+          <div class="welcome-banner">
+            <div>
+              <p class="eyebrow">YOUR LEARNING SPACE</p>
+              <h1>Keep moving forward<span>.</span></h1>
+              <p class="muted">Welcome back, <strong id="welcomeName">Learner</strong>. Your next step starts here.</p>
+            </div>
+            <div class="welcome-decoration">P</div>
+          </div>
+
+          <div class="section-heading">
+            <div><p class="eyebrow">YOUR WORKSPACE</p><h2>Overview</h2></div>
+          </div>
+
+          <div class="stats-grid">
+            <article class="stat-card"><span class="stat-icon purple">▤</span><p>Documents</p><strong id="statDocuments">0</strong><span class="stat-caption">Saved documents</span></article>
+            <article class="stat-card"><span class="stat-icon blue">▦</span><p>Quiz attempts</p><strong id="statQuizzes">0</strong><span class="stat-caption">Completed attempts</span></article>
+            <article class="stat-card"><span class="stat-icon orange">✓</span><p>Lessons completed</p><strong id="statLessons">0</strong><span class="stat-caption">Learning milestones</span></article>
+            <article class="stat-card"><span class="stat-icon green">✎</span><p>My notes</p><strong id="statNotes">0</strong><span class="stat-caption">Personal notes</span></article>
+          </div>
+
+          <div class="content-grid">
+            <article class="panel">
+              <div class="panel-heading"><div><p class="eyebrow">GET STARTED</p><h3>Explore PELDRA</h3></div></div>
+              <div class="quick-links">
+                <button data-go="learning" class="quick-link"><span class="quick-icon blue">⌘</span><span><strong>Learning Center</strong><small>Explore organized knowledge</small></span><b>→</b></button>
+                <button data-go="documents" class="quick-link"><span class="quick-icon purple">▤</span><span><strong>Documents</strong><small>Create and manage documents</small></span><b>→</b></button>
+                <button data-go="quizzes" class="quick-link"><span class="quick-icon orange">▦</span><span><strong>Quizzes</strong><small>Practice what you learn</small></span><b>→</b></button>
+              </div>
+            </article>
+            <article class="panel">
+              <div class="panel-heading"><div><p class="eyebrow">RECENT ACTIVITY</p><h3>Your activity</h3></div></div>
+              <div id="recentActivity" class="activity-list"><p class="empty-state">Your learning activity will appear here.</p></div>
+            </article>
+          </div>
+        </section>
+
+        <section id="page-learning" class="page">
+          <div class="page-heading"><p class="eyebrow">SYSTEM 001</p><h1>Learning Center</h1><p class="muted">Explore knowledge through an organized learning structure.</p></div>
+          <div class="panel">
+            <div class="toolbar">
+              <input id="catalogSearch" class="search-input" type="search" placeholder="Search subjects and topics...">
+            </div>
+            <div class="hierarchy-note">Core Subject <span>→</span> Subject <span>→</span> Core Topics <span>→</span> Topic <span>→</span> Lessons</div>
+            <div id="catalogContainer"><p class="empty-state">Loading catalog...</p></div>
+          </div>
+        </section>
+
+        <section id="page-documents" class="page">
+          <div class="page-heading"><p class="eyebrow">SYSTEM 002</p><h1>Documents</h1><p class="muted">Create and organize your learning documents.</p></div>
+          <div class="panel">
+            <div class="toolbar"><input id="documentSearch" class="search-input" placeholder="Search documents..."><button id="newDocument" class="primary-button">＋ New document</button></div>
+            <div id="documentEditor" class="editor-box hidden">
+              <input id="documentTitle" class="editor-title" placeholder="Document title">
+              <textarea id="documentContent" class="document-content" placeholder="Start writing..."></textarea>
+              <div class="editor-actions"><button id="saveDocument" class="primary-button">Save document</button><button id="cancelDocument" class="secondary-button">Cancel</button></div>
+            </div>
+            <div id="documentsList" class="document-list"></div>
+          </div>
+        </section>
+
+        <section id="page-quizzes" class="page">
+          <div class="page-heading"><p class="eyebrow">SYSTEM 003</p><h1>Quizzes</h1><p class="muted">Practice your knowledge and review your results.</p></div>
+          <div class="panel">
+            <div id="quizStart">
+              <h3>Sample knowledge check</h3>
+              <p class="muted">A short demonstration quiz. The complete quiz system will support multiple question formats and creation options.</p>
+              <button id="startQuiz" class="primary-button">Start quiz</button>
+            </div>
+            <div id="quizArea" class="hidden">
+              <div class="quiz-progress"><span id="quizCounter">Question 1 of 3</span><span id="quizScoreLive"></span></div>
+              <h3 id="quizQuestion"></h3>
+              <div id="quizChoices" class="quiz-choices"></div>
+              <p id="quizFeedback" class="form-message"></p>
+              <button id="nextQuestion" class="primary-button hidden">Next question</button>
+            </div>
+            <div id="quizResult" class="hidden">
+              <p class="eyebrow">QUIZ COMPLETE</p><h2 id="quizFinalScore"></h2>
+              <p id="quizFinalMessage" class="muted"></p>
+              <button id="retryQuiz" class="primary-button">Try again</button>
+            </div>
+          </div>
+        </section>
+
+        <section id="page-progress" class="page">
+          <div class="page-heading"><p class="eyebrow">SYSTEM 004</p><h1>My Progress</h1><p class="muted">Keep track of your learning activity and achievements.</p></div>
+          <div class="stats-grid">
+            <article class="stat-card"><p>Lessons completed</p><strong id="progressLessons">0</strong></article>
+            <article class="stat-card"><p>Quiz attempts</p><strong id="progressAttempts">0</strong></article>
+            <article class="stat-card"><p>Average score</p><strong id="progressAverage">0%</strong></article>
+            <article class="stat-card"><p>Documents saved</p><strong id="progressDocuments">0</strong></article>
+          </div>
+          <div class="panel"><p class="eyebrow">LEARNING HISTORY</p><h3>Recent activity</h3><div id="progressHistory" class="activity-list"></div></div>
+        </section>
+
+        <section id="page-notes" class="page">
+          <div class="page-heading"><p class="eyebrow">PERSONAL WORKSPACE</p><h1>My Notes</h1><p class="muted">Keep your own learning observations and ideas.</p></div>
+          <div class="panel">
+            <div class="toolbar"><input id="noteTitle" class="search-input" placeholder="Note title"><button id="addNote" class="primary-button">＋ Add note</button></div>
+            <textarea id="noteContent" class="note-input" placeholder="Write your note here..."></textarea>
+            <div id="notesList" class="notes-grid"></div>
+          </div>
+        </section>
+
+        <section id="page-about" class="page">
+          <div class="page-heading"><p class="eyebrow">THE PLATFORM</p><h1>About PELDRA</h1><p class="muted">The idea and purpose behind the platform.</p></div>
+          <div class="panel about-panel">
+            <div class="about-logo">P</div>
+            <h2>PELDRA</h2>
+            <p class="about-subtitle">Platform for Education, Learning, Development, Research &amp; Achievement</p>
+            <div class="about-copy">
+              <p>PELDRA stands for Platform for Education, Learning, Development, Research &amp; Achievement.</p>
+              <p>It is an educational platform concept to bring structured learning, educational resources, and knowledge development into one organized environment.</p>
+              <p>Its goal is to support understanding, independent learning, and growth.</p>
+              <p>PELDRA was created by Seyren Grey under the ZORION working brand. It is being developed as a long-term learning platform focused on making knowledge more organized and accessible.</p>
+              <p>The platform is being developed in stages. Its Learning Center, Reviewers, Quizzes, and supporting systems are being built and integrated. A public release date has not yet been confirmed.</p>
+            </div>
+          </div>
+        </section>
+
+        <footer class="footer">PELDRA <span>•</span> Beyond learning. Towards understanding.</footer>
+      </div>
+    </main>
   </div>
-</div>
-<div id="peldra-intro"><div class="pi-content"><div class="pi-logo">PELDRA</div><div class="pi-meaning">Platform for Education, Learning,<br>Development, Research &amp; Achievement</div><div class="pi-credit">Created by: Seyren</div></div></div>
 
-<script>
-"use strict";
-const pageContent=document.getElementById("pageContent");
-const breadcrumb=document.getElementById("breadcrumb");
-const sidebar=document.getElementById("sidebar");
-const pageNames={overview:"Overview",learning:"Learning Center",reviewers:"Reviewers",quizzes:"Quizzes",progress:"My Progress",notes:"My Notes",about:"About PELDRA"};
-
-/* PELDRA 001: candidate Core Subject inventory.
-   This is a working classification inventory, not a claim that every
-   category has been finally validated or that lower levels are complete. */
-const coreSubjectGroups=[
-{letter:"A",name:"Natural and Formal Sciences",items:["Mathematics","Statistics and Data Science","Logic and Formal Systems","Physics","Chemistry","Astronomy and Space Sciences","Biological Sciences","Earth Sciences","Environmental Sciences","Ocean and Marine Sciences","Atmospheric and Climate Sciences","Ecology and Conservation Sciences"]},
-{letter:"B",name:"Computing, Engineering and Technology",items:["Computer Science","Information Technology","Information Systems","Artificial Intelligence and Machine Learning","Software Engineering","Cybersecurity and Digital Security","Electrical and Electronic Engineering","Mechanical Engineering","Civil Engineering","Chemical Engineering","Aerospace Engineering","Biomedical Engineering","Robotics and Automation","Materials Science and Engineering","Manufacturing and Industrial Engineering","Mining and Geological Engineering","Energy Engineering","Telecommunications and Network Engineering"]},
-{letter:"C",name:"Life, Agriculture and Food Sciences",items:["Agriculture and Crop Sciences","Animal Sciences","Veterinary Sciences","Forestry and Forest Sciences","Fisheries and Aquaculture","Food Science and Technology","Nutrition Sciences","Plant Sciences","Biotechnology and Genetic Sciences"]},
-{letter:"D",name:"Health and Human Sciences",items:["Medicine and Clinical Sciences","Nursing Sciences","Pharmacy and Pharmaceutical Sciences","Dentistry and Oral Health","Public Health","Allied Health Sciences","Rehabilitation and Physical Therapy Sciences","Psychology and Behavioral Sciences","Neuroscience","Human Biology and Anatomy","Social Care and Welfare"]},
-{letter:"E",name:"Social Sciences and Society",items:["Sociology","Anthropology","Economics","Political Science","International Relations","Geography and Spatial Sciences","Archaeology","History","Law and Legal Studies","Criminology and Criminal Justice Studies","Peace and Conflict Studies","Human Rights Studies","Public Administration and Governance","Demography and Population Studies","Cultural Studies"]},
-{letter:"F",name:"Humanities, Languages and Philosophy",items:["Philosophy","Religious Studies and Theology","Ethics and Moral Philosophy","Linguistics","Literature and Literary Studies","Translation and Interpretation Studies","Classical and Ancient Studies","Mythology and Folklore Studies","Heritage and Museum Studies"]},
-{letter:"G",name:"Arts, Media and Creative Industries",items:["Fine Arts","Music","Performing Arts","Theatre and Drama","Dance Studies","Film and Cinema Studies","Photography","Animation and Digital Arts","Graphic and Communication Design","Fashion and Textile Design","Interior Design","Industrial and Product Design","Architecture","Journalism","Media and Communication Studies","Broadcasting and Digital Media"]},
-{letter:"H",name:"Business, Commerce and Management",items:["Business Administration","Management Sciences","Accounting","Finance and Banking","Marketing","Entrepreneurship","Human Resource Management","Supply Chain Management","International Business","Insurance and Risk Management","Real Estate Studies","Commerce and Trade","Project Management","Hospitality Management"]},
-{letter:"I",name:"Education and Knowledge Development",items:["Education Sciences","Teaching and Pedagogy","Curriculum and Instruction","Educational Psychology","Educational Technology","Special and Inclusive Education","Adult and Continuing Education","Learning Sciences","Library and Information Science","Archival and Records Management"]},
-{letter:"J",name:"Construction, Infrastructure and Built Environment",items:["Construction Sciences","Building Technology","Urban and Regional Planning","Landscape Architecture","Surveying and Geomatics","Infrastructure Engineering","Housing and Community Development","Facilities Management"]},
-{letter:"K",name:"Transportation and Logistics",items:["Aviation and Aeronautical Studies","Maritime and Nautical Studies","Naval Architecture","Automotive Sciences","Railway and Rail Transportation","Transportation Engineering","Logistics and Distribution","Port and Shipping Management","Traffic and Mobility Studies"]},
-{letter:"L",name:"Services, Professional and Technical Fields",items:["Tourism and Travel Studies","Culinary Arts","Personal Services","Public Safety and Emergency Management","Occupational Safety and Health","Environmental Management","Disaster Risk Reduction and Management","Vocational and Technical Education","Skilled Trades and Craftsmanship","Property and Asset Management","Event Management","Sports Sciences","Physical Education","Recreation and Leisure Studies"]},
-{letter:"M",name:"Specialized and Interdisciplinary Fields",items:["Military and Strategic Studies","Security Studies","Intelligence and Strategic Analysis","Forensic Sciences","Space Exploration and Space Technology","Computational Sciences","Systems Science","Complexity Science","Cognitive Science","Human Factors and Ergonomics","Sustainability Studies","Development Studies","Science and Technology Studies","Futures Studies","Interdisciplinary Research"]}
-];
+  <script src="app.js"></script>
+</body>
+</html>
