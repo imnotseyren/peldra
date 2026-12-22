@@ -15,40 +15,16 @@ Do not skip levels. Every Subject needs all relevant, distinct, meaningful Core 
 
 ## Latest merged static audit
 - Core Subjects in base catalog: 160
-- Total Subjects across merged catalog: 4,695
-- Subjects with Core Topics present in base data or separate inventory: 1,428
-- Subjects still needing Core Topics: 3,267
-- Keys in separate Core Topic inventory: 1,346
-- Core Topic groups in separate inventory: 13,544
+- Total Subjects across merged catalog: 4695
+- Subjects with Core Topics present in base data or separate inventory: 1928
+- Subjects still needing Core Topics: 2767
+- Keys in separate Core Topic inventory: 1846
+- Core Topic groups in separate inventory: 17544
 
-The audit checks both `data.json` Subject-level `coreTopics` and `core-topic-inventory.json`, using exact generated IDs `subject-${core.id}-${slug}` for supplementary Subjects. Recalculate after each batch. Inventory keys can include subjects that already have embedded base topics, so do not equate inventory key count with covered subject count.
+The audit checks both `data.json` Subject-level `coreTopics` and `core-topic-inventory.json`, using exact generated IDs `subject-${core.id}-${slug}` for supplementary Subjects. Inventory keys can include subjects that already have embedded base topics, so do not equate inventory key count with covered subject count.
 
 Remaining Subjects by Core Subject at this snapshot:
-- Law, Governance and Public Service: 1
-- Education and Research: 14
-- Sports and Human Movement: 9
-- Earth Science: 14
-- Geology: 6
-- Geophysics: 11
-- Hydrology: 16
-- Ecology: 24
-- Evolutionary Biology: 27
-- Genetics: 24
-- Molecular Biology: 23
-- Cell Biology: 24
-- Microbiology: 24
-- Climate Science: 1
-- Renewable Energy: 26
-- Energy Systems: 26
-- Materials Science: 27
-- Nanotechnology: 25
-- Chemical Engineering: 27
-- Civil Engineering: 28
-- Mechanical Engineering: 28
-- Electrical Engineering: 30
-- Electronics Engineering: 25
-- Computer Engineering: 28
-- Aerospace Engineering: 26
+- Aerospace Engineering: 14
 - Biomedical Engineering: 25
 - Industrial Engineering: 25
 - Systems Engineering: 28
@@ -59,6 +35,103 @@ Remaining Subjects by Core Subject at this snapshot:
 - Information Technology: 29
 - Information Systems: 28
 - Cybersecurity: 26
+- Data Science: 25
+- Artificial Intelligence: 25
+- Machine Learning: 26
+- Human-Computer Interaction: 29
+- Computer Graphics: 28
+- Game Development: 29
+- Web Development: 28
+- Mobile Computing: 25
+- Cloud Computing: 28
+- Computer Networks: 28
+- Database Systems: 29
+- Algorithms and Complexity: 29
+- Discrete Mathematics: 28
+- Applied Mathematics: 28
+- Pure Mathematics: 26
+- Mathematical Logic: 25
+- Operations Research: 29
+- Actuarial Science: 26
+- Econometrics: 26
+- Quantitative Finance: 26
+- Accounting: 26
+- Auditing: 26
+- Taxation: 26
+- Corporate Finance: 26
+- Banking: 26
+- Economics: 24
+- Development Economics: 26
+- International Economics: 26
+- Public Economics: 26
+- Marketing: 29
+- Human Resource Management: 27
+- Operations Management: 26
+- Supply Chain Management: 29
+- Entrepreneurship: 28
+- Business Analytics: 27
+- Project Management: 30
+- Public Administration: 26
+- Public Policy: 26
+- Political Science: 27
+- International Relations: 26
+- Diplomacy: 26
+- Peace and Conflict Studies: 26
+- Security Studies: 26
+- Criminology: 26
+- Criminal Justice: 26
+- Legal Studies: 28
+- Constitutional Law: 24
+- International Law: 26
+- Human Rights Studies: 27
+- Sociology: 27
+- Anthropology: 26
+- Archaeology: 27
+- Psychology: 26
+- Cognitive Science: 27
+- Behavioral Science: 25
+- Linguistics: 25
+- Applied Linguistics: 26
+- Literature: 29
+- Comparative Literature: 22
+- Creative Writing: 26
+- Communication Studies: 27
+- Journalism: 27
+- Media Studies: 27
+- Film Studies: 26
+- Library and Information Science: 28
+- Education Studies: 26
+- Curriculum and Instruction: 27
+- Educational Psychology: 25
+- Special Education: 26
+- Educational Technology: 26
+- Assessment and Measurement: 27
+- Research Methods: 29
+- Statistics: 27
+- Philosophy: 25
+- Ethics: 30
+- Logic: 29
+- Religious Studies: 30
+- Theology: 30
+- Cultural Studies: 28
+- Gender Studies: 28
+- Area Studies: 29
+- History: 25
+- World History: 27
+- Ancient History: 26
+- Modern History: 27
+- Art History: 25
+- Fine Arts: 30
+- Visual Arts: 29
+- Graphic Design: 28
+- Industrial Design: 28
+- Interior Design: 28
+- Fashion Design: 29
+
+## Latest 500-Subject Core Topic batch
+- Added Core Topic groups for 500 previously uncovered Subjects, from Land Use Law through Aircraft Performance.
+- Added 4,000 Core Topic groups (8 per Subject), organized under the existing stable Subject IDs.
+- Commit: `a37e97ef62cae34624f291d4ee0b362d03505bbf`.
 
 ## Work committed in latest continuation
 - Architecture and built-environment design/engineering: 20 Subjects / 240 groups — `c2ee7667a5217e2168862bedb24ca41b2f92dc0f`.
