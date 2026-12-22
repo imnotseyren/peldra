@@ -32,7 +32,7 @@
   function sanitizeHTML(html) {
     var parser = new DOMParser();
     var doc = parser.parseFromString("<div>" + safeText(html) + "</div>", "text/html");
-    var allowed = {P:1,DIV:1,BR:1,STRONG:1,B:1,EM:1,I:1,U:1,S:1,UL:1,OL:1,LI:1,H1:1,H2:1,H3:1,BLOCKQUOTE:1,PRE:1,CODE:1,A:1,TABLE:1,THEAD:1,TBODY:1,TR:1,TH:1,TD:1};
+    var allowed = {P:1,DIV:1,BR:1,STRONG:1,B:1,EM:1,I:1,U:1,S:1,UL:1,OL:1,LI:1,H1:1,H2:1,H3:1,BLOCKQUOTE:1,PRE:1,CODE:1,A:1,TABLE:1,THEAD:1,TBODY:1,TR:1,TH:1,TD:1,FONT:1,SPAN:1};
     function clean(parent) {
       Array.from(parent.children).forEach(function (child) {
         if (!allowed[child.tagName]) {
@@ -42,8 +42,23 @@
           return;
         }
         Array.from(child.attributes).forEach(function (attr) {
-          if (child.tagName === "A" && attr.name === "href" && /^https?:\/\//i.test(attr.value)) return;
-          child.removeAttribute(attr.name);
+          var keep = false;
+          if (child.tagName === "A" && attr.name === "href" && /^https?:\/\//i.test(attr.value)) keep = true;
+          if (child.tagName === "FONT" && attr.name === "size" && /^[1-7]$/.test(attr.value)) keep = true;
+          if (child.tagName === "FONT" && attr.name === "color" && /^#[0-9a-f]{3,8}$/i.test(attr.value)) keep = true;
+          if (attr.name === "style") {
+            var safe = [];
+            var color = child.style.color;
+            var background = child.style.backgroundColor;
+            var fontSize = child.style.fontSize;
+            var align = child.style.textAlign;
+            if (color && (/^#[0-9a-f]{3,8}$/i.test(color) || /^rgb\([\d\s,%.]+\)$/i.test(color))) safe.push("color:" + color);
+            if (background && (/^#[0-9a-f]{3,8}$/i.test(background) || /^rgb\([\d\s,%.]+\)$/i.test(background))) safe.push("background-color:" + background);
+            if (fontSize && /^(?:\d+(?:\.\d+)?)(?:px|pt|em|rem|%)$/.test(fontSize)) safe.push("font-size:" + fontSize);
+            if (["left","right","center","justify"].includes(align)) safe.push("text-align:" + align);
+            if (safe.length) { child.setAttribute("style",safe.join(";")); keep = true; }
+          }
+          if (!keep) child.removeAttribute(attr.name);
         });
         clean(child);
       });
@@ -447,6 +462,7 @@
   }
   function renderPlayerQuestion() {
     var body = el("documentQuizPlayerBody");
+    playerAnswered = false;
     if (playerIndex >= playerQuiz.questions.length) {
       var percent = Math.round(playerScore / playerQuiz.questions.length * 100);
       body.innerHTML = '<div class="docs-player-question"><h3>Quiz complete</h3><p>You scored ' + playerScore + ' out of ' + playerQuiz.questions.length + ' (' + percent + '%).</p><button class="primary-button" id="finishDocumentQuiz">Done</button></div>';
