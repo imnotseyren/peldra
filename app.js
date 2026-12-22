@@ -15,6 +15,7 @@ const appData = {
 
 let temporaryAccounts = [];
 let catalogData = [];
+let catalogPath = [];
 let isRegistering = false;
 let editingDocumentId = null;
 let quizIndex = 0;
@@ -331,24 +332,27 @@ $("menuButton").addEventListener("click", () => {
 
 async function loadCatalog() {
   try {
-    const [catalogResponse, subjectResponse] = await Promise.all([
+    const [catalogResponse, subjectResponse, coreTopicResponse] = await Promise.all([
       fetch("data.json"),
-      fetch("subject-inventory.json")
+      fetch("subject-inventory.json"),
+      fetch("core-topic-inventory.json")
     ]);
 
-    if (!catalogResponse.ok || !subjectResponse.ok) {
+    if (!catalogResponse.ok || !subjectResponse.ok || !coreTopicResponse.ok) {
       throw new Error("Catalog data could not be loaded.");
     }
 
-    const [data, inventoryData] = await Promise.all([
+    const [data, inventoryData, coreTopicData] = await Promise.all([
       catalogResponse.json(),
-      subjectResponse.json()
+      subjectResponse.json(),
+      coreTopicResponse.json()
     ]);
 
     catalogData = data.catalog || [];
 
-    // Merge the independently maintained Subject inventory into the
-    // matching Core Subjects without replacing existing hierarchy data.
+    // Merge the independently maintained Subject inventory without
+    // replacing existing hierarchy data. Prefix generated IDs with the
+    // parent Core Subject ID so identically named Subjects cannot collide.
     const subjectInventory = inventoryData.subjects || {};
     catalogData.forEach(core => {
       const names = subjectInventory[core.id] || [];
@@ -361,9 +365,8 @@ async function loadCatalog() {
         const key = cleanName.toLowerCase();
         if (!cleanName || existing.has(key)) return;
 
-        const id = "subject-" + key
-          .replace(/[^a-z0-9]+/g, "-")
-          .replace(/^-|-$/g, "");
+        const slug = key.replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+        const id = "subject-" + core.id + "-" + slug;
 
         core.subjects = core.subjects || [];
         core.subjects.push({ id, name: cleanName, coreTopics: [] });
@@ -371,6 +374,34 @@ async function loadCatalog() {
       });
     });
 
+    // Merge curated Core Topic groups by stable Subject ID. Existing groups
+    // are retained; matching names are not duplicated.
+    const coreTopicInventory = coreTopicData.coreTopics || {};
+    catalogData.forEach(core => {
+      (core.subjects || []).forEach(subject => {
+        const names = coreTopicInventory[subject.id] || [];
+        const existing = new Set((subject.coreTopics || []).map(group =>
+          String(group.name || "").trim().toLowerCase()
+        ));
+
+        names.forEach(name => {
+          const cleanName = String(name || "").trim();
+          const key = cleanName.toLowerCase();
+          if (!cleanName || existing.has(key)) return;
+
+          const slug = key.replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+          subject.coreTopics = subject.coreTopics || [];
+          subject.coreTopics.push({
+            id: "core-topic-" + subject.id + "-" + slug,
+            name: cleanName,
+            topics: []
+          });
+          existing.add(key);
+        });
+      });
+    });
+
+    catalogPath = [];
     renderCatalog();
   } catch (error) {
     $("catalogContainer").innerHTML =
@@ -378,182 +409,221 @@ async function loadCatalog() {
   }
 }
 function renderCatalog(searchTerm = "") {
+  if (arguments.length > 0) catalogPath = [];
+  renderCatalogScreen(String(searchTerm || "").trim().toLowerCase());
+}
+
+function renderCatalogScreen(search = "") {
   const container = $("catalogContainer");
   if (!container) return;
 
-  const search = String(searchTerm || "").trim().toLowerCase();
   const matches = value => String(value || "").toLowerCase().includes(search);
+  const core = catalogPath.length
+    ? catalogData[catalogPath[0].coreIndex]
+    : null;
+  const subject = catalogPath.length > 1
+    ? core?.subjects?.[catalogPath[1].subjectIndex]
+    : null;
+  const group = catalogPath.length > 2
+    ? subject?.coreTopics?.[catalogPath[2].groupIndex]
+    : null;
+  const topic = catalogPath.length > 3
+    ? group?.topics?.[catalogPath[3].topicIndex]
+    : null;
+  const lesson = catalogPath.length > 4
+    ? topic?.lessons?.[catalogPath[4].lessonIndex]
+    : null;
 
-  // Search identifies relevant Core Subjects, but their Subjects stay hidden
-  // until the learner deliberately opens the Core Subject.
-  const filtered = (catalogData || []).map((core, originalIndex) => {
-    const nestedMatch = (core.subjects || []).some(subject =>
-      matches(subject.name) || (subject.coreTopics || []).some(group =>
-        matches(group.name) || (group.topics || []).some(topic =>
-          matches(topic.name) || (topic.lessons || []).some(lesson =>
-            matches(lesson.title) || matches(lesson.description) ||
-            (lesson.objectives || []).some(matches) ||
-            (lesson.sections || []).some(section =>
-              matches(section.heading) || matches(section.content)
+  const breadcrumb = () => {
+    const labels = ["Learning Center"];
+    if (core) labels.push(core.coreSubject);
+    if (subject) labels.push(subject.name);
+    if (group) labels.push(group.name);
+    if (topic) labels.push(topic.name);
+    if (lesson) labels.push(lesson.title);
+    return `
+      <nav class="catalog-breadcrumbs" aria-label="Catalog navigation">
+        ${labels.map((label, index) => index === labels.length - 1
+          ? `<span class="catalog-breadcrumb-current">${escapeHTML(label)}</span>`
+          : `<button type="button" data-catalog-crumb="${index}" class="catalog-breadcrumb-button">${escapeHTML(label)}</button><span aria-hidden="true">/</span>`
+        ).join("")}
+      </nav>`;
+  };
+
+  const header = (eyebrow, title, count = "") => `
+    <div class="catalog-screen-header">
+      <div>
+        <span class="catalog-level-label">${escapeHTML(eyebrow)}</span>
+        <h2>${escapeHTML(title)}</h2>
+      </div>
+      ${count ? `<span class="catalog-directory-total">${escapeHTML(count)}</span>` : ""}
+    </div>`;
+
+  const backButton = () => catalogPath.length
+    ? '<button type="button" class="catalog-back-button" data-catalog-action="back">← Back</button>'
+    : "";
+
+  const empty = message => `<p class="empty-state catalog-empty-state">${escapeHTML(message)}</p>`;
+
+  const card = (action, index, title, meta, extra = "") => `
+    <button type="button" class="catalog-navigation-card"
+      data-catalog-action="${action}" data-catalog-index="${index}">
+      <span class="catalog-navigation-card-copy">
+        <strong>${escapeHTML(title)}</strong>
+        <small>${escapeHTML(meta)}</small>
+      </span>
+      <span class="catalog-navigation-arrow" aria-hidden="true">↗</span>
+      ${extra}
+    </button>`;
+
+  let content = "";
+
+  if (!catalogPath.length) {
+    const filtered = (catalogData || []).map((item, index) => ({ ...item, index }))
+      .filter(item => {
+        if (!search) return true;
+        return matches(item.coreSubject) || (item.subjects || []).some(itemSubject =>
+          matches(itemSubject.name) || (itemSubject.coreTopics || []).some(itemGroup =>
+            matches(itemGroup.name) || (itemGroup.topics || []).some(itemTopic =>
+              matches(itemTopic.name) || (itemTopic.lessons || []).some(itemLesson =>
+                matches(itemLesson.title) || matches(itemLesson.description)
+              )
             )
           )
-        )
-      )
-    );
-    return { ...core, originalIndex, hasMatch: !search || matches(core.coreSubject) || nestedMatch };
-  }).filter(core => core.hasMatch);
+        );
+      });
 
-  if (!filtered.length) {
-    container.innerHTML = '<p class="empty-state">No matching Core Subjects found. Try another keyword.</p>';
+    content = header("KNOWLEDGE DIRECTORY", "Explore Core Subjects",
+      `${catalogData.length} Core Subjects`) +
+      (filtered.length
+        ? `<div class="catalog-navigation-grid">${filtered.map(item =>
+            card("core", item.index, item.coreSubject,
+              `${(item.subjects || []).length} Subjects`)
+          ).join("")}</div>`
+        : empty("No matching Core Subjects found. Try another keyword."));
+  } else if (catalogPath.length === 1) {
+    const items = core?.subjects || [];
+    content = backButton() + header("CORE SUBJECT", core?.coreSubject || "Core Subject",
+      `${items.length} Subjects`) +
+      (items.length
+        ? `<div class="catalog-navigation-grid">${items.map((item, index) =>
+            card("subject", index, item.name,
+              `${(item.coreTopics || []).length} Core Topics`)
+          ).join("")}</div>`
+        : empty("Subjects for this Core Subject are being organized."));
+  } else if (catalogPath.length === 2) {
+    const items = subject?.coreTopics || [];
+    content = backButton() + header("SUBJECT", subject?.name || "Subject",
+      `${items.length} Core Topics`) +
+      (items.length
+        ? `<div class="catalog-navigation-grid">${items.map((item, index) =>
+            card("group", index, item.name,
+              `${(item.topics || []).length} Topics`)
+          ).join("")}</div>`
+        : empty("Core Topics for this Subject are being expanded. This section will fill as the audited topic inventory is added."));
+  } else if (catalogPath.length === 3) {
+    const items = group?.topics || [];
+    content = backButton() + header("CORE TOPIC", group?.name || "Core Topic",
+      `${items.length} Topics`) +
+      (items.length
+        ? `<div class="catalog-navigation-grid">${items.map((item, index) =>
+            card("topic", index, item.name,
+              `${(item.lessons || []).length} Lessons`)
+          ).join("")}</div>`
+        : empty("Topics within this Core Topic are the next level of catalog development."));
+  } else if (catalogPath.length === 4) {
+    const items = topic?.lessons || [];
+    content = backButton() + header("TOPIC", topic?.name || "Topic",
+      `${items.length} Lessons`) +
+      (items.length
+        ? `<div class="catalog-navigation-grid">${items.map((item, index) =>
+            card("lesson", index, item.title,
+              item.description || "Open lesson")
+          ).join("")}</div>`
+        : empty("Lessons for this Topic are being developed."));
+  } else if (catalogPath.length === 5 && lesson) {
+    const lessonId = lesson.id || lesson.title;
+    const completed = appData.completedLessons.includes(lessonId);
+    content = backButton() + `
+      <article class="catalog-lesson-detail">
+        <span class="catalog-level-label">LESSON</span>
+        <h2>${escapeHTML(lesson.title)}</h2>
+        <p class="catalog-lesson-description">${escapeHTML(lesson.description || "")}</p>
+        <button class="small-button catalog-complete-button" type="button"
+          data-catalog-action="complete" ${completed ? "disabled" : ""}>
+          ${completed ? "Completed" : "Mark lesson complete"}
+        </button>
+        ${(lesson.objectives || []).length ? `
+          <section class="catalog-detail-block"><strong>Learning objectives</strong>
+            <ul>${lesson.objectives.map(item => `<li>${escapeHTML(item)}</li>`).join("")}</ul>
+          </section>` : ""}
+        ${(lesson.sections || []).map(section => `
+          <section class="catalog-lesson-section">
+            <h3>${escapeHTML(section.heading)}</h3>
+            <p>${escapeHTML(section.content)}</p>
+          </section>`).join("")}
+        ${lesson.example ? `
+          <section class="catalog-lesson-section"><h3>Guided example</h3>
+            <p>${escapeHTML(lesson.example)}</p></section>` : ""}
+        ${(lesson.practice || []).length ? `
+          <section class="catalog-lesson-section"><h3>Practice activities</h3>
+            <ol>${lesson.practice.map(item => `<li>${escapeHTML(item)}</li>`).join("")}</ol>
+          </section>` : ""}
+      </article>`;
+  } else {
+    catalogPath = [];
+    renderCatalogScreen(search);
     return;
   }
 
-  const totalCoreSubjects = (catalogData || []).length;
-  container.innerHTML = `
-    <div class="catalog-directory-heading">
-      <div>
-        <span class="catalog-level-label">KNOWLEDGE DIRECTORY</span>
-        <h2>Explore Core Subjects</h2>
-      </div>
-      <span class="catalog-directory-total">${totalCoreSubjects} Core Subjects</span>
-    </div>
-    <div class="catalog-directory">
-      ${filtered.map((core, displayIndex) => {
-        const coreIndex = core.originalIndex;
-        return `
-          <section class="catalog-domain" data-domain-index="${coreIndex}">
-            <button class="catalog-core-subject-button" type="button"
-              data-core-open="${coreIndex}" aria-expanded="false"
-              aria-controls="catalog-core-subjects-${coreIndex}">
-              <span class="catalog-domain-copy">
-                <span class="catalog-domain-kicker">CORE SUBJECT ${String(coreIndex + 1).padStart(3, "0")}</span>
-                <strong>${escapeHTML(core.coreSubject)}</strong>
-                <small>${(core.subjects || []).length} subjects</small>
-              </span>
-              <span class="catalog-core-subject-arrow" aria-hidden="true">⌄</span>
-            </button>
-            <div class="catalog-core-subject-contents hidden" id="catalog-core-subjects-${coreIndex}">
-              ${(core.subjects || []).length ? `
-                <div class="catalog-subject-grid">
-                  ${(core.subjects || []).map((subject, subjectIndex) => `
-                    <button class="catalog-subject-card" type="button"
-                      data-subject-open="${coreIndex}-${subjectIndex}" aria-expanded="false">
-                      <span class="catalog-subject-card-copy">
-                        <strong>${escapeHTML(subject.name)}</strong>
-                        <small>${(subject.coreTopics || []).length} core topic groups</small>
-                      </span>
-                      <span class="catalog-subject-arrow" aria-hidden="true">↗</span>
-                    </button>
-                  `).join("")}
-                </div>` : `
-                <p class="catalog-empty-subjects">Subjects for this Core Subject are being organized and will be added in the next catalog expansion.</p>
-              `}
-              <div class="catalog-subject-detail hidden" id="catalog-subject-detail-${coreIndex}"></div>
-            </div>
-          </section>
-        `;
-      }).join("")}
-    </div>
-  `;
+  container.innerHTML = breadcrumb() + content;
 
-  const renderSubjectDetail = subject => `
-    <div class="catalog-detail-heading">
-      <div><span class="catalog-level-label">SUBJECT</span><h4>${escapeHTML(subject.name)}</h4></div>
-      <span class="catalog-detail-hierarchy">Core Topics → Topics → Lessons</span>
-    </div>
-    ${(subject.coreTopics || []).map(group => `
-      <section class="catalog-core-topic">
-        <h5>Core Topic · ${escapeHTML(group.name)}</h5>
-        ${(group.topics || []).map(topic => `
-          <details class="catalog-topic-accordion">
-            <summary><span>${escapeHTML(topic.name)}</span><small>${(topic.lessons || []).length} lessons</small></summary>
-            <div class="catalog-lesson-list">
-              ${(topic.lessons || []).map(lesson => {
-                const lessonId = lesson.id || lesson.title;
-                const completed = appData.completedLessons.includes(lessonId);
-                return `
-                  <article class="catalog-lesson-card">
-                    <div class="catalog-lesson-heading">
-                      <div><span class="catalog-level-label">LESSON</span><h6>${escapeHTML(lesson.title)}</h6><p>${escapeHTML(lesson.description || "")}</p></div>
-                      <button class="small-button catalog-complete-button" type="button"
-                        data-lesson-id="${escapeHTML(lessonId)}"
-                        data-lesson-title="${escapeHTML(lesson.title)}"
-                        ${completed ? "disabled" : ""}>${completed ? "Completed" : "Mark complete"}</button>
-                    </div>
-                    ${(lesson.objectives || []).length ? `
-                      <div class="catalog-detail-block"><strong>Learning objectives</strong>
-                        <ul>${lesson.objectives.map(item => `<li>${escapeHTML(item)}</li>`).join("")}</ul>
-                      </div>` : ""}
-                    ${(lesson.sections || []).map(section => `
-                      <details class="catalog-lesson-section"><summary>${escapeHTML(section.heading)}</summary><p>${escapeHTML(section.content)}</p></details>
-                    `).join("")}
-                    ${lesson.example ? `<details class="catalog-lesson-section"><summary>Guided example</summary><p>${escapeHTML(lesson.example)}</p></details>` : ""}
-                    ${(lesson.practice || []).length ? `
-                      <details class="catalog-lesson-section"><summary>Practice activities</summary>
-                        <ol>${lesson.practice.map(item => `<li>${escapeHTML(item)}</li>`).join("")}</ol>
-                      </details>` : ""}
-                  </article>`;
-              }).join("")}
-            </div>
-          </details>
-        `).join("")}
-      </section>
-    `).join("")}
-  `;
+  if (!container.dataset.catalogNavigationBound) {
+    container.dataset.catalogNavigationBound = "true";
+    container.addEventListener("click", event => {
+      const button = event.target.closest("[data-catalog-action], [data-catalog-crumb]");
+      if (!button || !container.contains(button)) return;
 
-  container.querySelectorAll("[data-core-open]").forEach(button => {
-    button.addEventListener("click", () => {
-      const coreIndex = Number(button.dataset.coreOpen);
-      const contents = $("catalog-core-subjects-" + coreIndex);
-      if (!contents) return;
+      if (button.hasAttribute("data-catalog-crumb")) {
+        const crumbIndex = Number(button.dataset.catalogCrumb);
+        catalogPath = catalogPath.slice(0, crumbIndex);
+        renderCatalogScreen();
+        return;
+      }
 
-      const willOpen = button.getAttribute("aria-expanded") !== "true";
-      button.setAttribute("aria-expanded", String(willOpen));
-      contents.classList.toggle("hidden", !willOpen);
-      const arrow = button.querySelector(".catalog-core-subject-arrow");
-      if (arrow) arrow.textContent = willOpen ? "⌃" : "⌄";
-    });
-  });
+      const action = button.dataset.catalogAction;
+      const index = Number(button.dataset.catalogIndex);
 
-  container.querySelectorAll("[data-subject-open]").forEach(button => {
-    button.addEventListener("click", () => {
-      const [coreIndexText, subjectIndexText] = button.dataset.subjectOpen.split("-");
-      const coreIndex = Number(coreIndexText);
-      const subjectIndex = Number(subjectIndexText);
-      const core = (catalogData || [])[coreIndex];
-      const subject = core && core.subjects[subjectIndex];
-      const detail = $("catalog-subject-detail-" + coreIndex);
-      if (!subject || !detail) return;
-
-      const wasOpen = button.getAttribute("aria-expanded") === "true";
-      const parent = button.closest(".catalog-core-subject-contents");
-      parent.querySelectorAll(".catalog-subject-card").forEach(card => {
-        card.setAttribute("aria-expanded", "false");
-      });
-      detail.classList.add("hidden");
-      detail.innerHTML = "";
-
-      if (wasOpen) return;
-      button.setAttribute("aria-expanded", "true");
-      detail.innerHTML = renderSubjectDetail(subject);
-      detail.classList.remove("hidden");
-      detail.querySelectorAll("[data-lesson-id]").forEach(completeButton => {
-        completeButton.addEventListener("click", () => {
-          const lessonId = completeButton.dataset.lessonId;
-          const title = completeButton.dataset.lessonTitle;
-          if (!appData.completedLessons.includes(lessonId)) {
-            appData.completedLessons.push(lessonId);
-            recordActivity("Completed lesson: " + title);
-          }
-          completeButton.textContent = "Completed";
-          completeButton.disabled = true;
+      if (action === "back") {
+        catalogPath.pop();
+      } else if (action === "core") {
+        catalogPath = [{ level: "subjects", coreIndex: index }];
+      } else if (action === "subject") {
+        catalogPath.push({ level: "coreTopics", subjectIndex: index });
+      } else if (action === "group") {
+        catalogPath.push({ level: "topics", groupIndex: index });
+      } else if (action === "topic") {
+        catalogPath.push({ level: "lessons", topicIndex: index });
+      } else if (action === "lesson") {
+        catalogPath.push({ level: "lesson", lessonIndex: index });
+      } else if (action === "complete") {
+        const currentCore = catalogData[catalogPath[0]?.coreIndex];
+        const currentSubject = currentCore?.subjects?.[catalogPath[1]?.subjectIndex];
+        const currentGroup = currentSubject?.coreTopics?.[catalogPath[2]?.groupIndex];
+        const currentTopic = currentGroup?.topics?.[catalogPath[3]?.topicIndex];
+        const currentLesson = currentTopic?.lessons?.[catalogPath[4]?.lessonIndex];
+        const id = currentLesson?.id || currentLesson?.title;
+        if (id && !appData.completedLessons.includes(id)) {
+          appData.completedLessons.push(id);
+          recordActivity("Completed lesson: " + currentLesson.title);
           updateStatistics();
-        });
-      });
-    });
-  });
-}
+        }
+      }
 
+      renderCatalogScreen();
+    });
+  }
+}
 $("catalogSearch").addEventListener("input", event => {
   renderCatalog(event.target.value);
 });
