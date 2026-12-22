@@ -354,60 +354,72 @@ function renderCatalog(searchTerm = "") {
   const search = String(searchTerm || "").trim().toLowerCase();
   const matches = value => String(value || "").toLowerCase().includes(search);
 
-  // Keep the first view light: show the full subject directory, and only
-  // build the deeper lesson interface when a learner opens a subject.
-  const filtered = (catalogData || []).map(core => {
-    const coreMatch = !search || matches(core.coreSubject);
-    const subjects = (core.subjects || []).filter(subject => {
-      if (!search || coreMatch || matches(subject.name)) return true;
-      return (subject.coreTopics || []).some(group =>
+  // Search identifies relevant Core Subjects, but their Subjects stay hidden
+  // until the learner deliberately opens the Core Subject.
+  const filtered = (catalogData || []).map((core, originalIndex) => {
+    const nestedMatch = (core.subjects || []).some(subject =>
+      matches(subject.name) || (subject.coreTopics || []).some(group =>
         matches(group.name) || (group.topics || []).some(topic =>
           matches(topic.name) || (topic.lessons || []).some(lesson =>
             matches(lesson.title) || matches(lesson.description) ||
             (lesson.objectives || []).some(matches) ||
-            (lesson.sections || []).some(section => matches(section.heading) || matches(section.content))
+            (lesson.sections || []).some(section =>
+              matches(section.heading) || matches(section.content)
+            )
           )
         )
-      );
-    });
-    return { ...core, subjects };
-  }).filter(core => core.subjects.length);
+      )
+    );
+    return { ...core, originalIndex, hasMatch: !search || matches(core.coreSubject) || nestedMatch };
+  }).filter(core => core.hasMatch);
 
   if (!filtered.length) {
-    container.innerHTML = '<p class="empty-state">No matching subjects found. Try another keyword.</p>';
+    container.innerHTML = '<p class="empty-state">No matching Core Subjects found. Try another keyword.</p>';
     return;
   }
 
-  const subjectCount = filtered.reduce((sum, core) => sum + core.subjects.length, 0);
+  const totalCoreSubjects = (catalogData || []).length;
   container.innerHTML = `
     <div class="catalog-directory-heading">
-      <div><span class="catalog-level-label">KNOWLEDGE DIRECTORY</span><h2>Explore by subject</h2></div>
-      <span class="catalog-directory-total">${subjectCount} subjects</span>
+      <div>
+        <span class="catalog-level-label">KNOWLEDGE DIRECTORY</span>
+        <h2>Explore Core Subjects</h2>
+      </div>
+      <span class="catalog-directory-total">${totalCoreSubjects} Core Subjects</span>
     </div>
     <div class="catalog-directory">
-      ${filtered.map((core, coreIndex) => `
-        <section class="catalog-domain" data-domain-index="${coreIndex}">
-          <div class="catalog-domain-heading">
-            <span class="catalog-domain-kicker">CORE SUBJECT ${String(coreIndex + 1).padStart(2, "0")}</span>
-            <h3>${escapeHTML(core.coreSubject)}</h3>
-            <span class="catalog-domain-count">${core.subjects.length} subjects</span>
-          </div>
-          <div class="catalog-subject-grid">
-            ${core.subjects.map((subject, subjectIndex) => `
-              <button class="catalog-subject-card" type="button"
-                data-subject-open="${coreIndex}-${subjectIndex}" aria-expanded="false">
-                <span class="catalog-subject-card-copy">
-                  <strong>${escapeHTML(subject.name)}</strong>
-                  <small>${subject.coreTopics.length} core topic groups</small>
-                </span>
-                <span class="catalog-subject-arrow" aria-hidden="true">↗</span>
-              </button>
-            `).join("")}
-          </div>
-          <div class="catalog-subject-detail hidden" id="catalog-subject-detail-${coreIndex}">
-          </div>
-        </section>
-      `).join("")}
+      ${filtered.map((core, displayIndex) => {
+        const coreIndex = core.originalIndex;
+        return `
+          <section class="catalog-domain" data-domain-index="${coreIndex}">
+            <button class="catalog-core-subject-button" type="button"
+              data-core-open="${coreIndex}" aria-expanded="false"
+              aria-controls="catalog-core-subjects-${coreIndex}">
+              <span class="catalog-domain-copy">
+                <span class="catalog-domain-kicker">CORE SUBJECT ${String(coreIndex + 1).padStart(3, "0")}</span>
+                <strong>${escapeHTML(core.coreSubject)}</strong>
+                <small>${(core.subjects || []).length} subjects</small>
+              </span>
+              <span class="catalog-core-subject-arrow" aria-hidden="true">⌄</span>
+            </button>
+            <div class="catalog-core-subject-contents hidden" id="catalog-core-subjects-${coreIndex}">
+              <div class="catalog-subject-grid">
+                ${(core.subjects || []).map((subject, subjectIndex) => `
+                  <button class="catalog-subject-card" type="button"
+                    data-subject-open="${coreIndex}-${subjectIndex}" aria-expanded="false">
+                    <span class="catalog-subject-card-copy">
+                      <strong>${escapeHTML(subject.name)}</strong>
+                      <small>${(subject.coreTopics || []).length} core topic groups</small>
+                    </span>
+                    <span class="catalog-subject-arrow" aria-hidden="true">↗</span>
+                  </button>
+                `).join("")}
+              </div>
+              <div class="catalog-subject-detail hidden" id="catalog-subject-detail-${coreIndex}"></div>
+            </div>
+          </section>
+        `;
+      }).join("")}
     </div>
   `;
 
@@ -456,24 +468,37 @@ function renderCatalog(searchTerm = "") {
     `).join("")}
   `;
 
+  container.querySelectorAll("[data-core-open]").forEach(button => {
+    button.addEventListener("click", () => {
+      const coreIndex = Number(button.dataset.coreOpen);
+      const contents = $("catalog-core-subjects-" + coreIndex);
+      if (!contents) return;
+
+      const willOpen = button.getAttribute("aria-expanded") !== "true";
+      button.setAttribute("aria-expanded", String(willOpen));
+      contents.classList.toggle("hidden", !willOpen);
+      const arrow = button.querySelector(".catalog-core-subject-arrow");
+      if (arrow) arrow.textContent = willOpen ? "⌃" : "⌄";
+    });
+  });
+
   container.querySelectorAll("[data-subject-open]").forEach(button => {
     button.addEventListener("click", () => {
       const [coreIndexText, subjectIndexText] = button.dataset.subjectOpen.split("-");
       const coreIndex = Number(coreIndexText);
       const subjectIndex = Number(subjectIndexText);
-      const core = filtered[coreIndex];
+      const core = (catalogData || [])[coreIndex];
       const subject = core && core.subjects[subjectIndex];
       const detail = $("catalog-subject-detail-" + coreIndex);
       if (!subject || !detail) return;
 
       const wasOpen = button.getAttribute("aria-expanded") === "true";
-      container.querySelectorAll(".catalog-subject-card").forEach(card => {
+      const parent = button.closest(".catalog-core-subject-contents");
+      parent.querySelectorAll(".catalog-subject-card").forEach(card => {
         card.setAttribute("aria-expanded", "false");
       });
-      container.querySelectorAll(".catalog-subject-detail").forEach(panel => {
-        panel.classList.add("hidden");
-        panel.innerHTML = "";
-      });
+      detail.classList.add("hidden");
+      detail.innerHTML = "";
 
       if (wasOpen) return;
       button.setAttribute("aria-expanded", "true");
