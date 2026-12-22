@@ -332,20 +332,22 @@ $("menuButton").addEventListener("click", () => {
 
 async function loadCatalog() {
   try {
-    const [catalogResponse, subjectResponse, coreTopicResponse] = await Promise.all([
+    const [catalogResponse, subjectResponse, coreTopicResponse, topicResponse] = await Promise.all([
       fetch("data.json"),
       fetch("subject-inventory.json"),
-      fetch("core-topic-inventory.json")
+      fetch("core-topic-inventory.json"),
+      fetch("topic-inventory.json")
     ]);
 
-    if (!catalogResponse.ok || !subjectResponse.ok || !coreTopicResponse.ok) {
+    if (!catalogResponse.ok || !subjectResponse.ok || !coreTopicResponse.ok || !topicResponse.ok) {
       throw new Error("Catalog data could not be loaded.");
     }
 
-    const [data, inventoryData, coreTopicData] = await Promise.all([
+    const [data, inventoryData, coreTopicData, topicData] = await Promise.all([
       catalogResponse.json(),
       subjectResponse.json(),
-      coreTopicResponse.json()
+      coreTopicResponse.json(),
+      topicResponse.json()
     ]);
 
     catalogData = data.catalog || [];
@@ -397,6 +399,38 @@ async function loadCatalog() {
             topics: []
           });
           existing.add(key);
+        });
+      });
+    });
+
+    // Merge curated Topics by Subject ID and Core Topic group name.
+    // Preserve existing Topics and Lessons; append only distinct missing names.
+    const topicInventory = topicData.topics || {};
+    catalogData.forEach(core => {
+      (core.subjects || []).forEach(subject => {
+        const subjectTopics = topicInventory[subject.id] || {};
+        Object.entries(subjectTopics).forEach(([groupName, topicNames]) => {
+          const group = (subject.coreTopics || []).find(item =>
+            String(item.name || "").trim().toLowerCase() === String(groupName || "").trim().toLowerCase()
+          );
+          if (!group || !Array.isArray(topicNames)) return;
+          group.topics = group.topics || [];
+          const existing = new Set(group.topics.map(topic =>
+            String(topic.name || "").trim().toLowerCase()
+          ));
+          topicNames.forEach(name => {
+            const cleanName = String(name || "").trim();
+            const key = cleanName.toLowerCase();
+            if (!cleanName || existing.has(key)) return;
+            const slug = key.replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+            const groupSlug = String(group.name || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+            group.topics.push({
+              id: "topic-" + subject.id + "-" + groupSlug + "-" + slug,
+              name: cleanName,
+              lessons: []
+            });
+            existing.add(key);
+          });
         });
       });
     });
