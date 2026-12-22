@@ -18,32 +18,8 @@ let catalogData = [];
 let catalogPath = [];
 let isRegistering = false;
 let editingDocumentId = null;
-let quizIndex = 0;
-let quizScore = 0;
-let quizAnswered = false;
 
 const $ = id => document.getElementById(id);
-
-const sampleQuestions = [
-  {
-    question: "Which branch of mathematics deals with variables and equations?",
-    choices: ["Geometry", "Algebra", "Statistics", "Trigonometry"],
-    answer: 1,
-    explanation: "Algebra uses symbols and variables to represent numbers and relationships."
-  },
-  {
-    question: "Which particle has a negative electrical charge?",
-    choices: ["Proton", "Neutron", "Electron", "Nucleus"],
-    answer: 2,
-    explanation: "Electrons have a negative electrical charge."
-  },
-  {
-    question: "What is the basic unit of life?",
-    choices: ["Atom", "Cell", "Tissue", "Organ"],
-    answer: 1,
-    explanation: "The cell is the basic structural and functional unit of life."
-  }
-];
 
 function createId() {
   return Date.now().toString(36) +
@@ -665,128 +641,7 @@ $("catalogSearch").addEventListener("input", event => {
 
 /* SYSTEM 002 document functions are implemented in documents.js. */
 
-/* =========================================
-   SYSTEM 003 — QUIZZES
-========================================= */
-
-function startQuiz() {
-  quizIndex = 0;
-  quizScore = 0;
-  quizAnswered = false;
-
-  $("quizStart").classList.add("hidden");
-  $("quizResult").classList.add("hidden");
-  $("quizArea").classList.remove("hidden");
-
-  showQuestion();
-}
-
-function showQuestion() {
-  const question = sampleQuestions[quizIndex];
-
-  $("quizCounter").textContent =
-    `Question ${quizIndex + 1} of ${sampleQuestions.length}`;
-
-  $("quizScoreLive").textContent = `Score: ${quizScore}`;
-  $("quizQuestion").textContent = question.question;
-  $("quizFeedback").textContent = "";
-  $("nextQuestion").classList.add("hidden");
-
-  quizAnswered = false;
-
-  $("quizChoices").innerHTML = question.choices.map((choice, index) => `
-    <button class="quiz-choice" data-answer="${index}">
-      ${String.fromCharCode(65 + index)}. ${escapeHTML(choice)}
-    </button>
-  `).join("");
-
-  $("quizChoices").querySelectorAll("[data-answer]")
-    .forEach(button => {
-      button.addEventListener("click", () => {
-        selectAnswer(Number(button.dataset.answer));
-      });
-    });
-}
-
-function selectAnswer(answer) {
-  if (quizAnswered) return;
-
-  quizAnswered = true;
-
-  const question = sampleQuestions[quizIndex];
-  const correct = answer === question.answer;
-
-  if (correct) quizScore++;
-
-  $("quizChoices").querySelectorAll("button")
-    .forEach(button => {
-      button.disabled = true;
-
-      if (Number(button.dataset.answer) === question.answer) {
-        button.classList.add("selected");
-      }
-    });
-
-  $("quizFeedback").textContent =
-    (correct ? "Correct! " : "Not quite. ") +
-    question.explanation;
-
-  $("nextQuestion").textContent =
-    quizIndex === sampleQuestions.length - 1
-      ? "See results"
-      : "Next question";
-
-  $("nextQuestion").classList.remove("hidden");
-}
-
-$("startQuiz").addEventListener("click", startQuiz);
-
-$("nextQuestion").addEventListener("click", () => {
-  quizIndex++;
-
-  if (quizIndex < sampleQuestions.length) {
-    showQuestion();
-  } else {
-    finishQuiz();
-  }
-});
-
-function finishQuiz() {
-  const percentage = Math.round(
-    (quizScore / sampleQuestions.length) * 100
-  );
-
-  appData.quizAttempts.unshift({
-    id: createId(),
-    score: quizScore,
-    total: sampleQuestions.length,
-    percentage,
-    date: new Date().toISOString()
-  });
-
-  recordActivity(
-    `Completed a sample quiz with ${percentage}%.`
-  );
-
-  $("quizArea").classList.add("hidden");
-  $("quizResult").classList.remove("hidden");
-
-  $("quizFinalScore").textContent =
-    `${quizScore} / ${sampleQuestions.length} (${percentage}%)`;
-
-  $("quizFinalMessage").textContent =
-    percentage >= 80
-      ? "Great work! Keep building your understanding."
-      : "Keep practicing. Every attempt is a chance to improve.";
-
-  updateStatistics();
-  renderProgress();
-}
-
-$("retryQuiz").addEventListener("click", () => {
-  $("quizResult").classList.add("hidden");
-  $("quizStart").classList.remove("hidden");
-});
+/* SYSTEM 003 — Quizzes are implemented in quizzes.js. */
 
 /* =========================================
    MY NOTES
