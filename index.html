@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,133 +7,1080 @@
 <meta name="theme-color" content="#090b14">
 <meta name="description" content="PELDRA — Learn. Develop. Discover. Achieve.">
 <title>PELDRA — Learn. Develop. Discover. Achieve.</title>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
 <style>
-:root{--bg:#090b14;--surface:#101321;--surface2:#15192a;--surface3:#1c2135;--border:rgba(255,255,255,.075);--text:#f4f3fa;--muted:#9295aa;--blue:#648bff;--purple:#a47aff;--orange:#ff9c63;--green:#69d6ad;--sidebar:255px}
-*{box-sizing:border-box;margin:0;padding:0}body{min-height:100vh;background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;overflow-x:hidden}button,input,textarea{font:inherit}button{cursor:pointer;color:inherit}button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--purple);outline-offset:3px}
-.background-glow{position:fixed;inset:0;pointer-events:none;z-index:-1;overflow:hidden}.glow{position:absolute;width:420px;height:420px;border-radius:50%;filter:blur(120px);opacity:.12}.glow.one{background:var(--blue);top:-220px;left:20%}.glow.two{background:var(--purple);top:35%;right:-260px}.glow.three{background:var(--orange);bottom:-300px;left:25%;opacity:.07}
-.sidebar{width:var(--sidebar);height:100vh;position:fixed;left:0;top:0;padding:27px 17px;background:rgba(12,14,25,.94);border-right:1px solid var(--border);display:flex;flex-direction:column;z-index:20;backdrop-filter:blur(20px);transition:transform .3s ease}
-.brand{display:flex;align-items:center;gap:12px;padding:2px 10px 32px}.brand-symbol{width:39px;height:39px;border-radius:13px;display:grid;place-items:center;font-family:'Manrope',sans-serif;font-size:20px;font-weight:800;background:linear-gradient(140deg,var(--blue),var(--purple));box-shadow:0 5px 25px rgba(100,139,255,.25);flex-shrink:0}.brand-name{font-family:'Manrope',sans-serif;font-weight:800;font-size:21px;letter-spacing:2px}.brand-subtitle{font-size:9px;color:var(--muted);letter-spacing:1.4px;margin-top:3px}
-.nav-label{color:#696d83;font-size:10px;font-weight:700;letter-spacing:1.8px;padding:12px 12px 10px;text-transform:uppercase}.navigation{display:flex;flex-direction:column;gap:5px}.nav-item{width:100%;display:flex;align-items:center;gap:13px;padding:12px 13px;border:1px solid transparent;background:transparent;border-radius:12px;color:#a5a7b9;font-size:13px;font-weight:600;text-align:left;transition:.22s ease}.nav-item:hover{background:rgba(255,255,255,.045);color:white;transform:translateX(3px)}.nav-item.active{color:white;background:linear-gradient(110deg,rgba(100,139,255,.18),rgba(164,122,255,.10));border-color:rgba(135,139,255,.16)}.nav-icon{width:23px;text-align:center;font-size:17px}.sidebar-bottom{margin-top:auto}.sidebar-note{margin:15px 3px;padding:15px;border-radius:14px;background:linear-gradient(145deg,rgba(100,139,255,.12),rgba(164,122,255,.08));border:1px solid rgba(164,122,255,.13)}.sidebar-note-title{font-size:12px;font-weight:700;margin-bottom:6px}.sidebar-note p{font-size:11px;line-height:1.6;color:var(--muted)}
-.main{margin-left:var(--sidebar);min-height:100vh}.topbar{height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 42px;border-bottom:1px solid var(--border);background:rgba(9,11,20,.5);backdrop-filter:blur(16px);position:sticky;top:0;z-index:10}.breadcrumb{color:var(--muted);font-size:12px}.breadcrumb strong{color:white;font-weight:600}.topbar-right{display:flex;align-items:center;gap:13px}.status-pill{border:1px solid rgba(105,214,173,.2);background:rgba(105,214,173,.07);color:var(--green);border-radius:30px;padding:7px 12px;font-size:10px;font-weight:700;letter-spacing:.5px}.menu-button{display:none;border:1px solid var(--border);background:var(--surface);width:38px;height:38px;border-radius:11px;font-size:18px}.content{width:min(1250px,100%);margin:auto;padding:43px 42px 65px}.page{animation:pageIn .38s ease both}@keyframes pageIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}.eyebrow{font-size:10px;font-weight:800;letter-spacing:2.3px;color:var(--purple);text-transform:uppercase;margin-bottom:14px}h1,h2,h3{font-family:'Manrope',sans-serif}.page-title{font-size:clamp(28px,4vw,39px);line-height:1.2;font-weight:800;letter-spacing:-1.5px}.page-description{color:var(--muted);font-size:13px;line-height:1.8;margin-top:11px;max-width:680px}.gradient-text{background:linear-gradient(100deg,#80a4ff,#b48bff 55%,#ffad78);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero{position:relative;overflow:hidden;min-height:285px;padding:43px;border:1px solid rgba(155,151,255,.15);border-radius:23px;background:radial-gradient(ellipse at 88% 20%,rgba(164,122,255,.23),transparent 40%),radial-gradient(ellipse at 65% 100%,rgba(255,156,99,.10),transparent 45%),linear-gradient(115deg,#171d37,#151529 65%,#211b35);margin-bottom:32px}.hero:after{content:"P";position:absolute;right:55px;top:-60px;font-family:'Playfair Display',serif;font-size:310px;font-weight:700;color:rgba(255,255,255,.035);pointer-events:none}.hero-content{position:relative;z-index:1;max-width:600px}.hero .eyebrow{color:#b5a1ff}.hero h1{font-size:clamp(33px,5vw,51px);letter-spacing:-2.5px;line-height:1.12;margin-bottom:16px}.hero p{color:#b9bad0;font-size:13px;line-height:1.9;max-width:470px}.hero-actions{display:flex;flex-wrap:wrap;gap:11px;margin-top:26px}.primary-button,.secondary-button{border:none;border-radius:11px;padding:12px 18px;font-size:12px;font-weight:700;transition:.2s ease}.primary-button{color:white;background:linear-gradient(110deg,#638aff,#9476f4);box-shadow:0 7px 23px rgba(100,139,255,.22)}.primary-button:hover{transform:translateY(-2px)}.secondary-button{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.12);color:#e2e2ef}.secondary-button:hover{background:rgba(255,255,255,.1)}.section-heading{display:flex;align-items:center;justify-content:space-between;gap:15px;margin:35px 0 17px}.section-heading h2{font-size:17px}.section-heading span{color:var(--muted);font-size:11px}.foundation-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.foundation-card{position:relative;padding:21px;min-height:174px;background:linear-gradient(145deg,rgba(25,29,48,.95),rgba(16,19,33,.95));border:1px solid var(--border);border-radius:18px;transition:.25s ease;cursor:pointer}.foundation-card:hover{transform:translateY(-4px);border-color:rgba(150,143,255,.28);background:linear-gradient(145deg,#202640,#171a2d)}.card-icon{width:39px;height:39px;display:grid;place-items:center;border-radius:12px;margin-bottom:17px;font-size:17px}.icon-blue{background:rgba(100,139,255,.14);color:#8caaff}.icon-purple{background:rgba(164,122,255,.14);color:#b99bff}.icon-orange{background:rgba(255,156,99,.13);color:#ffb182}.card-arrow{position:absolute;top:20px;right:20px;color:#777b94}.foundation-card h3{font-size:13px;margin-bottom:7px}.foundation-card p{color:var(--muted);font-size:11px;line-height:1.7}.brand-strip{margin-top:29px;padding:21px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px;border-radius:16px;border:1px solid var(--border);background:rgba(255,255,255,.018)}.brand-strip strong{font-family:'Playfair Display',serif;font-size:18px}.brand-strip p{font-size:11px;color:var(--muted);margin-top:5px}.brand-strip-mark{font-size:10px;color:var(--orange);font-weight:800;letter-spacing:2px;white-space:nowrap}
-.module-header{margin-bottom:30px}.module-banner{border:1px solid var(--border);border-radius:20px;background:radial-gradient(ellipse at 95% 10%,rgba(164,122,255,.13),transparent 45%),linear-gradient(120deg,#151a2c,#111321);padding:29px;margin-bottom:24px}.module-banner p{max-width:700px;color:var(--muted);font-size:12px;line-height:1.8;margin-top:10px}.module-tag{display:inline-flex;border:1px solid rgba(164,122,255,.22);background:rgba(164,122,255,.08);color:#c0a7ff;border-radius:30px;padding:6px 11px;font-size:9px;font-weight:800;letter-spacing:1px;margin-bottom:15px}.empty-state{min-height:275px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:35px;border:1px dashed rgba(255,255,255,.13);border-radius:20px;background:rgba(255,255,255,.012)}.empty-symbol{width:59px;height:59px;display:grid;place-items:center;border-radius:18px;font-size:24px;margin-bottom:18px;color:#b49bff;background:linear-gradient(135deg,rgba(100,139,255,.15),rgba(164,122,255,.16))}.empty-state h2{font-size:17px;margin-bottom:9px}.empty-state p{max-width:450px;color:var(--muted);font-size:12px;line-height:1.8}
-.toolbar{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:22px 0 18px}.search-wrap{position:relative;flex:1;min-width:220px}.search-wrap span{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:#888da5}.search-input{width:100%;height:46px;background:#101321;border:1px solid var(--border);border-radius:12px;padding:0 14px 0 40px;color:white;font-size:12px}.search-input::placeholder{color:#73788f}.filter-select{height:46px;min-width:175px;background:#101321;border:1px solid var(--border);border-radius:12px;padding:0 13px;color:#ddd;font-size:11px}.catalog-meta{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:11px;margin:5px 2px 17px}.catalog-group{margin:25px 0 32px}.catalog-group-title{font-family:'Manrope',sans-serif;font-size:14px;font-weight:800;display:flex;align-items:center;gap:10px;margin-bottom:13px}.group-letter{width:27px;height:27px;border-radius:9px;background:rgba(164,122,255,.12);color:#c4adff;display:grid;place-items:center;font-size:10px}.catalog-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px}.catalog-card{min-height:94px;padding:15px;text-align:left;border:1px solid var(--border);border-radius:14px;background:linear-gradient(145deg,#15192a,#101321);transition:.2s}.catalog-card:hover{border-color:rgba(164,122,255,.38);transform:translateY(-2px);background:#1a1e32}.catalog-card strong{display:block;font-size:11px;line-height:1.5;margin-bottom:8px}.catalog-card small{font-size:9px;color:#9295aa}.catalog-card .card-open{float:right;color:#9e8cff;font-size:13px}.catalog-empty{padding:25px;border:1px dashed var(--border);border-radius:14px;color:var(--muted);font-size:12px;text-align:center}
-.path-row{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin:0 0 20px;color:var(--muted);font-size:11px}.path-row button{border:0;background:none;color:#b9a3ff;font-size:11px}.detail-card{padding:27px;border:1px solid var(--border);border-radius:19px;background:linear-gradient(145deg,#171c31,#111421)}.detail-card h2{font-size:23px;margin-bottom:9px}.detail-card>p{color:var(--muted);font-size:12px;line-height:1.8;max-width:720px}.hierarchy-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}.hierarchy-step{padding:17px;border:1px solid var(--border);background:rgba(255,255,255,.018);border-radius:13px}.hierarchy-step span{display:block;color:#a995ff;font-size:9px;font-weight:800;letter-spacing:1.3px;margin-bottom:7px}.hierarchy-step strong{font-size:12px}.hierarchy-step p{font-size:10px;color:var(--muted);line-height:1.6;margin-top:6px}.status-note{margin-top:18px;padding:14px 16px;border:1px solid rgba(255,156,99,.16);background:rgba(255,156,99,.045);border-radius:12px;color:#c6b2a4;font-size:10px;line-height:1.7}
-.about-panel{padding:30px;border:1px solid var(--border);border-radius:19px;background:linear-gradient(145deg,#171c31,#111421);margin-top:25px}.about-panel h2{font-family:'Playfair Display',serif;font-size:25px;margin-bottom:12px}.about-panel p{color:#a8aabd;font-size:13px;line-height:2;max-width:750px}.about-motto{margin-top:22px;color:#b9a3ff;font-size:11px;font-weight:800;letter-spacing:1.5px}.footer{margin-top:55px;border-top:1px solid var(--border);padding-top:21px;display:flex;justify-content:space-between;gap:12px;color:#666b82;font-size:10px}
-.auth-screen{position:fixed;inset:0;z-index:1000;display:flex;justify-content:center;align-items:center;overflow-y:auto;padding:30px 16px;background:#090b14}.auth-screen.hidden{display:none}.auth-container{width:100%;max-width:430px;position:relative;z-index:2;animation:pageIn .5s ease both}.auth-brand{display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:27px;font-family:'Manrope',sans-serif;font-weight:800;font-size:23px;letter-spacing:3px}.auth-card{background:linear-gradient(145deg,#171b2c,#101321);border:1px solid rgba(164,122,255,.16);border-radius:23px;padding:34px;box-shadow:0 25px 90px rgba(0,0,0,.4)}.auth-heading{margin-bottom:28px}.auth-heading .eyebrow{font-size:9px;line-height:1.7}.auth-heading h1{font-size:32px;letter-spacing:-1.5px;margin-bottom:9px}.auth-heading p{color:var(--muted);font-size:12px;line-height:1.7}.auth-field{margin-bottom:19px}.auth-field label{display:block;font-size:11px;font-weight:700;margin-bottom:9px;color:#d8d7e5}.auth-field input{width:100%;height:48px;background:#0c0f1c;border:1px solid rgba(255,255,255,.1);border-radius:11px;padding:0 14px;color:white;font-size:12px;outline:none;transition:.2s}.auth-field input:focus{border-color:var(--purple);box-shadow:0 0 0 3px rgba(164,122,255,.1)}.auth-field input::placeholder{color:#62667c}.password-wrapper{position:relative}.password-wrapper input{padding-right:65px}.password-wrapper button{position:absolute;right:12px;top:50%;transform:translateY(-50%);border:none;background:transparent;color:#a997ff;font-size:10px;font-weight:700}.auth-options{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:3px 0 21px;font-size:10px;color:var(--muted)}.auth-options button,.auth-switch button{border:none;background:none;color:#b99bff;font-size:10px;font-weight:700}.auth-submit{width:100%;height:48px;border:none;border-radius:11px;background:linear-gradient(110deg,#638aff,#9875ed);color:white;font-weight:800;font-size:12px;display:flex;align-items:center;justify-content:center;gap:13px;box-shadow:0 8px 25px rgba(100,139,255,.2);transition:.2s}.auth-submit:hover{transform:translateY(-2px)}.auth-divider{display:flex;align-items:center;gap:12px;margin:23px 0;color:#74788d;font-size:9px}.auth-divider:before,.auth-divider:after{content:"";height:1px;background:var(--border);flex:1}.google-preview{width:100%;height:46px;border-radius:11px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.035);color:#e5e4ed;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:12px}.google-preview span{font-size:17px;font-weight:800;color:#8caaff}.auth-switch{text-align:center;margin-top:24px;color:var(--muted);font-size:11px}.auth-switch button{margin-left:4px}.auth-demo{margin-top:24px;padding:13px;background:rgba(100,139,255,.07);border:1px solid rgba(100,139,255,.12);border-radius:11px;text-align:center;color:#aeb5d2;font-size:10px;line-height:1.8}.auth-demo span{color:var(--orange);margin-right:4px}.auth-demo button{display:block;margin:7px auto 0;border:none;background:none;color:#b99bff;font-size:10px;font-weight:800}.auth-message{min-height:16px;text-align:center;margin-top:13px;font-size:10px;color:var(--orange);line-height:1.6}.auth-footer{text-align:center;margin-top:24px;font-size:9px;letter-spacing:2px;color:#777b91}.auth-glow{position:fixed;width:330px;height:330px;filter:blur(110px);border-radius:50%;opacity:.16;pointer-events:none}.auth-glow-blue{background:var(--blue);top:-170px;left:-100px}.auth-glow-purple{background:var(--purple);bottom:-170px;right:-100px}.hidden{display:none!important}
-#peldra-intro{position:fixed;inset:0;z-index:2000;display:flex;align-items:center;justify-content:center;text-align:center;background:#090b14;color:#f4f3fa;font-family:'DM Sans',sans-serif}.pi-content{width:100%;max-width:600px;padding:24px;animation:peldraIntro 7s ease both}.pi-logo{font-family:'Manrope',sans-serif;font-size:clamp(55px,12vw,90px);font-weight:800;letter-spacing:10px;color:#fff;margin-bottom:22px}.pi-meaning{max-width:440px;margin:0 auto 20px;color:#aeb0c5;font-size:12px;line-height:1.8}.pi-credit{color:#8589a0;font-size:11px;letter-spacing:1px}@keyframes peldraIntro{0%,10%{opacity:0;transform:translateY(8px)}20%,75%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(-5px)}}
-@media(max-width:900px){.catalog-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.foundation-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:760px){:root{--sidebar:0px}.sidebar{width:265px;transform:translateX(-100%);box-shadow:15px 0 50px rgba(0,0,0,.3)}.sidebar.open{transform:translateX(0)}.main{margin-left:0}.topbar{height:66px;padding:0 18px}.menu-button{display:block}.topbar-left{display:flex;align-items:center;gap:12px}.content{padding:26px 17px 40px}.hero{padding:29px 23px;min-height:300px}.hero:after{right:-20px;top:50px;font-size:210px}.brand-strip{align-items:flex-start;flex-direction:column}.status-pill{display:none}.footer{flex-direction:column}}@media(max-width:520px){.auth-card{padding:25px 21px}.auth-heading h1{font-size:29px}.pi-logo{letter-spacing:6px}.foundation-grid,.catalog-grid,.hierarchy-list{grid-template-columns:1fr}.filter-select{width:100%}.hero h1{font-size:36px}.catalog-meta{font-size:10px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+:root {
+  --bg:#090b14;
+  --surface:#101321;
+  --surface2:#15192a;
+  --surface3:#1c2135;
+  --border:rgba(255,255,255,.075);
+  --text:#f4f3fa;
+  --muted:#9295aa;
+  --blue:#648bff;
+  --purple:#a47aff;
+  --orange:#ff9c63;
+  --green:#69d6ad;
+  --sidebar:255px;
+}
+
+* {box-sizing:border-box;margin:0;padding:0}
+
+body {
+  min-height:100vh;
+  background:var(--bg);
+  color:var(--text);
+  font-family:'DM Sans',sans-serif;
+  overflow-x:hidden;
+}
+
+button,input {font:inherit}
+button {cursor:pointer;color:inherit}
+button:focus-visible,input:focus-visible {
+  outline:2px solid var(--purple);
+  outline-offset:3px;
+}
+
+.background-glow {
+  position:fixed;inset:0;pointer-events:none;
+  z-index:-1;overflow:hidden;
+}
+.glow {
+  position:absolute;width:420px;height:420px;
+  border-radius:50%;filter:blur(120px);opacity:.12;
+}
+.glow.one {background:var(--blue);top:-220px;left:20%}
+.glow.two {background:var(--purple);top:35%;right:-260px}
+.glow.three {
+  background:var(--orange);bottom:-300px;left:25%;opacity:.07;
+}
+
+/* MAIN WEBSITE */
+
+.sidebar {
+  width:var(--sidebar);height:100vh;position:fixed;
+  left:0;top:0;padding:27px 17px;
+  background:rgba(12,14,25,.91);
+  border-right:1px solid var(--border);
+  display:flex;flex-direction:column;z-index:20;
+  backdrop-filter:blur(20px);
+  transition:transform .3s ease;
+}
+
+.brand {
+  display:flex;align-items:center;gap:12px;
+  padding:2px 10px 32px;
+}
+.brand-symbol {
+  width:39px;height:39px;border-radius:13px;
+  display:grid;place-items:center;
+  font-family:'Manrope',sans-serif;font-size:20px;
+  font-weight:800;
+  background:linear-gradient(140deg,var(--blue),var(--purple));
+  box-shadow:0 5px 25px rgba(100,139,255,.25);
+  flex-shrink:0;
+}
+.brand-name {
+  font-family:'Manrope',sans-serif;font-weight:800;
+  font-size:21px;letter-spacing:2px;
+}
+.brand-subtitle {
+  font-size:9px;color:var(--muted);
+  letter-spacing:1.4px;margin-top:3px;
+}
+.nav-label {
+  color:#696d83;font-size:10px;font-weight:700;
+  letter-spacing:1.8px;padding:12px 12px 10px;
+  text-transform:uppercase;
+}
+.navigation {display:flex;flex-direction:column;gap:5px}
+.nav-item {
+  width:100%;display:flex;align-items:center;gap:13px;
+  padding:12px 13px;border:1px solid transparent;
+  background:transparent;border-radius:12px;
+  color:#a5a7b9;font-size:13px;font-weight:600;
+  text-align:left;transition:.22s ease;
+}
+.nav-item:hover {
+  background:rgba(255,255,255,.045);
+  color:white;transform:translateX(3px);
+}
+.nav-item.active {
+  color:white;
+  background:linear-gradient(110deg,rgba(100,139,255,.18),rgba(164,122,255,.10));
+  border-color:rgba(135,139,255,.16);
+}
+.nav-icon {width:23px;text-align:center;font-size:17px}
+.sidebar-bottom {margin-top:auto}
+.sidebar-note {
+  margin:15px 3px;padding:15px;border-radius:14px;
+  background:linear-gradient(145deg,rgba(100,139,255,.12),rgba(164,122,255,.08));
+  border:1px solid rgba(164,122,255,.13);
+}
+.sidebar-note-title {font-size:12px;font-weight:700;margin-bottom:6px}
+.sidebar-note p {font-size:11px;line-height:1.6;color:var(--muted)}
+
+.main {margin-left:var(--sidebar);min-height:100vh}
+.topbar {
+  height:76px;display:flex;align-items:center;
+  justify-content:space-between;padding:0 42px;
+  border-bottom:1px solid var(--border);
+  background:rgba(9,11,20,.5);
+  backdrop-filter:blur(16px);
+  position:sticky;top:0;z-index:10;
+}
+.breadcrumb {color:var(--muted);font-size:12px}
+.breadcrumb strong {color:white;font-weight:600}
+.topbar-right {display:flex;align-items:center;gap:13px}
+.status-pill {
+  border:1px solid rgba(105,214,173,.2);
+  background:rgba(105,214,173,.07);color:var(--green);
+  border-radius:30px;padding:7px 12px;
+  font-size:10px;font-weight:700;letter-spacing:.5px;
+}
+.menu-button {
+  display:none;border:1px solid var(--border);
+  background:var(--surface);width:38px;height:38px;
+  border-radius:11px;font-size:18px;
+}
+.content {width:min(1250px,100%);margin:auto;padding:43px 42px 65px}
+.page {animation:pageIn .38s ease both}
+@keyframes pageIn {
+  from {opacity:0;transform:translateY(12px)}
+  to {opacity:1;transform:translateY(0)}
+}
+.eyebrow {
+  font-size:10px;font-weight:800;letter-spacing:2.3px;
+  color:var(--purple);text-transform:uppercase;margin-bottom:14px;
+}
+h1,h2,h3 {font-family:'Manrope',sans-serif}
+.page-title {
+  font-size:clamp(28px,4vw,39px);
+  line-height:1.2;font-weight:800;letter-spacing:-1.5px;
+}
+.page-description {
+  color:var(--muted);font-size:13px;line-height:1.8;
+  margin-top:11px;max-width:620px;
+}
+.gradient-text {
+  background:linear-gradient(100deg,#80a4ff,#b48bff 55%,#ffad78);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+
+/* OVERVIEW */
+
+.hero {
+  position:relative;overflow:hidden;min-height:285px;padding:43px;
+  border:1px solid rgba(155,151,255,.15);border-radius:23px;
+  background:
+    radial-gradient(ellipse at 88% 20%,rgba(164,122,255,.23),transparent 40%),
+    radial-gradient(ellipse at 65% 100%,rgba(255,156,99,.10),transparent 45%),
+    linear-gradient(115deg,#171d37,#151529 65%,#211b35);
+  margin-bottom:32px;
+}
+.hero::after {
+  content:"P";position:absolute;right:55px;top:-60px;
+  font-family:'Playfair Display',serif;font-size:310px;
+  font-weight:700;color:rgba(255,255,255,.035);
+  pointer-events:none;
+}
+.hero-content {position:relative;z-index:1;max-width:600px}
+.hero .eyebrow {color:#b5a1ff}
+.hero h1 {
+  font-size:clamp(33px,5vw,51px);letter-spacing:-2.5px;
+  line-height:1.12;margin-bottom:16px;
+}
+.hero p {color:#b9bad0;font-size:13px;line-height:1.9;max-width:440px}
+.hero-actions {display:flex;flex-wrap:wrap;gap:11px;margin-top:26px}
+.primary-button,.secondary-button {
+  border:none;border-radius:11px;padding:12px 18px;
+  font-size:12px;font-weight:700;transition:.2s ease;
+}
+.primary-button {
+  color:white;background:linear-gradient(110deg,#638aff,#9476f4);
+  box-shadow:0 7px 23px rgba(100,139,255,.22);
+}
+.primary-button:hover {transform:translateY(-2px)}
+.secondary-button {
+  background:rgba(255,255,255,.055);
+  border:1px solid rgba(255,255,255,.12);color:#e2e2ef;
+}
+.secondary-button:hover {background:rgba(255,255,255,.1)}
+.section-heading {
+  display:flex;align-items:center;justify-content:space-between;
+  gap:15px;margin:35px 0 17px;
+}
+.section-heading h2 {font-size:17px}
+.section-heading span {color:var(--muted);font-size:11px}
+.foundation-grid {
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;
+}
+.foundation-card {
+  position:relative;padding:21px;min-height:174px;
+  background:linear-gradient(145deg,rgba(25,29,48,.95),rgba(16,19,33,.95));
+  border:1px solid var(--border);border-radius:18px;
+  transition:.25s ease;cursor:pointer;
+}
+.foundation-card:hover {
+  transform:translateY(-4px);
+  border-color:rgba(150,143,255,.28);
+  background:linear-gradient(145deg,#202640,#171a2d);
+}
+.card-icon {
+  width:39px;height:39px;display:grid;place-items:center;
+  border-radius:12px;margin-bottom:17px;font-size:17px;
+}
+.icon-blue {background:rgba(100,139,255,.14);color:#8caaff}
+.icon-purple {background:rgba(164,122,255,.14);color:#b99bff}
+.icon-orange {background:rgba(255,156,99,.13);color:#ffb182}
+.card-arrow {position:absolute;top:20px;right:20px;color:#777b94}
+.foundation-card h3 {font-size:13px;margin-bottom:7px}
+.foundation-card p {color:var(--muted);font-size:11px;line-height:1.7}
+.brand-strip {
+  margin-top:29px;padding:21px 24px;display:flex;
+  align-items:center;justify-content:space-between;gap:20px;
+  border-radius:16px;border:1px solid var(--border);
+  background:rgba(255,255,255,.018);
+}
+.brand-strip strong {font-family:'Playfair Display',serif;font-size:18px}
+.brand-strip p {font-size:11px;color:var(--muted);margin-top:5px}
+.brand-strip-mark {
+  font-size:10px;color:var(--orange);font-weight:800;
+  letter-spacing:2px;white-space:nowrap;
+}
+
+/* MODULES */
+
+.module-header {margin-bottom:30px}
+.module-banner {
+  border:1px solid var(--border);border-radius:20px;
+  background:
+    radial-gradient(ellipse at 95% 10%,rgba(164,122,255,.13),transparent 45%),
+    linear-gradient(120deg,#151a2c,#111321);
+  padding:29px;margin-bottom:24px;
+}
+.module-banner p {
+  max-width:650px;color:var(--muted);font-size:12px;
+  line-height:1.8;margin-top:10px;
+}
+.module-tag {
+  display:inline-flex;border:1px solid rgba(164,122,255,.22);
+  background:rgba(164,122,255,.08);color:#c0a7ff;
+  border-radius:30px;padding:6px 11px;font-size:9px;
+  font-weight:800;letter-spacing:1px;margin-bottom:15px;
+}
+.empty-state {
+  min-height:275px;display:flex;flex-direction:column;
+  justify-content:center;align-items:center;text-align:center;
+  padding:35px;border:1px dashed rgba(255,255,255,.13);
+  border-radius:20px;background:rgba(255,255,255,.012);
+}
+.empty-symbol {
+  width:59px;height:59px;display:grid;place-items:center;
+  border-radius:18px;font-size:24px;margin-bottom:18px;
+  color:#b49bff;
+  background:linear-gradient(135deg,rgba(100,139,255,.15),rgba(164,122,255,.16));
+}
+.empty-state h2 {font-size:17px;margin-bottom:9px}
+.empty-state p {max-width:410px;color:var(--muted);font-size:12px;line-height:1.8}
+.about-panel {
+  padding:30px;border:1px solid var(--border);
+  border-radius:19px;background:linear-gradient(145deg,#171c31,#111421);
+  margin-top:25px;
+}
+.about-panel h2 {
+  font-family:'Playfair Display',serif;font-size:25px;margin-bottom:12px;
+}
+.about-panel p {color:#a8aabd;font-size:13px;line-height:2;max-width:750px}
+.about-motto {
+  margin-top:22px;color:#b9a3ff;font-size:11px;
+  font-weight:800;letter-spacing:1.5px;
+}
+.footer {
+  margin-top:55px;border-top:1px solid var(--border);
+  padding-top:21px;display:flex;justify-content:space-between;
+  gap:12px;color:#666b82;font-size:10px;
+}
+
+/* AUTHENTICATION */
+
+.auth-screen {
+  position:fixed;inset:0;z-index:1000;
+  display:flex;justify-content:center;align-items:center;
+  overflow-y:auto;padding:30px 16px;background:#090b14;
+}
+.auth-screen.hidden {display:none}
+.auth-container {
+  width:100%;max-width:430px;position:relative;
+  z-index:2;animation:pageIn .5s ease both;
+}
+.auth-brand {
+  display:flex;align-items:center;justify-content:center;
+  gap:12px;margin-bottom:27px;font-family:'Manrope',sans-serif;
+  font-weight:800;font-size:23px;letter-spacing:3px;
+}
+.auth-card {
+  background:linear-gradient(145deg,#171b2c,#101321);
+  border:1px solid rgba(164,122,255,.16);
+  border-radius:23px;padding:34px;
+  box-shadow:0 25px 90px rgba(0,0,0,.4);
+}
+.auth-heading {margin-bottom:28px}
+.auth-heading .eyebrow {font-size:9px;line-height:1.7}
+.auth-heading h1 {font-size:32px;letter-spacing:-1.5px;margin-bottom:9px}
+.auth-heading p {color:var(--muted);font-size:12px;line-height:1.7}
+.auth-field {margin-bottom:19px}
+.auth-field label {
+  display:block;font-size:11px;font-weight:700;
+  margin-bottom:9px;color:#d8d7e5;
+}
+.auth-field input {
+  width:100%;height:48px;background:#0c0f1c;
+  border:1px solid rgba(255,255,255,.1);
+  border-radius:11px;padding:0 14px;color:white;
+  font-size:12px;outline:none;transition:.2s;
+}
+.auth-field input:focus {
+  border-color:var(--purple);
+  box-shadow:0 0 0 3px rgba(164,122,255,.1);
+}
+.auth-field input::placeholder {color:#62667c}
+.password-wrapper {position:relative}
+.password-wrapper input {padding-right:65px}
+.password-wrapper button {
+  position:absolute;right:12px;top:50%;
+  transform:translateY(-50%);border:none;
+  background:transparent;color:#a997ff;
+  font-size:10px;font-weight:700;
+}
+.auth-options {
+  display:flex;justify-content:space-between;align-items:center;
+  gap:10px;margin:3px 0 21px;font-size:10px;color:var(--muted);
+}
+.auth-options button,.auth-switch button {
+  border:none;background:none;color:#b99bff;
+  font-size:10px;font-weight:700;
+}
+.auth-submit {
+  width:100%;height:48px;border:none;border-radius:11px;
+  background:linear-gradient(110deg,#638aff,#9875ed);
+  color:white;font-weight:800;font-size:12px;
+  display:flex;align-items:center;justify-content:center;
+  gap:13px;box-shadow:0 8px 25px rgba(100,139,255,.2);
+  transition:.2s;
+}
+.auth-submit:hover {transform:translateY(-2px)}
+.auth-divider {
+  display:flex;align-items:center;gap:12px;
+  margin:23px 0;color:#74788d;font-size:9px;
+}
+.auth-divider::before,.auth-divider::after {
+  content:"";height:1px;background:var(--border);flex:1;
+}
+.google-preview {
+  width:100%;height:46px;border-radius:11px;
+  border:1px solid rgba(255,255,255,.1);
+  background:rgba(255,255,255,.035);color:#e5e4ed;
+  font-size:11px;font-weight:700;display:flex;
+  align-items:center;justify-content:center;gap:12px;
+}
+.google-preview span {font-size:17px;font-weight:800;color:#8caaff}
+.auth-switch {text-align:center;margin-top:24px;color:var(--muted);font-size:11px}
+.auth-switch button {margin-left:4px}
+.auth-demo {
+  margin-top:24px;padding:13px;background:rgba(100,139,255,.07);
+  border:1px solid rgba(100,139,255,.12);
+  border-radius:11px;text-align:center;color:#aeb5d2;
+  font-size:10px;line-height:1.8;
+}
+.auth-demo span {color:var(--orange);margin-right:4px}
+.auth-demo button {
+  display:block;margin:7px auto 0;border:none;
+  background:none;color:#b99bff;font-size:10px;font-weight:800;
+}
+.auth-message {
+  min-height:16px;text-align:center;margin-top:13px;
+  font-size:10px;color:var(--orange);line-height:1.6;
+}
+.auth-footer {
+  text-align:center;margin-top:24px;
+  font-size:9px;letter-spacing:2px;color:#777b91;
+}
+.auth-glow {
+  position:fixed;width:330px;height:330px;
+  filter:blur(110px);border-radius:50%;
+  opacity:.16;pointer-events:none;
+}
+.auth-glow-blue {background:var(--blue);top:-170px;left:-100px}
+.auth-glow-purple {background:var(--purple);bottom:-170px;right:-100px}
+.hidden {display:none!important}
+
+/* SIMPLE 7-SECOND INTRO */
+
+#peldra-intro {
+  position:fixed;
+  inset:0;
+  z-index:2000;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  background:#090b14;
+  color:#f4f3fa;
+  font-family:'DM Sans',sans-serif;
+}
+
+.pi-content {
+  width:100%;
+  max-width:600px;
+  padding:24px;
+  animation:peldraIntro 7s ease both;
+}
+
+.pi-logo {
+  font-family:'Manrope',sans-serif;
+  font-size:clamp(55px,12vw,90px);
+  font-weight:800;
+  letter-spacing:10px;
+  color:#fff;
+  margin-bottom:22px;
+}
+
+.pi-meaning {
+  max-width:440px;
+  margin:0 auto 20px;
+  color:#aeb0c5;
+  font-size:12px;
+  line-height:1.8;
+}
+
+.pi-credit {
+  color:#8589a0;
+  font-size:11px;
+  letter-spacing:1px;
+}
+
+@keyframes peldraIntro {
+  0%,10% {
+    opacity:0;
+    transform:translateY(8px);
+  }
+  20%,75% {
+    opacity:1;
+    transform:translateY(0);
+  }
+  100% {
+    opacity:0;
+    transform:translateY(-5px);
+  }
+}
+
+@media(max-width:760px) {
+  :root {--sidebar:0px}
+  .sidebar {
+    width:265px;transform:translateX(-100%);
+    box-shadow:15px 0 50px rgba(0,0,0,.3);
+  }
+  .sidebar.open {transform:translateX(0)}
+  .main {margin-left:0}
+  .topbar {height:66px;padding:0 18px}
+  .menu-button {display:block}
+  .topbar-left {display:flex;align-items:center;gap:12px}
+  .content {padding:26px 17px 40px}
+  .hero {padding:29px 23px;min-height:300px}
+  .hero::after {right:-20px;top:50px;font-size:210px}
+  .foundation-grid {grid-template-columns:1fr}
+  .brand-strip {align-items:flex-start;flex-direction:column}
+  .status-pill {display:none}
+  .footer {flex-direction:column}
+}
+@media(max-width:480px) {
+  .auth-card {padding:25px 21px}
+  .auth-heading h1 {font-size:29px}
+  .pi-logo {letter-spacing:6px}
+}
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    animation-duration:.01ms!important;
+    transition-duration:.01ms!important;
+    scroll-behavior:auto!important;
+  }
+}
 </style>
 </head>
+
 <body>
-<div class="background-glow"><div class="glow one"></div><div class="glow two"></div><div class="glow three"></div></div>
+
+<div class="background-glow">
+  <div class="glow one"></div>
+  <div class="glow two"></div>
+  <div class="glow three"></div>
+</div>
+
+<!-- MAIN WEBSITE -->
+
 <aside class="sidebar" id="sidebar">
-  <div class="brand"><div class="brand-symbol">P</div><div><div class="brand-name">PELDRA</div><div class="brand-subtitle">LEARNING PLATFORM</div></div></div>
+  <div class="brand">
+    <div class="brand-symbol">P</div>
+    <div>
+      <div class="brand-name">PELDRA</div>
+      <div class="brand-subtitle">LEARNING PLATFORM</div>
+    </div>
+  </div>
+
   <div class="nav-label">Workspace</div>
+
   <nav class="navigation" aria-label="Main navigation">
-    <button class="nav-item active" data-page="overview"><span class="nav-icon">⌂</span> Overview</button>
-    <button class="nav-item" data-page="learning"><span class="nav-icon">◈</span> Learning Center</button>
-    <button class="nav-item" data-page="reviewers"><span class="nav-icon">▤</span> Reviewers</button>
-    <button class="nav-item" data-page="quizzes"><span class="nav-icon">✳</span> Quizzes</button>
+    <button class="nav-item active" data-page="overview">
+      <span class="nav-icon">⌂</span> Overview
+    </button>
+    <button class="nav-item" data-page="learning">
+      <span class="nav-icon">◈</span> Learning Center
+    </button>
+    <button class="nav-item" data-page="reviewers">
+      <span class="nav-icon">▤</span> Reviewers
+    </button>
+    <button class="nav-item" data-page="quizzes">
+      <span class="nav-icon">✳</span> Quizzes
+    </button>
+
     <div class="nav-label">Personal</div>
-    <button class="nav-item" data-page="progress"><span class="nav-icon">◷</span> My Progress</button>
-    <button class="nav-item" data-page="notes"><span class="nav-icon">✎</span> My Notes</button>
+    <button class="nav-item" data-page="progress">
+      <span class="nav-icon">◷</span> My Progress
+    </button>
+    <button class="nav-item" data-page="notes">
+      <span class="nav-icon">✎</span> My Notes
+    </button>
+
     <div class="nav-label">Information</div>
-    <button class="nav-item" data-page="about"><span class="nav-icon">ⓘ</span> About PELDRA</button>
+    <button class="nav-item" data-page="about">
+      <span class="nav-icon">ⓘ</span> About PELDRA
+    </button>
   </nav>
-  <div class="sidebar-bottom"><div class="sidebar-note"><div class="sidebar-note-title">A space to grow.</div><p>Learning is more than remembering. It's about understanding, developing, and discovering.</p></div></div>
+
+  <div class="sidebar-bottom">
+    <div class="sidebar-note">
+      <div class="sidebar-note-title">A space to grow.</div>
+      <p>Learning is more than remembering. It's about understanding, developing, and discovering.</p>
+    </div>
+  </div>
 </aside>
+
 <main class="main">
-  <header class="topbar"><div class="topbar-left"><button class="menu-button" id="menuButton" aria-label="Open navigation">☰</button><div class="breadcrumb" id="breadcrumb">Workspace / <strong>Overview</strong></div></div><div class="topbar-right"><div class="status-pill">● FOUNDATION</div><button class="secondary-button" id="logoutButton" style="display:none" onclick="logout()">Log out</button></div></header>
+  <header class="topbar">
+    <div class="topbar-left">
+      <button class="menu-button" id="menuButton" aria-label="Open navigation">☰</button>
+      <div class="breadcrumb" id="breadcrumb">
+        Workspace / <strong>Overview</strong>
+      </div>
+    </div>
+
+    <div class="topbar-right">
+      <div class="status-pill">● FOUNDATION</div>
+      <button class="secondary-button" id="logoutButton" style="display:none" onclick="logout()">Log out</button>
+    </div>
+  </header>
+
   <div class="content" id="pageContent"></div>
 </main>
 
+<!-- AUTHENTICATION PREVIEW -->
+
 <div class="auth-screen" id="authScreen">
-  <div class="auth-glow auth-glow-blue"></div><div class="auth-glow auth-glow-purple"></div>
+  <div class="auth-glow auth-glow-blue"></div>
+  <div class="auth-glow auth-glow-purple"></div>
+
   <div class="auth-container">
-    <div class="auth-brand"><div class="brand-symbol">P</div><span>PELDRA</span></div>
+    <div class="auth-brand">
+      <div class="brand-symbol">P</div>
+      <span>PELDRA</span>
+    </div>
+
     <div class="auth-card">
-      <div class="auth-heading"><div class="eyebrow">YOUR LEARNING JOURNEY STARTS HERE</div><h1 id="authTitle">Welcome <span class="gradient-text">back.</span></h1><p id="authDescription">Sign in to enter your learning space.</p></div>
+      <div class="auth-heading">
+        <div class="eyebrow">YOUR LEARNING JOURNEY STARTS HERE</div>
+        <h1 id="authTitle">Welcome <span class="gradient-text">back.</span></h1>
+        <p id="authDescription">Sign in to enter your learning space.</p>
+      </div>
+
       <form id="authForm">
-        <div id="nameField" class="auth-field hidden"><label for="authName">Full name</label><input id="authName" type="text" placeholder="Your full name" autocomplete="off"></div>
-        <div class="auth-field"><label for="authEmail">Email address</label><input id="authEmail" type="email" placeholder="you@example.com" autocomplete="off" required></div>
-        <div class="auth-field" id="passwordField"><label for="authPassword">Password</label><div class="password-wrapper"><input id="authPassword" type="password" placeholder="Enter your password" autocomplete="off" required><button type="button" id="togglePassword">Show</button></div></div>
-        <div class="auth-options" id="authOptions"><span>Preview authentication</span><button type="button" onclick="showAuthPage('forgot')">Forgot password?</button></div>
-        <button type="submit" class="auth-submit" id="authSubmit">Sign In <span>→</span></button>
+        <div id="nameField" class="auth-field hidden">
+          <label for="authName">Full name</label>
+          <input id="authName" type="text" placeholder="Your full name" autocomplete="off">
+        </div>
+
+        <div class="auth-field">
+          <label for="authEmail">Email address</label>
+          <input id="authEmail" type="email" placeholder="you@example.com" autocomplete="off" required>
+        </div>
+
+        <div class="auth-field" id="passwordField">
+          <label for="authPassword">Password</label>
+          <div class="password-wrapper">
+            <input id="authPassword" type="password" placeholder="Enter your password" autocomplete="off" required>
+            <button type="button" id="togglePassword">Show</button>
+          </div>
+        </div>
+
+        <div class="auth-options" id="authOptions">
+          <span>Preview authentication</span>
+          <button type="button" onclick="showAuthPage('forgot')">Forgot password?</button>
+        </div>
+
+        <button type="submit" class="auth-submit" id="authSubmit">
+          Sign In <span>→</span>
+        </button>
       </form>
+
       <div class="auth-divider" id="authDivider"><span>OR</span></div>
-      <button class="google-preview" id="googlePreview" type="button" onclick="previewNotice()"><span>G</span> Continue with Google</button>
-      <p class="auth-switch" id="authSwitch">Don't have an account? <button type="button" onclick="showAuthPage('register')">Create one</button></p>
-      <div class="auth-demo"><span>✦</span> Preview version — no real account required.<button type="button" onclick="enterPreview()">Explore PELDRA →</button></div>
+
+      <button class="google-preview" id="googlePreview" type="button" onclick="previewNotice()">
+        <span>G</span> Continue with Google
+      </button>
+
+      <p class="auth-switch" id="authSwitch">
+        Don't have an account?
+        <button type="button" onclick="showAuthPage('register')">Create one</button>
+      </p>
+
+      <div class="auth-demo">
+        <span>✦</span>
+        Preview version — no real account required.
+        <button type="button" onclick="enterPreview()">Explore PELDRA →</button>
+      </div>
+
       <p class="auth-message" id="authMessage" aria-live="polite"></p>
     </div>
+
     <p class="auth-footer">LEARN. DEVELOP. DISCOVER. ACHIEVE.</p>
   </div>
 </div>
-<div id="peldra-intro"><div class="pi-content"><div class="pi-logo">PELDRA</div><div class="pi-meaning">Platform for Education, Learning,<br>Development, Research &amp; Achievement</div><div class="pi-credit">Created by: Seyren</div></div></div>
+
+<!-- SIMPLE PELDRA INTRO -->
+
+<div id="peldra-intro">
+  <div class="pi-content">
+    <div class="pi-logo">PELDRA</div>
+
+    <div class="pi-meaning">
+      Platform for Education, Learning,
+      Development, Research &amp; Achievement
+    </div>
+
+    <div class="pi-credit">Created by: Seyren</div>
+  </div>
+</div>
 
 <script>
 "use strict";
-const pageContent=document.getElementById("pageContent");
-const breadcrumb=document.getElementById("breadcrumb");
-const sidebar=document.getElementById("sidebar");
-const pageNames={overview:"Overview",learning:"Learning Center",reviewers:"Reviewers",quizzes:"Quizzes",progress:"My Progress",notes:"My Notes",about:"About PELDRA"};
 
-/* PELDRA 001: candidate Core Subject inventory.
-   This is a working classification inventory, not a claim that every
-   category has been finally validated or that lower levels are complete. */
-const coreSubjectGroups=[
-{letter:"A",name:"Natural and Formal Sciences",items:["Mathematics","Statistics and Data Science","Logic and Formal Systems","Physics","Chemistry","Astronomy and Space Sciences","Biological Sciences","Earth Sciences","Environmental Sciences","Ocean and Marine Sciences","Atmospheric and Climate Sciences","Ecology and Conservation Sciences"]},
-{letter:"B",name:"Computing, Engineering and Technology",items:["Computer Science","Information Technology","Information Systems","Artificial Intelligence and Machine Learning","Software Engineering","Cybersecurity and Digital Security","Electrical and Electronic Engineering","Mechanical Engineering","Civil Engineering","Chemical Engineering","Aerospace Engineering","Biomedical Engineering","Robotics and Automation","Materials Science and Engineering","Manufacturing and Industrial Engineering","Mining and Geological Engineering","Energy Engineering","Telecommunications and Network Engineering"]},
-{letter:"C",name:"Life, Agriculture and Food Sciences",items:["Agriculture and Crop Sciences","Animal Sciences","Veterinary Sciences","Forestry and Forest Sciences","Fisheries and Aquaculture","Food Science and Technology","Nutrition Sciences","Plant Sciences","Biotechnology and Genetic Sciences"]},
-{letter:"D",name:"Health and Human Sciences",items:["Medicine and Clinical Sciences","Nursing Sciences","Pharmacy and Pharmaceutical Sciences","Dentistry and Oral Health","Public Health","Allied Health Sciences","Rehabilitation and Physical Therapy Sciences","Psychology and Behavioral Sciences","Neuroscience","Human Biology and Anatomy","Social Care and Welfare"]},
-{letter:"E",name:"Social Sciences and Society",items:["Sociology","Anthropology","Economics","Political Science","International Relations","Geography and Spatial Sciences","Archaeology","History","Law and Legal Studies","Criminology and Criminal Justice Studies","Peace and Conflict Studies","Human Rights Studies","Public Administration and Governance","Demography and Population Studies","Cultural Studies"]},
-{letter:"F",name:"Humanities, Languages and Philosophy",items:["Philosophy","Religious Studies and Theology","Ethics and Moral Philosophy","Linguistics","Literature and Literary Studies","Translation and Interpretation Studies","Classical and Ancient Studies","Mythology and Folklore Studies","Heritage and Museum Studies"]},
-{letter:"G",name:"Arts, Media and Creative Industries",items:["Fine Arts","Music","Performing Arts","Theatre and Drama","Dance Studies","Film and Cinema Studies","Photography","Animation and Digital Arts","Graphic and Communication Design","Fashion and Textile Design","Interior Design","Industrial and Product Design","Architecture","Journalism","Media and Communication Studies","Broadcasting and Digital Media"]},
-{letter:"H",name:"Business, Commerce and Management",items:["Business Administration","Management Sciences","Accounting","Finance and Banking","Marketing","Entrepreneurship","Human Resource Management","Supply Chain Management","International Business","Insurance and Risk Management","Real Estate Studies","Commerce and Trade","Project Management","Hospitality Management"]},
-{letter:"I",name:"Education and Knowledge Development",items:["Education Sciences","Teaching and Pedagogy","Curriculum and Instruction","Educational Psychology","Educational Technology","Special and Inclusive Education","Adult and Continuing Education","Learning Sciences","Library and Information Science","Archival and Records Management"]},
-{letter:"J",name:"Construction, Infrastructure and Built Environment",items:["Construction Sciences","Building Technology","Urban and Regional Planning","Landscape Architecture","Surveying and Geomatics","Infrastructure Engineering","Housing and Community Development","Facilities Management"]},
-{letter:"K",name:"Transportation and Logistics",items:["Aviation and Aeronautical Studies","Maritime and Nautical Studies","Naval Architecture","Automotive Sciences","Railway and Rail Transportation","Transportation Engineering","Logistics and Distribution","Port and Shipping Management","Traffic and Mobility Studies"]},
-{letter:"L",name:"Services, Professional and Technical Fields",items:["Tourism and Travel Studies","Culinary Arts","Personal Services","Public Safety and Emergency Management","Occupational Safety and Health","Environmental Management","Disaster Risk Reduction and Management","Vocational and Technical Education","Skilled Trades and Craftsmanship","Property and Asset Management","Event Management","Sports Sciences","Physical Education","Recreation and Leisure Studies"]},
-{letter:"M",name:"Specialized and Interdisciplinary Fields",items:["Military and Strategic Studies","Security Studies","Intelligence and Strategic Analysis","Forensic Sciences","Space Exploration and Space Technology","Computational Sciences","Systems Science","Complexity Science","Cognitive Science","Human Factors and Ergonomics","Sustainability Studies","Development Studies","Science and Technology Studies","Futures Studies","Interdisciplinary Research"]}
-];
-const totalCoreSubjects=coreSubjectGroups.reduce((n,g)=>n+g.items.length,0);
-let selectedCoreSubject=null;
-let learningSearch="";
-let learningFilter="all";
+/* ==========================================
+   PELDRA FOUNDATION
+========================================== */
 
-function footer(){return `<footer class="footer"><span>© 2026 PELDRA. All rights reserved.</span><span>Platform for Education, Learning, Development, Research &amp; Achievement.</span></footer>`}
-function overviewPage(){return `<section class="page"><div class="hero"><div class="hero-content"><div class="eyebrow">WELCOME TO PELDRA</div><h1>Education without<br><span class="gradient-text">boundaries.</span></h1><p>A learning environment designed to help people understand more, develop their abilities, discover new ideas, and achieve their goals.</p><div class="hero-actions"><button class="primary-button" onclick="navigate('learning')">Explore Learning Center →</button><button class="secondary-button" onclick="navigate('about')">Discover PELDRA</button></div></div></div><div class="section-heading"><h2>Your learning environment</h2><span>Platform overview</span></div><div class="foundation-grid"><article class="foundation-card" onclick="navigate('learning')"><div class="card-icon icon-blue">◈</div><span class="card-arrow">↗</span><h3>Learning Center</h3><p>Explore the PELDRA 001 knowledge hierarchy and its growing subject catalog.</p></article><article class="foundation-card" onclick="navigate('reviewers')"><div class="card-icon icon-purple">▤</div><span class="card-arrow">↗</span><h3>Reviewers</h3><p>A workspace for organizing, creating, and managing study reviewers.</p></article><article class="foundation-card" onclick="navigate('quizzes')"><div class="card-icon icon-orange">✳</div><span class="card-arrow">↗</span><h3>Quizzes</h3><p>A dedicated assessment area for checking knowledge and understanding.</p></article></div><div class="brand-strip"><div><strong>Learn. Develop. Discover. Achieve.</strong><p>Every step forward begins with understanding.</p></div><div class="brand-strip-mark">THE PELDRA VISION</div></div>${footer()}</section>`}
-function learningPage(){selectedCoreSubject=null;return `<section class="page"><div class="module-header"><div class="eyebrow">MODULE 001</div><h1 class="page-title">Learning <span class="gradient-text">Center.</span></h1><p class="page-description">Explore knowledge through a consistent five-level structure. Start with a Core Subject and move through its Subjects, Core Topics, Topics, and individual Lessons.</p></div><div class="module-banner"><div class="module-tag">PELDRA 001 · KNOWLEDGE CATALOG</div><h2>One connected structure for learning.</h2><p><strong>Core Subject → Subject → Core Topics → Topic → Lesson.</strong> Each level has a distinct purpose. The current inventory is a working classification starting point; lower-level content will be added only after research and classification.</p></div><div class="toolbar"><div class="search-wrap"><span>⌕</span><input class="search-input" id="catalogSearch" type="search" placeholder="Search Core Subjects..." value="${escapeHtml(learningSearch)}" oninput="updateCatalogSearch(this.value)"></div><select class="filter-select" id="catalogFilter" onchange="updateCatalogFilter(this.value)"><option value="all">All categories</option>${coreSubjectGroups.map(g=>`<option value="${g.letter}" ${learningFilter===g.letter?"selected":""}>${g.name}</option>`).join("")}</select></div><div class="catalog-meta"><span id="catalogCount">${totalCoreSubjects} candidate Core Subjects · ${coreSubjectGroups.length} broad groups</span><span>Working inventory · classification audit pending</span></div><div id="catalogResults">${catalogMarkup()}</div><div class="status-note">Catalog status: these are candidate top-level fields from the working inventory. Some may be reclassified as Subjects or interdisciplinary fields during the taxonomy audit. No unresearched Subjects, Topics, or Lessons are presented as completed content.</div>${footer()}</section>`}
-function catalogMarkup(){const q=learningSearch.trim().toLowerCase();let groups=coreSubjectGroups.filter(g=>learningFilter==="all"||g.letter===learningFilter);groups=groups.map(g=>({...g,items:g.items.filter(x=>!q||x.toLowerCase().includes(q)||g.name.toLowerCase().includes(q))})).filter(g=>g.items.length);if(!groups.length)return `<div class="catalog-empty">No matching Core Subjects. Try another search.</div>`;return groups.map(g=>`<section class="catalog-group"><div class="catalog-group-title"><span class="group-letter">${g.letter}</span>${g.name}</div><div class="catalog-grid">${g.items.map(item=>`<button class="catalog-card" onclick="openCoreSubject('${escapeAttr(item)}')"><span class="card-open">↗</span><strong>${escapeHtml(item)}</strong><small>Candidate Core Subject · View structure</small></button>`).join("")}</div></section>`).join("")}
-function updateCatalogSearch(value){learningSearch=value;const el=document.getElementById("catalogResults");if(el)el.innerHTML=catalogMarkup();const count=document.getElementById("catalogCount");if(count){const n=coreSubjectGroups.reduce((sum,g)=>sum+g.items.filter(x=>(learningFilter==="all"||g.letter===learningFilter)&&(!value.trim()||x.toLowerCase().includes(value.trim().toLowerCase())||g.name.toLowerCase().includes(value.trim().toLowerCase()))).length,0);count.textContent=`${n} matching candidate Core Subjects · ${coreSubjectGroups.length} broad groups`;}}
-function updateCatalogFilter(value){learningFilter=value;const el=document.getElementById("catalogResults");if(el)el.innerHTML=catalogMarkup();const count=document.getElementById("catalogCount");if(count){const n=coreSubjectGroups.filter(g=>value==="all"||g.letter===value).reduce((s,g)=>s+g.items.filter(x=>!learningSearch.trim()||x.toLowerCase().includes(learningSearch.trim().toLowerCase())||g.name.toLowerCase().includes(learningSearch.trim().toLowerCase())).length,0);count.textContent=`${n} matching candidate Core Subjects · ${coreSubjectGroups.length} broad groups`;}}
-function openCoreSubject(name){selectedCoreSubject=name;pageContent.innerHTML=`<section class="page"><div class="module-header"><div class="eyebrow">MODULE 001 · CORE SUBJECT</div><h1 class="page-title">Knowledge <span class="gradient-text">Structure.</span></h1><p class="page-description">The selected entry and its place in the PELDRA 001 hierarchy.</p></div><div class="path-row"><button onclick="navigate('learning')">Learning Center</button><span>/</span><span>${escapeHtml(name)}</span></div><div class="detail-card"><div class="module-tag">LEVEL 1 · CANDIDATE ENTRY</div><h2>${escapeHtml(name)}</h2><p>This is currently listed as a candidate Core Subject in the working inventory. Its exact classification and boundaries still need to be checked against recognized academic and subject-classification frameworks.</p><div class="hierarchy-list"><div class="hierarchy-step"><span>LEVEL 1</span><strong>Core Subject</strong><p>${escapeHtml(name)}</p></div><div class="hierarchy-step"><span>LEVEL 2</span><strong>Subjects</strong><p>To be researched, classified, and added under this Core Subject.</p></div><div class="hierarchy-step"><span>LEVEL 3</span><strong>Core Topics</strong><p>To be mapped under each validated Subject.</p></div><div class="hierarchy-step"><span>LEVEL 4</span><strong>Topics</strong><p>To be organized under each Core Topic.</p></div><div class="hierarchy-step"><span>LEVEL 5</span><strong>Lessons</strong><p>Multiple lessons may be created for a Topic wherever needed for thorough understanding.</p></div></div><div class="status-note">Content status: not yet populated below the Core Subject level. This is intentional—PELDRA will not display invented or empty lessons as finished educational content.</div><div class="hero-actions"><button class="primary-button" onclick="navigate('learning')">← Back to catalog</button></div></div>${footer()}</section>`;breadcrumb.innerHTML=`Workspace / <strong>Learning Center</strong> / <strong>${escapeHtml(name)}</strong>`;window.scrollTo({top:0,behavior:"smooth"});}
-function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}function escapeAttr(s){return String(s).replace(/\\/g,"\\\\").replace(/'/g,"\\'");}
-function placeholderPage(type){const data={reviewers:{eyebrow:"MODULE 002",title:'Your <span class="gradient-text">Reviewers.</span>',desc:"A dedicated space for creating, organizing, and managing educational reviewers.",tag:"MODULE 002 · REVIEWERS",heading:"Organize your learning materials.",body:"The reviewer creation and management system will be developed in its designated module.",icon:"▤",empty:"Reviewer workspace coming later.",detail:"No example reviewers or documents are included in this foundation version."},quizzes:{eyebrow:"MODULE 003",title:'Knowledge <span class="gradient-text">Check.</span>',desc:"An assessment environment for testing knowledge, practicing concepts, and understanding progress.",tag:"MODULE 003 · QUIZZES",heading:"Understanding goes beyond memorization.",body:"The quiz engine, question management, scoring, and explanations will be developed in Module 003.",icon:"✳",empty:"Quiz system not available yet.",detail:"The complete assessment system will be implemented separately."},progress:{eyebrow:"PERSONAL WORKSPACE",title:'My <span class="gradient-text">Progress.</span>',desc:"A future space for tracking learning activity, achievements, and educational development.",icon:"◷",empty:"Progress tracking is not available yet.",detail:"No progress data is being collected or stored in this foundation version."},notes:{eyebrow:"PERSONAL WORKSPACE",title:'My <span class="gradient-text">Notes.</span>',desc:"A future workspace for personal learning notes, written materials, and organized documents.",icon:"✎",empty:"Your notes workspace is coming later.",detail:"The document editor and note management features have not been implemented."}}[type];return `<section class="page"><div class="module-header"><div class="eyebrow">${data.eyebrow}</div><h1 class="page-title">${data.title}</h1><p class="page-description">${data.desc}</p></div>${data.tag?`<div class="module-banner"><div class="module-tag">${data.tag}</div><h2>${data.heading}</h2><p>${data.body}</p></div>`:""}<div class="empty-state"><div class="empty-symbol">${data.icon}</div><h2>${data.empty}</h2><p>${data.detail}</p></div>${footer()}</section>`}
-function aboutPage(){return `<section class="page"><div class="module-header"><div class="eyebrow">OUR PURPOSE</div><h1 class="page-title">About <span class="gradient-text">PELDRA.</span></h1><p class="page-description">A platform built around the belief that education should help people develop real understanding.</p></div><div class="about-panel"><div class="eyebrow">WHAT IS PELDRA?</div><h2>Education should empower people.</h2><p>PELDRA stands for Platform for Education, Learning, Development, Research & Achievement.<br><br>It is an educational platform concept designed to bring structured learning, educational resources, and knowledge development into one organized environment.<br><br>Its goal is not simply to provide information, but to encourage understanding, independent learning, and growth.</p><div class="about-motto">LEARN. DEVELOP. DISCOVER. ACHIEVE.</div></div><div class="about-panel"><div class="eyebrow">CREATOR & DEVELOPMENT</div><h2>Built from an idea.</h2><p>PELDRA was created by Seyren Grey under the ZORION working brand. It is being developed as a long-term learning platform focused on making knowledge more organized and accessible.</p></div><div class="about-panel"><div class="eyebrow">CURRENT STATUS</div><h2>Under development.</h2><p>The platform is being developed in stages. Its Learning Center, Reviewers, Quizzes, and supporting systems are being built and integrated. A public release date has not yet been confirmed.</p></div>${footer()}</section>`}
-const pages={overview:overviewPage,learning:learningPage,reviewers:()=>placeholderPage("reviewers"),quizzes:()=>placeholderPage("quizzes"),progress:()=>placeholderPage("progress"),notes:()=>placeholderPage("notes"),about:aboutPage};
-function navigate(page){if(!pages[page])return;document.querySelectorAll(".nav-item").forEach(item=>item.classList.toggle("active",item.dataset.page===page));breadcrumb.innerHTML=`Workspace / <strong>${pageNames[page]}</strong>`;pageContent.innerHTML=pages[page]();sidebar.classList.remove("open");window.scrollTo({top:0,behavior:"smooth"});}
-document.querySelectorAll(".nav-item").forEach(item=>item.addEventListener("click",()=>navigate(item.dataset.page)));
-document.getElementById("menuButton").addEventListener("click",()=>sidebar.classList.toggle("open"));
-document.addEventListener("click",event=>{const inside=sidebar.contains(event.target);const menu=event.target.closest("#menuButton");if(!inside&&!menu)sidebar.classList.remove("open");});
+const pageContent = document.getElementById("pageContent");
+const breadcrumb = document.getElementById("breadcrumb");
+const sidebar = document.getElementById("sidebar");
 
-/* Authentication remains a preview only. No credentials are stored. */
-let authMode="login";const authScreen=document.getElementById("authScreen"),authForm=document.getElementById("authForm"),authMessage=document.getElementById("authMessage"),logoutButton=document.getElementById("logoutButton");
-function showAuthPage(mode){authMode=mode;authMessage.textContent="";const title=document.getElementById("authTitle"),description=document.getElementById("authDescription"),submit=document.getElementById("authSubmit"),nameField=document.getElementById("nameField"),passwordField=document.getElementById("passwordField"),options=document.getElementById("authOptions"),divider=document.getElementById("authDivider"),google=document.getElementById("googlePreview"),switchText=document.getElementById("authSwitch"),password=document.getElementById("authPassword"),name=document.getElementById("authName");authForm.reset();password.type="password";document.getElementById("togglePassword").textContent="Show";
-if(mode==="login"){title.innerHTML='Welcome <span class="gradient-text">back.</span>';description.textContent="Sign in to enter your learning space.";submit.innerHTML='Sign In <span>→</span>';nameField.classList.add("hidden");passwordField.classList.remove("hidden");options.classList.remove("hidden");divider.classList.remove("hidden");google.classList.remove("hidden");switchText.innerHTML=`Don't have an account? <button type="button" onclick="showAuthPage('register')">Create one</button>`;password.required=true;name.required=false;}
-if(mode==="register"){title.innerHTML='Create your <span class="gradient-text">account.</span>';description.textContent="Start your PELDRA learning journey.";submit.innerHTML='Create Account <span>→</span>';nameField.classList.remove("hidden");passwordField.classList.remove("hidden");options.classList.add("hidden");divider.classList.add("hidden");google.classList.add("hidden");switchText.innerHTML=`Already have an account? <button type="button" onclick="showAuthPage('login')">Sign in</button>`;password.required=true;name.required=true;}
-if(mode==="forgot"){title.innerHTML='Reset your <span class="gradient-text">password.</span>';description.textContent="Password recovery will be available after backend integration.";submit.innerHTML='Continue <span>→</span>';nameField.classList.add("hidden");passwordField.classList.add("hidden");options.classList.add("hidden");divider.classList.add("hidden");google.classList.add("hidden");switchText.innerHTML=`<button type="button" onclick="showAuthPage('login')">← Back to sign in</button>`;password.required=false;name.required=false;}}
-authForm.addEventListener("submit",event=>{event.preventDefault();if(authMode==="forgot"){authMessage.textContent="Password recovery requires the future PELDRA backend.";return;}const email=document.getElementById("authEmail").value.trim(),password=document.getElementById("authPassword").value,name=document.getElementById("authName").value.trim();if(!email||!password){authMessage.textContent="Please complete the required fields.";return;}if(authMode==="register"&&!name){authMessage.textContent="Please enter your name.";return;}authMessage.textContent="Preview only: no account was created or authenticated. Use Explore PELDRA instead.";});
-document.getElementById("togglePassword").addEventListener("click",function(){const p=document.getElementById("authPassword");p.type=p.type==="password"?"text":"password";this.textContent=p.type==="password"?"Show":"Hide";});
-function enterPreview(){authScreen.classList.add("hidden");logoutButton.style.display="inline-block";navigate("overview");}
-function logout(){authScreen.classList.remove("hidden");logoutButton.style.display="none";showAuthPage("login");window.scrollTo({top:0,behavior:"smooth"});}
-function previewNotice(){authMessage.textContent="Google sign-in will be connected when real authentication is implemented.";}
-function startIntro(){const intro=document.getElementById("peldra-intro");if(intro)window.setTimeout(()=>intro.remove(),7000);}
-navigate("overview");showAuthPage("login");startIntro();
+const pageNames = {
+  overview:"Overview",
+  learning:"Learning Center",
+  reviewers:"Reviewers",
+  quizzes:"Quizzes",
+  progress:"My Progress",
+  notes:"My Notes",
+  about:"About PELDRA"
+};
+
+/* ==========================================
+   PAGE CONTENT
+========================================== */
+
+const pages = {
+  overview:() => `
+    <section class="page">
+      <div class="hero">
+        <div class="hero-content">
+          <div class="eyebrow">WELCOME TO PELDRA</div>
+          <h1>Education without<br><span class="gradient-text">boundaries.</span></h1>
+          <p>A learning environment designed to help people understand more, develop their abilities, discover new ideas, and achieve their goals.</p>
+          <div class="hero-actions">
+            <button class="primary-button" onclick="navigate('learning')">Explore Learning Center →</button>
+            <button class="secondary-button" onclick="navigate('about')">Discover PELDRA</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-heading">
+        <h2>Your learning environment</h2>
+        <span>Platform overview</span>
+      </div>
+
+      <div class="foundation-grid">
+        <article class="foundation-card" onclick="navigate('learning')">
+          <div class="card-icon icon-blue">◈</div>
+          <span class="card-arrow">↗</span>
+          <h3>Learning Center</h3>
+          <p>A dedicated space for structured educational content and learning materials.</p>
+        </article>
+        <article class="foundation-card" onclick="navigate('reviewers')">
+          <div class="card-icon icon-purple">▤</div>
+          <span class="card-arrow">↗</span>
+          <h3>Reviewers</h3>
+          <p>A workspace for organizing, creating, and managing study reviewers.</p>
+        </article>
+        <article class="foundation-card" onclick="navigate('quizzes')">
+          <div class="card-icon icon-orange">✳</div>
+          <span class="card-arrow">↗</span>
+          <h3>Quizzes</h3>
+          <p>A dedicated assessment area for checking knowledge and understanding.</p>
+        </article>
+      </div>
+
+      <div class="brand-strip">
+        <div>
+          <strong>Learn. Develop. Discover. Achieve.</strong>
+          <p>Every step forward begins with understanding.</p>
+        </div>
+        <div class="brand-strip-mark">THE PELDRA VISION</div>
+      </div>
+
+      <footer class="footer">
+        <span>© 2026 PELDRA. All rights reserved.</span>
+        <span>Platform for Education, Learning, Development, Research & Achievement.</span>
+      </footer>
+    </section>
+  `,
+
+  learning:() => `
+    <section class="page">
+      <div class="module-header">
+        <div class="eyebrow">MODULE 001</div>
+        <h1 class="page-title">Learning <span class="gradient-text">Center.</span></h1>
+        <p class="page-description">A structured learning environment designed to organize educational content into subjects, topics, and individual lessons.</p>
+      </div>
+
+      <div class="module-banner">
+        <div class="module-tag">MODULE 001 · LEARNING CENTER</div>
+        <h2>Knowledge starts here.</h2>
+        <p>The Learning Center uses a five-level structure: Core Subjects → Subjects → Core Topics → Topics → Individual Lessons.</p>
+      </div>
+
+      <div class="empty-state">
+        <div class="empty-symbol">◈</div>
+        <h2>Catalog integration pending.</h2>
+        <p>The Learning Center interface and catalog systems are being connected. No unverified subjects or lessons are being displayed here yet.</p>
+      </div>
+    </section>
+  `,
+
+  reviewers:() => `
+    <section class="page">
+      <div class="module-header">
+        <div class="eyebrow">MODULE 002</div>
+        <h1 class="page-title">Your <span class="gradient-text">Reviewers.</span></h1>
+        <p class="page-description">A dedicated space for creating, organizing, and managing educational reviewers.</p>
+      </div>
+      <div class="module-banner">
+        <div class="module-tag">MODULE 002 · REVIEWERS</div>
+        <h2>Organize your learning materials.</h2>
+        <p>The reviewer creation and management system will be developed in its designated module.</p>
+      </div>
+      <div class="empty-state">
+        <div class="empty-symbol">▤</div>
+        <h2>Reviewer workspace coming later.</h2>
+        <p>No example reviewers or documents are included in this foundation version.</p>
+      </div>
+    </section>
+  `,
+
+  quizzes:() => `
+    <section class="page">
+      <div class="module-header">
+        <div class="eyebrow">MODULE 003</div>
+        <h1 class="page-title">Knowledge <span class="gradient-text">Check.</span></h1>
+        <p class="page-description">An assessment environment for testing knowledge, practicing concepts, and understanding progress.</p>
+      </div>
+      <div class="module-banner">
+        <div class="module-tag">MODULE 003 · QUIZZES</div>
+        <h2>Understanding goes beyond memorization.</h2>
+        <p>The quiz engine, question management, scoring, and explanations will be developed in Module 003.</p>
+      </div>
+      <div class="empty-state">
+        <div class="empty-symbol">✳</div>
+        <h2>Quiz system not available yet.</h2>
+        <p>The complete assessment system will be implemented separately.</p>
+      </div>
+    </section>
+  `,
+
+  progress:() => `
+    <section class="page">
+      <div class="module-header">
+        <div class="eyebrow">PERSONAL WORKSPACE</div>
+        <h1 class="page-title">My <span class="gradient-text">Progress.</span></h1>
+        <p class="page-description">A future space for tracking learning activity, achievements, and educational development.</p>
+      </div>
+      <div class="empty-state">
+        <div class="empty-symbol">◷</div>
+        <h2>Progress tracking is not available yet.</h2>
+        <p>No progress data is being collected or stored in this foundation version.</p>
+      </div>
+    </section>
+  `,
+
+  notes:() => `
+    <section class="page">
+      <div class="module-header">
+        <div class="eyebrow">PERSONAL WORKSPACE</div>
+        <h1 class="page-title">My <span class="gradient-text">Notes.</span></h1>
+        <p class="page-description">A future workspace for personal learning notes, written materials, and organized documents.</p>
+      </div>
+      <div class="empty-state">
+        <div class="empty-symbol">✎</div>
+        <h2>Your notes workspace is coming later.</h2>
+        <p>The document editor and note management features have not been implemented.</p>
+      </div>
+    </section>
+  `,
+
+  about:() => `
+    <section class="page">
+      <div class="module-header">
+        <div class="eyebrow">OUR PURPOSE</div>
+        <h1 class="page-title">About <span class="gradient-text">PELDRA.</span></h1>
+        <p class="page-description">A platform built around the belief that education should help people develop real understanding.</p>
+      </div>
+
+      <div class="about-panel">
+        <div class="eyebrow">WHAT IS PELDRA?</div>
+        <h2>Education should empower people.</h2>
+        <p>
+          PELDRA stands for Platform for Education, Learning,
+          Development, Research & Achievement.
+          <br><br>
+          It is an educational platform concept designed to bring
+          structured learning, educational resources, and knowledge
+          development into one organized environment.
+          <br><br>
+          Its goal is not simply to provide information, but to
+          encourage understanding, independent learning, and growth.
+        </p>
+        <div class="about-motto">LEARN. DEVELOP. DISCOVER. ACHIEVE.</div>
+      </div>
+
+      <div class="about-panel">
+        <div class="eyebrow">CREATOR & DEVELOPMENT</div>
+        <h2>Built from an idea.</h2>
+        <p>
+          PELDRA was created by Seyren Grey under the ZORION working
+          brand. It is being developed as a long-term learning platform
+          focused on making knowledge more organized and accessible.
+        </p>
+      </div>
+
+      <div class="about-panel">
+        <div class="eyebrow">CURRENT STATUS</div>
+        <h2>Under development.</h2>
+        <p>
+          The platform is being developed in stages. Its Learning Center,
+          Reviewers, Quizzes, and supporting systems are being built and
+          integrated. A public release date has not yet been confirmed.
+        </p>
+      </div>
+    </section>
+  `
+};
+
+/* ==========================================
+   NAVIGATION
+========================================== */
+
+function navigate(page) {
+  if (!pages[page]) return;
+
+  document.querySelectorAll(".nav-item").forEach(item => {
+    item.classList.toggle("active",item.dataset.page === page);
+  });
+
+  breadcrumb.innerHTML = `Workspace / <strong>${pageNames[page]}</strong>`;
+  pageContent.innerHTML = pages[page]();
+
+  sidebar.classList.remove("open");
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+
+document.querySelectorAll(".nav-item").forEach(item => {
+  item.addEventListener("click",() => navigate(item.dataset.page));
+});
+
+document.getElementById("menuButton").addEventListener("click",() => {
+  sidebar.classList.toggle("open");
+});
+
+document.addEventListener("click",event => {
+  const clickedInsideSidebar = sidebar.contains(event.target);
+  const clickedMenuButton = event.target.closest("#menuButton");
+
+  if (!clickedInsideSidebar && !clickedMenuButton) {
+    sidebar.classList.remove("open");
+  }
+});
+
+/* ==========================================
+   AUTHENTICATION PREVIEW
+========================================== */
+
+let authMode = "login";
+
+const authScreen = document.getElementById("authScreen");
+const authForm = document.getElementById("authForm");
+const authMessage = document.getElementById("authMessage");
+const logoutButton = document.getElementById("logoutButton");
+
+function showAuthPage(mode) {
+  authMode = mode;
+  authMessage.textContent = "";
+
+  const title = document.getElementById("authTitle");
+  const description = document.getElementById("authDescription");
+  const submit = document.getElementById("authSubmit");
+  const nameField = document.getElementById("nameField");
+  const passwordField = document.getElementById("passwordField");
+  const options = document.getElementById("authOptions");
+  const divider = document.getElementById("authDivider");
+  const google = document.getElementById("googlePreview");
+  const switchText = document.getElementById("authSwitch");
+  const password = document.getElementById("authPassword");
+  const name = document.getElementById("authName");
+
+  authForm.reset();
+  password.type = "password";
+  document.getElementById("togglePassword").textContent = "Show";
+
+  if (mode === "login") {
+    title.innerHTML = 'Welcome <span class="gradient-text">back.</span>';
+    description.textContent = "Sign in to enter your learning space.";
+    submit.innerHTML = 'Sign In <span>→</span>';
+    nameField.classList.add("hidden");
+    passwordField.classList.remove("hidden");
+    options.classList.remove("hidden");
+    divider.classList.remove("hidden");
+    google.classList.remove("hidden");
+    switchText.innerHTML = `Don't have an account? <button type="button" onclick="showAuthPage('register')">Create one</button>`;
+    password.required = true;
+    name.required = false;
+  }
+
+  if (mode === "register") {
+    title.innerHTML = 'Create your <span class="gradient-text">account.</span>';
+    description.textContent = "Start your PELDRA learning journey.";
+    submit.innerHTML = 'Create Account <span>→</span>';
+    nameField.classList.remove("hidden");
+    passwordField.classList.remove("hidden");
+    options.classList.add("hidden");
+    divider.classList.add("hidden");
+    google.classList.add("hidden");
+    switchText.innerHTML = `Already have an account? <button type="button" onclick="showAuthPage('login')">Sign in</button>`;
+    password.required = true;
+    name.required = true;
+  }
+
+  if (mode === "forgot") {
+    title.innerHTML = 'Reset your <span class="gradient-text">password.</span>';
+    description.textContent = "Password recovery will be available after backend integration.";
+    submit.innerHTML = 'Continue <span>→</span>';
+    nameField.classList.add("hidden");
+    passwordField.classList.add("hidden");
+    options.classList.add("hidden");
+    divider.classList.add("hidden");
+    google.classList.add("hidden");
+    switchText.innerHTML = `<button type="button" onclick="showAuthPage('login')">← Back to sign in</button>`;
+    password.required = false;
+    name.required = false;
+  }
+}
+
+authForm.addEventListener("submit",event => {
+  event.preventDefault();
+
+  if (authMode === "forgot") {
+    authMessage.textContent = "Password recovery requires the future PELDRA backend.";
+    return;
+  }
+
+  const email = document.getElementById("authEmail").value.trim();
+  const password = document.getElementById("authPassword").value;
+  const name = document.getElementById("authName").value.trim();
+
+  if (!email || !password) {
+    authMessage.textContent = "Please complete the required fields.";
+    return;
+  }
+
+  if (authMode === "register" && !name) {
+    authMessage.textContent = "Please enter your name.";
+    return;
+  }
+
+  authMessage.textContent = "Preview only: no account was created or authenticated. Use Explore PELDRA instead.";
+});
+
+document.getElementById("togglePassword").addEventListener("click",function() {
+  const password = document.getElementById("authPassword");
+
+  if (password.type === "password") {
+    password.type = "text";
+    this.textContent = "Hide";
+  } else {
+    password.type = "password";
+    this.textContent = "Show";
+  }
+});
+
+function enterPreview() {
+  authScreen.classList.add("hidden");
+  logoutButton.style.display = "inline-block";
+  navigate("overview");
+}
+
+function logout() {
+  authScreen.classList.remove("hidden");
+  logoutButton.style.display = "none";
+  showAuthPage("login");
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+
+function previewNotice() {
+  authMessage.textContent = "Google sign-in will be connected when real authentication is implemented.";
+}
+
+/* ==========================================
+   PELDRA — 7 SECOND INTRODUCTION
+========================================== */
+
+const intro = document.getElementById("peldra-intro");
+
+function startIntro() {
+  if (!intro) return;
+
+  window.setTimeout(() => {
+    intro.remove();
+  },7000);
+}
+
+/* ==========================================
+   INITIALIZE
+========================================== */
+
+navigate("overview");
+showAuthPage("login");
+startIntro();
+
 </script>
 </body>
 </html>
