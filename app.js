@@ -12,6 +12,8 @@ const appData = {
   completedLessons: [],
   exploredSubjects: [],
   learningHistory: [],
+  taskSubjects: [],
+  tasks: [],
   user: null
 };
 
@@ -53,6 +55,8 @@ function loadData() {
   appData.completedLessons = [];
   appData.exploredSubjects = [];
   appData.learningHistory = [];
+  appData.taskSubjects = [];
+  appData.tasks = [];
   appData.user = null;
 }
 
@@ -260,11 +264,17 @@ function showApplication() {
   renderNotes();
   renderActivity();
   renderProgress();
+  renderTasks();
+  startTaskReminderLoop();
   showPage("overview");
 }
 
 $("logoutButton").addEventListener("click", () => {
   appData.user = null;
+  appData.taskSubjects = [];
+  appData.tasks = [];
+  stopTaskReminderLoop();
+  renderTasks();
 
   $("appShell").classList.add("hidden");
   $("authScreen").classList.remove("hidden");
@@ -301,6 +311,7 @@ function showPage(pageName) {
     documents: "Documents",
     quizzes: "Quizzes",
     progress: "My Progress",
+    tasks: "Tasks & Checklist",
     notes: "My Notes",
     about: "About PELDRA",
     terms: "Terms and Conditions"
@@ -312,6 +323,7 @@ function showPage(pageName) {
   $("sidebar").classList.remove("open");
 
   if (pageName === "progress") renderProgress();
+  if (pageName === "tasks") renderTasks();
   if (pageName === "learning") renderCatalog();
 }
 
@@ -773,6 +785,210 @@ function deleteNote(id) {
   renderNotes();
   updateStatistics();
 }
+
+/* =========================================
+   SYSTEM 005 — TASKS & CHECKLIST
+   Demo-only in-memory data and in-app reminders.
+========================================= */
+
+let taskReminderTimer = null;
+let taskReminderIntervalMs = 30 * 60 * 1000;
+let taskNextReminderAt = 0;
+let taskBrowserNotificationsEnabled = false;
+
+function addTaskSubject(name) {
+  const clean = String(name || "").trim();
+  if (!clean) return;
+  if (appData.taskSubjects.some(item => item.name.toLowerCase() === clean.toLowerCase())) {
+    $("taskSubjectName").setCustomValidity("That subject is already on your list.");
+    $("taskSubjectName").reportValidity();
+    return;
+  }
+  $("taskSubjectName").setCustomValidity("");
+  appData.taskSubjects.push({ id: createId(), name: clean, done: false });
+  $("taskSubjectName").value = "";
+  renderTasks();
+  recordActivity("Added subject checklist: " + clean);
+}
+
+function addTask(data) {
+  const title = String(data.title || "").trim();
+  if (!title) return;
+  appData.tasks.unshift({
+    id: createId(),
+    title,
+    type: data.type || "task",
+    subjectId: data.subjectId || "",
+    deadline: data.deadline || "",
+    priority: data.priority || "normal",
+    details: data.details || "",
+    done: false,
+    createdAt: new Date().toISOString()
+  });
+  renderTasks();
+  recordActivity("Added to checklist: " + title);
+}
+
+function taskDeadlineState(task) {
+  if (!task.deadline || task.done) return "none";
+  const time = new Date(task.deadline).getTime();
+  if (!Number.isFinite(time)) return "none";
+  if (time < Date.now()) return "overdue";
+  if (time - Date.now() <= 48 * 60 * 60 * 1000) return "soon";
+  return "upcoming";
+}
+
+function renderTasks() {
+  const subjectHost = $("taskSubjectList");
+  const taskHost = $("taskList");
+  if (!subjectHost || !taskHost) return;
+
+  subjectHost.innerHTML = appData.taskSubjects.length
+    ? appData.taskSubjects.map(subject => '<label class="task-subject-row '+(subject.done?'is-done':'')+'"><input type="checkbox" data-task-subject-toggle="'+escapeHTML(subject.id)+'" '+(subject.done?'checked':'')+'><span>'+escapeHTML(subject.name)+'</span><button type="button" class="task-remove-button" data-task-subject-delete="'+escapeHTML(subject.id)+'" aria-label="Remove '+escapeHTML(subject.name)+'">×</button></label>').join("")
+    : '<p class="empty-state">Add the subjects you are currently studying.</p>';
+
+  const select = $("taskSubjectSelect");
+  if (select) {
+    const current = select.value;
+    select.innerHTML = '<option value="">No subject</option>' + appData.taskSubjects.map(subject => '<option value="'+escapeHTML(subject.id)+'">'+escapeHTML(subject.name)+'</option>').join("");
+    if (appData.taskSubjects.some(subject => subject.id === current)) select.value = current;
+  }
+
+  const filter = $("taskFilter")?.value || "all";
+  const filtered = appData.tasks.filter(task => {
+    if (filter === "pending") return !task.done;
+    if (filter === "completed") return task.done;
+    if (filter === "project") return task.type === "project";
+    if (filter === "overdue") return taskDeadlineState(task) === "overdue";
+    return true;
+  });
+  taskHost.innerHTML = filtered.length ? filtered.map(task => {
+    const subject = appData.taskSubjects.find(item => item.id === task.subjectId);
+    const deadlineState = taskDeadlineState(task);
+    const deadlineText = task.deadline ? new Date(task.deadline).toLocaleString([], { dateStyle: "medium", timeStyle: "short" }) : "No deadline";
+    const typeLabel = task.type === "project" ? "Project" : task.type === "study" ? "Study / Review" : "Task / Assignment";
+    return '<article class="task-item '+(task.done?'is-done':'')+'"><label class="task-check-wrap"><input type="checkbox" data-task-toggle="'+escapeHTML(task.id)+'" '+(task.done?'checked':'')+' aria-label="Mark '+escapeHTML(task.title)+' as '+(task.done?'not completed':'completed')+'"></label><div class="task-item-content"><div class="task-item-top"><span class="task-type-tag">'+typeLabel+'</span><span class="task-priority '+escapeHTML(task.priority)+'">'+escapeHTML(task.priority)+' priority</span></div><h3>'+escapeHTML(task.title)+'</h3><p class="task-item-subject">'+escapeHTML(subject?.name || "No subject assigned")+'</p>'+(task.details?'<p class="task-item-details">'+escapeHTML(task.details)+'</p>':'')+'<div class="task-item-meta"><span class="task-deadline '+deadlineState+'">◷ '+escapeHTML(deadlineText)+(deadlineState==="overdue"?" · Overdue":deadlineState==="soon"?" · Due soon":"")+'</span></div></div><button type="button" class="task-remove-button task-delete" data-task-delete="'+escapeHTML(task.id)+'" aria-label="Delete '+escapeHTML(task.title)+'">×</button></article>';
+  }).join("") : '<p class="empty-state">'+(appData.tasks.length?'No items match this filter.':'Add an assignment, project, or study task to get started.')+'</p>';
+
+  const completed = appData.tasks.filter(task => task.done).length;
+  const pending = appData.tasks.length - completed;
+  const upcoming = appData.tasks.filter(task => !task.done && ["soon","upcoming","overdue"].includes(taskDeadlineState(task))).length;
+  const set = (id, value) => { const node = $(id); if (node) node.textContent = value; };
+  set("taskCompletedCount", completed);
+  set("taskPendingCount", pending);
+  set("taskUpcomingCount", upcoming);
+  set("taskSubjectCount", appData.taskSubjects.length);
+}
+
+function showTaskReminder() {
+  const pending = appData.tasks.filter(task => !task.done);
+  if (!pending.length) return;
+  const overdue = pending.filter(task => taskDeadlineState(task) === "overdue").length;
+  const dueSoon = pending.filter(task => taskDeadlineState(task) === "soon").length;
+  const message = overdue
+    ? "You have " + overdue + " overdue item" + (overdue === 1 ? "" : "s") + ". Take a look at your checklist."
+    : dueSoon
+      ? dueSoon + " task" + (dueSoon === 1 ? " is" : "s are") + " due within 48 hours. Keep going!"
+      : "A quick check-in: you have " + pending.length + " unfinished task" + (pending.length === 1 ? "" : "s") + ".";
+  const toast = $("taskReminderToast");
+  if (toast) {
+    toast.textContent = message;
+    toast.classList.remove("hidden");
+    clearTimeout(toast._hideTimer);
+    toast._hideTimer = setTimeout(() => toast.classList.add("hidden"), 9000);
+  }
+  if (taskBrowserNotificationsEnabled && "Notification" in window && Notification.permission === "granted") {
+    new Notification("PELDRA reminder", { body: message, tag: "peldra-task-reminder" });
+  }
+}
+
+function startTaskReminderLoop() {
+  stopTaskReminderLoop();
+  taskNextReminderAt = Date.now() + taskReminderIntervalMs;
+  taskReminderTimer = setInterval(() => {
+    if (Date.now() >= taskNextReminderAt) {
+      showTaskReminder();
+      taskNextReminderAt = Date.now() + taskReminderIntervalMs;
+    }
+  }, 15000);
+}
+
+function stopTaskReminderLoop() {
+  if (taskReminderTimer) clearInterval(taskReminderTimer);
+  taskReminderTimer = null;
+  taskNextReminderAt = 0;
+}
+
+$("taskSubjectForm")?.addEventListener("submit", event => {
+  event.preventDefault();
+  addTaskSubject($("taskSubjectName").value);
+});
+
+$("taskCreateForm")?.addEventListener("submit", event => {
+  event.preventDefault();
+  addTask({
+    title: $("taskTitle").value,
+    type: $("taskType").value,
+    subjectId: $("taskSubjectSelect").value,
+    deadline: $("taskDeadline").value,
+    priority: $("taskPriority").value,
+    details: $("taskDetails").value.trim()
+  });
+  $("taskCreateForm").reset();
+});
+
+$("taskFilter")?.addEventListener("change", renderTasks);
+$("taskReminderInterval")?.addEventListener("change", event => {
+  taskReminderIntervalMs = Math.max(1, Number(event.target.value) || 30) * 60 * 1000;
+  if (taskReminderTimer) startTaskReminderLoop();
+  $("taskReminderStatus").textContent = "In-app reminders will appear every " + event.target.options[event.target.selectedIndex].text + " while this demo is open.";
+});
+
+$("enableTaskNotifications")?.addEventListener("click", async () => {
+  if (!("Notification" in window)) {
+    $("taskReminderStatus").textContent = "Browser notifications are not supported here. In-app reminders will still work.";
+    return;
+  }
+  const permission = await Notification.requestPermission();
+  taskBrowserNotificationsEnabled = permission === "granted";
+  $("taskReminderStatus").textContent = taskBrowserNotificationsEnabled
+    ? "Browser notifications enabled for this open demo session."
+    : "Notifications were not enabled. In-app reminders will still work.";
+});
+
+document.addEventListener("change", event => {
+  const subjectToggle = event.target.closest("[data-task-subject-toggle]");
+  if (subjectToggle) {
+    const subject = appData.taskSubjects.find(item => item.id === subjectToggle.dataset.taskSubjectToggle);
+    if (subject) { subject.done = subjectToggle.checked; renderTasks(); }
+    return;
+  }
+  const taskToggle = event.target.closest("[data-task-toggle]");
+  if (taskToggle) {
+    const task = appData.tasks.find(item => item.id === taskToggle.dataset.taskToggle);
+    if (task) {
+      task.done = taskToggle.checked;
+      renderTasks();
+      recordActivity((task.done ? "Completed: " : "Reopened: ") + task.title);
+    }
+  }
+});
+
+document.addEventListener("click", event => {
+  const subjectDelete = event.target.closest("[data-task-subject-delete]");
+  if (subjectDelete) {
+    const id = subjectDelete.dataset.taskSubjectDelete;
+    appData.taskSubjects = appData.taskSubjects.filter(item => item.id !== id);
+    appData.tasks.forEach(task => { if (task.subjectId === id) task.subjectId = ""; });
+    renderTasks();
+    return;
+  }
+  const taskDelete = event.target.closest("[data-task-delete]");
+  if (taskDelete) {
+    appData.tasks = appData.tasks.filter(item => item.id !== taskDelete.dataset.taskDelete);
+    renderTasks();
+  }
+});
 
 /* =========================================
    SYSTEM 004 — MY PROGRESS
