@@ -87,4 +87,36 @@
     topbar.appendChild(button);
   }
   apply();
+
+  // Smart top bar: tuck it away while moving down, reveal it while moving up.
+  // This listens to the page scroll (not touch gestures), so mouse wheels and
+  // keyboard scrolling behave naturally too.
+  const topbarElement = document.querySelector(".topbar");
+  let previousScrollY = window.scrollY || 0;
+  let scrollFramePending = false;
+  if (topbarElement) {
+    const updateTopbar = () => {
+      const currentY = Math.max(0, window.scrollY || 0);
+      const delta = currentY - previousScrollY;
+      const drawerOpen = overlay.classList.contains("open");
+      if (currentY < 48 || drawerOpen) {
+        topbarElement.classList.remove("v11-topbar-hidden");
+        topbarElement.classList.add("v11-topbar-visible");
+      } else if (delta > 5 && currentY > 110) {
+        topbarElement.classList.add("v11-topbar-hidden");
+        topbarElement.classList.remove("v11-topbar-visible");
+      } else if (delta < -4) {
+        topbarElement.classList.remove("v11-topbar-hidden");
+        topbarElement.classList.add("v11-topbar-visible");
+      }
+      previousScrollY = currentY;
+      scrollFramePending = false;
+    };
+    window.addEventListener("scroll", () => {
+      if (scrollFramePending) return;
+      scrollFramePending = true;
+      window.requestAnimationFrame(updateTopbar);
+    }, {passive:true});
+  }
+
 })();
