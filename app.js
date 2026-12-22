@@ -844,7 +844,7 @@ function renderTasks() {
   if (!subjectHost || !taskHost) return;
 
   subjectHost.innerHTML = appData.taskSubjects.length
-    ? appData.taskSubjects.map(subject => '<label class="task-subject-row '+(subject.done?'is-done':'')+'"><input type="checkbox" data-task-subject-toggle="'+escapeHTML(subject.id)+'" '+(subject.done?'checked':'')+'><span>'+escapeHTML(subject.name)+'</span><button type="button" class="task-remove-button" data-task-subject-delete="'+escapeHTML(subject.id)+'" aria-label="Remove '+escapeHTML(subject.name)+'">×</button></label>').join("")
+    ? appData.taskSubjects.map(subject => '<div class="task-subject-row '+(subject.done?'is-done':'')+'"><input type="checkbox" data-task-subject-toggle="'+escapeHTML(subject.id)+'" '+(subject.done?'checked':'')+' aria-label="Mark '+escapeHTML(subject.name)+' as completed"><span>'+escapeHTML(subject.name)+'</span><button type="button" class="task-remove-button" data-task-subject-delete="'+escapeHTML(subject.id)+'" aria-label="Remove '+escapeHTML(subject.name)+'">×</button></div>').join("")
     : '<p class="empty-state">Add the subjects you are currently studying.</p>';
 
   const select = $("taskSubjectSelect");
