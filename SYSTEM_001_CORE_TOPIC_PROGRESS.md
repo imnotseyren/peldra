@@ -157,3 +157,12 @@ A future conversation continuing PELDRA should read this file first, then fetch 
 - Total Core Topic groups in separate inventory: 29,544.
 - Core Topic inventory commit: `375e9d51fa98f0a5e4ce256ad69c58aedd9ca8a8`.
 - Progress log commit: recorded in Git history after this update.
+
+
+## Latest 500-Subject Core Topic batch
+- Batch 005: added Core Topic groups for 500 previously uncovered Subjects, from Civil Law through Knowledge Organization.
+- Added 4,000 Core Topic groups (8 per Subject), organized under existing stable Subject IDs.
+- Subjects covered after batch: 3,928 / 4,695 (83.7%).
+- Subjects remaining: 767.
+- Total Core Topic groups in separate inventory: 33,544.
+- Core Topic inventory commit: `880564115cb840cf82171152a5797da5ac5db18b`.
