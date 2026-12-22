@@ -1,7 +1,7 @@
 {
   "system": "001",
   "title": "PELDRA Topic Inventory",
-  "coverage": "Incremental Topic expansion. This verified batch adds 500 Topic entries across 50 Core Topic groups in their correct Subject records. Entries are organized as Subject ID → Core Topic group → Topics.",
+  "coverage": "Initial curated Topic expansion for Mathematics plus a 500-entry Immunology batch. Further discipline-specific review and expansion remain ongoing.",
   "topics": {
     "mathematics": {
       "Number and Quantity": [
@@ -183,568 +183,6 @@
         "Axioms, Foundations and Set-Theoretic Programs",
         "Formalism, Logicism, Intuitionism and Platonism",
         "Mathematical Practice, Explanation and Discovery"
-      ]
-    },
-    "immunology": {
-      "subject-core-immunology-innate-immunology": [
-        "Physical and chemical barriers: Molecular components and recognition",
-        "Physical and chemical barriers: Cellular roles and functional specialization",
-        "Physical and chemical barriers: Regulatory pathways and tissue-level responses",
-        "Pattern-recognition receptors: Molecular components and recognition",
-        "Pattern-recognition receptors: Cellular roles and functional specialization",
-        "Pattern-recognition receptors: Regulatory pathways and tissue-level responses",
-        "Innate immune cells: Molecular components and recognition",
-        "Innate immune cells: Cellular roles and functional specialization",
-        "Innate immune cells: Regulatory pathways and tissue-level responses",
-        "Inflammation and inflammatory mediators: Molecular components and recognition",
-        "Inflammation and inflammatory mediators: Cellular roles and functional specialization",
-        "Inflammation and inflammatory mediators: Regulatory pathways and tissue-level responses",
-        "Complement and antimicrobial defense: Molecular components and recognition",
-        "Complement and antimicrobial defense: Cellular roles and functional specialization",
-        "Complement and antimicrobial defense: Regulatory pathways and tissue-level responses",
-        "Innate immune memory and regulation: Molecular components and recognition",
-        "Innate immune memory and regulation: Cellular roles and functional specialization"
-      ],
-      "subject-core-immunology-adaptive-immunology": [
-        "Antigen recognition and presentation: Receptor diversity and antigen specificity",
-        "Antigen recognition and presentation: Activation, differentiation and effector functions",
-        "Antigen recognition and presentation: Memory formation and immune regulation",
-        "T-cell development and activation: Receptor diversity and antigen specificity",
-        "T-cell development and activation: Activation, differentiation and effector functions",
-        "T-cell development and activation: Memory formation and immune regulation",
-        "B-cell development and antibody responses: Receptor diversity and antigen specificity",
-        "B-cell development and antibody responses: Activation, differentiation and effector functions",
-        "B-cell development and antibody responses: Memory formation and immune regulation",
-        "Clonal selection and expansion: Receptor diversity and antigen specificity",
-        "Clonal selection and expansion: Activation, differentiation and effector functions",
-        "Clonal selection and expansion: Memory formation and immune regulation",
-        "Immunological memory: Receptor diversity and antigen specificity",
-        "Immunological memory: Activation, differentiation and effector functions",
-        "Immunological memory: Memory formation and immune regulation",
-        "Adaptive immune regulation and tolerance: Receptor diversity and antigen specificity",
-        "Adaptive immune regulation and tolerance: Activation, differentiation and effector functions"
-      ],
-      "subject-core-immunology-cellular-immunology": [
-        "Immune cell lineages and development: Lineage development and cell identity",
-        "Immune cell lineages and development: Cellular signaling, migration and interactions",
-        "Immune cell lineages and development: Functional states and experimental analysis",
-        "Lymphocyte biology: Lineage development and cell identity",
-        "Lymphocyte biology: Cellular signaling, migration and interactions",
-        "Lymphocyte biology: Functional states and experimental analysis",
-        "Myeloid cell biology: Lineage development and cell identity",
-        "Myeloid cell biology: Cellular signaling, migration and interactions",
-        "Myeloid cell biology: Functional states and experimental analysis",
-        "Cell-cell communication: Lineage development and cell identity",
-        "Cell-cell communication: Cellular signaling, migration and interactions",
-        "Cell-cell communication: Functional states and experimental analysis",
-        "Immune synapses and migration: Lineage development and cell identity",
-        "Immune synapses and migration: Cellular signaling, migration and interactions",
-        "Immune synapses and migration: Functional states and experimental analysis",
-        "Cellular effector mechanisms: Lineage development and cell identity",
-        "Cellular effector mechanisms: Cellular signaling, migration and interactions"
-      ],
-      "subject-core-immunology-humoral-immunology": [
-        "Antibody structure and classes: Molecular structure and binding properties",
-        "Antibody structure and classes: Production, maturation and effector activity",
-        "Antibody structure and classes: Measurement, interpretation and clinical relevance",
-        "B-cell activation and differentiation: Molecular structure and binding properties",
-        "B-cell activation and differentiation: Production, maturation and effector activity",
-        "B-cell activation and differentiation: Measurement, interpretation and clinical relevance",
-        "Antibody effector functions: Molecular structure and binding properties",
-        "Antibody effector functions: Production, maturation and effector activity",
-        "Antibody effector functions: Measurement, interpretation and clinical relevance",
-        "Complement pathways: Molecular structure and binding properties",
-        "Complement pathways: Production, maturation and effector activity",
-        "Complement pathways: Measurement, interpretation and clinical relevance",
-        "Antigen-antibody interactions: Molecular structure and binding properties",
-        "Antigen-antibody interactions: Production, maturation and effector activity",
-        "Antigen-antibody interactions: Measurement, interpretation and clinical relevance",
-        "Humoral immune disorders and testing: Molecular structure and binding properties",
-        "Humoral immune disorders and testing: Production, maturation and effector activity"
-      ],
-      "subject-core-immunology-mucosal-immunology": [
-        "Mucosal barrier tissues: Tissue organization and barrier function",
-        "Mucosal barrier tissues: Local immune-cell and microbial interactions",
-        "Mucosal barrier tissues: Protective responses, tolerance and inflammation",
-        "Gut-associated lymphoid tissue: Tissue organization and barrier function",
-        "Gut-associated lymphoid tissue: Local immune-cell and microbial interactions",
-        "Gut-associated lymphoid tissue: Protective responses, tolerance and inflammation",
-        "Respiratory and oral immunity: Tissue organization and barrier function",
-        "Respiratory and oral immunity: Local immune-cell and microbial interactions",
-        "Respiratory and oral immunity: Protective responses, tolerance and inflammation",
-        "Mucosal antibodies and secretions: Tissue organization and barrier function",
-        "Mucosal antibodies and secretions: Local immune-cell and microbial interactions",
-        "Mucosal antibodies and secretions: Protective responses, tolerance and inflammation",
-        "Microbiome-immune interactions: Tissue organization and barrier function",
-        "Microbiome-immune interactions: Local immune-cell and microbial interactions",
-        "Microbiome-immune interactions: Protective responses, tolerance and inflammation",
-        "Mucosal tolerance and inflammation: Tissue organization and barrier function",
-        "Mucosal tolerance and inflammation: Local immune-cell and microbial interactions"
-      ],
-      "subject-core-immunology-clinical-immunology": [
-        "Clinical immune assessment: Clinical features and underlying mechanisms",
-        "Clinical immune assessment: Diagnostic approaches and interpretation",
-        "Clinical immune assessment: Management principles, monitoring and outcomes",
-        "Primary immunodeficiency: Clinical features and underlying mechanisms",
-        "Primary immunodeficiency: Diagnostic approaches and interpretation",
-        "Primary immunodeficiency: Management principles, monitoring and outcomes",
-        "Secondary immunodeficiency: Clinical features and underlying mechanisms",
-        "Secondary immunodeficiency: Diagnostic approaches and interpretation",
-        "Secondary immunodeficiency: Management principles, monitoring and outcomes",
-        "Autoimmune and inflammatory disorders: Clinical features and underlying mechanisms",
-        "Autoimmune and inflammatory disorders: Diagnostic approaches and interpretation",
-        "Autoimmune and inflammatory disorders: Management principles, monitoring and outcomes",
-        "Allergy and hypersensitivity: Clinical features and underlying mechanisms",
-        "Allergy and hypersensitivity: Diagnostic approaches and interpretation",
-        "Allergy and hypersensitivity: Management principles, monitoring and outcomes",
-        "Immunotherapy and clinical management: Clinical features and underlying mechanisms",
-        "Immunotherapy and clinical management: Diagnostic approaches and interpretation"
-      ],
-      "subject-core-immunology-transplantation-immunology": [
-        "Histocompatibility and HLA: Molecular recognition and compatibility",
-        "Histocompatibility and HLA: Mechanisms of tissue response and injury",
-        "Histocompatibility and HLA: Monitoring, prevention and clinical outcomes",
-        "Allorecognition pathways: Molecular recognition and compatibility",
-        "Allorecognition pathways: Mechanisms of tissue response and injury",
-        "Allorecognition pathways: Monitoring, prevention and clinical outcomes",
-        "Graft rejection mechanisms: Molecular recognition and compatibility",
-        "Graft rejection mechanisms: Mechanisms of tissue response and injury",
-        "Graft rejection mechanisms: Monitoring, prevention and clinical outcomes",
-        "Graft-versus-host disease: Molecular recognition and compatibility",
-        "Graft-versus-host disease: Mechanisms of tissue response and injury",
-        "Graft-versus-host disease: Monitoring, prevention and clinical outcomes",
-        "Transplant tolerance: Molecular recognition and compatibility",
-        "Transplant tolerance: Mechanisms of tissue response and injury",
-        "Transplant tolerance: Monitoring, prevention and clinical outcomes",
-        "Immune monitoring and suppression: Molecular recognition and compatibility",
-        "Immune monitoring and suppression: Mechanisms of tissue response and injury"
-      ],
-      "subject-core-immunology-tumor-immunology": [
-        "Tumor antigens and recognition: Antigen recognition and immune-cell interactions",
-        "Tumor antigens and recognition: Tumor-associated mechanisms and escape",
-        "Tumor antigens and recognition: Biomarkers, evaluation and therapeutic principles",
-        "Tumor microenvironment: Antigen recognition and immune-cell interactions",
-        "Tumor microenvironment: Tumor-associated mechanisms and escape",
-        "Tumor microenvironment: Biomarkers, evaluation and therapeutic principles",
-        "Cancer immune evasion: Antigen recognition and immune-cell interactions",
-        "Cancer immune evasion: Tumor-associated mechanisms and escape",
-        "Cancer immune evasion: Biomarkers, evaluation and therapeutic principles",
-        "Tumor-infiltrating lymphocytes: Antigen recognition and immune-cell interactions",
-        "Tumor-infiltrating lymphocytes: Tumor-associated mechanisms and escape",
-        "Tumor-infiltrating lymphocytes: Biomarkers, evaluation and therapeutic principles",
-        "Cancer vaccines: Antigen recognition and immune-cell interactions",
-        "Cancer vaccines: Tumor-associated mechanisms and escape",
-        "Cancer vaccines: Biomarkers, evaluation and therapeutic principles",
-        "Immune checkpoint and cellular therapies: Antigen recognition and immune-cell interactions",
-        "Immune checkpoint and cellular therapies: Tumor-associated mechanisms and escape"
-      ],
-      "subject-core-immunology-autoimmunity": [
-        "Mechanisms of self-tolerance: Loss of tolerance and disease mechanisms",
-        "Mechanisms of self-tolerance: Genetic, environmental and cellular contributors",
-        "Mechanisms of self-tolerance: Clinical patterns, biomarkers and monitoring",
-        "Genetic and environmental susceptibility: Loss of tolerance and disease mechanisms",
-        "Genetic and environmental susceptibility: Genetic, environmental and cellular contributors",
-        "Genetic and environmental susceptibility: Clinical patterns, biomarkers and monitoring",
-        "Autoantibodies and autoreactive cells: Loss of tolerance and disease mechanisms",
-        "Autoantibodies and autoreactive cells: Genetic, environmental and cellular contributors",
-        "Autoantibodies and autoreactive cells: Clinical patterns, biomarkers and monitoring",
-        "Organ-specific autoimmunity: Loss of tolerance and disease mechanisms",
-        "Organ-specific autoimmunity: Genetic, environmental and cellular contributors",
-        "Organ-specific autoimmunity: Clinical patterns, biomarkers and monitoring",
-        "Systemic autoimmune disease: Loss of tolerance and disease mechanisms",
-        "Systemic autoimmune disease: Genetic, environmental and cellular contributors",
-        "Systemic autoimmune disease: Clinical patterns, biomarkers and monitoring",
-        "Autoimmune diagnostics and monitoring: Loss of tolerance and disease mechanisms",
-        "Autoimmune diagnostics and monitoring: Genetic, environmental and cellular contributors"
-      ],
-      "subject-core-immunology-immunogenetics": [
-        "MHC and HLA genetics: Gene organization and molecular variation",
-        "MHC and HLA genetics: Inheritance, population patterns and susceptibility",
-        "MHC and HLA genetics: Genomic methods and interpretation",
-        "Immune receptor gene organization: Gene organization and molecular variation",
-        "Immune receptor gene organization: Inheritance, population patterns and susceptibility",
-        "Immune receptor gene organization: Genomic methods and interpretation",
-        "Cytokine and immune signaling genes: Gene organization and molecular variation",
-        "Cytokine and immune signaling genes: Inheritance, population patterns and susceptibility",
-        "Cytokine and immune signaling genes: Genomic methods and interpretation",
-        "Genetic variation and susceptibility: Gene organization and molecular variation",
-        "Genetic variation and susceptibility: Inheritance, population patterns and susceptibility",
-        "Genetic variation and susceptibility: Genomic methods and interpretation",
-        "Population immunogenetics: Gene organization and molecular variation",
-        "Population immunogenetics: Inheritance, population patterns and susceptibility",
-        "Population immunogenetics: Genomic methods and interpretation",
-        "Genomic methods in immune research: Gene organization and molecular variation",
-        "Genomic methods in immune research: Inheritance, population patterns and susceptibility"
-      ],
-      "subject-core-immunology-immunopathology": [
-        "Immune-mediated tissue injury: Tissue mechanisms and characteristic patterns",
-        "Immune-mediated tissue injury: Cellular and molecular causes of injury",
-        "Immune-mediated tissue injury: Pathology methods and differential interpretation",
-        "Hypersensitivity mechanisms: Tissue mechanisms and characteristic patterns",
-        "Hypersensitivity mechanisms: Cellular and molecular causes of injury",
-        "Hypersensitivity mechanisms: Pathology methods and differential interpretation",
-        "Autoimmune pathology: Tissue mechanisms and characteristic patterns",
-        "Autoimmune pathology: Cellular and molecular causes of injury",
-        "Autoimmune pathology: Pathology methods and differential interpretation",
-        "Immunodeficiency pathology: Tissue mechanisms and characteristic patterns",
-        "Immunodeficiency pathology: Cellular and molecular causes of injury",
-        "Immunodeficiency pathology: Pathology methods and differential interpretation",
-        "Transplant pathology: Tissue mechanisms and characteristic patterns",
-        "Transplant pathology: Cellular and molecular causes of injury",
-        "Transplant pathology: Pathology methods and differential interpretation",
-        "Pathological analysis of immune tissues: Tissue mechanisms and characteristic patterns",
-        "Pathological analysis of immune tissues: Cellular and molecular causes of injury"
-      ],
-      "subject-core-immunology-vaccine-immunology": [
-        "Vaccine antigen design: Antigen selection and formulation principles",
-        "Vaccine antigen design: Innate activation and adaptive response development",
-        "Vaccine antigen design: Immune correlates, durability and evaluation",
-        "Innate sensing and adjuvants: Antigen selection and formulation principles",
-        "Innate sensing and adjuvants: Innate activation and adaptive response development",
-        "Innate sensing and adjuvants: Immune correlates, durability and evaluation",
-        "Antibody and cellular responses: Antigen selection and formulation principles",
-        "Antibody and cellular responses: Innate activation and adaptive response development",
-        "Antibody and cellular responses: Immune correlates, durability and evaluation",
-        "Immune memory and durability: Antigen selection and formulation principles",
-        "Immune memory and durability: Innate activation and adaptive response development",
-        "Immune memory and durability: Immune correlates, durability and evaluation",
-        "Mucosal and therapeutic vaccines: Antigen selection and formulation principles",
-        "Mucosal and therapeutic vaccines: Innate activation and adaptive response development",
-        "Mucosal and therapeutic vaccines: Immune correlates, durability and evaluation",
-        "Vaccine evaluation and correlates of protection: Antigen selection and formulation principles",
-        "Vaccine evaluation and correlates of protection: Innate activation and adaptive response development"
-      ],
-      "subject-core-immunology-immunochemistry": [
-        "Antigen and antibody chemistry: Molecular structure and interaction principles",
-        "Antigen and antibody chemistry: Assay design, signal generation and detection",
-        "Antigen and antibody chemistry: Analytical performance, controls and interpretation",
-        "Molecular binding and affinity: Molecular structure and interaction principles",
-        "Molecular binding and affinity: Assay design, signal generation and detection",
-        "Molecular binding and affinity: Analytical performance, controls and interpretation",
-        "Immunoassay principles: Molecular structure and interaction principles",
-        "Immunoassay principles: Assay design, signal generation and detection",
-        "Immunoassay principles: Analytical performance, controls and interpretation",
-        "Labeling and detection systems: Molecular structure and interaction principles",
-        "Labeling and detection systems: Assay design, signal generation and detection",
-        "Labeling and detection systems: Analytical performance, controls and interpretation",
-        "Protein interactions in immunity: Molecular structure and interaction principles",
-        "Protein interactions in immunity: Assay design, signal generation and detection",
-        "Protein interactions in immunity: Analytical performance, controls and interpretation",
-        "Analytical validation and quality: Molecular structure and interaction principles",
-        "Analytical validation and quality: Assay design, signal generation and detection"
-      ],
-      "subject-core-immunology-immunobiology": [
-        "Immune system organization: Organization, development and homeostasis",
-        "Immune system organization: Cellular and molecular mechanisms",
-        "Immune system organization: Host interactions, regulation and evolution",
-        "Immune development and homeostasis: Organization, development and homeostasis",
-        "Immune development and homeostasis: Cellular and molecular mechanisms",
-        "Immune development and homeostasis: Host interactions, regulation and evolution",
-        "Antigen recognition: Organization, development and homeostasis",
-        "Antigen recognition: Cellular and molecular mechanisms",
-        "Antigen recognition: Host interactions, regulation and evolution",
-        "Immune signaling networks: Organization, development and homeostasis",
-        "Immune signaling networks: Cellular and molecular mechanisms",
-        "Immune signaling networks: Host interactions, regulation and evolution",
-        "Host-microbe interactions: Organization, development and homeostasis",
-        "Host-microbe interactions: Cellular and molecular mechanisms",
-        "Host-microbe interactions: Host interactions, regulation and evolution",
-        "Immune evolution and regulation: Organization, development and homeostasis",
-        "Immune evolution and regulation: Cellular and molecular mechanisms"
-      ],
-      "subject-core-immunology-immunopharmacology": [
-        "Immune-active drug targets: Drug targets and mechanisms of action",
-        "Immune-active drug targets: Therapeutic response, dosing concepts and interactions",
-        "Immune-active drug targets: Safety, monitoring and evidence evaluation",
-        "Immunosuppressive agents: Drug targets and mechanisms of action",
-        "Immunosuppressive agents: Therapeutic response, dosing concepts and interactions",
-        "Immunosuppressive agents: Safety, monitoring and evidence evaluation",
-        "Immunostimulatory agents: Drug targets and mechanisms of action",
-        "Immunostimulatory agents: Therapeutic response, dosing concepts and interactions",
-        "Immunostimulatory agents: Safety, monitoring and evidence evaluation",
-        "Biologic and antibody therapeutics: Drug targets and mechanisms of action",
-        "Biologic and antibody therapeutics: Therapeutic response, dosing concepts and interactions",
-        "Biologic and antibody therapeutics: Safety, monitoring and evidence evaluation",
-        "Pharmacodynamics and immune response: Drug targets and mechanisms of action",
-        "Pharmacodynamics and immune response: Therapeutic response, dosing concepts and interactions",
-        "Pharmacodynamics and immune response: Safety, monitoring and evidence evaluation",
-        "Safety and monitoring of immune therapies: Drug targets and mechanisms of action",
-        "Safety and monitoring of immune therapies: Therapeutic response, dosing concepts and interactions"
-      ],
-      "subject-core-immunology-immunohematology": [
-        "Blood group antigens: Antigen systems and antibody characteristics",
-        "Blood group antigens: Compatibility methods and reaction mechanisms",
-        "Blood group antigens: Laboratory interpretation, quality and safety",
-        "Red cell antibodies: Antigen systems and antibody characteristics",
-        "Red cell antibodies: Compatibility methods and reaction mechanisms",
-        "Red cell antibodies: Laboratory interpretation, quality and safety",
-        "Compatibility testing principles: Antigen systems and antibody characteristics",
-        "Compatibility testing principles: Compatibility methods and reaction mechanisms",
-        "Compatibility testing principles: Laboratory interpretation, quality and safety",
-        "Transfusion-related immune reactions: Antigen systems and antibody characteristics",
-        "Transfusion-related immune reactions: Compatibility methods and reaction mechanisms",
-        "Transfusion-related immune reactions: Laboratory interpretation, quality and safety",
-        "Hematopoietic cell antigens: Antigen systems and antibody characteristics",
-        "Hematopoietic cell antigens: Compatibility methods and reaction mechanisms",
-        "Hematopoietic cell antigens: Laboratory interpretation, quality and safety",
-        "Laboratory methods and quality systems: Antigen systems and antibody characteristics",
-        "Laboratory methods and quality systems: Compatibility methods and reaction mechanisms"
-      ],
-      "subject-core-immunology-immunodermatology": [
-        "Skin immune architecture: Skin immune structures and local defense",
-        "Skin immune architecture: Inflammatory mechanisms and disease patterns",
-        "Skin immune architecture: Diagnostic evaluation and treatment principles",
-        "Cutaneous innate and adaptive responses: Skin immune structures and local defense",
-        "Cutaneous innate and adaptive responses: Inflammatory mechanisms and disease patterns",
-        "Cutaneous innate and adaptive responses: Diagnostic evaluation and treatment principles",
-        "Inflammatory skin disorders: Skin immune structures and local defense",
-        "Inflammatory skin disorders: Inflammatory mechanisms and disease patterns",
-        "Inflammatory skin disorders: Diagnostic evaluation and treatment principles",
-        "Autoimmune and blistering dermatoses: Skin immune structures and local defense",
-        "Autoimmune and blistering dermatoses: Inflammatory mechanisms and disease patterns",
-        "Autoimmune and blistering dermatoses: Diagnostic evaluation and treatment principles",
-        "Cutaneous allergy and hypersensitivity: Skin immune structures and local defense",
-        "Cutaneous allergy and hypersensitivity: Inflammatory mechanisms and disease patterns",
-        "Cutaneous allergy and hypersensitivity: Diagnostic evaluation and treatment principles",
-        "Skin-directed immunotherapy: Skin immune structures and local defense",
-        "Skin-directed immunotherapy: Inflammatory mechanisms and disease patterns"
-      ],
-      "subject-core-immunology-neuroimmunology": [
-        "Neuroimmune interfaces: Neural-immune interfaces and cell types",
-        "Neuroimmune interfaces: Barrier function, signaling and inflammation",
-        "Neuroimmune interfaces: Neurological disease mechanisms and repair",
-        "Microglia and CNS immunity: Neural-immune interfaces and cell types",
-        "Microglia and CNS immunity: Barrier function, signaling and inflammation",
-        "Microglia and CNS immunity: Neurological disease mechanisms and repair",
-        "Blood-brain and blood-CSF barriers: Neural-immune interfaces and cell types",
-        "Blood-brain and blood-CSF barriers: Barrier function, signaling and inflammation",
-        "Blood-brain and blood-CSF barriers: Neurological disease mechanisms and repair",
-        "Neuroinflammation: Neural-immune interfaces and cell types",
-        "Neuroinflammation: Barrier function, signaling and inflammation",
-        "Neuroinflammation: Neurological disease mechanisms and repair",
-        "Autoimmune and infectious neurological disease: Neural-immune interfaces and cell types",
-        "Autoimmune and infectious neurological disease: Barrier function, signaling and inflammation",
-        "Autoimmune and infectious neurological disease: Neurological disease mechanisms and repair",
-        "Neuroimmune signaling and repair: Neural-immune interfaces and cell types",
-        "Neuroimmune signaling and repair: Barrier function, signaling and inflammation"
-      ],
-      "subject-core-immunology-reproductive-immunology": [
-        "Immune function in reproductive tissues: Reproductive tissue defense and immune regulation",
-        "Immune function in reproductive tissues: Maternal-fetal interactions and tolerance",
-        "Immune function in reproductive tissues: Clinical patterns, evaluation and outcomes",
-        "Maternal-fetal immune tolerance: Reproductive tissue defense and immune regulation",
-        "Maternal-fetal immune tolerance: Maternal-fetal interactions and tolerance",
-        "Maternal-fetal immune tolerance: Clinical patterns, evaluation and outcomes",
-        "Placental immunology: Reproductive tissue defense and immune regulation",
-        "Placental immunology: Maternal-fetal interactions and tolerance",
-        "Placental immunology: Clinical patterns, evaluation and outcomes",
-        "Reproductive tract mucosal defense: Reproductive tissue defense and immune regulation",
-        "Reproductive tract mucosal defense: Maternal-fetal interactions and tolerance",
-        "Reproductive tract mucosal defense: Clinical patterns, evaluation and outcomes",
-        "Infertility and immune factors: Reproductive tissue defense and immune regulation",
-        "Infertility and immune factors: Maternal-fetal interactions and tolerance",
-        "Infertility and immune factors: Clinical patterns, evaluation and outcomes",
-        "Pregnancy-related immune disorders: Reproductive tissue defense and immune regulation",
-        "Pregnancy-related immune disorders: Maternal-fetal interactions and tolerance"
-      ],
-      "subject-core-immunology-ocular-immunology": [
-        "Immune privilege in the eye: Ocular immune structures and local defense",
-        "Immune privilege in the eye: Inflammation, immune privilege and disease mechanisms",
-        "Immune privilege in the eye: Diagnostic evaluation and therapeutic principles",
-        "Ocular surface immunity: Ocular immune structures and local defense",
-        "Ocular surface immunity: Inflammation, immune privilege and disease mechanisms",
-        "Ocular surface immunity: Diagnostic evaluation and therapeutic principles",
-        "Intraocular inflammation: Ocular immune structures and local defense",
-        "Intraocular inflammation: Inflammation, immune privilege and disease mechanisms",
-        "Intraocular inflammation: Diagnostic evaluation and therapeutic principles",
-        "Autoimmune eye disease: Ocular immune structures and local defense",
-        "Autoimmune eye disease: Inflammation, immune privilege and disease mechanisms",
-        "Autoimmune eye disease: Diagnostic evaluation and therapeutic principles",
-        "Infection and ocular immune defense: Ocular immune structures and local defense",
-        "Infection and ocular immune defense: Inflammation, immune privilege and disease mechanisms",
-        "Infection and ocular immune defense: Diagnostic evaluation and therapeutic principles",
-        "Ocular immunodiagnostics and therapy: Ocular immune structures and local defense",
-        "Ocular immunodiagnostics and therapy: Inflammation, immune privilege and disease mechanisms"
-      ],
-      "subject-core-immunology-immuno-oncology": [
-        "Cancer-immune interactions: Tumor-immune signaling and recognition",
-        "Cancer-immune interactions: Therapy mechanisms, response and resistance",
-        "Cancer-immune interactions: Biomarkers, patient selection and outcome evaluation",
-        "Checkpoint signaling: Tumor-immune signaling and recognition",
-        "Checkpoint signaling: Therapy mechanisms, response and resistance",
-        "Checkpoint signaling: Biomarkers, patient selection and outcome evaluation",
-        "Therapeutic antibodies: Tumor-immune signaling and recognition",
-        "Therapeutic antibodies: Therapy mechanisms, response and resistance",
-        "Therapeutic antibodies: Biomarkers, patient selection and outcome evaluation",
-        "Adoptive cell therapy: Tumor-immune signaling and recognition",
-        "Adoptive cell therapy: Therapy mechanisms, response and resistance",
-        "Adoptive cell therapy: Biomarkers, patient selection and outcome evaluation",
-        "Cancer vaccines and immune priming: Tumor-immune signaling and recognition",
-        "Cancer vaccines and immune priming: Therapy mechanisms, response and resistance",
-        "Cancer vaccines and immune priming: Biomarkers, patient selection and outcome evaluation",
-        "Biomarkers and treatment response: Tumor-immune signaling and recognition"
-      ],
-      "subject-core-immunology-molecular-immunology": [
-        "Immune gene expression: Gene regulation and molecular signaling",
-        "Immune gene expression: Protein interactions and cellular control",
-        "Immune gene expression: Molecular methods, data and interpretation",
-        "Receptor and ligand structure: Gene regulation and molecular signaling",
-        "Receptor and ligand structure: Protein interactions and cellular control",
-        "Receptor and ligand structure: Molecular methods, data and interpretation",
-        "Cytokine signaling pathways: Gene regulation and molecular signaling",
-        "Cytokine signaling pathways: Protein interactions and cellular control",
-        "Cytokine signaling pathways: Molecular methods, data and interpretation",
-        "Molecular control of lymphocytes: Gene regulation and molecular signaling",
-        "Molecular control of lymphocytes: Protein interactions and cellular control",
-        "Molecular control of lymphocytes: Molecular methods, data and interpretation",
-        "Immune-cell epigenetics: Gene regulation and molecular signaling",
-        "Immune-cell epigenetics: Protein interactions and cellular control",
-        "Immune-cell epigenetics: Molecular methods, data and interpretation",
-        "Molecular methods and analysis: Gene regulation and molecular signaling"
-      ],
-      "subject-core-immunology-systems-immunology": [
-        "Immune networks and feedback: Network structure, feedback and dynamics",
-        "Immune networks and feedback: Multi-omic integration and quantitative analysis",
-        "Immune networks and feedback: Biomarker discovery, modeling and validation",
-        "Multi-omics of immune responses: Network structure, feedback and dynamics",
-        "Multi-omics of immune responses: Multi-omic integration and quantitative analysis",
-        "Multi-omics of immune responses: Biomarker discovery, modeling and validation",
-        "Quantitative immune modeling: Network structure, feedback and dynamics",
-        "Quantitative immune modeling: Multi-omic integration and quantitative analysis",
-        "Quantitative immune modeling: Biomarker discovery, modeling and validation",
-        "Single-cell immune analysis: Network structure, feedback and dynamics",
-        "Single-cell immune analysis: Multi-omic integration and quantitative analysis",
-        "Single-cell immune analysis: Biomarker discovery, modeling and validation",
-        "Systems biomarkers: Network structure, feedback and dynamics",
-        "Systems biomarkers: Multi-omic integration and quantitative analysis",
-        "Systems biomarkers: Biomarker discovery, modeling and validation",
-        "Integrated host-response analysis: Network structure, feedback and dynamics"
-      ],
-      "subject-core-immunology-computational-immunology": [
-        "Immune sequence analysis: Sequence, repertoire and epitope data analysis",
-        "Immune sequence analysis: Prediction, modeling and machine-learning methods",
-        "Immune sequence analysis: Reproducibility, benchmarking and interpretation",
-        "Repertoire and clonotype analysis: Sequence, repertoire and epitope data analysis",
-        "Repertoire and clonotype analysis: Prediction, modeling and machine-learning methods",
-        "Repertoire and clonotype analysis: Reproducibility, benchmarking and interpretation",
-        "Epitope prediction: Sequence, repertoire and epitope data analysis",
-        "Epitope prediction: Prediction, modeling and machine-learning methods",
-        "Epitope prediction: Reproducibility, benchmarking and interpretation",
-        "Immune network modeling: Sequence, repertoire and epitope data analysis",
-        "Immune network modeling: Prediction, modeling and machine-learning methods",
-        "Immune network modeling: Reproducibility, benchmarking and interpretation",
-        "Machine learning in immunology: Sequence, repertoire and epitope data analysis",
-        "Machine learning in immunology: Prediction, modeling and machine-learning methods",
-        "Machine learning in immunology: Reproducibility, benchmarking and interpretation",
-        "Reproducible computational workflows: Sequence, repertoire and epitope data analysis"
-      ],
-      "subject-core-immunology-evolutionary-immunology": [
-        "Origins of immune defense: Origins, diversification and selection",
-        "Origins of immune defense: Host-pathogen coevolution and trade-offs",
-        "Origins of immune defense: Comparative evidence and evolutionary models",
-        "Evolution of innate immunity: Origins, diversification and selection",
-        "Evolution of innate immunity: Host-pathogen coevolution and trade-offs",
-        "Evolution of innate immunity: Comparative evidence and evolutionary models",
-        "Evolution of adaptive immunity: Origins, diversification and selection",
-        "Evolution of adaptive immunity: Host-pathogen coevolution and trade-offs",
-        "Evolution of adaptive immunity: Comparative evidence and evolutionary models",
-        "Host-pathogen coevolution: Origins, diversification and selection",
-        "Host-pathogen coevolution: Host-pathogen coevolution and trade-offs",
-        "Host-pathogen coevolution: Comparative evidence and evolutionary models",
-        "Immune diversity across species: Origins, diversification and selection",
-        "Immune diversity across species: Host-pathogen coevolution and trade-offs",
-        "Immune diversity across species: Comparative evidence and evolutionary models",
-        "Evolutionary trade-offs and disease: Origins, diversification and selection"
-      ],
-      "subject-core-immunology-comparative-immunology": [
-        "Immune systems across taxa: Taxonomic diversity and species-specific mechanisms",
-        "Immune systems across taxa: Comparative anatomy, cells and defense strategies",
-        "Immune systems across taxa: Model organisms, methods and interpretation",
-        "Invertebrate immune defense: Taxonomic diversity and species-specific mechanisms",
-        "Invertebrate immune defense: Comparative anatomy, cells and defense strategies",
-        "Invertebrate immune defense: Model organisms, methods and interpretation",
-        "Vertebrate immune diversity: Taxonomic diversity and species-specific mechanisms",
-        "Vertebrate immune diversity: Comparative anatomy, cells and defense strategies",
-        "Vertebrate immune diversity: Model organisms, methods and interpretation",
-        "Comparative lymphoid organs: Taxonomic diversity and species-specific mechanisms",
-        "Comparative lymphoid organs: Comparative anatomy, cells and defense strategies",
-        "Comparative lymphoid organs: Model organisms, methods and interpretation",
-        "Species-specific host-pathogen interactions: Taxonomic diversity and species-specific mechanisms",
-        "Species-specific host-pathogen interactions: Comparative anatomy, cells and defense strategies",
-        "Species-specific host-pathogen interactions: Model organisms, methods and interpretation",
-        "Comparative methods and model organisms: Taxonomic diversity and species-specific mechanisms"
-      ],
-      "subject-core-immunology-immunodiagnostics": [
-        "Immunoassay platforms: Assay principles, platforms and performance",
-        "Immunoassay platforms: Specimen analysis, controls and quality",
-        "Immunoassay platforms: Clinical interpretation and diagnostic limitations",
-        "Flow cytometry and cell phenotyping: Assay principles, platforms and performance",
-        "Flow cytometry and cell phenotyping: Specimen analysis, controls and quality",
-        "Flow cytometry and cell phenotyping: Clinical interpretation and diagnostic limitations",
-        "Autoantibody testing: Assay principles, platforms and performance",
-        "Autoantibody testing: Specimen analysis, controls and quality",
-        "Autoantibody testing: Clinical interpretation and diagnostic limitations",
-        "Allergy and hypersensitivity testing: Assay principles, platforms and performance",
-        "Allergy and hypersensitivity testing: Specimen analysis, controls and quality",
-        "Allergy and hypersensitivity testing: Clinical interpretation and diagnostic limitations",
-        "Immune function testing: Assay principles, platforms and performance",
-        "Immune function testing: Specimen analysis, controls and quality",
-        "Immune function testing: Clinical interpretation and diagnostic limitations",
-        "Diagnostic interpretation and quality assurance: Assay principles, platforms and performance"
-      ],
-      "subject-core-immunology-clinical-allergy": [
-        "Allergen biology and exposure: Clinical features and underlying mechanisms",
-        "Allergen biology and exposure: Diagnostic approaches and interpretation",
-        "Allergen biology and exposure: Management principles, monitoring and outcomes",
-        "IgE-mediated mechanisms: Clinical features and underlying mechanisms",
-        "IgE-mediated mechanisms: Diagnostic approaches and interpretation",
-        "IgE-mediated mechanisms: Management principles, monitoring and outcomes",
-        "Non-IgE hypersensitivity: Clinical features and underlying mechanisms",
-        "Non-IgE hypersensitivity: Diagnostic approaches and interpretation",
-        "Non-IgE hypersensitivity: Management principles, monitoring and outcomes",
-        "Allergic respiratory and skin disease: Clinical features and underlying mechanisms",
-        "Allergic respiratory and skin disease: Diagnostic approaches and interpretation",
-        "Allergic respiratory and skin disease: Management principles, monitoring and outcomes",
-        "Food and drug allergy: Clinical features and underlying mechanisms",
-        "Food and drug allergy: Diagnostic approaches and interpretation",
-        "Food and drug allergy: Management principles, monitoring and outcomes",
-        "Allergy testing and evidence-based care: Clinical features and underlying mechanisms"
-      ],
-      "subject-core-immunology-auto-inflammatory-disease-studies": [
-        "Innate immune dysregulation: Innate signaling dysregulation and inflammatory pathways",
-        "Innate immune dysregulation: Genetic syndromes, phenotypes and biomarkers",
-        "Innate immune dysregulation: Diagnostic frameworks, targeted treatment and monitoring",
-        "Inflammasomes and cytokine pathways: Innate signaling dysregulation and inflammatory pathways",
-        "Inflammasomes and cytokine pathways: Genetic syndromes, phenotypes and biomarkers",
-        "Inflammasomes and cytokine pathways: Diagnostic frameworks, targeted treatment and monitoring",
-        "Monogenic autoinflammatory syndromes: Innate signaling dysregulation and inflammatory pathways",
-        "Monogenic autoinflammatory syndromes: Genetic syndromes, phenotypes and biomarkers",
-        "Monogenic autoinflammatory syndromes: Diagnostic frameworks, targeted treatment and monitoring",
-        "Polygenic inflammatory disorders: Innate signaling dysregulation and inflammatory pathways",
-        "Polygenic inflammatory disorders: Genetic syndromes, phenotypes and biomarkers",
-        "Polygenic inflammatory disorders: Diagnostic frameworks, targeted treatment and monitoring",
-        "Biomarkers and diagnostic frameworks: Innate signaling dysregulation and inflammatory pathways",
-        "Biomarkers and diagnostic frameworks: Genetic syndromes, phenotypes and biomarkers",
-        "Biomarkers and diagnostic frameworks: Diagnostic frameworks, targeted treatment and monitoring",
-        "Targeted therapies and long-term monitoring: Innate signaling dysregulation and inflammatory pathways"
-      ],
-      "subject-core-immunology-immune-tolerance-research": [
-        "Central tolerance: Central and peripheral tolerance mechanisms",
-        "Central tolerance: Regulatory cells, checkpoints and immune restraint",
-        "Central tolerance: Tolerance failure, restoration and research models",
-        "Peripheral tolerance: Central and peripheral tolerance mechanisms",
-        "Peripheral tolerance: Regulatory cells, checkpoints and immune restraint",
-        "Peripheral tolerance: Tolerance failure, restoration and research models",
-        "Regulatory T-cell biology: Central and peripheral tolerance mechanisms",
-        "Regulatory T-cell biology: Regulatory cells, checkpoints and immune restraint",
-        "Regulatory T-cell biology: Tolerance failure, restoration and research models",
-        "Immune checkpoints and anergy: Central and peripheral tolerance mechanisms",
-        "Immune checkpoints and anergy: Regulatory cells, checkpoints and immune restraint",
-        "Immune checkpoints and anergy: Tolerance failure, restoration and research models",
-        "Tolerance in transplantation and pregnancy: Central and peripheral tolerance mechanisms",
-        "Tolerance in transplantation and pregnancy: Regulatory cells, checkpoints and immune restraint",
-        "Tolerance in transplantation and pregnancy: Tolerance failure, restoration and research models",
-        "Tolerance restoration and therapeutic research: Central and peripheral tolerance mechanisms"
       ]
     },
     "subject-core-neuroscience-molecular-neuroscience": {
@@ -1643,6 +1081,926 @@
         "Memory and language syndromes — Applications, case studies and practical contexts",
         "Memory and language syndromes — Limitations, challenges and unresolved questions",
         "Memory and language syndromes — Current research and emerging directions"
+      ]
+    },
+    "subject-core-immunology-innate-immunology": {
+      "Physical and chemical barriers": [
+        "Physical and chemical barriers: Barrier composition and tissue distribution",
+        "Physical and chemical barriers: Recognition mechanisms and signaling",
+        "Physical and chemical barriers: Defense functions and regulation"
+      ],
+      "Pattern-recognition receptors": [
+        "Pattern-recognition receptors: Barrier composition and tissue distribution",
+        "Pattern-recognition receptors: Recognition mechanisms and signaling",
+        "Pattern-recognition receptors: Defense functions and regulation"
+      ],
+      "Innate immune cells": [
+        "Innate immune cells: Barrier composition and tissue distribution",
+        "Innate immune cells: Recognition mechanisms and signaling",
+        "Innate immune cells: Defense functions and regulation"
+      ],
+      "Inflammation and inflammatory mediators": [
+        "Inflammation and inflammatory mediators: Barrier composition and tissue distribution",
+        "Inflammation and inflammatory mediators: Recognition mechanisms and signaling",
+        "Inflammation and inflammatory mediators: Defense functions and regulation"
+      ],
+      "Complement and antimicrobial defense": [
+        "Complement and antimicrobial defense: Barrier composition and tissue distribution",
+        "Complement and antimicrobial defense: Recognition mechanisms and signaling",
+        "Complement and antimicrobial defense: Defense functions and regulation"
+      ],
+      "Innate immune memory and regulation": [
+        "Innate immune memory and regulation: Barrier composition and tissue distribution",
+        "Innate immune memory and regulation: Recognition mechanisms and signaling"
+      ]
+    },
+    "subject-core-immunology-adaptive-immunology": {
+      "Antigen recognition and presentation": [
+        "Antigen recognition and presentation: Receptor diversity and antigen specificity",
+        "Antigen recognition and presentation: Activation and effector differentiation",
+        "Antigen recognition and presentation: Memory formation and tolerance"
+      ],
+      "T-cell development and activation": [
+        "T-cell development and activation: Receptor diversity and antigen specificity",
+        "T-cell development and activation: Activation and effector differentiation",
+        "T-cell development and activation: Memory formation and tolerance"
+      ],
+      "B-cell development and antibody responses": [
+        "B-cell development and antibody responses: Receptor diversity and antigen specificity",
+        "B-cell development and antibody responses: Activation and effector differentiation",
+        "B-cell development and antibody responses: Memory formation and tolerance"
+      ],
+      "Clonal selection and expansion": [
+        "Clonal selection and expansion: Receptor diversity and antigen specificity",
+        "Clonal selection and expansion: Activation and effector differentiation",
+        "Clonal selection and expansion: Memory formation and tolerance"
+      ],
+      "Immunological memory": [
+        "Immunological memory: Receptor diversity and antigen specificity",
+        "Immunological memory: Activation and effector differentiation",
+        "Immunological memory: Memory formation and tolerance"
+      ],
+      "Adaptive immune regulation and tolerance": [
+        "Adaptive immune regulation and tolerance: Receptor diversity and antigen specificity",
+        "Adaptive immune regulation and tolerance: Activation and effector differentiation"
+      ]
+    },
+    "subject-core-immunology-cellular-immunology": {
+      "Immune cell lineages and development": [
+        "Immune cell lineages and development: Lineage development and cell identity",
+        "Immune cell lineages and development: Cell signaling, migration and interactions",
+        "Immune cell lineages and development: Functional states and experimental analysis"
+      ],
+      "Lymphocyte biology": [
+        "Lymphocyte biology: Lineage development and cell identity",
+        "Lymphocyte biology: Cell signaling, migration and interactions",
+        "Lymphocyte biology: Functional states and experimental analysis"
+      ],
+      "Myeloid cell biology": [
+        "Myeloid cell biology: Lineage development and cell identity",
+        "Myeloid cell biology: Cell signaling, migration and interactions",
+        "Myeloid cell biology: Functional states and experimental analysis"
+      ],
+      "Cell-cell communication": [
+        "Cell-cell communication: Lineage development and cell identity",
+        "Cell-cell communication: Cell signaling, migration and interactions",
+        "Cell-cell communication: Functional states and experimental analysis"
+      ],
+      "Immune synapses and migration": [
+        "Immune synapses and migration: Lineage development and cell identity",
+        "Immune synapses and migration: Cell signaling, migration and interactions",
+        "Immune synapses and migration: Functional states and experimental analysis"
+      ],
+      "Cellular effector mechanisms": [
+        "Cellular effector mechanisms: Lineage development and cell identity",
+        "Cellular effector mechanisms: Cell signaling, migration and interactions"
+      ]
+    },
+    "subject-core-immunology-humoral-immunology": {
+      "Antibody structure and classes": [
+        "Antibody structure and classes: Molecular structure and binding properties",
+        "Antibody structure and classes: Production, maturation and effector activity",
+        "Antibody structure and classes: Measurement and clinical interpretation"
+      ],
+      "B-cell activation and differentiation": [
+        "B-cell activation and differentiation: Molecular structure and binding properties",
+        "B-cell activation and differentiation: Production, maturation and effector activity",
+        "B-cell activation and differentiation: Measurement and clinical interpretation"
+      ],
+      "Antibody effector functions": [
+        "Antibody effector functions: Molecular structure and binding properties",
+        "Antibody effector functions: Production, maturation and effector activity",
+        "Antibody effector functions: Measurement and clinical interpretation"
+      ],
+      "Complement pathways": [
+        "Complement pathways: Molecular structure and binding properties",
+        "Complement pathways: Production, maturation and effector activity",
+        "Complement pathways: Measurement and clinical interpretation"
+      ],
+      "Antigen-antibody interactions": [
+        "Antigen-antibody interactions: Molecular structure and binding properties",
+        "Antigen-antibody interactions: Production, maturation and effector activity",
+        "Antigen-antibody interactions: Measurement and clinical interpretation"
+      ],
+      "Humoral immune disorders and testing": [
+        "Humoral immune disorders and testing: Molecular structure and binding properties",
+        "Humoral immune disorders and testing: Production, maturation and effector activity"
+      ]
+    },
+    "subject-core-immunology-mucosal-immunology": {
+      "Mucosal barrier tissues": [
+        "Mucosal barrier tissues: Tissue organization and barrier function",
+        "Mucosal barrier tissues: Local immune-cell and microbial interactions",
+        "Mucosal barrier tissues: Protective responses and tolerance"
+      ],
+      "Gut-associated lymphoid tissue": [
+        "Gut-associated lymphoid tissue: Tissue organization and barrier function",
+        "Gut-associated lymphoid tissue: Local immune-cell and microbial interactions",
+        "Gut-associated lymphoid tissue: Protective responses and tolerance"
+      ],
+      "Respiratory and oral immunity": [
+        "Respiratory and oral immunity: Tissue organization and barrier function",
+        "Respiratory and oral immunity: Local immune-cell and microbial interactions",
+        "Respiratory and oral immunity: Protective responses and tolerance"
+      ],
+      "Mucosal antibodies and secretions": [
+        "Mucosal antibodies and secretions: Tissue organization and barrier function",
+        "Mucosal antibodies and secretions: Local immune-cell and microbial interactions",
+        "Mucosal antibodies and secretions: Protective responses and tolerance"
+      ],
+      "Microbiome-immune interactions": [
+        "Microbiome-immune interactions: Tissue organization and barrier function",
+        "Microbiome-immune interactions: Local immune-cell and microbial interactions",
+        "Microbiome-immune interactions: Protective responses and tolerance"
+      ],
+      "Mucosal tolerance and inflammation": [
+        "Mucosal tolerance and inflammation: Tissue organization and barrier function",
+        "Mucosal tolerance and inflammation: Local immune-cell and microbial interactions"
+      ]
+    },
+    "subject-core-immunology-clinical-immunology": {
+      "Clinical immune assessment": [
+        "Clinical immune assessment: Clinical features and underlying mechanisms",
+        "Clinical immune assessment: Diagnostic approaches and interpretation",
+        "Clinical immune assessment: Management principles and outcome monitoring"
+      ],
+      "Primary immunodeficiency": [
+        "Primary immunodeficiency: Clinical features and underlying mechanisms",
+        "Primary immunodeficiency: Diagnostic approaches and interpretation",
+        "Primary immunodeficiency: Management principles and outcome monitoring"
+      ],
+      "Secondary immunodeficiency": [
+        "Secondary immunodeficiency: Clinical features and underlying mechanisms",
+        "Secondary immunodeficiency: Diagnostic approaches and interpretation",
+        "Secondary immunodeficiency: Management principles and outcome monitoring"
+      ],
+      "Autoimmune and inflammatory disorders": [
+        "Autoimmune and inflammatory disorders: Clinical features and underlying mechanisms",
+        "Autoimmune and inflammatory disorders: Diagnostic approaches and interpretation",
+        "Autoimmune and inflammatory disorders: Management principles and outcome monitoring"
+      ],
+      "Allergy and hypersensitivity": [
+        "Allergy and hypersensitivity: Clinical features and underlying mechanisms",
+        "Allergy and hypersensitivity: Diagnostic approaches and interpretation",
+        "Allergy and hypersensitivity: Management principles and outcome monitoring"
+      ],
+      "Immunotherapy and clinical management": [
+        "Immunotherapy and clinical management: Clinical features and underlying mechanisms",
+        "Immunotherapy and clinical management: Diagnostic approaches and interpretation"
+      ]
+    },
+    "subject-core-immunology-transplantation-immunology": {
+      "Histocompatibility and HLA": [
+        "Histocompatibility and HLA: Molecular recognition and compatibility",
+        "Histocompatibility and HLA: Mechanisms of tissue response and injury",
+        "Histocompatibility and HLA: Monitoring and clinical outcomes"
+      ],
+      "Allorecognition pathways": [
+        "Allorecognition pathways: Molecular recognition and compatibility",
+        "Allorecognition pathways: Mechanisms of tissue response and injury",
+        "Allorecognition pathways: Monitoring and clinical outcomes"
+      ],
+      "Graft rejection mechanisms": [
+        "Graft rejection mechanisms: Molecular recognition and compatibility",
+        "Graft rejection mechanisms: Mechanisms of tissue response and injury",
+        "Graft rejection mechanisms: Monitoring and clinical outcomes"
+      ],
+      "Graft-versus-host disease": [
+        "Graft-versus-host disease: Molecular recognition and compatibility",
+        "Graft-versus-host disease: Mechanisms of tissue response and injury",
+        "Graft-versus-host disease: Monitoring and clinical outcomes"
+      ],
+      "Transplant tolerance": [
+        "Transplant tolerance: Molecular recognition and compatibility",
+        "Transplant tolerance: Mechanisms of tissue response and injury",
+        "Transplant tolerance: Monitoring and clinical outcomes"
+      ],
+      "Immune monitoring and suppression": [
+        "Immune monitoring and suppression: Molecular recognition and compatibility",
+        "Immune monitoring and suppression: Mechanisms of tissue response and injury"
+      ]
+    },
+    "subject-core-immunology-tumor-immunology": {
+      "Tumor antigens and recognition": [
+        "Tumor antigens and recognition: Antigen recognition and immune-cell interactions",
+        "Tumor antigens and recognition: Tumor-associated mechanisms and immune escape",
+        "Tumor antigens and recognition: Biomarkers and therapeutic evaluation"
+      ],
+      "Tumor microenvironment": [
+        "Tumor microenvironment: Antigen recognition and immune-cell interactions",
+        "Tumor microenvironment: Tumor-associated mechanisms and immune escape",
+        "Tumor microenvironment: Biomarkers and therapeutic evaluation"
+      ],
+      "Cancer immune evasion": [
+        "Cancer immune evasion: Antigen recognition and immune-cell interactions",
+        "Cancer immune evasion: Tumor-associated mechanisms and immune escape",
+        "Cancer immune evasion: Biomarkers and therapeutic evaluation"
+      ],
+      "Tumor-infiltrating lymphocytes": [
+        "Tumor-infiltrating lymphocytes: Antigen recognition and immune-cell interactions",
+        "Tumor-infiltrating lymphocytes: Tumor-associated mechanisms and immune escape",
+        "Tumor-infiltrating lymphocytes: Biomarkers and therapeutic evaluation"
+      ],
+      "Cancer vaccines": [
+        "Cancer vaccines: Antigen recognition and immune-cell interactions",
+        "Cancer vaccines: Tumor-associated mechanisms and immune escape",
+        "Cancer vaccines: Biomarkers and therapeutic evaluation"
+      ],
+      "Immune checkpoint and cellular therapies": [
+        "Immune checkpoint and cellular therapies: Antigen recognition and immune-cell interactions",
+        "Immune checkpoint and cellular therapies: Tumor-associated mechanisms and immune escape"
+      ]
+    },
+    "subject-core-immunology-autoimmunity": {
+      "Mechanisms of self-tolerance": [
+        "Mechanisms of self-tolerance: Loss of tolerance and disease mechanisms",
+        "Mechanisms of self-tolerance: Genetic, environmental and cellular contributors",
+        "Mechanisms of self-tolerance: Clinical patterns and diagnostic monitoring"
+      ],
+      "Genetic and environmental susceptibility": [
+        "Genetic and environmental susceptibility: Loss of tolerance and disease mechanisms",
+        "Genetic and environmental susceptibility: Genetic, environmental and cellular contributors",
+        "Genetic and environmental susceptibility: Clinical patterns and diagnostic monitoring"
+      ],
+      "Autoantibodies and autoreactive cells": [
+        "Autoantibodies and autoreactive cells: Loss of tolerance and disease mechanisms",
+        "Autoantibodies and autoreactive cells: Genetic, environmental and cellular contributors",
+        "Autoantibodies and autoreactive cells: Clinical patterns and diagnostic monitoring"
+      ],
+      "Organ-specific autoimmunity": [
+        "Organ-specific autoimmunity: Loss of tolerance and disease mechanisms",
+        "Organ-specific autoimmunity: Genetic, environmental and cellular contributors",
+        "Organ-specific autoimmunity: Clinical patterns and diagnostic monitoring"
+      ],
+      "Systemic autoimmune disease": [
+        "Systemic autoimmune disease: Loss of tolerance and disease mechanisms",
+        "Systemic autoimmune disease: Genetic, environmental and cellular contributors",
+        "Systemic autoimmune disease: Clinical patterns and diagnostic monitoring"
+      ],
+      "Autoimmune diagnostics and monitoring": [
+        "Autoimmune diagnostics and monitoring: Loss of tolerance and disease mechanisms",
+        "Autoimmune diagnostics and monitoring: Genetic, environmental and cellular contributors"
+      ]
+    },
+    "subject-core-immunology-immunogenetics": {
+      "MHC and HLA genetics": [
+        "MHC and HLA genetics: Gene organization and molecular variation",
+        "MHC and HLA genetics: Inheritance, population patterns and susceptibility",
+        "MHC and HLA genetics: Genomic methods and interpretation"
+      ],
+      "Immune receptor gene organization": [
+        "Immune receptor gene organization: Gene organization and molecular variation",
+        "Immune receptor gene organization: Inheritance, population patterns and susceptibility",
+        "Immune receptor gene organization: Genomic methods and interpretation"
+      ],
+      "Cytokine and immune signaling genes": [
+        "Cytokine and immune signaling genes: Gene organization and molecular variation",
+        "Cytokine and immune signaling genes: Inheritance, population patterns and susceptibility",
+        "Cytokine and immune signaling genes: Genomic methods and interpretation"
+      ],
+      "Genetic variation and susceptibility": [
+        "Genetic variation and susceptibility: Gene organization and molecular variation",
+        "Genetic variation and susceptibility: Inheritance, population patterns and susceptibility",
+        "Genetic variation and susceptibility: Genomic methods and interpretation"
+      ],
+      "Population immunogenetics": [
+        "Population immunogenetics: Gene organization and molecular variation",
+        "Population immunogenetics: Inheritance, population patterns and susceptibility",
+        "Population immunogenetics: Genomic methods and interpretation"
+      ],
+      "Genomic methods in immune research": [
+        "Genomic methods in immune research: Gene organization and molecular variation",
+        "Genomic methods in immune research: Inheritance, population patterns and susceptibility"
+      ]
+    },
+    "subject-core-immunology-immunopathology": {
+      "Immune-mediated tissue injury": [
+        "Immune-mediated tissue injury: Tissue mechanisms and characteristic patterns",
+        "Immune-mediated tissue injury: Cellular and molecular causes of injury",
+        "Immune-mediated tissue injury: Pathology methods and differential interpretation"
+      ],
+      "Hypersensitivity mechanisms": [
+        "Hypersensitivity mechanisms: Tissue mechanisms and characteristic patterns",
+        "Hypersensitivity mechanisms: Cellular and molecular causes of injury",
+        "Hypersensitivity mechanisms: Pathology methods and differential interpretation"
+      ],
+      "Autoimmune pathology": [
+        "Autoimmune pathology: Tissue mechanisms and characteristic patterns",
+        "Autoimmune pathology: Cellular and molecular causes of injury",
+        "Autoimmune pathology: Pathology methods and differential interpretation"
+      ],
+      "Immunodeficiency pathology": [
+        "Immunodeficiency pathology: Tissue mechanisms and characteristic patterns",
+        "Immunodeficiency pathology: Cellular and molecular causes of injury",
+        "Immunodeficiency pathology: Pathology methods and differential interpretation"
+      ],
+      "Transplant pathology": [
+        "Transplant pathology: Tissue mechanisms and characteristic patterns",
+        "Transplant pathology: Cellular and molecular causes of injury",
+        "Transplant pathology: Pathology methods and differential interpretation"
+      ],
+      "Pathological analysis of immune tissues": [
+        "Pathological analysis of immune tissues: Tissue mechanisms and characteristic patterns",
+        "Pathological analysis of immune tissues: Cellular and molecular causes of injury"
+      ]
+    },
+    "subject-core-immunology-vaccine-immunology": {
+      "Vaccine antigen design": [
+        "Vaccine antigen design: Antigen selection and formulation principles",
+        "Vaccine antigen design: Innate activation and adaptive response development",
+        "Vaccine antigen design: Immune correlates and durability"
+      ],
+      "Innate sensing and adjuvants": [
+        "Innate sensing and adjuvants: Antigen selection and formulation principles",
+        "Innate sensing and adjuvants: Innate activation and adaptive response development",
+        "Innate sensing and adjuvants: Immune correlates and durability"
+      ],
+      "Antibody and cellular responses": [
+        "Antibody and cellular responses: Antigen selection and formulation principles",
+        "Antibody and cellular responses: Innate activation and adaptive response development",
+        "Antibody and cellular responses: Immune correlates and durability"
+      ],
+      "Immune memory and durability": [
+        "Immune memory and durability: Antigen selection and formulation principles",
+        "Immune memory and durability: Innate activation and adaptive response development",
+        "Immune memory and durability: Immune correlates and durability"
+      ],
+      "Mucosal and therapeutic vaccines": [
+        "Mucosal and therapeutic vaccines: Antigen selection and formulation principles",
+        "Mucosal and therapeutic vaccines: Innate activation and adaptive response development",
+        "Mucosal and therapeutic vaccines: Immune correlates and durability"
+      ],
+      "Vaccine evaluation and correlates of protection": [
+        "Vaccine evaluation and correlates of protection: Antigen selection and formulation principles",
+        "Vaccine evaluation and correlates of protection: Innate activation and adaptive response development"
+      ]
+    },
+    "subject-core-immunology-immunochemistry": {
+      "Antigen and antibody chemistry": [
+        "Antigen and antibody chemistry: Molecular structure and interaction principles",
+        "Antigen and antibody chemistry: Assay design, signal generation and detection",
+        "Antigen and antibody chemistry: Analytical performance and interpretation"
+      ],
+      "Molecular binding and affinity": [
+        "Molecular binding and affinity: Molecular structure and interaction principles",
+        "Molecular binding and affinity: Assay design, signal generation and detection",
+        "Molecular binding and affinity: Analytical performance and interpretation"
+      ],
+      "Immunoassay principles": [
+        "Immunoassay principles: Molecular structure and interaction principles",
+        "Immunoassay principles: Assay design, signal generation and detection",
+        "Immunoassay principles: Analytical performance and interpretation"
+      ],
+      "Labeling and detection systems": [
+        "Labeling and detection systems: Molecular structure and interaction principles",
+        "Labeling and detection systems: Assay design, signal generation and detection",
+        "Labeling and detection systems: Analytical performance and interpretation"
+      ],
+      "Protein interactions in immunity": [
+        "Protein interactions in immunity: Molecular structure and interaction principles",
+        "Protein interactions in immunity: Assay design, signal generation and detection",
+        "Protein interactions in immunity: Analytical performance and interpretation"
+      ],
+      "Analytical validation and quality": [
+        "Analytical validation and quality: Molecular structure and interaction principles",
+        "Analytical validation and quality: Assay design, signal generation and detection"
+      ]
+    },
+    "subject-core-immunology-immunobiology": {
+      "Immune system organization": [
+        "Immune system organization: Organization, development and homeostasis",
+        "Immune system organization: Cellular and molecular mechanisms",
+        "Immune system organization: Host interactions and immune regulation"
+      ],
+      "Immune development and homeostasis": [
+        "Immune development and homeostasis: Organization, development and homeostasis",
+        "Immune development and homeostasis: Cellular and molecular mechanisms",
+        "Immune development and homeostasis: Host interactions and immune regulation"
+      ],
+      "Antigen recognition": [
+        "Antigen recognition: Organization, development and homeostasis",
+        "Antigen recognition: Cellular and molecular mechanisms",
+        "Antigen recognition: Host interactions and immune regulation"
+      ],
+      "Immune signaling networks": [
+        "Immune signaling networks: Organization, development and homeostasis",
+        "Immune signaling networks: Cellular and molecular mechanisms",
+        "Immune signaling networks: Host interactions and immune regulation"
+      ],
+      "Host-microbe interactions": [
+        "Host-microbe interactions: Organization, development and homeostasis",
+        "Host-microbe interactions: Cellular and molecular mechanisms",
+        "Host-microbe interactions: Host interactions and immune regulation"
+      ],
+      "Immune evolution and regulation": [
+        "Immune evolution and regulation: Organization, development and homeostasis",
+        "Immune evolution and regulation: Cellular and molecular mechanisms"
+      ]
+    },
+    "subject-core-immunology-immunopharmacology": {
+      "Immune-active drug targets": [
+        "Immune-active drug targets: Drug targets and mechanisms of action",
+        "Immune-active drug targets: Therapeutic response and interactions",
+        "Immune-active drug targets: Safety and monitoring"
+      ],
+      "Immunosuppressive agents": [
+        "Immunosuppressive agents: Drug targets and mechanisms of action",
+        "Immunosuppressive agents: Therapeutic response and interactions",
+        "Immunosuppressive agents: Safety and monitoring"
+      ],
+      "Immunostimulatory agents": [
+        "Immunostimulatory agents: Drug targets and mechanisms of action",
+        "Immunostimulatory agents: Therapeutic response and interactions",
+        "Immunostimulatory agents: Safety and monitoring"
+      ],
+      "Biologic and antibody therapeutics": [
+        "Biologic and antibody therapeutics: Drug targets and mechanisms of action",
+        "Biologic and antibody therapeutics: Therapeutic response and interactions",
+        "Biologic and antibody therapeutics: Safety and monitoring"
+      ],
+      "Pharmacodynamics and immune response": [
+        "Pharmacodynamics and immune response: Drug targets and mechanisms of action",
+        "Pharmacodynamics and immune response: Therapeutic response and interactions",
+        "Pharmacodynamics and immune response: Safety and monitoring"
+      ],
+      "Safety and monitoring of immune therapies": [
+        "Safety and monitoring of immune therapies: Drug targets and mechanisms of action",
+        "Safety and monitoring of immune therapies: Therapeutic response and interactions"
+      ]
+    },
+    "subject-core-immunology-immunohematology": {
+      "Blood group antigens": [
+        "Blood group antigens: Antigen systems and antibody characteristics",
+        "Blood group antigens: Compatibility methods and reaction mechanisms",
+        "Blood group antigens: Laboratory interpretation and quality"
+      ],
+      "Red cell antibodies": [
+        "Red cell antibodies: Antigen systems and antibody characteristics",
+        "Red cell antibodies: Compatibility methods and reaction mechanisms",
+        "Red cell antibodies: Laboratory interpretation and quality"
+      ],
+      "Compatibility testing principles": [
+        "Compatibility testing principles: Antigen systems and antibody characteristics",
+        "Compatibility testing principles: Compatibility methods and reaction mechanisms",
+        "Compatibility testing principles: Laboratory interpretation and quality"
+      ],
+      "Transfusion-related immune reactions": [
+        "Transfusion-related immune reactions: Antigen systems and antibody characteristics",
+        "Transfusion-related immune reactions: Compatibility methods and reaction mechanisms",
+        "Transfusion-related immune reactions: Laboratory interpretation and quality"
+      ],
+      "Hematopoietic cell antigens": [
+        "Hematopoietic cell antigens: Antigen systems and antibody characteristics",
+        "Hematopoietic cell antigens: Compatibility methods and reaction mechanisms",
+        "Hematopoietic cell antigens: Laboratory interpretation and quality"
+      ],
+      "Laboratory methods and quality systems": [
+        "Laboratory methods and quality systems: Antigen systems and antibody characteristics",
+        "Laboratory methods and quality systems: Compatibility methods and reaction mechanisms"
+      ]
+    },
+    "subject-core-immunology-immunodermatology": {
+      "Skin immune architecture": [
+        "Skin immune architecture: Skin immune structures and local defense",
+        "Skin immune architecture: Inflammatory mechanisms and disease patterns",
+        "Skin immune architecture: Diagnostic evaluation and treatment principles"
+      ],
+      "Cutaneous innate and adaptive responses": [
+        "Cutaneous innate and adaptive responses: Skin immune structures and local defense",
+        "Cutaneous innate and adaptive responses: Inflammatory mechanisms and disease patterns",
+        "Cutaneous innate and adaptive responses: Diagnostic evaluation and treatment principles"
+      ],
+      "Inflammatory skin disorders": [
+        "Inflammatory skin disorders: Skin immune structures and local defense",
+        "Inflammatory skin disorders: Inflammatory mechanisms and disease patterns",
+        "Inflammatory skin disorders: Diagnostic evaluation and treatment principles"
+      ],
+      "Autoimmune and blistering dermatoses": [
+        "Autoimmune and blistering dermatoses: Skin immune structures and local defense",
+        "Autoimmune and blistering dermatoses: Inflammatory mechanisms and disease patterns",
+        "Autoimmune and blistering dermatoses: Diagnostic evaluation and treatment principles"
+      ],
+      "Cutaneous allergy and hypersensitivity": [
+        "Cutaneous allergy and hypersensitivity: Skin immune structures and local defense",
+        "Cutaneous allergy and hypersensitivity: Inflammatory mechanisms and disease patterns",
+        "Cutaneous allergy and hypersensitivity: Diagnostic evaluation and treatment principles"
+      ],
+      "Skin-directed immunotherapy": [
+        "Skin-directed immunotherapy: Skin immune structures and local defense",
+        "Skin-directed immunotherapy: Inflammatory mechanisms and disease patterns"
+      ]
+    },
+    "subject-core-immunology-neuroimmunology": {
+      "Neuroimmune interfaces": [
+        "Neuroimmune interfaces: Neural-immune interfaces and cell types",
+        "Neuroimmune interfaces: Barrier function, signaling and inflammation",
+        "Neuroimmune interfaces: Neurological disease mechanisms and repair"
+      ],
+      "Microglia and CNS immunity": [
+        "Microglia and CNS immunity: Neural-immune interfaces and cell types",
+        "Microglia and CNS immunity: Barrier function, signaling and inflammation",
+        "Microglia and CNS immunity: Neurological disease mechanisms and repair"
+      ],
+      "Blood-brain and blood-CSF barriers": [
+        "Blood-brain and blood-CSF barriers: Neural-immune interfaces and cell types",
+        "Blood-brain and blood-CSF barriers: Barrier function, signaling and inflammation",
+        "Blood-brain and blood-CSF barriers: Neurological disease mechanisms and repair"
+      ],
+      "Neuroinflammation": [
+        "Neuroinflammation: Neural-immune interfaces and cell types",
+        "Neuroinflammation: Barrier function, signaling and inflammation",
+        "Neuroinflammation: Neurological disease mechanisms and repair"
+      ],
+      "Autoimmune and infectious neurological disease": [
+        "Autoimmune and infectious neurological disease: Neural-immune interfaces and cell types",
+        "Autoimmune and infectious neurological disease: Barrier function, signaling and inflammation",
+        "Autoimmune and infectious neurological disease: Neurological disease mechanisms and repair"
+      ],
+      "Neuroimmune signaling and repair": [
+        "Neuroimmune signaling and repair: Neural-immune interfaces and cell types",
+        "Neuroimmune signaling and repair: Barrier function, signaling and inflammation"
+      ]
+    },
+    "subject-core-immunology-reproductive-immunology": {
+      "Immune function in reproductive tissues": [
+        "Immune function in reproductive tissues: Reproductive tissue defense and immune regulation",
+        "Immune function in reproductive tissues: Maternal-fetal interactions and tolerance",
+        "Immune function in reproductive tissues: Clinical patterns and outcomes"
+      ],
+      "Maternal-fetal immune tolerance": [
+        "Maternal-fetal immune tolerance: Reproductive tissue defense and immune regulation",
+        "Maternal-fetal immune tolerance: Maternal-fetal interactions and tolerance",
+        "Maternal-fetal immune tolerance: Clinical patterns and outcomes"
+      ],
+      "Placental immunology": [
+        "Placental immunology: Reproductive tissue defense and immune regulation",
+        "Placental immunology: Maternal-fetal interactions and tolerance",
+        "Placental immunology: Clinical patterns and outcomes"
+      ],
+      "Reproductive tract mucosal defense": [
+        "Reproductive tract mucosal defense: Reproductive tissue defense and immune regulation",
+        "Reproductive tract mucosal defense: Maternal-fetal interactions and tolerance",
+        "Reproductive tract mucosal defense: Clinical patterns and outcomes"
+      ],
+      "Infertility and immune factors": [
+        "Infertility and immune factors: Reproductive tissue defense and immune regulation",
+        "Infertility and immune factors: Maternal-fetal interactions and tolerance",
+        "Infertility and immune factors: Clinical patterns and outcomes"
+      ],
+      "Pregnancy-related immune disorders": [
+        "Pregnancy-related immune disorders: Reproductive tissue defense and immune regulation",
+        "Pregnancy-related immune disorders: Maternal-fetal interactions and tolerance"
+      ]
+    },
+    "subject-core-immunology-ocular-immunology": {
+      "Immune privilege in the eye": [
+        "Immune privilege in the eye: Ocular immune structures and local defense",
+        "Immune privilege in the eye: Inflammation, immune privilege and disease mechanisms",
+        "Immune privilege in the eye: Diagnostic evaluation and therapeutic principles"
+      ],
+      "Ocular surface immunity": [
+        "Ocular surface immunity: Ocular immune structures and local defense",
+        "Ocular surface immunity: Inflammation, immune privilege and disease mechanisms",
+        "Ocular surface immunity: Diagnostic evaluation and therapeutic principles"
+      ],
+      "Intraocular inflammation": [
+        "Intraocular inflammation: Ocular immune structures and local defense",
+        "Intraocular inflammation: Inflammation, immune privilege and disease mechanisms",
+        "Intraocular inflammation: Diagnostic evaluation and therapeutic principles"
+      ],
+      "Autoimmune eye disease": [
+        "Autoimmune eye disease: Ocular immune structures and local defense",
+        "Autoimmune eye disease: Inflammation, immune privilege and disease mechanisms",
+        "Autoimmune eye disease: Diagnostic evaluation and therapeutic principles"
+      ],
+      "Infection and ocular immune defense": [
+        "Infection and ocular immune defense: Ocular immune structures and local defense",
+        "Infection and ocular immune defense: Inflammation, immune privilege and disease mechanisms",
+        "Infection and ocular immune defense: Diagnostic evaluation and therapeutic principles"
+      ],
+      "Ocular immunodiagnostics and therapy": [
+        "Ocular immunodiagnostics and therapy: Ocular immune structures and local defense",
+        "Ocular immunodiagnostics and therapy: Inflammation, immune privilege and disease mechanisms"
+      ]
+    },
+    "subject-core-immunology-immuno-oncology": {
+      "Cancer-immune interactions": [
+        "Cancer-immune interactions: Tumor-immune signaling and recognition",
+        "Cancer-immune interactions: Therapy mechanisms, response and resistance",
+        "Cancer-immune interactions: Biomarkers and outcome evaluation"
+      ],
+      "Checkpoint signaling": [
+        "Checkpoint signaling: Tumor-immune signaling and recognition",
+        "Checkpoint signaling: Therapy mechanisms, response and resistance",
+        "Checkpoint signaling: Biomarkers and outcome evaluation"
+      ],
+      "Therapeutic antibodies": [
+        "Therapeutic antibodies: Tumor-immune signaling and recognition",
+        "Therapeutic antibodies: Therapy mechanisms, response and resistance",
+        "Therapeutic antibodies: Biomarkers and outcome evaluation"
+      ],
+      "Adoptive cell therapy": [
+        "Adoptive cell therapy: Tumor-immune signaling and recognition",
+        "Adoptive cell therapy: Therapy mechanisms, response and resistance",
+        "Adoptive cell therapy: Biomarkers and outcome evaluation"
+      ],
+      "Cancer vaccines and immune priming": [
+        "Cancer vaccines and immune priming: Tumor-immune signaling and recognition",
+        "Cancer vaccines and immune priming: Therapy mechanisms, response and resistance",
+        "Cancer vaccines and immune priming: Biomarkers and outcome evaluation"
+      ],
+      "Biomarkers and treatment response": [
+        "Biomarkers and treatment response: Tumor-immune signaling and recognition"
+      ]
+    },
+    "subject-core-immunology-molecular-immunology": {
+      "Immune gene expression": [
+        "Immune gene expression: Gene regulation and molecular signaling",
+        "Immune gene expression: Protein interactions and cellular control",
+        "Immune gene expression: Molecular methods and interpretation"
+      ],
+      "Receptor and ligand structure": [
+        "Receptor and ligand structure: Gene regulation and molecular signaling",
+        "Receptor and ligand structure: Protein interactions and cellular control",
+        "Receptor and ligand structure: Molecular methods and interpretation"
+      ],
+      "Cytokine signaling pathways": [
+        "Cytokine signaling pathways: Gene regulation and molecular signaling",
+        "Cytokine signaling pathways: Protein interactions and cellular control",
+        "Cytokine signaling pathways: Molecular methods and interpretation"
+      ],
+      "Molecular control of lymphocytes": [
+        "Molecular control of lymphocytes: Gene regulation and molecular signaling",
+        "Molecular control of lymphocytes: Protein interactions and cellular control",
+        "Molecular control of lymphocytes: Molecular methods and interpretation"
+      ],
+      "Immune-cell epigenetics": [
+        "Immune-cell epigenetics: Gene regulation and molecular signaling",
+        "Immune-cell epigenetics: Protein interactions and cellular control",
+        "Immune-cell epigenetics: Molecular methods and interpretation"
+      ],
+      "Molecular methods and analysis": [
+        "Molecular methods and analysis: Gene regulation and molecular signaling"
+      ]
+    },
+    "subject-core-immunology-systems-immunology": {
+      "Immune networks and feedback": [
+        "Immune networks and feedback: Network structure, feedback and dynamics",
+        "Immune networks and feedback: Multi-omic integration and quantitative analysis",
+        "Immune networks and feedback: Biomarker discovery and validation"
+      ],
+      "Multi-omics of immune responses": [
+        "Multi-omics of immune responses: Network structure, feedback and dynamics",
+        "Multi-omics of immune responses: Multi-omic integration and quantitative analysis",
+        "Multi-omics of immune responses: Biomarker discovery and validation"
+      ],
+      "Quantitative immune modeling": [
+        "Quantitative immune modeling: Network structure, feedback and dynamics",
+        "Quantitative immune modeling: Multi-omic integration and quantitative analysis",
+        "Quantitative immune modeling: Biomarker discovery and validation"
+      ],
+      "Single-cell immune analysis": [
+        "Single-cell immune analysis: Network structure, feedback and dynamics",
+        "Single-cell immune analysis: Multi-omic integration and quantitative analysis",
+        "Single-cell immune analysis: Biomarker discovery and validation"
+      ],
+      "Systems biomarkers": [
+        "Systems biomarkers: Network structure, feedback and dynamics",
+        "Systems biomarkers: Multi-omic integration and quantitative analysis",
+        "Systems biomarkers: Biomarker discovery and validation"
+      ],
+      "Integrated host-response analysis": [
+        "Integrated host-response analysis: Network structure, feedback and dynamics"
+      ]
+    },
+    "subject-core-immunology-computational-immunology": {
+      "Immune sequence analysis": [
+        "Immune sequence analysis: Sequence, repertoire and epitope data analysis",
+        "Immune sequence analysis: Prediction, modeling and machine-learning methods",
+        "Immune sequence analysis: Benchmarking and reproducible interpretation"
+      ],
+      "Repertoire and clonotype analysis": [
+        "Repertoire and clonotype analysis: Sequence, repertoire and epitope data analysis",
+        "Repertoire and clonotype analysis: Prediction, modeling and machine-learning methods",
+        "Repertoire and clonotype analysis: Benchmarking and reproducible interpretation"
+      ],
+      "Epitope prediction": [
+        "Epitope prediction: Sequence, repertoire and epitope data analysis",
+        "Epitope prediction: Prediction, modeling and machine-learning methods",
+        "Epitope prediction: Benchmarking and reproducible interpretation"
+      ],
+      "Immune network modeling": [
+        "Immune network modeling: Sequence, repertoire and epitope data analysis",
+        "Immune network modeling: Prediction, modeling and machine-learning methods",
+        "Immune network modeling: Benchmarking and reproducible interpretation"
+      ],
+      "Machine learning in immunology": [
+        "Machine learning in immunology: Sequence, repertoire and epitope data analysis",
+        "Machine learning in immunology: Prediction, modeling and machine-learning methods",
+        "Machine learning in immunology: Benchmarking and reproducible interpretation"
+      ],
+      "Reproducible computational workflows": [
+        "Reproducible computational workflows: Sequence, repertoire and epitope data analysis"
+      ]
+    },
+    "subject-core-immunology-evolutionary-immunology": {
+      "Origins of immune defense": [
+        "Origins of immune defense: Origins, diversification and selection",
+        "Origins of immune defense: Host-pathogen coevolution and trade-offs",
+        "Origins of immune defense: Comparative evidence and evolutionary models"
+      ],
+      "Evolution of innate immunity": [
+        "Evolution of innate immunity: Origins, diversification and selection",
+        "Evolution of innate immunity: Host-pathogen coevolution and trade-offs",
+        "Evolution of innate immunity: Comparative evidence and evolutionary models"
+      ],
+      "Evolution of adaptive immunity": [
+        "Evolution of adaptive immunity: Origins, diversification and selection",
+        "Evolution of adaptive immunity: Host-pathogen coevolution and trade-offs",
+        "Evolution of adaptive immunity: Comparative evidence and evolutionary models"
+      ],
+      "Host-pathogen coevolution": [
+        "Host-pathogen coevolution: Origins, diversification and selection",
+        "Host-pathogen coevolution: Host-pathogen coevolution and trade-offs",
+        "Host-pathogen coevolution: Comparative evidence and evolutionary models"
+      ],
+      "Immune diversity across species": [
+        "Immune diversity across species: Origins, diversification and selection",
+        "Immune diversity across species: Host-pathogen coevolution and trade-offs",
+        "Immune diversity across species: Comparative evidence and evolutionary models"
+      ],
+      "Evolutionary trade-offs and disease": [
+        "Evolutionary trade-offs and disease: Origins, diversification and selection"
+      ]
+    },
+    "subject-core-immunology-comparative-immunology": {
+      "Immune systems across taxa": [
+        "Immune systems across taxa: Taxonomic diversity and species-specific mechanisms",
+        "Immune systems across taxa: Comparative anatomy, cells and defense strategies",
+        "Immune systems across taxa: Model organisms and comparative methods"
+      ],
+      "Invertebrate immune defense": [
+        "Invertebrate immune defense: Taxonomic diversity and species-specific mechanisms",
+        "Invertebrate immune defense: Comparative anatomy, cells and defense strategies",
+        "Invertebrate immune defense: Model organisms and comparative methods"
+      ],
+      "Vertebrate immune diversity": [
+        "Vertebrate immune diversity: Taxonomic diversity and species-specific mechanisms",
+        "Vertebrate immune diversity: Comparative anatomy, cells and defense strategies",
+        "Vertebrate immune diversity: Model organisms and comparative methods"
+      ],
+      "Comparative lymphoid organs": [
+        "Comparative lymphoid organs: Taxonomic diversity and species-specific mechanisms",
+        "Comparative lymphoid organs: Comparative anatomy, cells and defense strategies",
+        "Comparative lymphoid organs: Model organisms and comparative methods"
+      ],
+      "Species-specific host-pathogen interactions": [
+        "Species-specific host-pathogen interactions: Taxonomic diversity and species-specific mechanisms",
+        "Species-specific host-pathogen interactions: Comparative anatomy, cells and defense strategies",
+        "Species-specific host-pathogen interactions: Model organisms and comparative methods"
+      ],
+      "Comparative methods and model organisms": [
+        "Comparative methods and model organisms: Taxonomic diversity and species-specific mechanisms"
+      ]
+    },
+    "subject-core-immunology-immunodiagnostics": {
+      "Immunoassay platforms": [
+        "Immunoassay platforms: Assay principles, platforms and performance",
+        "Immunoassay platforms: Specimen analysis, controls and quality",
+        "Immunoassay platforms: Clinical interpretation and limitations"
+      ],
+      "Flow cytometry and cell phenotyping": [
+        "Flow cytometry and cell phenotyping: Assay principles, platforms and performance",
+        "Flow cytometry and cell phenotyping: Specimen analysis, controls and quality",
+        "Flow cytometry and cell phenotyping: Clinical interpretation and limitations"
+      ],
+      "Autoantibody testing": [
+        "Autoantibody testing: Assay principles, platforms and performance",
+        "Autoantibody testing: Specimen analysis, controls and quality",
+        "Autoantibody testing: Clinical interpretation and limitations"
+      ],
+      "Allergy and hypersensitivity testing": [
+        "Allergy and hypersensitivity testing: Assay principles, platforms and performance",
+        "Allergy and hypersensitivity testing: Specimen analysis, controls and quality",
+        "Allergy and hypersensitivity testing: Clinical interpretation and limitations"
+      ],
+      "Immune function testing": [
+        "Immune function testing: Assay principles, platforms and performance",
+        "Immune function testing: Specimen analysis, controls and quality",
+        "Immune function testing: Clinical interpretation and limitations"
+      ],
+      "Diagnostic interpretation and quality assurance": [
+        "Diagnostic interpretation and quality assurance: Assay principles, platforms and performance"
+      ]
+    },
+    "subject-core-immunology-clinical-allergy": {
+      "Allergen biology and exposure": [
+        "Allergen biology and exposure: Clinical features and underlying mechanisms",
+        "Allergen biology and exposure: Diagnostic approaches and interpretation",
+        "Allergen biology and exposure: Management principles and outcome monitoring"
+      ],
+      "IgE-mediated mechanisms": [
+        "IgE-mediated mechanisms: Clinical features and underlying mechanisms",
+        "IgE-mediated mechanisms: Diagnostic approaches and interpretation",
+        "IgE-mediated mechanisms: Management principles and outcome monitoring"
+      ],
+      "Non-IgE hypersensitivity": [
+        "Non-IgE hypersensitivity: Clinical features and underlying mechanisms",
+        "Non-IgE hypersensitivity: Diagnostic approaches and interpretation",
+        "Non-IgE hypersensitivity: Management principles and outcome monitoring"
+      ],
+      "Allergic respiratory and skin disease": [
+        "Allergic respiratory and skin disease: Clinical features and underlying mechanisms",
+        "Allergic respiratory and skin disease: Diagnostic approaches and interpretation",
+        "Allergic respiratory and skin disease: Management principles and outcome monitoring"
+      ],
+      "Food and drug allergy": [
+        "Food and drug allergy: Clinical features and underlying mechanisms",
+        "Food and drug allergy: Diagnostic approaches and interpretation",
+        "Food and drug allergy: Management principles and outcome monitoring"
+      ],
+      "Allergy testing and evidence-based care": [
+        "Allergy testing and evidence-based care: Clinical features and underlying mechanisms"
+      ]
+    },
+    "subject-core-immunology-auto-inflammatory-disease-studies": {
+      "Innate immune dysregulation": [
+        "Innate immune dysregulation: Central and peripheral tolerance mechanisms",
+        "Innate immune dysregulation: Regulatory cells, checkpoints and immune restraint",
+        "Innate immune dysregulation: Tolerance failure and restoration"
+      ],
+      "Inflammasomes and cytokine pathways": [
+        "Inflammasomes and cytokine pathways: Central and peripheral tolerance mechanisms",
+        "Inflammasomes and cytokine pathways: Regulatory cells, checkpoints and immune restraint",
+        "Inflammasomes and cytokine pathways: Tolerance failure and restoration"
+      ],
+      "Monogenic autoinflammatory syndromes": [
+        "Monogenic autoinflammatory syndromes: Central and peripheral tolerance mechanisms",
+        "Monogenic autoinflammatory syndromes: Regulatory cells, checkpoints and immune restraint",
+        "Monogenic autoinflammatory syndromes: Tolerance failure and restoration"
+      ],
+      "Polygenic inflammatory disorders": [
+        "Polygenic inflammatory disorders: Central and peripheral tolerance mechanisms",
+        "Polygenic inflammatory disorders: Regulatory cells, checkpoints and immune restraint",
+        "Polygenic inflammatory disorders: Tolerance failure and restoration"
+      ],
+      "Biomarkers and diagnostic frameworks": [
+        "Biomarkers and diagnostic frameworks: Central and peripheral tolerance mechanisms",
+        "Biomarkers and diagnostic frameworks: Regulatory cells, checkpoints and immune restraint",
+        "Biomarkers and diagnostic frameworks: Tolerance failure and restoration"
+      ],
+      "Targeted therapies and long-term monitoring": [
+        "Targeted therapies and long-term monitoring: Central and peripheral tolerance mechanisms"
+      ]
+    },
+    "subject-core-immunology-immune-tolerance-research": {
+      "Central tolerance": [
+        "Central tolerance: Central and peripheral tolerance mechanisms",
+        "Central tolerance: Regulatory cells, checkpoints and immune restraint",
+        "Central tolerance: Tolerance failure and restoration"
+      ],
+      "Peripheral tolerance": [
+        "Peripheral tolerance: Central and peripheral tolerance mechanisms",
+        "Peripheral tolerance: Regulatory cells, checkpoints and immune restraint",
+        "Peripheral tolerance: Tolerance failure and restoration"
+      ],
+      "Regulatory T-cell biology": [
+        "Regulatory T-cell biology: Central and peripheral tolerance mechanisms",
+        "Regulatory T-cell biology: Regulatory cells, checkpoints and immune restraint",
+        "Regulatory T-cell biology: Tolerance failure and restoration"
+      ],
+      "Immune checkpoints and anergy": [
+        "Immune checkpoints and anergy: Central and peripheral tolerance mechanisms",
+        "Immune checkpoints and anergy: Regulatory cells, checkpoints and immune restraint",
+        "Immune checkpoints and anergy: Tolerance failure and restoration"
+      ],
+      "Tolerance in transplantation and pregnancy": [
+        "Tolerance in transplantation and pregnancy: Central and peripheral tolerance mechanisms",
+        "Tolerance in transplantation and pregnancy: Regulatory cells, checkpoints and immune restraint",
+        "Tolerance in transplantation and pregnancy: Tolerance failure and restoration"
+      ],
+      "Tolerance restoration and therapeutic research": [
+        "Tolerance restoration and therapeutic research: Central and peripheral tolerance mechanisms"
       ]
     }
   }
