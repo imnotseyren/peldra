@@ -10,6 +10,8 @@ const appData = {
   activities: [],
   quizAttempts: [],
   completedLessons: [],
+  exploredSubjects: [],
+  learningHistory: [],
   user: null
 };
 
@@ -49,6 +51,8 @@ function loadData() {
   appData.activities = [];
   appData.quizAttempts = [];
   appData.completedLessons = [];
+  appData.exploredSubjects = [];
+  appData.learningHistory = [];
   appData.user = null;
 }
 
@@ -71,9 +75,33 @@ function recordActivity(message) {
     date: new Date().toISOString()
   });
 
-  appData.activities = appData.activities.slice(0, 50);
-
+  appData.activities = appData.activities.slice(0, 100);
   renderActivity();
+  updateStatistics();
+}
+
+function recordLearningHistory(type, title, detail = "") {
+  appData.learningHistory.unshift({ id: createId(), type, title: String(title || "Learning activity"), detail: String(detail || ""), date: new Date().toISOString() });
+  appData.learningHistory = appData.learningHistory.slice(0, 100);
+  renderProgressHistory();
+}
+
+function trackSubjectExploration(subject) {
+  if (!subject) return;
+  const id = subject.id || subject.name;
+  if (!appData.exploredSubjects.some(item => item.id === id)) appData.exploredSubjects.push({ id, name: subject.name });
+  recordLearningHistory("subject", subject.name, "Explored a subject");
+  recordActivity("Explored subject: " + subject.name);
+}
+
+function renderProgressHistory() {
+  const host = $("progressLearningHistory");
+  if (!host) return;
+  if (!appData.learningHistory.length) { host.innerHTML = '<p class="empty-state">Your learning history will appear here as you explore PELDRA.</p>'; return; }
+  host.innerHTML = appData.learningHistory.slice(0,30).map(item => {
+    const icon = item.type === "completed" ? "✓" : item.type === "lesson" ? "▤" : item.type === "subject" ? "⌘" : "•";
+    return '<article class="progress-history-item"><span class="progress-history-icon">'+icon+'</span><div><strong>'+escapeHTML(item.title)+'</strong><small>'+escapeHTML(item.detail)+'</small></div><time>'+formatDate(item.date)+'</time></article>';
+  }).join("");
 }
 
 function formatDate(date) {
@@ -611,12 +639,19 @@ function renderCatalogScreen(search = "") {
         catalogPath = [{ level: "subjects", coreIndex: index }];
       } else if (action === "subject") {
         catalogPath.push({ level: "coreTopics", subjectIndex: index });
+        const openedSubject = catalogData[catalogPath[0]?.coreIndex]?.subjects?.[index];
+        if (openedSubject) trackSubjectExploration(openedSubject);
       } else if (action === "group") {
         catalogPath.push({ level: "topics", groupIndex: index });
       } else if (action === "topic") {
         catalogPath.push({ level: "lessons", topicIndex: index });
       } else if (action === "lesson") {
         catalogPath.push({ level: "lesson", lessonIndex: index });
+        const openedCore = catalogData[catalogPath[0]?.coreIndex];
+        const openedSubject = openedCore?.subjects?.[catalogPath[1]?.subjectIndex];
+        const openedTopic = openedSubject?.coreTopics?.[catalogPath[2]?.groupIndex]?.topics?.[catalogPath[3]?.topicIndex];
+        const openedLesson = openedTopic?.lessons?.[index];
+        if (openedLesson) { recordLearningHistory("lesson", openedLesson.title, "Opened lesson · " + (openedSubject?.name || "Learning Center")); recordActivity("Opened lesson: " + openedLesson.title); }
       } else if (action === "complete") {
         const currentCore = catalogData[catalogPath[0]?.coreIndex];
         const currentSubject = currentCore?.subjects?.[catalogPath[1]?.subjectIndex];
@@ -626,6 +661,7 @@ function renderCatalogScreen(search = "") {
         const id = currentLesson?.id || currentLesson?.title;
         if (id && !appData.completedLessons.includes(id)) {
           appData.completedLessons.push(id);
+          recordLearningHistory("completed", currentLesson.title, "Completed lesson");
           recordActivity("Completed lesson: " + currentLesson.title);
           updateStatistics();
         }
@@ -743,40 +779,22 @@ function deleteNote(id) {
 ========================================= */
 
 function updateStatistics() {
-  $("statDocuments").textContent =
-    appData.documents.length;
-
-  $("statQuizzes").textContent =
-    appData.quizAttempts.length;
-
-  $("statLessons").textContent =
-    appData.completedLessons.length;
-
-  $("statNotes").textContent =
-    appData.notes.length;
-
-  $("progressLessons").textContent =
-    appData.completedLessons.length;
-
-  $("progressAttempts").textContent =
-    appData.quizAttempts.length;
-
-  $("progressDocuments").textContent =
-    appData.documents.length;
-
-  const attempts = appData.quizAttempts;
-
-  const average = attempts.length
-    ? Math.round(
-        attempts.reduce(
-          (sum, item) => sum + item.percentage,
-          0
-        ) / attempts.length
-      )
-    : 0;
-
-  $("progressAverage").textContent = average + "%";
+  const attempts=appData.quizAttempts||[], lessons=appData.completedLessons||[], subjects=appData.exploredSubjects||[];
+  const documents=appData.documents.length;
+  const average=attempts.length?Math.round(attempts.reduce((s,x)=>s+Number(x.percentage||0),0)/attempts.length):0;
+  const total=attempts.reduce((s,x)=>s+Number(x.total||0),0), correct=attempts.reduce((s,x)=>s+Number(x.score||0),0);
+  const accuracy=total?Math.round(correct/total*100):0;
+  $("statDocuments").textContent=documents;$("statQuizzes").textContent=attempts.length;$("statLessons").textContent=lessons.length;$("statNotes").textContent=appData.notes.length;
+  $("progressLessons").textContent=lessons.length;$("progressAttempts").textContent=attempts.length;$("progressAverage").textContent=average+"%";$("progressDocuments").textContent=documents;
+  const set=(id,value)=>{const el=$(id);if(el)el.textContent=value;};
+  set("progressSubjects",subjects.length);set("progressActivity",appData.activities.length);set("progressAccuracy",accuracy+"% accuracy");set("progressLessonStat",lessons.length);set("progressSubjectStat",subjects.length);set("progressQuestionsAnswered",total);set("progressCorrectAnswers",correct);
+  const best=attempts.length?Math.max(...attempts.map(x=>Number(x.percentage||0))):null,latest=attempts.length?Number(attempts[0].percentage||0):null;
+  const improvement=attempts.length>=2?latest-Number(attempts[attempts.length-1].percentage||0):null;
+  set("progressBestScore",best===null?"—":best+"%");set("progressLatestScore",latest===null?"—":latest+"%");set("progressImprovement",improvement===null?"Need 2 attempts":(improvement>0?"+":"")+improvement+"%");
+  const chart=$("progressScoreChart");
+  if(chart)chart.innerHTML=attempts.length?attempts.slice(0,8).map((item,i)=>{const score=Math.max(0,Math.min(100,Number(item.percentage||0)));return '<div class="progress-score-row"><div class="progress-score-label"><strong>'+escapeHTML(item.title||("Quiz attempt "+(i+1)))+'</strong><span>'+score+'% · '+escapeHTML(item.mode||"quiz")+'</span></div><div class="progress-score-track"><span style="width:'+score+'%"></span></div></div>';}).join(""):'<p class="empty-state">Complete a quiz to see your score history.</p>';
 }
+
 
 function renderActivity() {
   const activityHTML = appData.activities.length
@@ -798,6 +816,7 @@ function renderActivity() {
 function renderProgress() {
   updateStatistics();
   renderActivity();
+  renderProgressHistory();
 }
 
 /* =========================================
