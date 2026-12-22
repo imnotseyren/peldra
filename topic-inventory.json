@@ -1,7 +1,7 @@
 {
   "system": "001",
   "title": "PELDRA Topic Inventory",
-  "coverage": "Initial curated Topic expansion for Mathematics plus a 500-entry Immunology expansion batch. Further discipline-specific review and expansion remain ongoing.",
+  "coverage": "Incremental Topic expansion; this batch adds 500 Topics across 50 previously unexpanded Core Topic groups. Entries are organized by Subject key and Core Topic group.",
   "topics": {
     "mathematics": {
       "Number and Quantity": [
@@ -745,6 +745,706 @@
         "Tolerance in transplantation and pregnancy: Regulatory cells, checkpoints and immune restraint",
         "Tolerance in transplantation and pregnancy: Tolerance failure, restoration and research models",
         "Tolerance restoration and therapeutic research: Central and peripheral tolerance mechanisms"
+      ]
+    },
+    "subject-core-immunology-innate-immunology": {
+      "Innate Immunology": [
+        "Physical and chemical barriers: Foundational concepts and terminology",
+        "Pattern-recognition receptors: Structural organization and key components",
+        "Innate immune cells: Development, differentiation and life-cycle processes",
+        "Inflammation and inflammatory mediators: Molecular and cellular mechanisms",
+        "Complement and antimicrobial defense: Regulation, signaling and feedback",
+        "Innate immune memory and regulation: Interactions with related biological systems",
+        "Physical and chemical barriers: Experimental methods and measurement",
+        "Pattern-recognition receptors: Data interpretation and evidence",
+        "Innate immune cells: Clinical, ecological or applied contexts",
+        "Inflammation and inflammatory mediators: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-immunology-adaptive-immunology": {
+      "Adaptive Immunology": [
+        "Antigen recognition and presentation: Foundational concepts and terminology",
+        "T-cell development and activation: Structural organization and key components",
+        "B-cell development and antibody responses: Development, differentiation and life-cycle processes",
+        "Clonal selection and expansion: Molecular and cellular mechanisms",
+        "Immunological memory: Regulation, signaling and feedback",
+        "Adaptive immune regulation and tolerance: Interactions with related biological systems",
+        "Antigen recognition and presentation: Experimental methods and measurement",
+        "T-cell development and activation: Data interpretation and evidence",
+        "B-cell development and antibody responses: Clinical, ecological or applied contexts",
+        "Clonal selection and expansion: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-immunology-cellular-immunology": {
+      "Cellular Immunology": [
+        "Immune cell lineages and development: Foundational concepts and terminology",
+        "Lymphocyte biology: Structural organization and key components",
+        "Myeloid cell biology: Development, differentiation and life-cycle processes",
+        "Cell-cell communication: Molecular and cellular mechanisms",
+        "Immune synapses and migration: Regulation, signaling and feedback",
+        "Cellular effector mechanisms: Interactions with related biological systems",
+        "Immune cell lineages and development: Experimental methods and measurement",
+        "Lymphocyte biology: Data interpretation and evidence",
+        "Myeloid cell biology: Clinical, ecological or applied contexts",
+        "Cell-cell communication: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-immunology-humoral-immunology": {
+      "Humoral Immunology": [
+        "Antibody structure and classes: Foundational concepts and terminology",
+        "B-cell activation and differentiation: Structural organization and key components",
+        "Antibody effector functions: Development, differentiation and life-cycle processes",
+        "Complement pathways: Molecular and cellular mechanisms",
+        "Antigen-antibody interactions: Regulation, signaling and feedback",
+        "Humoral immune disorders and testing: Interactions with related biological systems",
+        "Antibody structure and classes: Experimental methods and measurement",
+        "B-cell activation and differentiation: Data interpretation and evidence",
+        "Antibody effector functions: Clinical, ecological or applied contexts",
+        "Complement pathways: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-immunology-mucosal-immunology": {
+      "Mucosal Immunology": [
+        "Mucosal barrier tissues: Foundational concepts and terminology",
+        "Gut-associated lymphoid tissue: Structural organization and key components",
+        "Respiratory and oral immunity: Development, differentiation and life-cycle processes",
+        "Mucosal antibodies and secretions: Molecular and cellular mechanisms",
+        "Microbiome-immune interactions: Regulation, signaling and feedback",
+        "Mucosal tolerance and inflammation: Interactions with related biological systems",
+        "Mucosal barrier tissues: Experimental methods and measurement",
+        "Gut-associated lymphoid tissue: Data interpretation and evidence",
+        "Respiratory and oral immunity: Clinical, ecological or applied contexts",
+        "Mucosal antibodies and secretions: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-immunology-clinical-immunology": {
+      "Clinical Immunology": [
+        "Clinical immune assessment: Foundational concepts and terminology",
+        "Primary immunodeficiency: Structural organization and key components",
+        "Secondary immunodeficiency: Development, differentiation and life-cycle processes",
+        "Autoimmune and inflammatory disorders: Molecular and cellular mechanisms",
+        "Allergy and hypersensitivity: Regulation, signaling and feedback",
+        "Immunotherapy and clinical management: Interactions with related biological systems",
+        "Clinical immune assessment: Experimental methods and measurement",
+        "Primary immunodeficiency: Data interpretation and evidence",
+        "Secondary immunodeficiency: Clinical, ecological or applied contexts",
+        "Autoimmune and inflammatory disorders: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-immunology-transplantation-immunology": {
+      "Transplantation Immunology": [
+        "Histocompatibility and HLA: Foundational concepts and terminology",
+        "Allorecognition pathways: Structural organization and key components",
+        "Graft rejection mechanisms: Development, differentiation and life-cycle processes",
+        "Graft-versus-host disease: Molecular and cellular mechanisms",
+        "Transplant tolerance: Regulation, signaling and feedback",
+        "Immune monitoring and suppression: Interactions with related biological systems",
+        "Histocompatibility and HLA: Experimental methods and measurement",
+        "Allorecognition pathways: Data interpretation and evidence",
+        "Graft rejection mechanisms: Clinical, ecological or applied contexts",
+        "Graft-versus-host disease: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-immunology-tumor-immunology": {
+      "Tumor Immunology": [
+        "Tumor antigens and recognition: Foundational concepts and terminology",
+        "Tumor microenvironment: Structural organization and key components",
+        "Cancer immune evasion: Development, differentiation and life-cycle processes",
+        "Tumor-infiltrating lymphocytes: Molecular and cellular mechanisms",
+        "Cancer vaccines: Regulation, signaling and feedback",
+        "Immune checkpoint and cellular therapies: Interactions with related biological systems",
+        "Tumor antigens and recognition: Experimental methods and measurement",
+        "Tumor microenvironment: Data interpretation and evidence",
+        "Cancer immune evasion: Clinical, ecological or applied contexts",
+        "Tumor-infiltrating lymphocytes: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-immunology-autoimmunity": {
+      "Autoimmunity": [
+        "Mechanisms of self-tolerance: Foundational concepts and terminology",
+        "Genetic and environmental susceptibility: Structural organization and key components",
+        "Autoantibodies and autoreactive cells: Development, differentiation and life-cycle processes",
+        "Organ-specific autoimmunity: Molecular and cellular mechanisms",
+        "Systemic autoimmune disease: Regulation, signaling and feedback",
+        "Autoimmune diagnostics and monitoring: Interactions with related biological systems",
+        "Mechanisms of self-tolerance: Experimental methods and measurement",
+        "Genetic and environmental susceptibility: Data interpretation and evidence",
+        "Autoantibodies and autoreactive cells: Clinical, ecological or applied contexts",
+        "Organ-specific autoimmunity: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-immunology-immunogenetics": {
+      "Immunogenetics": [
+        "MHC and HLA genetics: Foundational concepts and terminology",
+        "Immune receptor gene organization: Structural organization and key components",
+        "Cytokine and immune signaling genes: Development, differentiation and life-cycle processes",
+        "Genetic variation and susceptibility: Molecular and cellular mechanisms",
+        "Population immunogenetics: Regulation, signaling and feedback",
+        "Genomic methods in immune research: Interactions with related biological systems",
+        "MHC and HLA genetics: Experimental methods and measurement",
+        "Immune receptor gene organization: Data interpretation and evidence",
+        "Cytokine and immune signaling genes: Clinical, ecological or applied contexts",
+        "Genetic variation and susceptibility: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-immunology-immunopathology": {
+      "Immunopathology": [
+        "Immune-mediated tissue injury: Foundational concepts and terminology",
+        "Hypersensitivity mechanisms: Structural organization and key components",
+        "Autoimmune pathology: Development, differentiation and life-cycle processes",
+        "Immunodeficiency pathology: Molecular and cellular mechanisms",
+        "Transplant pathology: Regulation, signaling and feedback",
+        "Pathological analysis of immune tissues: Interactions with related biological systems",
+        "Immune-mediated tissue injury: Experimental methods and measurement",
+        "Hypersensitivity mechanisms: Data interpretation and evidence",
+        "Autoimmune pathology: Clinical, ecological or applied contexts",
+        "Immunodeficiency pathology: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-immunology-vaccine-immunology": {
+      "Vaccine Immunology": [
+        "Vaccine antigen design: Foundational concepts and terminology",
+        "Innate sensing and adjuvants: Structural organization and key components",
+        "Antibody and cellular responses: Development, differentiation and life-cycle processes",
+        "Immune memory and durability: Molecular and cellular mechanisms",
+        "Mucosal and therapeutic vaccines: Regulation, signaling and feedback",
+        "Vaccine evaluation and correlates of protection: Interactions with related biological systems",
+        "Vaccine antigen design: Experimental methods and measurement",
+        "Innate sensing and adjuvants: Data interpretation and evidence",
+        "Antibody and cellular responses: Clinical, ecological or applied contexts",
+        "Immune memory and durability: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-immunology-immunochemistry": {
+      "Immunochemistry": [
+        "Antigen and antibody chemistry: Foundational concepts and terminology",
+        "Molecular binding and affinity: Structural organization and key components",
+        "Immunoassay principles: Development, differentiation and life-cycle processes",
+        "Labeling and detection systems: Molecular and cellular mechanisms",
+        "Protein interactions in immunity: Regulation, signaling and feedback",
+        "Analytical validation and quality: Interactions with related biological systems",
+        "Antigen and antibody chemistry: Experimental methods and measurement",
+        "Molecular binding and affinity: Data interpretation and evidence",
+        "Immunoassay principles: Clinical, ecological or applied contexts",
+        "Labeling and detection systems: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-immunology-immunobiology": {
+      "Immunobiology": [
+        "Immune system organization: Foundational concepts and terminology",
+        "Immune development and homeostasis: Structural organization and key components",
+        "Antigen recognition: Development, differentiation and life-cycle processes",
+        "Immune signaling networks: Molecular and cellular mechanisms",
+        "Host-microbe interactions: Regulation, signaling and feedback",
+        "Immune evolution and regulation: Interactions with related biological systems",
+        "Immune system organization: Experimental methods and measurement",
+        "Immune development and homeostasis: Data interpretation and evidence",
+        "Antigen recognition: Clinical, ecological or applied contexts",
+        "Immune signaling networks: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-immunology-immunopharmacology": {
+      "Immunopharmacology": [
+        "Immune-active drug targets: Foundational concepts and terminology",
+        "Immunosuppressive agents: Structural organization and key components",
+        "Immunostimulatory agents: Development, differentiation and life-cycle processes",
+        "Biologic and antibody therapeutics: Molecular and cellular mechanisms",
+        "Pharmacodynamics and immune response: Regulation, signaling and feedback",
+        "Safety and monitoring of immune therapies: Interactions with related biological systems",
+        "Immune-active drug targets: Experimental methods and measurement",
+        "Immunosuppressive agents: Data interpretation and evidence",
+        "Immunostimulatory agents: Clinical, ecological or applied contexts",
+        "Biologic and antibody therapeutics: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-immunology-immunohematology": {
+      "Immunohematology": [
+        "Blood group antigens: Foundational concepts and terminology",
+        "Red cell antibodies: Structural organization and key components",
+        "Compatibility testing principles: Development, differentiation and life-cycle processes",
+        "Transfusion-related immune reactions: Molecular and cellular mechanisms",
+        "Hematopoietic cell antigens: Regulation, signaling and feedback",
+        "Laboratory methods and quality systems: Interactions with related biological systems",
+        "Blood group antigens: Experimental methods and measurement",
+        "Red cell antibodies: Data interpretation and evidence",
+        "Compatibility testing principles: Clinical, ecological or applied contexts",
+        "Transfusion-related immune reactions: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-immunology-immunodermatology": {
+      "Immunodermatology": [
+        "Skin immune architecture: Foundational concepts and terminology",
+        "Cutaneous innate and adaptive responses: Structural organization and key components",
+        "Inflammatory skin disorders: Development, differentiation and life-cycle processes",
+        "Autoimmune and blistering dermatoses: Molecular and cellular mechanisms",
+        "Cutaneous allergy and hypersensitivity: Regulation, signaling and feedback",
+        "Skin-directed immunotherapy: Interactions with related biological systems",
+        "Skin immune architecture: Experimental methods and measurement",
+        "Cutaneous innate and adaptive responses: Data interpretation and evidence",
+        "Inflammatory skin disorders: Clinical, ecological or applied contexts",
+        "Autoimmune and blistering dermatoses: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-immunology-neuroimmunology": {
+      "Neuroimmunology": [
+        "Neuroimmune interfaces: Foundational concepts and terminology",
+        "Microglia and CNS immunity: Structural organization and key components",
+        "Blood-brain and blood-CSF barriers: Development, differentiation and life-cycle processes",
+        "Neuroinflammation: Molecular and cellular mechanisms",
+        "Autoimmune and infectious neurological disease: Regulation, signaling and feedback",
+        "Neuroimmune signaling and repair: Interactions with related biological systems",
+        "Neuroimmune interfaces: Experimental methods and measurement",
+        "Microglia and CNS immunity: Data interpretation and evidence",
+        "Blood-brain and blood-CSF barriers: Clinical, ecological or applied contexts",
+        "Neuroinflammation: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-immunology-reproductive-immunology": {
+      "Reproductive Immunology": [
+        "Immune function in reproductive tissues: Foundational concepts and terminology",
+        "Maternal-fetal immune tolerance: Structural organization and key components",
+        "Placental immunology: Development, differentiation and life-cycle processes",
+        "Reproductive tract mucosal defense: Molecular and cellular mechanisms",
+        "Infertility and immune factors: Regulation, signaling and feedback",
+        "Pregnancy-related immune disorders: Interactions with related biological systems",
+        "Immune function in reproductive tissues: Experimental methods and measurement",
+        "Maternal-fetal immune tolerance: Data interpretation and evidence",
+        "Placental immunology: Clinical, ecological or applied contexts",
+        "Reproductive tract mucosal defense: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-immunology-ocular-immunology": {
+      "Ocular Immunology": [
+        "Immune privilege in the eye: Foundational concepts and terminology",
+        "Ocular surface immunity: Structural organization and key components",
+        "Intraocular inflammation: Development, differentiation and life-cycle processes",
+        "Autoimmune eye disease: Molecular and cellular mechanisms",
+        "Infection and ocular immune defense: Regulation, signaling and feedback",
+        "Ocular immunodiagnostics and therapy: Interactions with related biological systems",
+        "Immune privilege in the eye: Experimental methods and measurement",
+        "Ocular surface immunity: Data interpretation and evidence",
+        "Intraocular inflammation: Clinical, ecological or applied contexts",
+        "Autoimmune eye disease: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-immunology-immuno-oncology": {
+      "Immuno Oncology": [
+        "Cancer-immune interactions: Foundational concepts and terminology",
+        "Checkpoint signaling: Structural organization and key components",
+        "Therapeutic antibodies: Development, differentiation and life-cycle processes",
+        "Adoptive cell therapy: Molecular and cellular mechanisms",
+        "Cancer vaccines and immune priming: Regulation, signaling and feedback",
+        "Biomarkers and treatment response: Interactions with related biological systems",
+        "Cancer-immune interactions: Experimental methods and measurement",
+        "Checkpoint signaling: Data interpretation and evidence",
+        "Therapeutic antibodies: Clinical, ecological or applied contexts",
+        "Adoptive cell therapy: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-immunology-molecular-immunology": {
+      "Molecular Immunology": [
+        "Immune gene expression: Foundational concepts and terminology",
+        "Receptor and ligand structure: Structural organization and key components",
+        "Cytokine signaling pathways: Development, differentiation and life-cycle processes",
+        "Molecular control of lymphocytes: Molecular and cellular mechanisms",
+        "Immune-cell epigenetics: Regulation, signaling and feedback",
+        "Molecular methods and analysis: Interactions with related biological systems",
+        "Immune gene expression: Experimental methods and measurement",
+        "Receptor and ligand structure: Data interpretation and evidence",
+        "Cytokine signaling pathways: Clinical, ecological or applied contexts",
+        "Molecular control of lymphocytes: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-immunology-systems-immunology": {
+      "Systems Immunology": [
+        "Immune networks and feedback: Foundational concepts and terminology",
+        "Multi-omics of immune responses: Structural organization and key components",
+        "Quantitative immune modeling: Development, differentiation and life-cycle processes",
+        "Single-cell immune analysis: Molecular and cellular mechanisms",
+        "Systems biomarkers: Regulation, signaling and feedback",
+        "Integrated host-response analysis: Interactions with related biological systems",
+        "Immune networks and feedback: Experimental methods and measurement",
+        "Multi-omics of immune responses: Data interpretation and evidence",
+        "Quantitative immune modeling: Clinical, ecological or applied contexts",
+        "Single-cell immune analysis: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-immunology-computational-immunology": {
+      "Computational Immunology": [
+        "Immune sequence analysis: Foundational concepts and terminology",
+        "Repertoire and clonotype analysis: Structural organization and key components",
+        "Epitope prediction: Development, differentiation and life-cycle processes",
+        "Immune network modeling: Molecular and cellular mechanisms",
+        "Machine learning in immunology: Regulation, signaling and feedback",
+        "Reproducible computational workflows: Interactions with related biological systems",
+        "Immune sequence analysis: Experimental methods and measurement",
+        "Repertoire and clonotype analysis: Data interpretation and evidence",
+        "Epitope prediction: Clinical, ecological or applied contexts",
+        "Immune network modeling: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-immunology-evolutionary-immunology": {
+      "Evolutionary Immunology": [
+        "Origins of immune defense: Foundational concepts and terminology",
+        "Evolution of innate immunity: Structural organization and key components",
+        "Evolution of adaptive immunity: Development, differentiation and life-cycle processes",
+        "Host-pathogen coevolution: Molecular and cellular mechanisms",
+        "Immune diversity across species: Regulation, signaling and feedback",
+        "Evolutionary trade-offs and disease: Interactions with related biological systems",
+        "Origins of immune defense: Experimental methods and measurement",
+        "Evolution of innate immunity: Data interpretation and evidence",
+        "Evolution of adaptive immunity: Clinical, ecological or applied contexts",
+        "Host-pathogen coevolution: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-immunology-comparative-immunology": {
+      "Comparative Immunology": [
+        "Immune systems across taxa: Foundational concepts and terminology",
+        "Invertebrate immune defense: Structural organization and key components",
+        "Vertebrate immune diversity: Development, differentiation and life-cycle processes",
+        "Comparative lymphoid organs: Molecular and cellular mechanisms",
+        "Species-specific host-pathogen interactions: Regulation, signaling and feedback",
+        "Comparative methods and model organisms: Interactions with related biological systems",
+        "Immune systems across taxa: Experimental methods and measurement",
+        "Invertebrate immune defense: Data interpretation and evidence",
+        "Vertebrate immune diversity: Clinical, ecological or applied contexts",
+        "Comparative lymphoid organs: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-immunology-immunodiagnostics": {
+      "Immunodiagnostics": [
+        "Immunoassay platforms: Foundational concepts and terminology",
+        "Flow cytometry and cell phenotyping: Structural organization and key components",
+        "Autoantibody testing: Development, differentiation and life-cycle processes",
+        "Allergy and hypersensitivity testing: Molecular and cellular mechanisms",
+        "Immune function testing: Regulation, signaling and feedback",
+        "Diagnostic interpretation and quality assurance: Interactions with related biological systems",
+        "Immunoassay platforms: Experimental methods and measurement",
+        "Flow cytometry and cell phenotyping: Data interpretation and evidence",
+        "Autoantibody testing: Clinical, ecological or applied contexts",
+        "Allergy and hypersensitivity testing: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-immunology-clinical-allergy": {
+      "Clinical Allergy": [
+        "Allergen biology and exposure: Foundational concepts and terminology",
+        "IgE-mediated mechanisms: Structural organization and key components",
+        "Non-IgE hypersensitivity: Development, differentiation and life-cycle processes",
+        "Allergic respiratory and skin disease: Molecular and cellular mechanisms",
+        "Food and drug allergy: Regulation, signaling and feedback",
+        "Allergy testing and evidence-based care: Interactions with related biological systems",
+        "Allergen biology and exposure: Experimental methods and measurement",
+        "IgE-mediated mechanisms: Data interpretation and evidence",
+        "Non-IgE hypersensitivity: Clinical, ecological or applied contexts",
+        "Allergic respiratory and skin disease: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-immunology-auto-inflammatory-disease-studies": {
+      "Auto Inflammatory Disease Studies": [
+        "Innate immune dysregulation: Foundational concepts and terminology",
+        "Inflammasomes and cytokine pathways: Structural organization and key components",
+        "Monogenic autoinflammatory syndromes: Development, differentiation and life-cycle processes",
+        "Polygenic inflammatory disorders: Molecular and cellular mechanisms",
+        "Biomarkers and diagnostic frameworks: Regulation, signaling and feedback",
+        "Targeted therapies and long-term monitoring: Interactions with related biological systems",
+        "Innate immune dysregulation: Experimental methods and measurement",
+        "Inflammasomes and cytokine pathways: Data interpretation and evidence",
+        "Monogenic autoinflammatory syndromes: Clinical, ecological or applied contexts",
+        "Polygenic inflammatory disorders: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-immunology-immune-tolerance-research": {
+      "Immune Tolerance Research": [
+        "Central tolerance: Foundational concepts and terminology",
+        "Peripheral tolerance: Structural organization and key components",
+        "Regulatory T-cell biology: Development, differentiation and life-cycle processes",
+        "Immune checkpoints and anergy: Molecular and cellular mechanisms",
+        "Tolerance in transplantation and pregnancy: Regulation, signaling and feedback",
+        "Tolerance restoration and therapeutic research: Interactions with related biological systems",
+        "Central tolerance: Experimental methods and measurement",
+        "Peripheral tolerance: Data interpretation and evidence",
+        "Regulatory T-cell biology: Clinical, ecological or applied contexts",
+        "Immune checkpoints and anergy: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-neuroscience-molecular-neuroscience": {
+      "Molecular Neuroscience": [
+        "Neuronal and glial molecular architecture: Foundational concepts and terminology",
+        "Neurotransmitters and neuromodulators: Structural organization and key components",
+        "Molecular signaling pathways: Development, differentiation and life-cycle processes",
+        "Gene expression and epigenetic regulation: Molecular and cellular mechanisms",
+        "Synaptic proteins and plasticity: Regulation, signaling and feedback",
+        "Molecular mechanisms of neurological disease: Interactions with related biological systems",
+        "Neuronal and glial molecular architecture: Experimental methods and measurement",
+        "Neurotransmitters and neuromodulators: Data interpretation and evidence",
+        "Molecular signaling pathways: Clinical, ecological or applied contexts",
+        "Gene expression and epigenetic regulation: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-neuroscience-cellular-neuroscience": {
+      "Cellular Neuroscience": [
+        "Neuronal cell types and morphology: Foundational concepts and terminology",
+        "Glial cell biology: Structural organization and key components",
+        "Membrane excitability: Development, differentiation and life-cycle processes",
+        "Synaptic transmission: Molecular and cellular mechanisms",
+        "Intracellular transport and metabolism: Regulation, signaling and feedback",
+        "Cellular responses to injury: Interactions with related biological systems",
+        "Neuronal cell types and morphology: Experimental methods and measurement",
+        "Glial cell biology: Data interpretation and evidence",
+        "Membrane excitability: Clinical, ecological or applied contexts",
+        "Synaptic transmission: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-neuroscience-systems-neuroscience": {
+      "Systems Neuroscience": [
+        "Neural circuits and connectivity: Foundational concepts and terminology",
+        "Sensory systems: Structural organization and key components",
+        "Motor systems: Development, differentiation and life-cycle processes",
+        "Autonomic and homeostatic systems: Molecular and cellular mechanisms",
+        "Circuit development and plasticity: Regulation, signaling and feedback",
+        "Systems-level neural measurement: Interactions with related biological systems",
+        "Neural circuits and connectivity: Experimental methods and measurement",
+        "Sensory systems: Data interpretation and evidence",
+        "Motor systems: Clinical, ecological or applied contexts",
+        "Autonomic and homeostatic systems: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-neuroscience-cognitive-neuroscience": {
+      "Cognitive Neuroscience": [
+        "Attention and executive control: Foundational concepts and terminology",
+        "Learning and memory: Structural organization and key components",
+        "Language and communication: Development, differentiation and life-cycle processes",
+        "Perception and multisensory integration: Molecular and cellular mechanisms",
+        "Decision-making and reasoning: Regulation, signaling and feedback",
+        "Cognitive development and aging: Interactions with related biological systems",
+        "Attention and executive control: Experimental methods and measurement",
+        "Learning and memory: Data interpretation and evidence",
+        "Language and communication: Clinical, ecological or applied contexts",
+        "Perception and multisensory integration: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-neuroscience-behavioral-neuroscience": {
+      "Behavioral Neuroscience": [
+        "Neural bases of behavior: Foundational concepts and terminology",
+        "Motivation and reward: Structural organization and key components",
+        "Emotion and stress: Development, differentiation and life-cycle processes",
+        "Sleep and biological rhythms: Molecular and cellular mechanisms",
+        "Social and reproductive behavior: Regulation, signaling and feedback",
+        "Behavioral research methods: Interactions with related biological systems",
+        "Neural bases of behavior: Experimental methods and measurement",
+        "Motivation and reward: Data interpretation and evidence",
+        "Emotion and stress: Clinical, ecological or applied contexts",
+        "Sleep and biological rhythms: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-neuroscience-developmental-neuroscience": {
+      "Developmental Neuroscience": [
+        "Neural induction and patterning: Foundational concepts and terminology",
+        "Neuronal proliferation and migration: Structural organization and key components",
+        "Axon guidance and synaptogenesis: Development, differentiation and life-cycle processes",
+        "Programmed cell death and refinement: Molecular and cellular mechanisms",
+        "Critical periods and maturation: Regulation, signaling and feedback",
+        "Developmental disorders: Interactions with related biological systems",
+        "Neural induction and patterning: Experimental methods and measurement",
+        "Neuronal proliferation and migration: Data interpretation and evidence",
+        "Axon guidance and synaptogenesis: Clinical, ecological or applied contexts",
+        "Programmed cell death and refinement: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-neuroscience-computational-neuroscience": {
+      "Computational Neuroscience": [
+        "Neural coding and information theory: Foundational concepts and terminology",
+        "Dynamical systems and neural models: Structural organization and key components",
+        "Learning algorithms in neural circuits: Development, differentiation and life-cycle processes",
+        "Statistical analysis of neural data: Molecular and cellular mechanisms",
+        "Network models and simulation: Regulation, signaling and feedback",
+        "Computational tools and reproducibility: Interactions with related biological systems",
+        "Neural coding and information theory: Experimental methods and measurement",
+        "Dynamical systems and neural models: Data interpretation and evidence",
+        "Learning algorithms in neural circuits: Clinical, ecological or applied contexts",
+        "Statistical analysis of neural data: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-neuroscience-clinical-neuroscience": {
+      "Clinical Neuroscience": [
+        "Neurological examination and localization: Foundational concepts and terminology",
+        "Clinical neurophysiology: Structural organization and key components",
+        "Neuroimaging and biomarkers: Development, differentiation and life-cycle processes",
+        "Common neurological syndromes: Molecular and cellular mechanisms",
+        "Neurorehabilitation and recovery: Regulation, signaling and feedback",
+        "Clinical research and translational care: Interactions with related biological systems",
+        "Neurological examination and localization: Experimental methods and measurement",
+        "Clinical neurophysiology: Data interpretation and evidence",
+        "Neuroimaging and biomarkers: Clinical, ecological or applied contexts",
+        "Common neurological syndromes: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-neuroscience-neuroanatomy": {
+      "Neuroanatomy": [
+        "Gross organization of the nervous system: Foundational concepts and terminology",
+        "Cerebral cortex and subcortical structures: Structural organization and key components",
+        "Brainstem and cranial nerves: Development, differentiation and life-cycle processes",
+        "Spinal cord and peripheral nerves: Molecular and cellular mechanisms",
+        "Vascular and meningeal anatomy: Regulation, signaling and feedback",
+        "Functional pathways and neuroanatomical mapping: Interactions with related biological systems",
+        "Gross organization of the nervous system: Experimental methods and measurement",
+        "Cerebral cortex and subcortical structures: Data interpretation and evidence",
+        "Brainstem and cranial nerves: Clinical, ecological or applied contexts",
+        "Spinal cord and peripheral nerves: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-neuroscience-neurophysiology": {
+      "Neurophysiology": [
+        "Resting potentials and action potentials: Foundational concepts and terminology",
+        "Synaptic physiology: Structural organization and key components",
+        "Sensory and motor physiology: Development, differentiation and life-cycle processes",
+        "Autonomic neurophysiology: Molecular and cellular mechanisms",
+        "Electrophysiological recording: Regulation, signaling and feedback",
+        "Neural adaptation and plasticity: Interactions with related biological systems",
+        "Resting potentials and action potentials: Experimental methods and measurement",
+        "Synaptic physiology: Data interpretation and evidence",
+        "Sensory and motor physiology: Clinical, ecological or applied contexts",
+        "Autonomic neurophysiology: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-neuroscience-neuropharmacology": {
+      "Neuropharmacology": [
+        "Neurotransmitter receptors and transporters: Foundational concepts and terminology",
+        "Drug action in neural circuits: Structural organization and key components",
+        "Pharmacokinetics in the nervous system: Development, differentiation and life-cycle processes",
+        "Analgesics and anesthetic mechanisms: Molecular and cellular mechanisms",
+        "Psychotropic and neurological medicines: Regulation, signaling and feedback",
+        "Neurotoxicity and therapeutic safety: Interactions with related biological systems",
+        "Neurotransmitter receptors and transporters: Experimental methods and measurement",
+        "Drug action in neural circuits: Data interpretation and evidence",
+        "Pharmacokinetics in the nervous system: Clinical, ecological or applied contexts",
+        "Analgesics and anesthetic mechanisms: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-neuroscience-neurogenetics": {
+      "Neurogenetics": [
+        "Neural development genes: Foundational concepts and terminology",
+        "Genetic architecture of neurological traits: Structural organization and key components",
+        "Inherited neurological disorders: Development, differentiation and life-cycle processes",
+        "Genetic regulation of neural function: Molecular and cellular mechanisms",
+        "Model organisms and functional genomics: Regulation, signaling and feedback",
+        "Genetic counseling and ethical questions: Interactions with related biological systems",
+        "Neural development genes: Experimental methods and measurement",
+        "Genetic architecture of neurological traits: Data interpretation and evidence",
+        "Inherited neurological disorders: Clinical, ecological or applied contexts",
+        "Genetic regulation of neural function: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-neuroscience-affective-neuroscience": {
+      "Affective Neuroscience": [
+        "Neural systems of emotion: Foundational concepts and terminology",
+        "Reward and reinforcement: Structural organization and key components",
+        "Threat, fear, and stress responses: Development, differentiation and life-cycle processes",
+        "Mood regulation: Molecular and cellular mechanisms",
+        "Emotion and social cognition: Regulation, signaling and feedback",
+        "Affective measurement and modeling: Interactions with related biological systems",
+        "Neural systems of emotion: Experimental methods and measurement",
+        "Reward and reinforcement: Data interpretation and evidence",
+        "Threat, fear, and stress responses: Clinical, ecological or applied contexts",
+        "Mood regulation: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-neuroscience-auditory-neuroscience": {
+      "Auditory Neuroscience": [
+        "Sound transmission and cochlear mechanics: Foundational concepts and terminology",
+        "Auditory transduction: Structural organization and key components",
+        "Central auditory pathways: Development, differentiation and life-cycle processes",
+        "Sound localization and speech perception: Molecular and cellular mechanisms",
+        "Auditory development and plasticity: Regulation, signaling and feedback",
+        "Hearing disorders and neural prostheses: Interactions with related biological systems",
+        "Sound transmission and cochlear mechanics: Experimental methods and measurement",
+        "Auditory transduction: Data interpretation and evidence",
+        "Central auditory pathways: Clinical, ecological or applied contexts",
+        "Sound localization and speech perception: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-neuroscience-visual-neuroscience": {
+      "Visual Neuroscience": [
+        "Retinal structure and processing: Foundational concepts and terminology",
+        "Visual pathways: Structural organization and key components",
+        "Cortical visual processing: Development, differentiation and life-cycle processes",
+        "Color, motion, and depth perception: Molecular and cellular mechanisms",
+        "Visual attention and eye movements: Regulation, signaling and feedback",
+        "Visual development and disorders: Interactions with related biological systems",
+        "Retinal structure and processing: Experimental methods and measurement",
+        "Visual pathways: Data interpretation and evidence",
+        "Cortical visual processing: Clinical, ecological or applied contexts",
+        "Color, motion, and depth perception: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-neuroscience-motor-systems-neuroscience": {
+      "Motor Systems Neuroscience": [
+        "Motor cortex and descending pathways: Foundational concepts and terminology",
+        "Basal ganglia and movement selection: Structural organization and key components",
+        "Cerebellar control and learning: Development, differentiation and life-cycle processes",
+        "Spinal motor circuits: Molecular and cellular mechanisms",
+        "Motor planning and coordination: Regulation, signaling and feedback",
+        "Movement disorders and recovery: Interactions with related biological systems",
+        "Motor cortex and descending pathways: Experimental methods and measurement",
+        "Basal ganglia and movement selection: Data interpretation and evidence",
+        "Cerebellar control and learning: Clinical, ecological or applied contexts",
+        "Spinal motor circuits: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-neuroscience-sensory-neuroscience": {
+      "Sensory Neuroscience": [
+        "Somatosensory receptors and pathways: Foundational concepts and terminology",
+        "Pain and temperature processing: Structural organization and key components",
+        "Proprioception and body representation: Development, differentiation and life-cycle processes",
+        "Multisensory integration: Molecular and cellular mechanisms",
+        "Sensory coding and adaptation: Regulation, signaling and feedback",
+        "Sensory loss and neural compensation: Interactions with related biological systems",
+        "Somatosensory receptors and pathways: Experimental methods and measurement",
+        "Pain and temperature processing: Data interpretation and evidence",
+        "Proprioception and body representation: Clinical, ecological or applied contexts",
+        "Multisensory integration: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-neuroscience-social-neuroscience": {
+      "Social Neuroscience": [
+        "Social perception and cognition: Foundational concepts and terminology",
+        "Empathy and mental-state inference: Structural organization and key components",
+        "Social reward and decision-making: Development, differentiation and life-cycle processes",
+        "Attachment and social development: Molecular and cellular mechanisms",
+        "Group behavior and neural processes: Regulation, signaling and feedback",
+        "Social neuroscience methods and ethics: Interactions with related biological systems",
+        "Social perception and cognition: Experimental methods and measurement",
+        "Empathy and mental-state inference: Data interpretation and evidence",
+        "Social reward and decision-making: Clinical, ecological or applied contexts",
+        "Attachment and social development: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-neuroscience-neuroendocrinology": {
+      "Neuroendocrinology": [
+        "Hypothalamic control systems: Foundational concepts and terminology",
+        "Neuroendocrine signaling: Structural organization and key components",
+        "Stress-axis regulation: Development, differentiation and life-cycle processes",
+        "Reproductive neuroendocrinology: Molecular and cellular mechanisms",
+        "Circadian and metabolic regulation: Regulation, signaling and feedback",
+        "Neuroendocrine disorders: Interactions with related biological systems",
+        "Hypothalamic control systems: Experimental methods and measurement",
+        "Neuroendocrine signaling: Data interpretation and evidence",
+        "Stress-axis regulation: Clinical, ecological or applied contexts",
+        "Reproductive neuroendocrinology: Current research questions and emerging directions"
+      ]
+    },
+    "subject-core-neuroscience-neuroimmunology": {
+      "Neuroimmunology": [
+        "Neural-immune communication: Foundational concepts and terminology",
+        "Microglia and astrocyte immune roles: Structural organization and key components",
+        "Neuroinflammation and repair: Development, differentiation and life-cycle processes",
+        "Blood-brain barrier function: Molecular and cellular mechanisms",
+        "Autoimmune and infectious neurobiology: Regulation, signaling and feedback",
+        "Neuroimmune biomarkers and therapies: Interactions with related biological systems",
+        "Neural-immune communication: Experimental methods and measurement",
+        "Microglia and astrocyte immune roles: Data interpretation and evidence",
+        "Neuroinflammation and repair: Clinical, ecological or applied contexts",
+        "Blood-brain barrier function: Current research questions and emerging directions"
       ]
     }
   }
