@@ -2782,6 +2782,156 @@
         "System upgrades, migration, and configuration evolution",
         "Lifecycle support, obsolescence, and retirement planning"
       ]
+    },
+    "subject-core-computer-engineering-computer-engineering-networks": {
+      "Computer network foundations, architectures, and protocol models": [
+        "Network components, topologies, and layered architectures",
+        "OSI and TCP/IP reference models",
+        "Network services, encapsulation, and protocol interaction",
+        "Network standards, addressing, and architectural design"
+      ],
+      "Physical, data-link, and network-layer technologies": [
+        "Transmission media, signaling, and physical-layer fundamentals",
+        "Ethernet, switching, and data-link framing",
+        "IP addressing, subnetting, and packet forwarding",
+        "Link reliability, error detection, and media access"
+      ],
+      "Transport protocols, end-to-end services, and network applications": [
+        "Transport services, ports, and multiplexing",
+        "TCP connection management, reliability, and congestion control",
+        "UDP and transport alternatives",
+        "Application protocols, naming, and end-to-end services"
+      ],
+      "Routing, switching, addressing, and network control": [
+        "Routing tables, metrics, and path selection",
+        "Distance-vector and link-state routing concepts",
+        "Switching architectures, VLANs, and segmentation",
+        "Network control, configuration, and traffic engineering"
+      ],
+      "Wireless, mobile, sensor, and specialized computer networks": [
+        "Wireless LAN architecture and Wi-Fi operation",
+        "Cellular and mobile network architecture",
+        "Wireless sensor and low-power network concepts",
+        "Ad hoc, mesh, and specialized network designs"
+      ],
+      "Network performance, traffic engineering, and quality of service": [
+        "Bandwidth, throughput, latency, jitter, and loss",
+        "Traffic characterization and network measurement",
+        "Quality-of-service models and traffic prioritization",
+        "Capacity planning, congestion, and performance optimization"
+      ],
+      "Network security, resilience, monitoring, and management": [
+        "Network threats, trust boundaries, and security architecture",
+        "Secure protocols, segmentation, and access control",
+        "Network monitoring, telemetry, and fault diagnosis",
+        "Resilience, redundancy, and incident response"
+      ],
+      "Network design, implementation, interoperability, and emerging architectures": [
+        "Requirements analysis and network design methodology",
+        "Network implementation, configuration, and documentation",
+        "Interoperability testing and standards conformance",
+        "Software-defined, programmable, and emerging network architectures"
+      ]
+    },
+    "subject-core-computer-engineering-computer-system-on-chip-design": {
+      "SoC requirements, architectural exploration, and design methodology": [
+        "SoC use cases, requirements, and system constraints",
+        "Architecture specification and platform partitioning",
+        "Design-space exploration and architectural trade-offs",
+        "SoC development lifecycle and design methodology"
+      ],
+      "Processor cores, accelerators, and heterogeneous IP integration": [
+        "Processor core selection and integration",
+        "GPU, DSP, and domain-specific accelerator integration",
+        "Third-party IP evaluation, reuse, and configuration",
+        "Heterogeneous compute coordination and interfaces"
+      ],
+      "On-chip interconnects, buses, networks-on-chip, and communication": [
+        "AMBA and common on-chip bus architectures",
+        "Crossbars, rings, meshes, and network-on-chip topologies",
+        "On-chip routing, arbitration, and flow control",
+        "Interconnect quality of service and performance analysis"
+      ],
+      "Memory subsystems, caches, and on-chip storage": [
+        "SoC memory maps and memory subsystem architecture",
+        "Cache hierarchy and shared-memory organization",
+        "SRAM, ROM, and embedded non-volatile memory integration",
+        "Memory controllers, bandwidth, and access scheduling"
+      ],
+      "Peripheral interfaces, controllers, and system integration": [
+        "Peripheral controllers and standard interface IP",
+        "Timers, interrupt controllers, and system management blocks",
+        "External memory and high-speed peripheral interfaces",
+        "Register maps, address decoding, and platform integration"
+      ],
+      "RTL design, verification, validation, and design-for-test": [
+        "SoC RTL architecture and integration methodology",
+        "IP-level and subsystem-level functional verification",
+        "SoC-level simulation, emulation, and validation",
+        "Design-for-test, scan architecture, and test access"
+      ],
+      "Physical design, power, timing, thermal, and area optimization": [
+        "Floorplanning, placement, clock-tree synthesis, and routing",
+        "Timing constraints, static timing analysis, and closure",
+        "Power estimation, reduction, and power-domain design",
+        "Thermal, congestion, and area optimization"
+      ],
+      "SoC security, reliability, verification, and production lifecycle": [
+        "Secure boot, hardware roots of trust, and isolation",
+        "Safety, reliability, and fault-management architecture",
+        "Silicon bring-up, production test, and qualification",
+        "SoC maintenance, firmware lifecycle, and product support"
+      ]
+    },
+    "subject-core-computer-engineering-vlsi-computer-architecture": {
+      "VLSI technology foundations and computer architecture constraints": [
+        "CMOS device operation and scaling fundamentals",
+        "Fabrication process concepts and technology parameters",
+        "Technology effects on architectural power, delay, and area",
+        "Design-rule constraints and process variability"
+      ],
+      "Architectural specification, design space, and hardware modeling": [
+        "Architectural requirements and microarchitectural specification",
+        "Performance, power, and area design-space exploration",
+        "Behavioral and cycle-accurate hardware modeling",
+        "Technology-aware architectural trade-off analysis"
+      ],
+      "Logic synthesis, circuit structures, and physical implementation": [
+        "RTL synthesis and logic optimization",
+        "Standard cells, combinational paths, and sequential elements",
+        "Placement, clocking, routing, and physical design flow",
+        "Parasitics, timing closure, and physical implementation constraints"
+      ],
+      "Datapath, control, and processor microarchitecture in VLSI": [
+        "Arithmetic datapath structures and optimization",
+        "Pipeline, control, and execution-unit implementation",
+        "Register files, forwarding, and data-path interconnect",
+        "Microarchitectural cost, timing, and physical trade-offs"
+      ],
+      "Memory arrays, cache structures, and on-chip communication": [
+        "SRAM and register-file array design concepts",
+        "Cache structures, banking, and access organization",
+        "Memory peripheral circuits and control structures",
+        "On-chip communication fabrics and data movement"
+      ],
+      "Timing closure, clocking, power delivery, and signal integrity": [
+        "Clock distribution, skew, and clock-domain considerations",
+        "Static timing analysis and timing closure methods",
+        "Power distribution networks, IR drop, and electromigration",
+        "Signal integrity, crosstalk, and interconnect delay"
+      ],
+      "Low-power, high-performance, and area-efficient design techniques": [
+        "Dynamic and static power reduction techniques",
+        "Voltage, frequency, and power-domain optimization",
+        "Area-efficient logic and memory architecture",
+        "Performance optimization under power and thermal limits"
+      ],
+      "Physical verification, test, yield, reliability, and design-for-manufacture": [
+        "Design-rule checking and layout-versus-schematic verification",
+        "Manufacturing test, scan, and built-in self-test",
+        "Yield analysis, process variation, and defect considerations",
+        "Reliability, aging, and design-for-manufacturability"
+      ]
     }
   }
 }
