@@ -6224,6 +6224,120 @@
         "Endocrine axes and integrated regulation",
         "Physiological mechanisms of endocrine dysfunction"
       ]
+    },
+    "subject-core-physiology-exercise-physiology": {
+      "Acute responses to exercise": [
+        "Cardiovascular responses during acute exercise",
+        "Ventilatory and respiratory responses to activity",
+        "Acute hormonal and metabolic responses",
+        "Thermoregulatory and fluid responses to exercise"
+      ],
+      "Cardiorespiratory adaptation": [
+        "Cardiac adaptations to endurance training",
+        "Pulmonary and ventilatory adaptations",
+        "Oxygen transport and maximal aerobic capacity",
+        "Integrated cardiorespiratory changes with training"
+      ],
+      "Muscle energetics and fatigue": [
+        "ATP resynthesis and energy system contribution",
+        "Muscle fiber recruitment and metabolic characteristics",
+        "Central and peripheral fatigue mechanisms",
+        "Substrate use during different exercise intensities"
+      ],
+      "Training adaptation": [
+        "Principles of training adaptation and specificity",
+        "Aerobic endurance and interval training responses",
+        "Resistance training and neuromuscular adaptation",
+        "Recovery, detraining, and periodization"
+      ],
+      "Environmental and altitude responses": [
+        "Exercise in heat and cold environments",
+        "Altitude exposure and hypoxic adaptation",
+        "Hydration, fluid balance, and electrolyte replacement",
+        "Exercise in humidity and challenging environments"
+      ],
+      "Exercise testing and prescription principles": [
+        "Exercise testing protocols and physiological measures",
+        "Cardiorespiratory fitness assessment",
+        "Exercise intensity, volume, and progression principles",
+        "Individualization, safety, and evidence-based exercise prescription"
+      ]
+    },
+    "subject-core-physiology-comparative-physiology": {
+      "Physiological diversity across taxa": [
+        "Comparative organization of physiological systems",
+        "Physiological variation among major animal groups",
+        "Evolutionary origins of physiological traits",
+        "Phylogenetic methods in comparative physiology"
+      ],
+      "Thermoregulation strategies": [
+        "Ectothermy and endothermy",
+        "Behavioral and physiological temperature regulation",
+        "Heat exchange, insulation, and evaporative cooling",
+        "Thermal tolerance and acclimation"
+      ],
+      "Osmoregulation and water balance": [
+        "Osmotic challenges in aquatic and terrestrial habitats",
+        "Freshwater, marine, and terrestrial osmoregulation",
+        "Water conservation and excretion strategies",
+        "Ion transport and osmoregulatory organs"
+      ],
+      "Respiratory adaptations": [
+        "Respiratory surfaces and gas exchange diversity",
+        "Gills, lungs, tracheae, and cutaneous respiration",
+        "Oxygen transport adaptations across environments",
+        "Respiratory responses to hypoxia and activity"
+      ],
+      "Metabolic and energetic strategies": [
+        "Metabolic scaling and allometric relationships",
+        "Basal, standard, and field metabolic rates",
+        "Energy allocation, feeding, and activity budgets",
+        "Metabolic suppression and seasonal strategies"
+      ],
+      "Evolutionary physiology": [
+        "Natural selection and physiological adaptation",
+        "Trade-offs and constraints in physiological evolution",
+        "Phenotypic plasticity and evolutionary change",
+        "Comparative experimental approaches and evolutionary inference"
+      ]
+    },
+    "subject-core-physiology-digestive-physiology": {
+      "Gastrointestinal motility": [
+        "Smooth muscle organization and gastrointestinal movement",
+        "Peristalsis, segmentation, and mixing",
+        "Neural and hormonal control of motility",
+        "Gastric emptying and intestinal transit"
+      ],
+      "Digestion and absorption": [
+        "Mechanical and chemical digestion processes",
+        "Carbohydrate, protein, and lipid digestion",
+        "Nutrient absorption across intestinal epithelium",
+        "Water, electrolyte, and micronutrient absorption"
+      ],
+      "Secretions and digestive enzymes": [
+        "Salivary and gastric secretions",
+        "Pancreatic enzymes and bicarbonate secretion",
+        "Bile production, storage, and digestive function",
+        "Intestinal secretions and mucosal protection"
+      ],
+      "Gut barrier and microbiome": [
+        "Intestinal epithelial barrier and tight junctions",
+        "Mucosal immune interactions and defense",
+        "Gut microbiota composition and metabolic functions",
+        "Microbiome-host signaling and physiological effects"
+      ],
+      "Neural and hormonal regulation": [
+        "Enteric nervous system organization",
+        "Vagal and autonomic regulation of digestion",
+        "Gastrointestinal hormones and signaling",
+        "Integrated regulation of appetite, motility, and secretion"
+      ],
+      "Digestive function and disorders": [
+        "Physiological responses to feeding and fasting",
+        "Digestive adaptation and nutrient availability",
+        "Mechanisms of malabsorption and motility disorders",
+        "Physiological assessment of gastrointestinal function"
+      ]
     }
   },
   "expansionLog": [
