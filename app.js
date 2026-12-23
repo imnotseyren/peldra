@@ -1043,11 +1043,8 @@ function initializeApp() {
   loadData();
   loadCatalog();
 
-  // Start the seven-second intro only after the visitor's first tap/key.
-  // Mobile browsers require a user gesture before they allow audio playback.
-  window.addEventListener("peldra-intro-started", () => {
-    setTimeout(showAuthentication, 7000);
-  }, { once: true });
+  // Play the cinematic intro automatically, then continue to authentication.
+  setTimeout(showAuthentication, 7000);
 }
 
 initializeApp();
