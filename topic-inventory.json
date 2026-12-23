@@ -6452,6 +6452,120 @@
         "Electrophysiological recording methods and signals",
         "Neural activity analysis and experimental interpretation"
       ]
+    },
+    "subject-core-physiology-muscle-physiology": {
+      "Muscle fiber structure and types": [
+        "Skeletal, cardiac, and smooth muscle organization",
+        "Muscle fiber ultrastructure and sarcomere arrangement",
+        "Slow- and fast-twitch fiber characteristics",
+        "Motor units and muscle fiber recruitment"
+      ],
+      "Excitation-contraction coupling": [
+        "Neuromuscular transmission and end-plate potentials",
+        "Calcium release and regulation in muscle fibers",
+        "Actin-myosin cross-bridge cycling",
+        "Relaxation and calcium reuptake mechanisms"
+      ],
+      "Force production and mechanics": [
+        "Length-tension and force-velocity relationships",
+        "Muscle contraction types and mechanical work",
+        "Motor unit recruitment and rate coding",
+        "Muscle architecture and force transmission"
+      ],
+      "Energy systems and fatigue": [
+        "ATP sources and phosphagen metabolism",
+        "Glycolytic and oxidative energy pathways",
+        "Substrate utilization during muscle activity",
+        "Central and peripheral muscle fatigue"
+      ],
+      "Muscle adaptation and repair": [
+        "Muscle hypertrophy and protein synthesis",
+        "Training-induced fiber and metabolic adaptation",
+        "Muscle damage, inflammation, and repair",
+        "Regeneration, satellite cells, and aging"
+      ],
+      "Muscle disorders and measurement": [
+        "Physiological mechanisms of muscle weakness",
+        "Muscle fatigue and neuromuscular dysfunction",
+        "Electromyography and muscle function measurement",
+        "Muscle performance testing and assessment"
+      ]
+    },
+    "subject-core-physiology-exercise-and-sport-physiology": {
+      "Energy systems in sport": [
+        "ATP-PCr, glycolytic, and oxidative energy systems",
+        "Energy contribution across sport durations and intensities",
+        "Metabolic demands of intermittent and continuous activity",
+        "Fuel availability and substrate use in sport"
+      ],
+      "Exercise response and recovery": [
+        "Acute cardiovascular and respiratory responses",
+        "Neuromuscular and metabolic responses to competition",
+        "Recovery kinetics and post-exercise restoration",
+        "Monitoring fatigue, readiness, and recovery"
+      ],
+      "Training principles and adaptation": [
+        "Specificity, overload, progression, and reversibility",
+        "Periodization and training-cycle design",
+        "Aerobic, anaerobic, and neuromuscular adaptations",
+        "Training load monitoring and adaptation assessment"
+      ],
+      "Strength, endurance, and power": [
+        "Physiological determinants of muscular strength",
+        "Endurance capacity and aerobic performance",
+        "Power, speed, and rate of force development",
+        "Training methods and performance adaptation"
+      ],
+      "Thermoregulation and hydration": [
+        "Heat production and heat dissipation during sport",
+        "Fluid balance, dehydration, and electrolyte regulation",
+        "Exercise in heat, cold, and humid environments",
+        "Hydration planning and heat illness prevention"
+      ],
+      "Performance assessment and athlete health": [
+        "Field and laboratory performance testing",
+        "Physiological profiling and fitness assessment",
+        "Overtraining, injury risk, and athlete health",
+        "Evidence-based performance monitoring and athlete welfare"
+      ]
+    },
+    "subject-core-physiology-environmental-physiology": {
+      "Thermal stress and acclimation": [
+        "Human and animal heat balance mechanisms",
+        "Heat exposure, heat strain, and acclimation",
+        "Cold exposure, vasomotor responses, and insulation",
+        "Thermal comfort, tolerance, and physiological limits"
+      ],
+      "Altitude and hypoxia": [
+        "Hypobaric and normobaric hypoxia",
+        "Ventilatory and cardiovascular responses to altitude",
+        "Hematological and metabolic acclimatization",
+        "High-altitude illness and physiological adaptation"
+      ],
+      "Pressure and aquatic environments": [
+        "Hydrostatic pressure and physiological effects",
+        "Diving responses and breath-hold adaptation",
+        "Gas laws, decompression, and pressure transitions",
+        "Aquatic thermoregulation and immersion physiology"
+      ],
+      "Environmental effects on metabolism": [
+        "Temperature effects on metabolic rate",
+        "Energy expenditure under environmental stress",
+        "Metabolic responses to oxygen limitation",
+        "Environmental influences on nutrient and water requirements"
+      ],
+      "Circadian and seasonal adaptation": [
+        "Circadian rhythms and physiological timing",
+        "Photoperiod and seasonal endocrine responses",
+        "Seasonal changes in metabolism and reproduction",
+        "Chronobiology and environmental synchronization"
+      ],
+      "Environmental limits and health": [
+        "Physiological tolerance ranges and critical limits",
+        "Combined environmental stressors and vulnerability",
+        "Environmental exposure, health risk, and resilience",
+        "Acclimation, adaptation, and population variability"
+      ]
     }
   },
   "expansionLog": [
