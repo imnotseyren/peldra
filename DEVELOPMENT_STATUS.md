@@ -445,3 +445,14 @@ Always fetch current versions before making edits; these SHAs are historical aud
 - Topic inventory now contains 118 Subject keys and 3,460 Topic records.
 - Post-write static validation: saved JSON parses; all 3 Subjects have exactly 8 matching Core Topic groups; all 96 entries are valid strings with no within-group duplicates. No runtime/browser test; application code unchanged.
 - Source basis: IEEE Computer Society SWEBOK V4.0a and OpenTelemetry documentation. This is an initial Topic expansion, not an exhaustive coverage claim.
+
+
+## Completed batch — 2026-12-23, Software Engineering Topic expansion 24
+- Audit report: [Software Engineering Topic Expansion — Batch 024](catalog-audits/2026-12-23-software-engineering-topic-expansion-batch-024.md).
+- Topic inventory commit: `17e7f247231c565e2b7563ebf42b9e30b0886c6e`.
+- Added Topic inventories for Software Architecture Patterns and Software Supply Chain Security.
+- Added 8 aligned Topic groups per Subject and 32 Topics per Subject (64 total).
+- Topic inventory now contains 120 Subject keys and 3,524 Topic records.
+- Post-write static validation: saved JSON parses; both Subjects have exactly 8 matching Core Topic groups; all 64 entries are valid strings with no within-group duplicates. No runtime/browser test; application code unchanged.
+- Source basis: IEEE Computer Society SWEBOK V4.0a, NIST SP 800-218, and SLSA. This is an initial Topic expansion, not an exhaustive coverage claim.
+- Initial Topic expansion pass is now structurally complete for all 29 Software Engineering Subjects.
