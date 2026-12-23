@@ -109,7 +109,7 @@ A static reconstruction of the current `app.js` loader and catalog files found:
 
 ### Core Topic quality audit findings
 
-See `catalog-audits/2026-12-23-core-topic-coverage-audit.md` (commit to be recorded after report verification).
+See `catalog-audits/2026-12-23-core-topic-coverage-audit.md` — commit `6c88855019ffd44e713fb9f7fb9942529452ec39` (verified report blob SHA `139ab6b190ffb97401e2210ee608e526e381e190`).
 
 Priority findings:
 1. Several broad template-like Core Topic names repeat across hundreds of Subjects. Examples: "Applications, integration, and emerging technologies" (871 Subjects) and seven other generic group names repeated across 453 Subjects each. These are review candidates, not automatic deletions.
