@@ -425,3 +425,13 @@ Always fetch current versions before making edits; these SHAs are historical aud
 - Topic inventory now contains 112 Subject keys and 3,268 Topic records.
 - Post-write static validation: saved JSON parses; all 3 Subjects have exactly 8 matching Core Topic groups; all 96 entries are valid strings with no within-group duplicates. No runtime/browser test; application code unchanged.
 - Source basis: IEEE Computer Society SWEBOK V4.0a and NIST SP 800-218. This is an initial Topic expansion, not an exhaustive coverage claim.
+
+
+## Completed batch — 2026-12-23, Software Engineering Topic expansion 22
+- Audit report: [Software Engineering Topic Expansion — Batch 022](catalog-audits/2026-12-23-software-engineering-topic-expansion-batch-022.md).
+- Topic inventory commit: `e121c337ef25c19b8edcec3042d584b0620c80b6`.
+- Added Topic inventories for AI-Assisted Software Engineering, Software Architecture Evaluation, and Software Product Management.
+- Added 8 aligned Topic groups per Subject and 32 Topics per Subject (96 total).
+- Topic inventory now contains 115 Subject keys and 3,364 Topic records.
+- Post-write static validation: saved JSON parses; all 3 Subjects have exactly 8 matching Core Topic groups; all 96 entries are valid strings with no within-group duplicates. No runtime/browser test; application code unchanged.
+- Source basis: IEEE Computer Society SWEBOK V4.0a and ACM/IEEE-CS CS2023. AI-assisted engineering map requires continued updates.
