@@ -113,7 +113,7 @@ See `catalog-audits/2026-12-23-core-topic-coverage-audit.md` — commit `6c88855
 
 Priority findings:
 1. Several broad template-like Core Topic names repeat across hundreds of Subjects. Examples: "Applications, integration, and emerging technologies" (871 Subjects) and seven other generic group names repeated across 453 Subjects each. These are review candidates, not automatic deletions.
-2. One case-insensitive duplicate exists under Computer Science: "Software Systems" and "Software systems". Review child content before merging.
+2. One case-insensitive inventory collision exists under Computer Science: base "Software Systems" vs inventory "Software systems". The loader skips the inventory variant, so only the base group remains (2 Topics, 6 Lessons); no merged-catalog duplicate exists.
 3. 86 base Subjects have only two or three embedded Core Topic groups; 3,778 of 4,699 Subjects have fewer than ten groups. Counts are signals for review, not arbitrary quality targets.
 4. The separate Topic inventory currently has 62 Subject keys, 281 Core Topic group mappings, and 1,644 Topic entries. Topic expansion is not complete.
 
