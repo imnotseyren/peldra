@@ -3882,6 +3882,92 @@
         "Design reviews, metrics, and technical risk assessment",
         "Design specifications, rationale, and traceability"
       ]
+    },
+    "subject-core-computing-engineering-and-technology-software-engineering": {
+      "Software requirements engineering": [
+        "Requirements engineering scope, stakeholders, and lifecycle",
+        "Requirements elicitation, analysis, and negotiation",
+        "Requirements specification, modeling, and traceability",
+        "Requirements validation, change, and management"
+      ],
+      "Software architecture and design": [
+        "Software architecture concepts, views, and architectural decisions",
+        "Architectural styles, patterns, and quality attributes",
+        "Software design principles, modularity, and design methods",
+        "Architecture evaluation, evolution, and design documentation"
+      ],
+      "Software construction": [
+        "Programming languages, development environments, and construction tools",
+        "Implementation techniques, coding standards, and code review",
+        "Build systems, dependencies, and component integration",
+        "Debugging, unit verification, and construction quality"
+      ],
+      "Software testing and quality assurance": [
+        "Testing fundamentals, test levels, and test processes",
+        "Test design techniques, coverage, and test data",
+        "Automated testing, continuous testing, and test environments",
+        "Quality models, defect management, and test evaluation"
+      ],
+      "Software maintenance and evolution": [
+        "Maintenance processes, corrective and adaptive change",
+        "Program comprehension, reverse engineering, and impact analysis",
+        "Refactoring, reengineering, modernization, and migration",
+        "Regression testing, technical debt, and system evolution"
+      ],
+      "Software configuration management": [
+        "Configuration identification, baselines, and item control",
+        "Version control, branching, merging, and change control",
+        "Build, release, and deployment configuration management",
+        "Configuration status accounting, audits, and governance"
+      ],
+      "Software project management": [
+        "Project scope, planning, estimation, and scheduling",
+        "People, teams, communication, and resource management",
+        "Risk, uncertainty, monitoring, and project control",
+        "Agile, predictive, and hybrid delivery management"
+      ],
+      "Software process improvement": [
+        "Software process models, standards, and lifecycle frameworks",
+        "Process assessment, measurement, and capability evaluation",
+        "Process analysis, improvement planning, and implementation",
+        "Continuous improvement, organizational learning, and governance"
+      ],
+      "Secure software engineering": [
+        "Security requirements, threat modeling, and risk analysis",
+        "Secure architecture, design principles, and trust boundaries",
+        "Secure coding, dependency security, and implementation practices",
+        "Security verification, vulnerability response, and lifecycle assurance"
+      ],
+      "DevOps and continuous delivery": [
+        "DevOps culture, delivery systems, and value stream foundations",
+        "Continuous integration, automated builds, and artifact management",
+        "Continuous delivery, deployment strategies, and infrastructure automation",
+        "Observability, site reliability, and secure operational feedback"
+      ],
+      "Formal software engineering methods": [
+        "Mathematical foundations, logic, and formal specification",
+        "Formal semantics, invariants, and refinement",
+        "Theorem proving, model checking, and deductive verification",
+        "Formal assurance for concurrent, distributed, and safety-critical systems"
+      ],
+      "Software product lines": [
+        "Product-line scope, commonality, and variability",
+        "Feature modeling, constraints, and configuration",
+        "Domain engineering, reusable assets, and product-line architecture",
+        "Product derivation, verification, and lifecycle evolution"
+      ],
+      "Empirical software engineering": [
+        "Empirical research questions, study design, and hypotheses",
+        "Quantitative methods, measurement, and statistical analysis",
+        "Qualitative methods, case studies, and mixed-method research",
+        "Replication, validity, evidence synthesis, and research ethics"
+      ],
+      "Software engineering economics": [
+        "Software cost estimation, effort, and productivity models",
+        "Economic evaluation, value, and investment decisions",
+        "Trade-off analysis, lifecycle cost, and technical debt economics",
+        "Software contracts, acquisition, licensing, and economic risk"
+      ]
     }
   }
 }
