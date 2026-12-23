@@ -6794,6 +6794,158 @@
         "Aging, senescence, and organ-system change",
         "Lifespan adaptation, resilience, and homeostasis"
       ]
+    },
+    "subject-core-physiology-pathophysiology": {
+      "Mechanisms of physiological dysfunction": [
+        "Altered cellular function and tissue homeostasis",
+        "Mechanisms of organ-system dysfunction",
+        "Compensatory and maladaptive physiological responses",
+        "Integrated mechanisms underlying disease states"
+      ],
+      "Cellular injury and adaptation": [
+        "Reversible and irreversible cellular injury",
+        "Oxidative stress, mitochondrial dysfunction, and cell damage",
+        "Cellular adaptation, hypertrophy, and metaplasia",
+        "Cell death pathways and tissue consequences"
+      ],
+      "Inflammation and repair": [
+        "Acute and chronic inflammatory responses",
+        "Immune mediators and inflammatory signaling",
+        "Tissue repair, regeneration, and fibrosis",
+        "Resolution of inflammation and wound healing"
+      ],
+      "Organ-system failure": [
+        "Cardiovascular and respiratory failure mechanisms",
+        "Renal, hepatic, and gastrointestinal dysfunction",
+        "Endocrine, neurological, and hematological failure",
+        "Multisystem dysfunction and organ interactions"
+      ],
+      "Compensatory responses and disease progression": [
+        "Physiological compensation and reserve capacity",
+        "Decompensation and progression of dysfunction",
+        "Systemic responses to chronic disease",
+        "Interactions among comorbid physiological conditions"
+      ],
+      "Physiological assessment and biomarkers": [
+        "Functional tests and physiological measurements",
+        "Laboratory biomarkers and diagnostic interpretation",
+        "Monitoring disease severity and progression",
+        "Limitations, variability, and clinical context of physiological data"
+      ]
+    },
+    "subject-core-physiology-integrative-physiology": {
+      "Cross-system regulation": [
+        "Coordination among cardiovascular, respiratory, and renal systems",
+        "Integration of digestive, metabolic, and endocrine function",
+        "Interactions among immune, nervous, and endocrine systems",
+        "Organ-system coordination during changing demand"
+      ],
+      "Neural-endocrine integration": [
+        "Hypothalamic and autonomic coordination",
+        "Neuroendocrine feedback and hormonal control",
+        "Stress responses and integrated signaling",
+        "Neural and hormonal regulation of homeostasis"
+      ],
+      "Exercise and stress responses": [
+        "Integrated responses to physical activity",
+        "Acute and chronic stress physiology",
+        "Cardiorespiratory and metabolic adaptation",
+        "Recovery, fatigue, and physiological resilience"
+      ],
+      "Metabolic homeostasis": [
+        "Glucose and energy balance across organ systems",
+        "Lipid and protein metabolism integration",
+        "Nutrient sensing and hormonal regulation",
+        "Metabolic adaptation to fasting and feeding"
+      ],
+      "Physiological control systems": [
+        "Feedback, feedforward, and control-system principles",
+        "Set points, gain, and dynamic regulation",
+        "Interactions among physiological control loops",
+        "Stability, compensation, and control-system failure"
+      ],
+      "Integrated experimental methods": [
+        "Whole-body physiological measurement and monitoring",
+        "Multisystem experimental design and protocols",
+        "Data integration, modeling, and systems analysis",
+        "Interpretation of integrated physiological responses"
+      ]
+    },
+    "subject-core-physiology-physiological-ecology": {
+      "Environmental constraints on function": [
+        "Environmental limits on physiological performance",
+        "Temperature, water, oxygen, and nutrient constraints",
+        "Environmental gradients and physiological tolerance",
+        "Multiple stressors and ecological context"
+      ],
+      "Energy and water budgets": [
+        "Energy acquisition, allocation, and expenditure",
+        "Water balance and organismal water budgets",
+        "Trade-offs among growth, maintenance, and reproduction",
+        "Ecological energetics and budget modeling"
+      ],
+      "Thermal ecology": [
+        "Thermal environments and organismal heat balance",
+        "Behavioral thermoregulation and habitat selection",
+        "Thermal performance curves and tolerance",
+        "Climate variation and thermal adaptation"
+      ],
+      "Physiological responses to climate": [
+        "Responses to warming and temperature variability",
+        "Acclimation to seasonal and long-term climate change",
+        "Water stress, drought, and changing precipitation",
+        "Physiological effects of extreme climate events"
+      ],
+      "Stress tolerance and acclimation": [
+        "Physiological stress responses and tolerance limits",
+        "Acclimation, plasticity, and phenotypic flexibility",
+        "Cross-tolerance and stress interaction",
+        "Costs and limits of physiological acclimation"
+      ],
+      "Ecological trade-offs": [
+        "Trade-offs between performance and resource use",
+        "Life-history allocation and physiological constraints",
+        "Predator, competition, and environmental effects on physiology",
+        "Evolutionary and ecological interpretation of physiological trade-offs"
+      ]
+    },
+    "subject-core-physiology-plant-stress-physiology": {
+      "Abiotic stress sensing": [
+        "Plant perception of environmental stress signals",
+        "Calcium, reactive oxygen, and early signaling events",
+        "Stress receptors and signal transduction pathways",
+        "Integration of multiple abiotic stress signals"
+      ],
+      "Drought and salinity responses": [
+        "Drought perception and water-deficit signaling",
+        "Stomatal regulation and hydraulic responses",
+        "Salt stress, ion toxicity, and osmotic adjustment",
+        "Osmoprotectants and cellular water balance"
+      ],
+      "Heat, cold, and flooding stress": [
+        "Heat shock responses and protein protection",
+        "Cold acclimation and membrane adjustment",
+        "Flooding, submergence, and oxygen limitation",
+        "Combined temperature and waterlogging stress"
+      ],
+      "Oxidative stress and defense": [
+        "Reactive oxygen species production and signaling",
+        "Antioxidant enzymes and protective metabolites",
+        "Oxidative damage and cellular protection",
+        "Redox regulation and stress recovery"
+      ],
+      "Stress signaling and gene regulation": [
+        "Abscisic acid and stress-responsive signaling",
+        "MAP kinase and calcium-dependent pathways",
+        "Transcription factors and stress-responsive gene expression",
+        "Epigenetic regulation and stress memory"
+      ],
+      "Acclimation and crop resilience": [
+        "Physiological acclimation and stress memory",
+        "Root architecture and water-use adaptation",
+        "Crop resilience, yield stability, and stress tolerance",
+        "Breeding, biotechnology, and management for resilience"
+      ]
     }
   },
   "expansionLog": [
