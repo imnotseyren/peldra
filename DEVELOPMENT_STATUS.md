@@ -301,3 +301,13 @@ Always fetch current versions before making edits; these SHAs are historical aud
 - Topic inventory now contains 83 Subject keys and 2,316 Topic records.
 - Post-write static validation: saved JSON parses; all 3 Subjects have exactly 8 matching Core Topic groups; all 96 entries are valid strings with no within-group duplicates. No runtime/browser test; application code unchanged.
 - Source basis: ACM/IEEE-CS CE2016 and CS2023. Quantum engineering outline remains an initial map requiring specialist source-backed refinement.
+
+
+## Completed batch — 2026-12-23, Computer Engineering Topic expansion 13
+- Audit report: [Computer Engineering Topic Expansion — Batch 013](catalog-audits/2026-12-23-computer-engineering-topic-expansion-batch-013.md).
+- Topic inventory commit: `9aca390161199c957a722ce977b8f18e77a27e19`.
+- Added Topic inventories for Computer Performance Evaluation, Computer Hardware Verification, and Processor Microarchitecture.
+- Added 8 aligned Topic groups per Subject and 32 Topics per Subject (96 total).
+- Topic inventory now contains 86 Subject keys and 2,412 Topic records.
+- Post-write static validation: saved JSON parses; all 3 Subjects have exactly 8 matching Core Topic groups; all 96 entries are valid strings with no within-group duplicates. No runtime/browser test; application code unchanged.
+- Source basis: ACM/IEEE-CS CE2016 and CS2023. This is an initial Topic expansion, not an exhaustive coverage claim.
