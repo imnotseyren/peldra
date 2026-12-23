@@ -373,3 +373,14 @@ Always fetch current versions before making edits; these SHAs are historical aud
 - Topic inventory now contains 103 Subject keys and 2,980 Topic records.
 - Post-write static validation: saved JSON parses; all 3 Subjects have exactly 8 matching Core Topic groups; all 96 entries are valid strings with no within-group duplicates. No runtime/browser test; application code unchanged.
 - Source basis: IEEE Computer Society SWEBOK V4.0a and ACM/IEEE-CS CS2023. This is an initial Topic expansion, not an exhaustive coverage claim.
+
+
+## Completed batch — 2026-12-23, Generic Core Topic template review 03
+- Audit report: [Generic Core Topic Template Review — Batch 03](catalog-audits/2026-12-23-generic-core-topic-template-review-batch-03.md).
+- Report commit: `be9c8a9d8e9eadac076d4fa250a64d34408771d2`.
+- Recounted the live Core Topic inventory: 4,613 Subject mappings and 39,680 group entries.
+- Measured repeated-label frequencies: “Applications, integration, and emerging technologies” 815 occurrences; engineering template 418 Subjects; Earth-science template 196; IT/computing template 397.
+- Source-reviewed Solar Energy Systems, Geochronology, and IT Infrastructure. All three use broadly plausible but insufficiently discipline-specific group structures.
+- Recorded proposed subject-specific structures and source-backed recommendations. No catalog data changed; no Topic mappings overwritten.
+- Validation: JSON parsing, exact-label frequency counts, and full eight-group inspection for all three selected Subject IDs. No application/runtime/browser test.
+- Next: begin targeted source-backed refinement of the clearest mismatches, after re-fetching current catalog and Topic inventory and checking for collisions. Continue the wider discipline review; do not bulk-replace shared templates.
