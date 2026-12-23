@@ -166,3 +166,34 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .topbar, .intro-sound-toggle { transition: none !important; }
 }
+
+
+/* PELDRA plans and institutional access */
+.plans-intro{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-bottom:20px;background:linear-gradient(120deg,color-mix(in srgb,var(--accent) 13%,var(--panel)),var(--panel))}
+.plans-intro h2{font-size:clamp(22px,3vw,30px);margin:7px 0}
+.plans-intro p{max-width:650px;margin-bottom:0;line-height:1.7}
+.plan-kicker{font-size:10px;letter-spacing:.16em;font-weight:800;color:var(--accent)}
+.plans-intro-price{text-align:right;white-space:nowrap}
+.plans-intro-price strong{display:block;font-family:var(--font-display);font-size:clamp(34px,5vw,48px);letter-spacing:-.06em}
+.plans-intro-price span,.plan-price span{font-size:13px;color:var(--muted)}
+.plans-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.plan-card{display:flex;flex-direction:column;min-width:0;padding:26px;border:1px solid var(--border);border-radius:22px;background:var(--panel);box-shadow:0 14px 38px rgba(0,0,0,.10)}
+.plan-pro{border-color:color-mix(in srgb,var(--accent) 55%,var(--border));background:linear-gradient(155deg,color-mix(in srgb,var(--accent) 9%,var(--panel)),var(--panel) 48%)}
+.plan-card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.plan-card h2{font-size:25px;margin:7px 0 0}
+.plan-pill{border-radius:999px;padding:6px 10px;background:color-mix(in srgb,var(--accent) 17%,transparent);color:var(--accent);font-size:10px;font-weight:800}
+.plan-pill-neutral{background:var(--panel2);color:var(--muted)}
+.plan-price{display:flex;align-items:baseline;gap:7px;margin:25px 0 12px}
+.plan-price strong{font-family:var(--font-display);font-size:42px;letter-spacing:-.06em}
+.plan-custom-price strong{font-size:27px;letter-spacing:-.035em}
+.plan-summary{min-height:68px;color:var(--muted);font-size:13px;line-height:1.75}
+.plan-divider{height:1px;background:var(--border);margin:15px 0 20px}
+.plan-card h3{font-size:14px;margin:0 0 14px}
+.plan-features{list-style:none;padding:0;margin:0 0 25px;display:grid;gap:13px}
+.plan-features li{display:flex;gap:10px;align-items:flex-start;font-size:13px;line-height:1.55}
+.plan-features li span{color:var(--accent);font-weight:900}
+.plan-action{margin-top:auto;padding-top:16px;border-top:1px solid var(--border)}
+.plan-status{display:block;color:var(--muted);font-size:11px;line-height:1.6}
+.plans-footnote{margin-top:20px;padding:16px 18px;border:1px solid var(--border);border-radius:14px;color:var(--muted);font-size:11px;line-height:1.7}
+.plans-footnote strong{color:var(--text)}
+@media(max-width:700px){.plans-grid{grid-template-columns:1fr}.plans-intro{align-items:flex-start;flex-direction:column}.plans-intro-price{text-align:left}.plan-summary{min-height:0}.plan-card{padding:21px}}
