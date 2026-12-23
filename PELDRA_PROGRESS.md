@@ -1,6 +1,6 @@
 # PELDRA System 001 — Project Handoff / Progress
 
-Last updated: 2026-12-22
+Last updated: 2026-12-23
 Repository: https://github.com/imnotseyren/peldra
 Branch: main
 Live site: https://imnotseyren.github.io/peldra/
@@ -87,3 +87,57 @@ app.js loadCatalog() fetches data.json, subject-inventory.json, and core-topic-i
 
 ## Continuity instruction
 In a new conversation, read this file first, then fetch the latest core-topic-inventory.json and subject-inventory.json from the repository. Continue from the live repository state, not stale chat counts. The user explicitly requested this handoff so another conversation can resume accurately.
+
+
+---
+
+## Latest verified checkpoint — 2026-12-23
+
+The following snapshot supersedes the older coverage counts above. The older entries remain as historical records of earlier work.
+
+### Current live catalog structure
+
+A static reconstruction of the current `app.js` loader and catalog files found:
+- 160 Core Subjects.
+- 101 base Subject nodes embedded in `data.json`.
+- 4,594 supplemental Subject-name entries in `subject-inventory.json`.
+- 4,699 combined loaded Subject nodes after applying the current loader merge and recovery rules.
+- 4,613 Core Topic inventory keys containing 39,680 name entries.
+- 39,963 merged Core Topic groups when retaining base groups embedded in `data.json`.
+- All 4,699 reconstructed Subjects have at least one merged Core Topic group.
+- No unresolved Core Topic inventory keys were found in this reconstructed snapshot.
+
+### Core Topic quality audit findings
+
+See `catalog-audits/2026-12-23-core-topic-coverage-audit.md` (commit to be recorded after report verification).
+
+Priority findings:
+1. Several broad template-like Core Topic names repeat across hundreds of Subjects. Examples: "Applications, integration, and emerging technologies" (871 Subjects) and seven other generic group names repeated across 453 Subjects each. These are review candidates, not automatic deletions.
+2. One case-insensitive duplicate exists under Computer Science: "Software Systems" and "Software systems". Review child content before merging.
+3. 86 base Subjects have only two or three embedded Core Topic groups; 3,778 of 4,699 Subjects have fewer than ten groups. Counts are signals for review, not arbitrary quality targets.
+4. The separate Topic inventory currently has 62 Subject keys, 281 Core Topic group mappings, and 1,644 Topic entries. Topic expansion is not complete.
+
+### Current active phase
+
+Initial Core Topic coverage exists for every reconstructed Subject, but coverage is not equivalent to comprehensive or academically verified content. The active work is now **Core Topic quality review and domain-specific, source-backed refinement**, beginning with generic-template review and the shallow base Subject structures. Do not bulk-delete repeated names or set arbitrary group-count targets. Once Core Topic quality and coverage are audited, proceed to systematic Topic expansion, followed by Lesson development.
+
+### Updated testing rule
+
+The previous handoff instruction prohibiting all tests until every planned system is integrated is superseded by the user's later explicit authorization to test during development. Use incremental, relevant validation during development. Distinguish static checks from runtime/browser tests and report exactly what was performed.
+
+### Anti-lag and continuity workflow
+
+- Treat GitHub as the permanent source of truth.
+- Work in manageable batches and save/commit incrementally.
+- Keep chat updates concise; do not paste huge catalogs or code dumps unnecessarily.
+- Maintain completed, pending, and blocked status in this handoff.
+- After every substantial batch, publish an audit report with findings, validation, remaining work, and exact commit/file references.
+- If a conversation becomes slow, resume in a new conversation by reading this handoff and checking the latest live files first.
+
+### Latest source snapshot
+
+- `data.json`: `5edcef2be6ecac41b97bf85942c46cf1135bd70f`
+- `subject-inventory.json`: `eb0608812cc9795b634e07a6863f9f295ed60332`
+- `core-topic-inventory.json`: `bd4ce5dc1c49d80e518a287c15eb26d5a2b0aa88`
+- `topic-inventory.json`: `cb929b0f95585cdb560783e34a4203ad86690c6d`
+- `app.js`: `847dd544b9930d40183363409114238f719237f3`
