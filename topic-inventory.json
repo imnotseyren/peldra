@@ -2482,6 +2482,156 @@
         "Design-for-test principles and scan concepts",
         "Fault models, test coverage, and verification closure"
       ]
+    },
+    "subject-core-computer-engineering-computer-hardware-engineering": {
+      "Electronic circuits, logic, and hardware foundations": [
+        "Semiconductor devices and electronic component behavior",
+        "Analog and digital circuit fundamentals",
+        "Logic families, signal levels, and electrical characteristics",
+        "Circuit analysis, simulation, and measurement"
+      ],
+      "Computer architecture and hardware organization": [
+        "Instruction processing and processor organization",
+        "Memory, storage, and I/O subsystem organization",
+        "System buses, interfaces, and interconnect architecture",
+        "Hardware platform partitioning and system-level trade-offs"
+      ],
+      "Digital hardware design and hardware-description languages": [
+        "RTL design principles and abstraction levels",
+        "Combinational and sequential hardware structures",
+        "HDL coding, simulation, and synthesis",
+        "Reusable hardware modules and intellectual-property integration"
+      ],
+      "VLSI, system-on-chip design, and physical implementation": [
+        "VLSI design flow and implementation stages",
+        "SoC architecture, IP blocks, and integration",
+        "Logic synthesis, placement, and routing",
+        "Physical design constraints and implementation sign-off"
+      ],
+      "Memory, storage, interconnects, and hardware interfaces": [
+        "Semiconductor memory and storage technologies",
+        "Memory controllers, hierarchy, and data movement",
+        "High-speed interfaces and serial communication links",
+        "Interconnect topologies, protocols, and signal integrity"
+      ],
+      "Hardware design automation, verification, and validation": [
+        "Electronic design automation tools and design flows",
+        "Functional simulation and formal hardware verification",
+        "Design-for-test and manufacturing test strategies",
+        "Hardware prototyping, emulation, and validation"
+      ],
+      "Power, performance, thermal behavior, and reliability engineering": [
+        "Power estimation, budgeting, and optimization",
+        "Timing analysis and performance characterization",
+        "Thermal design, cooling, and temperature constraints",
+        "Reliability prediction, fault analysis, and lifetime assessment"
+      ],
+      "Hardware integration, manufacturing, standards, and lifecycle engineering": [
+        "PCB assembly, packaging, and mechanical integration",
+        "Semiconductor fabrication and manufacturing processes",
+        "Hardware standards, qualification, and compliance",
+        "Production test, maintenance, obsolescence, and lifecycle support"
+      ]
+    },
+    "subject-core-computer-engineering-processor-design": {
+      "Instruction-set architecture and processor design foundations": [
+        "Instruction-set requirements and architectural design choices",
+        "Instruction encoding, registers, and addressing models",
+        "RISC, CISC, and specialized instruction-set approaches",
+        "Architectural compatibility, extensions, and design trade-offs"
+      ],
+      "Datapath organization, control units, and microarchitecture": [
+        "Datapath organization and functional-unit design",
+        "Register files, execution units, and operand routing",
+        "Control-unit implementation and sequencing",
+        "Microarchitectural trade-offs and design constraints"
+      ],
+      "Instruction pipelining, hazards, and instruction-level parallelism": [
+        "Pipeline stages and throughput fundamentals",
+        "Structural, data, and control hazards",
+        "Forwarding, stalls, and hazard resolution",
+        "Superscalar issue and instruction-level parallel execution"
+      ],
+      "Branch prediction, speculative execution, and execution models": [
+        "Branch behavior and prediction fundamentals",
+        "Static and dynamic branch prediction methods",
+        "Speculative execution and recovery mechanisms",
+        "Precise exceptions and architectural state management"
+      ],
+      "Memory hierarchy, cache organization, and coherence": [
+        "Cache levels, organization, and access behavior",
+        "Cache replacement, write policies, and miss handling",
+        "Cache coherence protocols and consistency models",
+        "Translation lookaside buffers and memory-system interaction"
+      ],
+      "Multicore, parallel, and heterogeneous processor architectures": [
+        "Multicore processor organization and shared resources",
+        "Simultaneous multithreading and hardware thread models",
+        "Heterogeneous CPU, GPU, and accelerator integration",
+        "Parallel execution, synchronization, and inter-core communication"
+      ],
+      "Processor performance, power, energy, and thermal optimization": [
+        "Processor performance metrics and workload analysis",
+        "Power-performance trade-offs and energy efficiency",
+        "Dynamic voltage and frequency scaling concepts",
+        "Thermal constraints, throttling, and processor optimization"
+      ],
+      "Processor modeling, verification, and implementation": [
+        "Instruction-set simulators and architectural models",
+        "RTL implementation and processor design flows",
+        "Formal, simulation-based, and system-level verification",
+        "FPGA prototyping, silicon validation, and debug"
+      ]
+    },
+    "subject-core-computer-engineering-hardware-security": {
+      "Hardware security foundations, assets, and threat modeling": [
+        "Hardware security objectives, assets, and trust boundaries",
+        "Threat modeling for chips, boards, and embedded platforms",
+        "Hardware attack surfaces and lifecycle exposure",
+        "Security requirements and assurance planning"
+      ],
+      "Roots of trust, secure boot, and platform integrity": [
+        "Hardware roots of trust and trust-anchor design",
+        "Boot measurement, verification, and secure startup",
+        "Platform integrity measurement and attestation",
+        "Secure recovery and trusted firmware update chains"
+      ],
+      "Hardware security architectures, isolation, and trusted execution": [
+        "Hardware-enforced privilege and access control",
+        "Memory protection, isolation, and secure compartments",
+        "Trusted execution environments and secure enclaves",
+        "Secure interconnects and protection across system components"
+      ],
+      "Firmware protection, update integrity, and platform resilience": [
+        "Firmware authenticity, integrity, and rollback protection",
+        "Secure update mechanisms and recovery design",
+        "Debug, diagnostic, and maintenance interface protection",
+        "Platform resilience and lifecycle security management"
+      ],
+      "Physical attack surfaces, side-channel risks, and fault considerations": [
+        "Physical access risks and tamper considerations",
+        "Power, timing, and electromagnetic side-channel concepts",
+        "Fault injection risks and fault-aware design",
+        "Security evaluation methods and defensive countermeasures"
+      ],
+      "Secure hardware design, verification, and assurance": [
+        "Security requirements in hardware design workflows",
+        "Secure RTL design and hardware implementation review",
+        "Security properties, assertions, and formal verification",
+        "Hardware assurance cases and evidence collection"
+      ],
+      "Hardware supply-chain security and component provenance": [
+        "Hardware supply-chain threat models and risk assessment",
+        "Component authenticity, provenance, and traceability",
+        "Third-party IP and design-tool security considerations",
+        "Manufacturing, distribution, and lifecycle supply-chain controls"
+      ],
+      "Security evaluation, recovery, and hardware security governance": [
+        "Hardware security testing and evaluation methodologies",
+        "Vulnerability handling, disclosure, and remediation",
+        "Incident response, recovery, and platform reconstitution",
+        "Security standards, governance, and assurance lifecycle"
+      ]
     }
   }
 }
