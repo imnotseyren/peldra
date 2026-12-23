@@ -394,3 +394,14 @@ Always fetch current versions before making edits; these SHAs are historical aud
 - Topic inventory now contains 106 Subject keys and 3,076 Topic records.
 - Post-write static validation: saved JSON parses; all 3 Subjects have exactly 8 matching Core Topic groups; all 96 entries are valid strings with no within-group duplicates. No runtime/browser test; application code unchanged.
 - Source basis: IEEE Computer Society SWEBOK V4.0a and ACM/IEEE-CS CS2023. This is an initial Topic expansion, not an exhaustive coverage claim.
+
+
+## Completed batch — 2026-12-23, Solar Energy Systems refinement 15
+- Audit report: [Solar Energy Systems Core Topic Refinement — Batch 15](catalog-audits/2026-12-23-solar-energy-systems-refinement-batch-15.md).
+- Catalog update commit: `b70e755f8600508252a0b2fddea5a3350f824fc5`.
+- Replaced the generic engineering template for Solar Energy Systems with 8 solar-specific Core Topic groups covering resource assessment, PV, solar thermal/CSP, system architecture, controls, storage/hybrid systems, grid integration, and lifecycle concerns.
+- Added 2 source records (IEA Energy Technology Classification 2025; World Bank variable-renewables grid-integration guidance); source registry now has 23 records.
+- Preserved all 4,613 Subject mapping keys and all 39,680 group entries. No Topic-inventory entry existed for this Subject; no Topic records were changed.
+- Post-write static validation: both current JSON inventories re-fetched and parsed; target has exactly 8 unique expected groups; mapping/group counts unchanged; no Topic collision. No runtime/browser test; application code unchanged.
+- Audit report commit: `99536f04421ad8f79ac0da9d8e2daf4f0ea61877`.
+- Next: refine another generic mapping in a bounded, source-backed batch, preferably Geochronology or IT Infrastructure. Re-fetch files before every write and preserve existing Topic mappings.
