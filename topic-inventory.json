@@ -6338,6 +6338,120 @@
         "Mechanisms of malabsorption and motility disorders",
         "Physiological assessment of gastrointestinal function"
       ]
+    },
+    "subject-core-physiology-gastrointestinal-physiology": {
+      "Gastrointestinal tract organization": [
+        "Anatomical and functional regions of the gastrointestinal tract",
+        "Layers of the gastrointestinal wall and regional specialization",
+        "Enteric nervous system and local control networks",
+        "Blood supply, lymphatics, and gastrointestinal innervation"
+      ],
+      "Motility and transit": [
+        "Smooth muscle electrical activity and contraction",
+        "Peristalsis, segmentation, and migrating motor complexes",
+        "Swallowing, gastric emptying, and intestinal transit",
+        "Colonic motility and defecation reflexes"
+      ],
+      "Mucosal secretion and absorption": [
+        "Gastric acid, mucus, and intrinsic factor secretion",
+        "Pancreatic and biliary contributions to digestion",
+        "Intestinal fluid secretion and epithelial transport",
+        "Absorption of nutrients, water, and electrolytes"
+      ],
+      "Enteric nervous system": [
+        "Enteric neural circuits and plexuses",
+        "Sensory neurons, interneurons, and motor neurons",
+        "Neurotransmitters and neuromodulators in gut function",
+        "Enteric-autonomic interactions and reflex control"
+      ],
+      "Gut hormones and signaling": [
+        "Gastrin, secretin, and cholecystokinin",
+        "Incretins and regulation of nutrient responses",
+        "Motilin, ghrelin, and appetite-related signaling",
+        "Paracrine and endocrine regulation of gastrointestinal function"
+      ],
+      "Gastrointestinal pathophysiology": [
+        "Mechanisms of reflux and motility dysfunction",
+        "Mucosal injury, inflammation, and barrier disruption",
+        "Malabsorption and altered intestinal transport",
+        "Physiological basis of common gastrointestinal disorders"
+      ]
+    },
+    "subject-core-physiology-reproductive-physiology": {
+      "Reproductive system function": [
+        "Male and female reproductive anatomy and function",
+        "Gonadal physiology and reproductive organization",
+        "Reproductive tract function and gamete transport",
+        "Reproductive function across the lifespan"
+      ],
+      "Gametogenesis and reproductive cycles": [
+        "Spermatogenesis and sperm maturation",
+        "Oogenesis, follicular development, and ovulation",
+        "Menstrual and ovarian cycle regulation",
+        "Reproductive cyclicity in different species"
+      ],
+      "Hormonal regulation": [
+        "Hypothalamic-pituitary-gonadal axis",
+        "Gonadotropins and gonadal steroid hormones",
+        "Feedback regulation and reproductive endocrine signaling",
+        "Hormonal coordination of reproductive events"
+      ],
+      "Fertilization and early development": [
+        "Sperm-egg interaction and fertilization",
+        "Early embryonic cleavage and development",
+        "Implantation and early placental development",
+        "Maternal recognition and early pregnancy signaling"
+      ],
+      "Pregnancy and lactation physiology": [
+        "Maternal cardiovascular and metabolic adaptations",
+        "Placental transport and endocrine function",
+        "Parturition and physiological mechanisms of labor",
+        "Mammary development and lactation regulation"
+      ],
+      "Reproductive aging and disorders": [
+        "Reproductive aging and changes in fertility",
+        "Menopause and age-related endocrine transitions",
+        "Physiological mechanisms of reproductive dysfunction",
+        "Reproductive health assessment and biomarkers"
+      ]
+    },
+    "subject-core-physiology-neurophysiology": {
+      "Neuronal excitability": [
+        "Resting membrane potential and ion gradients",
+        "Action potential initiation and propagation",
+        "Voltage-gated ion channels and excitability",
+        "Axonal conduction and myelination"
+      ],
+      "Synaptic transmission": [
+        "Chemical synapse structure and neurotransmitter release",
+        "Postsynaptic potentials and synaptic integration",
+        "Neurotransmitter systems and receptor mechanisms",
+        "Synaptic plasticity and modulation"
+      ],
+      "Sensory processing": [
+        "Sensory receptor types and transduction",
+        "Somatosensory pathways and central processing",
+        "Special senses and sensory coding",
+        "Sensory adaptation and perceptual integration"
+      ],
+      "Motor control": [
+        "Motor unit organization and recruitment",
+        "Spinal reflexes and motor pattern generation",
+        "Descending motor pathways and movement control",
+        "Coordination, posture, and motor learning"
+      ],
+      "Autonomic regulation": [
+        "Sympathetic and parasympathetic organization",
+        "Autonomic neurotransmission and receptor actions",
+        "Visceral reflexes and homeostatic regulation",
+        "Central autonomic control and integration"
+      ],
+      "Neural plasticity and recording": [
+        "Synaptic and intrinsic plasticity mechanisms",
+        "Neural development, adaptation, and circuit change",
+        "Electrophysiological recording methods and signals",
+        "Neural activity analysis and experimental interpretation"
+      ]
     }
   },
   "expansionLog": [
