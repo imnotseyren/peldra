@@ -4,7 +4,8 @@
 (() => {
   "use strict";
   const intro = document.getElementById("intro");
-  if (!intro) return;
+  const startButton = document.getElementById("introStartButton");
+  if (!intro || !startButton) return;
   let started = false;
 
   function startIntroWithMusic() {
@@ -62,14 +63,10 @@
     window.dispatchEvent(new Event("peldra-intro-started"));
   }
 
-  // One required start gesture makes the music reliable on phones.
-  const begin = () => {
+  // An explicit button gives the visitor a reliable, visible start control.
+  startButton.addEventListener("click", () => {
+    startButton.disabled = true;
+    startButton.textContent = "WELCOME TO PELDRA";
     startIntroWithMusic();
-    window.removeEventListener("pointerdown", begin, true);
-    window.removeEventListener("touchstart", begin, true);
-    window.removeEventListener("keydown", begin, true);
-  };
-  window.addEventListener("pointerdown", begin, true);
-  window.addEventListener("touchstart", begin, true);
-  window.addEventListener("keydown", begin, true);
+  });
 })();
