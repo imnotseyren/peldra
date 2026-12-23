@@ -66,3 +66,19 @@ Always fetch current versions before making edits; these SHAs are historical aud
 4. Catalog audit tooling and coverage reporting.
 5. Learning Center integration and navigation validation.
 6. Comprehensive System 001 validation, then continue the remaining approved PELDRA systems in their established order.
+
+
+## Completed batch — 2026-12-23, Core Topic template review 01
+- Audit report: [Core Topic Template Review — Batch 01](catalog-audits/2026-12-23-core-topic-template-review-batch-01.md).
+- Report commit: `6a62ecfd46eaddc227b26ba86595efb580b11a01`.
+- Found 871 occurrences of “Applications, integration, and emerging technologies”.
+- Found 241 Subjects sharing one exact eight-group engineering-oriented sequence, across 29 ID-prefix groupings.
+- Representative groupings: renewable energy (25 Subjects), energy systems (22), materials science (27), and nanotechnology.
+- Cross-checked disciplinary boundaries against OECD Frascati Manual 2015 and UNESCO ISCED-F 2013.
+- Recommendation: retain broad shared engineering dimensions provisionally, but review for missing discipline-specific coverage; no automatic deletion or renaming.
+- Catalog changes: none. Validation: static inventory parsing, frequency/signature counts, sample comparison, and source cross-check. No runtime/browser test.
+- Current phase remains Core Topic quality refinement; next batch should sample computing/software and scientific templates.
+
+## Progress-document reconciliation
+- The 2026-12-23 loader-aware audit records initial Core Topic coverage for all 4,699 reconstructed Subjects (0 missing groups).
+- Older wording in `PELDRA_PROGRESS.md` and `SYSTEM_001_CORE_TOPIC_PROGRESS.md` still describes initial coverage as unfinished and contains stale counts. Treat the current `catalog-audits/2026-12-23-core-topic-coverage-audit.md` and this checkpoint as the latest status until those handoff documents are reconciled.
