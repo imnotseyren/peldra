@@ -82,3 +82,16 @@ Always fetch current versions before making edits; these SHAs are historical aud
 ## Progress-document reconciliation
 - The 2026-12-23 loader-aware audit records initial Core Topic coverage for all 4,699 reconstructed Subjects (0 missing groups).
 - Older wording in `PELDRA_PROGRESS.md` and `SYSTEM_001_CORE_TOPIC_PROGRESS.md` still describes initial coverage as unfinished and contains stale counts. Treat the current `catalog-audits/2026-12-23-core-topic-coverage-audit.md` and this checkpoint as the latest status until those handoff documents are reconciled.
+
+
+## Completed batch — 2026-12-23, Computing & Software template review 02
+- Audit report: [Computing & Software Template Review — Batch 02](catalog-audits/2026-12-23-computing-software-template-review-batch-02.md).
+- Report commit: `a5c00698aeb57fc34e3b4556ef33e0868e755bdb`.
+- Reviewed 218 Subjects across Computer Engineering, Software Engineering, IT, Information Systems, Cybersecurity, Data Science, AI, and Computer Networks.
+- 214 Subjects share one broad computing-oriented eight-group sequence; 1 uses an engineering-oriented sequence; 3 use a biology/ecology-oriented sequence that strongly mismatches their Subject titles.
+- Mismatch candidates: Software Maintenance and Evolution; Enterprise Resource Planning Systems; Evolutionary Computation.
+- Checked the four flagged Subject IDs against `topic-inventory.json`; none currently has a separate Topic-inventory entry.
+- Cross-checked with ACM/IEEE-CS/AAAI CS2023, IEEE Computer Society SWEBOK V4.0a, and ACM/IEEE-CS IT2027.
+- Catalog changes: none. Validation: static mapping reconstruction, full group-array signature comparison, anomaly inspection, and source cross-check. No runtime/browser test.
+- Next: propose precise replacements for the three mismatch candidates, then review shared templates in domain-specific batches. Do not bulk-replace all 214.
+
