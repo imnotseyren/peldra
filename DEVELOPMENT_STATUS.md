@@ -632,3 +632,19 @@ Always fetch current versions before making edits; these SHAs are historical aud
 - Loader integration commit: `c1c198fb9ca797c474a58af116ee946afdf61a72`.
 - Audit report: `catalog-audits/2026-12-23-expansion-250-topics-250-lessons.md`.
 - **Batch target reached: 250 / 250 Topics and 250 / 250 Lessons.**
+
+
+## Completed batch — 2026-12-23, System 002 Document Center UI refresh
+- Updated `index.html`, `style.css`, and `documents.js` on `main`.
+- Added the clean Document Center hero panel, prominent Turn into Quiz action, Google Drive connection status, New Google Doc card, and explicit Import from Google Drive card.
+- Renamed the existing built-in editor entry point to **New local draft** and labeled its editor status as a local draft, so it is not misrepresented as Google Docs.
+- Added guarded click behavior: Google Drive actions explain that OAuth/API configuration is required; no fake Google sign-in, fake document creation, or fake import occurs.
+- Turn into Quiz currently opens the first available local draft in the existing quiz builder. Selection-based multi-document conversion is not yet implemented.
+- Google Docs API, Drive API, OAuth, Picker, remote document creation/import, and account-linked library sync are **not implemented yet**. They require a configured Google Cloud project and OAuth client; the Google buttons remain disabled until that setup exists.
+- Existing local document data behavior was not changed. The current app still uses temporary/in-memory document data and must not be described as durable cloud storage.
+- Static verification: confirmed all new HTML IDs/classes exist, the CSS contains the new layout rules, the JavaScript contains guarded Google setup handlers, and the documents script remains included. No browser/device runtime test or GitHub Pages deployment verification was performed in this batch.
+- Latest commits:
+  - `index.html`: `f37283ebe9ba2c5bee3803457b57a772f26a0465`
+  - `style.css`: `d18970a45a1429ce1b87ad62257cec2af51989cf`
+  - `documents.js`: `4dfb2590a9230f1ef3360bf5b0c2b515ea6e728e`
+- Next: configure Google Cloud OAuth/Docs API/Drive API/Picker, then implement and test real create/import/list/open/quiz-content flows. Do not claim System 002 Google integration is complete until those tests pass.
