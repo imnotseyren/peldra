@@ -271,3 +271,13 @@ Always fetch current versions before making edits; these SHAs are historical aud
 - Topic inventory now contains 74 Subject keys and 2,028 Topic records.
 - Post-write static validation: saved JSON parses; all 3 Subjects have exactly 8 matching Core Topic groups; all 96 entries are valid strings with no within-group duplicates. No runtime/browser test; application code unchanged.
 - Source basis: ACM/IEEE-CS CE2016 and CS2023. This is an initial Topic expansion, not an exhaustive coverage claim.
+
+
+## Completed batch — 2026-12-23, Computer Engineering Topic expansion 10
+- Audit report: [Computer Engineering Topic Expansion — Batch 010](catalog-audits/2026-12-23-computer-engineering-topic-expansion-batch-010.md).
+- Topic inventory commit: `75ee81119e991ac51cfe3d37b09bd5b973542546`.
+- Added Topic inventories for Parallel Computer Architecture, High-Performance Computing Systems, and Edge Computing Hardware.
+- Added 8 aligned Topic groups per Subject and 32 Topics per Subject (96 total).
+- Topic inventory now contains 77 Subject keys and 2,124 Topic records.
+- Post-write static validation: saved JSON parses; all 3 Subjects have exactly 8 matching Core Topic groups; all 96 entries are valid strings with no within-group duplicates. No runtime/browser test; application code unchanged.
+- Source basis: ACM/IEEE-CS CE2016 and CS2023. This is an initial Topic expansion, not an exhaustive coverage claim.
