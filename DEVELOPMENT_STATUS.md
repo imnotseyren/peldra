@@ -499,3 +499,13 @@ Always fetch current versions before making edits; these SHAs are historical aud
 - No app code changed and no browser/runtime test was performed.
 - Audit report commit: `dfda3c0ccd069b3aef69bcf2ace726d04db951af`.
 - **500-addition target reached: 500 / 500.** Continue both app repair and quality-led catalog expansion; this milestone does not mean System 001 is complete.
+
+
+## Completed batch — 2026-12-23, Physiology Topic expansion 28
+- Audit report: [Physiology Topic Expansion — Batch 028](catalog-audits/2026-12-23-physiology-topic-expansion-batch-028.md).
+- Topic inventory commit: `7f70134d542bf178e25b8cc00b1fc80672de785c`.
+- Added Topic inventories for Respiratory Physiology, Renal Physiology, and Endocrine Physiology.
+- Added Topics beneath all 6 existing Core Topic groups for each Subject: 24 per Subject, 72 total.
+- Topic inventory now contains 132 Subject keys and 4,312 Topic records.
+- Post-write static validation: saved JSON parses; all 3 Subjects have exactly 6 matching Core Topic groups; all 72 entries are valid non-empty strings with no within-group duplicates. No runtime/browser test; application code unchanged.
+- This is an initial Topic expansion; specialist source-backed review remains necessary.
