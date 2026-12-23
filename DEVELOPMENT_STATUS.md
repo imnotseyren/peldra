@@ -343,3 +343,13 @@ Always fetch current versions before making edits; these SHAs are historical aud
 - No application code changed; no browser/runtime test.
 - Source basis: IEEE Computer Society SWEBOK V4.0a and ACM/IEEE-CS/AAAI CS2023.
 - Next: continue source-backed Topic expansion in another bounded discipline batch, and keep Core Topic quality refinement active.
+
+
+## Completed batch — 2026-12-23, Software Engineering Topic expansion 16
+- Audit report: [Software Engineering Topic Expansion — Batch 016](catalog-audits/2026-12-23-software-engineering-topic-expansion-batch-016.md).
+- Topic inventory commit: `10d623bec380d5ce428194c3ac2442f773218c11`.
+- Added Topic inventories for Software Construction, Software Testing and Quality, and Software Maintenance and Evolution.
+- Added 8 aligned Topic groups per Subject and 32 Topics per Subject (96 total).
+- Topic inventory now contains 97 Subject keys and 2,788 Topic records.
+- Post-write static validation: saved JSON parses; all 3 Subjects have exactly 8 matching Core Topic groups; all 96 entries are valid strings with no within-group duplicates. No runtime/browser test; application code unchanged.
+- Source basis: IEEE Computer Society SWEBOK V4.0a. This is an initial Topic expansion, not an exhaustive coverage claim.
