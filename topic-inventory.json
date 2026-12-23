@@ -4418,6 +4418,156 @@
         "Model interchange, APIs, and tool interoperability",
         "Model lifecycle governance and documentation maintenance"
       ]
+    },
+    "subject-core-software-engineering-object-oriented-software-engineering": {
+      "Object-oriented principles, abstraction, and encapsulation": [
+        "Objects, classes, and object identity",
+        "Abstraction, encapsulation, and information hiding",
+        "Inheritance, polymorphism, and dynamic binding",
+        "Object-oriented principles and design trade-offs"
+      ],
+      "Object-oriented analysis, domain concepts, and responsibility assignment": [
+        "Domain analysis and conceptual object discovery",
+        "Responsibilities, collaborations, and responsibility-driven design",
+        "CRC cards and object responsibility modeling",
+        "Domain models and object-oriented requirements alignment"
+      ],
+      "Classes, objects, interfaces, inheritance, and composition": [
+        "Class design, attributes, operations, and relationships",
+        "Interfaces, abstract classes, and contracts",
+        "Inheritance hierarchies and composition strategies",
+        "Generics, delegation, and object collaboration"
+      ],
+      "Object-oriented design principles and design patterns": [
+        "SOLID principles and object-oriented design quality",
+        "GRASP principles and responsibility assignment",
+        "Creational, structural, and behavioral patterns",
+        "Pattern selection, adaptation, and anti-patterns"
+      ],
+      "UML and object-oriented modeling techniques": [
+        "UML class and object diagrams",
+        "Sequence, communication, and interaction diagrams",
+        "State machine and activity modeling",
+        "Package, component, and deployment views"
+      ],
+      "Implementation, frameworks, libraries, and component collaboration": [
+        "Object-oriented language features and runtime models",
+        "Frameworks, libraries, and dependency injection",
+        "Component collaboration and interface integration",
+        "Persistence, serialization, and object-relational mapping"
+      ],
+      "Testing, refactoring, reuse, and maintainability": [
+        "Unit and integration testing of object collaborations",
+        "Mocking, stubbing, and testability design",
+        "Refactoring object models and class hierarchies",
+        "Reuse, maintainability, and design quality evaluation"
+      ],
+      "Object-oriented architecture, quality, and lifecycle engineering": [
+        "Layered and object-oriented architectural structures",
+        "Object-oriented analysis and design lifecycle",
+        "Performance, security, and reliability considerations",
+        "Evolution, migration, and long-term maintainability"
+      ]
+    },
+    "subject-core-software-engineering-component-based-software-engineering": {
+      "Component-based engineering foundations and principles": [
+        "Component-based development concepts and lifecycle",
+        "Component granularity, independence, and reuse",
+        "Black-box composition and separation of concerns",
+        "Component-based quality and economic considerations"
+      ],
+      "Component models, interfaces, contracts, and composition": [
+        "Component models and runtime environments",
+        "Provided, required, and service interfaces",
+        "Contracts, preconditions, postconditions, and invariants",
+        "Component composition and compatibility rules"
+      ],
+      "Component specification, discovery, and selection": [
+        "Component requirements and specification formats",
+        "Component repositories, catalogs, and discovery",
+        "Evaluation, selection, and due diligence",
+        "Licensing, provenance, and component suitability"
+      ],
+      "Component architecture, assembly, and integration": [
+        "Component architecture and system decomposition",
+        "Assembly, wiring, and dependency configuration",
+        "Adapters, wrappers, and interface mediation",
+        "Integration architecture and deployment topology"
+      ],
+      "Reuse repositories, frameworks, and product-line components": [
+        "Reusable component libraries and repositories",
+        "Frameworks, plug-ins, and extension points",
+        "Shared assets and software product-line reuse",
+        "Reuse governance and repository curation"
+      ],
+      "Component adaptation, versioning, and dependency management": [
+        "Component customization and adaptation",
+        "Version compatibility and dependency constraints",
+        "Configuration, packaging, and component distribution",
+        "Component replacement and migration strategies"
+      ],
+      "Component verification, testing, quality, and certification": [
+        "Component-level functional and contract testing",
+        "Integration and interoperability testing",
+        "Component quality attributes and evaluation",
+        "Certification, assurance, and evidence management"
+      ],
+      "Component evolution, governance, and ecosystem management": [
+        "Component maintenance and lifecycle evolution",
+        "Supplier, third-party, and ecosystem governance",
+        "Vulnerability management and component updates",
+        "Component retirement and system migration"
+      ]
+    },
+    "subject-core-software-engineering-software-product-lines": {
+      "Software product line foundations, scope, and business goals": [
+        "Software product line concepts and engineering lifecycle",
+        "Product family scope and domain boundaries",
+        "Business goals, market strategy, and product portfolio",
+        "Economic rationale and organizational readiness"
+      ],
+      "Commonality, variability, and feature modeling": [
+        "Commonality and variability analysis",
+        "Feature models, relationships, and constraints",
+        "Variability points and variation mechanisms",
+        "Feature model validation and evolution"
+      ],
+      "Domain engineering and reusable asset development": [
+        "Domain analysis and domain requirements",
+        "Domain architecture and reference models",
+        "Reusable component and asset development",
+        "Asset qualification, documentation, and repository management"
+      ],
+      "Product-line architecture and reference architectures": [
+        "Product-line architecture principles and structures",
+        "Core assets, shared services, and variation points",
+        "Reference architectures and architectural constraints",
+        "Architecture evaluation for product families"
+      ],
+      "Feature configuration, derivation, and product generation": [
+        "Feature selection and valid configuration",
+        "Configuration models and constraint solving",
+        "Product derivation and automated assembly",
+        "Product generation pipelines and customization"
+      ],
+      "Variability implementation, binding, and constraints": [
+        "Compile-time, load-time, and runtime variability",
+        "Inheritance, composition, plugins, and feature toggles",
+        "Binding-time decisions and variability realization",
+        "Dependency constraints and configuration consistency"
+      ],
+      "Product-line verification, testing, and quality assurance": [
+        "Product-line testing strategies and sampling",
+        "Feature interaction and configuration testing",
+        "Reusable test assets and variability-aware automation",
+        "Quality assurance across product families"
+      ],
+      "Product-line evolution, governance, economics, and lifecycle": [
+        "Product line evolution and asset refactoring",
+        "Portfolio management and product lifecycle planning",
+        "Governance, roles, and organizational processes",
+        "Cost-benefit analysis and continuous improvement"
+      ]
     }
   }
 }
