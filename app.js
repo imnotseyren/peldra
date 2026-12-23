@@ -314,6 +314,7 @@ function showPage(pageName) {
     tasks: "Tasks & Checklist",
     notes: "My Notes",
     about: "About PELDRA",
+    plans: "Plans & Access",
     terms: "Terms and Conditions"
   };
 
