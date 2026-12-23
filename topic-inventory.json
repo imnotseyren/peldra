@@ -6110,6 +6110,120 @@
         "Aging and cardiovascular functional change",
         "Physiological mechanisms underlying cardiovascular disorders"
       ]
+    },
+    "subject-core-physiology-respiratory-physiology": {
+      "Ventilation mechanics": [
+        "Respiratory tract anatomy and conducting airways",
+        "Mechanics of inspiration and expiration",
+        "Lung compliance, elastic recoil, and surfactant",
+        "Airway resistance and work of breathing"
+      ],
+      "Pulmonary gas exchange": [
+        "Alveolar ventilation and gas exchange",
+        "Diffusion across the alveolar-capillary membrane",
+        "Partial pressures and gas exchange gradients",
+        "Factors affecting pulmonary diffusion"
+      ],
+      "Gas transport in blood": [
+        "Oxygen binding and hemoglobin dissociation",
+        "Carbon dioxide transport and buffering",
+        "Oxygen delivery and tissue extraction",
+        "Effects of pH, temperature, and other factors on gas transport"
+      ],
+      "Control of breathing": [
+        "Brainstem respiratory centers and neural control",
+        "Chemoreceptors and respiratory feedback",
+        "Chemical and neural regulation of ventilation",
+        "Control of breathing during sleep and exercise"
+      ],
+      "Ventilation-perfusion relationships": [
+        "Ventilation-perfusion matching",
+        "Regional differences in ventilation and perfusion",
+        "Physiological shunt and dead-space ventilation",
+        "Gas exchange impairment and compensation"
+      ],
+      "Respiratory adaptation and dysfunction": [
+        "Respiratory responses to exercise and altitude",
+        "Adaptation to diving and environmental pressure",
+        "Age-related respiratory changes",
+        "Physiological mechanisms of obstructive and restrictive dysfunction"
+      ]
+    },
+    "subject-core-physiology-renal-physiology": {
+      "Renal structure and filtration": [
+        "Nephron structure and renal blood supply",
+        "Glomerular filtration barrier and filtration forces",
+        "Glomerular filtration rate and its regulation",
+        "Renal clearance and filtration measurement"
+      ],
+      "Tubular transport processes": [
+        "Tubular reabsorption and secretion mechanisms",
+        "Transport processes along nephron segments",
+        "Sodium, glucose, and amino acid handling",
+        "Countercurrent multiplication and concentration mechanisms"
+      ],
+      "Water and electrolyte regulation": [
+        "Renal water handling and urine concentration",
+        "Sodium and potassium balance",
+        "Calcium, phosphate, and magnesium regulation",
+        "Osmoreceptors, thirst, and antidiuretic hormone"
+      ],
+      "Acid-base balance": [
+        "Renal regulation of bicarbonate",
+        "Hydrogen ion secretion and acid excretion",
+        "Ammonium production and buffering",
+        "Renal compensation for acid-base disturbances"
+      ],
+      "Hormonal control of kidney function": [
+        "Renin-angiotensin-aldosterone system",
+        "Antidiuretic hormone and water conservation",
+        "Natriuretic peptides and volume regulation",
+        "Hormonal regulation of renal transport"
+      ],
+      "Renal adaptation and disease": [
+        "Renal responses to changes in blood pressure and volume",
+        "Adaptation to dehydration and electrolyte stress",
+        "Physiological changes in acute and chronic kidney dysfunction",
+        "Renal function across aging and life stages"
+      ]
+    },
+    "subject-core-physiology-endocrine-physiology": {
+      "Hormone synthesis and secretion": [
+        "Endocrine gland organization and hormone classes",
+        "Peptide, steroid, and amine hormone synthesis",
+        "Hormone storage, release, and transport",
+        "Regulation of hormone secretion"
+      ],
+      "Receptors and signal transduction": [
+        "Cell-surface and intracellular hormone receptors",
+        "Second messenger pathways and signal amplification",
+        "Hormone receptor regulation and desensitization",
+        "Target tissue sensitivity and signaling integration"
+      ],
+      "Hypothalamic-pituitary regulation": [
+        "Hypothalamic releasing and inhibiting hormones",
+        "Anterior pituitary regulation and tropic hormones",
+        "Posterior pituitary hormone release",
+        "Hypothalamic-pituitary feedback loops"
+      ],
+      "Metabolic and growth hormones": [
+        "Insulin, glucagon, and glucose homeostasis",
+        "Thyroid hormones and metabolic regulation",
+        "Growth hormone and insulin-like growth factors",
+        "Calcium-regulating hormones and mineral balance"
+      ],
+      "Reproductive and stress hormones": [
+        "Gonadal hormones and reproductive regulation",
+        "Adrenal cortex hormones and stress responses",
+        "Adrenal medulla and catecholamine signaling",
+        "Hormonal regulation of reproductive cycles"
+      ],
+      "Endocrine feedback and disorders": [
+        "Negative and positive endocrine feedback",
+        "Circadian and pulsatile hormone secretion",
+        "Endocrine axes and integrated regulation",
+        "Physiological mechanisms of endocrine dysfunction"
+      ]
     }
   },
   "expansionLog": [
