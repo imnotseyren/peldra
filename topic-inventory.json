@@ -3532,6 +3532,206 @@
         "Side-channel exposure and speculative execution security",
         "Microarchitecture verification and design validation"
       ]
+    },
+    "subject-core-computer-engineering-memory-system-design": {
+      "Memory system architectures and hierarchical organization": [
+        "Memory subsystem requirements and architectural organization",
+        "Registers, caches, main memory, and storage hierarchy",
+        "Unified and split memory architectures",
+        "Memory capacity, bandwidth, latency, and locality trade-offs"
+      ],
+      "Semiconductor memory technologies and device characteristics": [
+        "SRAM cell structures and operating characteristics",
+        "DRAM cells, refresh, and memory organization",
+        "Flash and emerging non-volatile memory technologies",
+        "Memory endurance, retention, and device variability"
+      ],
+      "Cache architecture, mapping, replacement, and write policies": [
+        "Direct-mapped, set-associative, and fully associative caches",
+        "Cache indexing, tags, and address decomposition",
+        "Replacement policies and cache insertion strategies",
+        "Write-through, write-back, and write allocation policies"
+      ],
+      "Virtual memory, address translation, and memory protection": [
+        "Virtual address spaces and paging concepts",
+        "Page tables, translation lookaside buffers, and walks",
+        "Address translation, protection, and access permissions",
+        "Page faults, replacement, and memory overcommit"
+      ],
+      "Memory controllers, channels, banks, and scheduling": [
+        "Memory controller architecture and command scheduling",
+        "Channels, ranks, banks, rows, and columns",
+        "DRAM timing parameters and access scheduling",
+        "Memory bandwidth allocation and controller optimization"
+      ],
+      "Memory consistency, coherence, and multicore sharing": [
+        "Cache coherence and shared-memory behavior",
+        "Memory consistency models and ordering constraints",
+        "Atomic operations and synchronization interactions",
+        "NUMA, shared caches, and memory locality"
+      ],
+      "Memory reliability, error detection, correction, and protection": [
+        "Memory error models and fault mechanisms",
+        "Parity, ECC, and error correction methods",
+        "Memory scrubbing, sparing, and fault containment",
+        "Secure memory protection and integrity mechanisms"
+      ],
+      "Memory performance, power, capacity, and emerging technologies": [
+        "Memory latency, bandwidth, and access efficiency",
+        "Memory power states and energy optimization",
+        "Capacity planning and workload-aware memory design",
+        "Persistent, 3D-stacked, and emerging memory architectures"
+      ]
+    },
+    "subject-core-computer-engineering-hardware-description-languages": {
+      "Hardware description language foundations and modeling abstraction": [
+        "HDL purpose, abstraction levels, and design representations",
+        "Modules, entities, packages, and compilation units",
+        "Data types, operators, and parameterization",
+        "Synthesizable and non-synthesizable language constructs"
+      ],
+      "Structural, dataflow, and behavioral description": [
+        "Structural modeling and component instantiation",
+        "Dataflow descriptions and continuous assignments",
+        "Behavioral processes and procedural blocks",
+        "Modeling trade-offs and coding-style selection"
+      ],
+      "Combinational and sequential logic modeling": [
+        "Combinational process modeling and complete assignments",
+        "Clocked processes and sequential state",
+        "Latches, flip-flops, and reset modeling",
+        "Finite-state machines and datapath descriptions"
+      ],
+      "Clocking, timing, concurrency, and simulation semantics": [
+        "Event-driven simulation and scheduling regions",
+        "Clock generation, edge sensitivity, and timing controls",
+        "Concurrency, race conditions, and deterministic modeling",
+        "Setup, hold, propagation, and timing annotation concepts"
+      ],
+      "SystemVerilog and VHDL design constructs and coding practice": [
+        "SystemVerilog modules, interfaces, packages, and types",
+        "VHDL entities, architectures, processes, and records",
+        "Generics, parameters, generate constructs, and reusable code",
+        "Language-specific coding conventions and interoperability"
+      ],
+      "Testbenches, assertions, verification, and coverage": [
+        "Testbench architecture, stimulus, and checking",
+        "Assertions and temporal property descriptions",
+        "Functional coverage and constrained-random verification",
+        "Regression, debugging, and verification reporting"
+      ],
+      "Synthesis constraints, RTL optimization, and implementation flows": [
+        "Synthesis inference and hardware mapping",
+        "Timing, area, and power constraints",
+        "RTL optimization and coding for synthesis",
+        "Implementation reports and synthesis-result analysis"
+      ],
+      "Language interoperability, reusable IP, and design methodology": [
+        "Mixed-language design integration",
+        "Reusable IP packaging and interface conventions",
+        "Coding standards, linting, and design reviews",
+        "Versioning, documentation, and HDL project workflows"
+      ]
+    },
+    "subject-core-computer-engineering-fpga-system-design": {
+      "FPGA architectures, logic resources, and device fundamentals": [
+        "FPGA fabric architecture and configurable logic blocks",
+        "Look-up tables, flip-flops, and embedded resources",
+        "Block RAM, DSP slices, and clock-management resources",
+        "Device families, capacity, and platform selection"
+      ],
+      "RTL design, hardware description, and design entry": [
+        "RTL architecture and design decomposition",
+        "SystemVerilog and VHDL for FPGA implementation",
+        "Parameterized modules and reusable IP integration",
+        "Constraints, pin assignments, and design entry"
+      ],
+      "Logic synthesis, technology mapping, and implementation": [
+        "RTL synthesis and logic optimization",
+        "Technology mapping and resource inference",
+        "Placement, routing, and implementation strategies",
+        "Timing reports and implementation quality analysis"
+      ],
+      "Configurable interconnects, I/O, clocks, and timing constraints": [
+        "Programmable routing and interconnect architecture",
+        "I/O standards, pin planning, and electrical constraints",
+        "Clock networks, PLLs, and clock-domain planning",
+        "Timing constraints, static timing analysis, and closure"
+      ],
+      "Embedded processors, memory, and peripheral integration": [
+        "Soft-core and hard processor integration",
+        "On-chip memory and external memory controllers",
+        "Peripheral IP, buses, and interrupt integration",
+        "Processor subsystem configuration and software interfaces"
+      ],
+      "High-level synthesis, soft IP, and hardware acceleration": [
+        "High-level synthesis and accelerator design",
+        "Reusable soft IP and interface standards",
+        "Hardware acceleration and host communication",
+        "Resource sharing, pipelining, and throughput optimization"
+      ],
+      "Simulation, verification, debugging, and on-board validation": [
+        "RTL simulation and testbench verification",
+        "Hardware-in-the-loop and co-simulation",
+        "On-chip logic analyzers and debug instrumentation",
+        "Board bring-up, functional testing, and validation"
+      ],
+      "Power, performance, security, reliability, and FPGA lifecycle": [
+        "FPGA power estimation and thermal constraints",
+        "Performance optimization and resource efficiency",
+        "Bitstream security, configuration protection, and access control",
+        "Device reliability, field updates, and lifecycle maintenance"
+      ]
+    },
+    "subject-core-computer-engineering-computer-hardware-prototyping": {
+      "Hardware prototyping objectives, requirements, and planning": [
+        "Prototype purpose, scope, and success criteria",
+        "Functional, electrical, mechanical, and environmental requirements",
+        "Prototype fidelity, risk, and cost trade-offs",
+        "Planning, milestones, and verification strategy"
+      ],
+      "Prototype architectures, platforms, and component selection": [
+        "Prototype system architecture and block diagrams",
+        "Development boards, evaluation kits, and custom platforms",
+        "Processor, FPGA, sensor, and peripheral selection",
+        "Component availability, compatibility, and lifecycle considerations"
+      ],
+      "Board-level design, schematics, layout, and interconnects": [
+        "Schematic capture and circuit documentation",
+        "PCB stack-up, placement, and routing principles",
+        "Connectors, buses, and board-level interconnect design",
+        "Design-rule checks and layout review"
+      ],
+      "Power delivery, signal integrity, thermal, and mechanical integration": [
+        "Power supply architecture, regulation, and sequencing",
+        "Signal integrity, impedance, and high-speed routing",
+        "Thermal design, component placement, and cooling",
+        "Enclosure, mounting, and mechanical interface design"
+      ],
+      "FPGA and emulation-based hardware prototyping": [
+        "FPGA-based functional prototyping",
+        "Hardware emulation and virtual platform approaches",
+        "Prototype mapping, timing, and interface adaptation",
+        "Prototype acceleration and design-debug workflows"
+      ],
+      "Bring-up, instrumentation, debugging, and characterization": [
+        "Safe initial power-up and board bring-up planning",
+        "Oscilloscopes, logic analyzers, and measurement instrumentation",
+        "Debugging power, clock, reset, and interface faults",
+        "Electrical characterization and performance measurement"
+      ],
+      "Prototype verification, validation, iteration, and documentation": [
+        "Prototype functional verification and acceptance testing",
+        "System integration and interoperability validation",
+        "Issue tracking, design iteration, and change control",
+        "Test reports, schematics, and engineering documentation"
+      ],
+      "Manufacturability, safety, reliability, and transition to production": [
+        "Design-for-manufacturing and assembly considerations",
+        "Electrical safety, thermal limits, and regulatory awareness",
+        "Reliability screening and environmental qualification",
+        "Production readiness, handoff, and lifecycle support"
+      ]
     }
   }
 }
