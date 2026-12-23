@@ -20870,54 +20870,54 @@
       "Timing analysis, design verification, and testability"
     ],
     "subject-core-computer-engineering-computer-hardware-engineering": [
-      "Foundations, models, and computational principles",
-      "Architecture, components, and system design",
-      "Algorithms, methods, and implementation",
-      "Data, representation, and information management",
-      "Development workflows, tools, and engineering practice",
-      "Testing, evaluation, reliability, and quality",
-      "Security, privacy, ethics, and governance",
-      "Applications, integration, and emerging technologies"
+      "Electronic circuits, logic, and hardware foundations",
+      "Computer architecture and hardware organization",
+      "Digital hardware design and hardware-description languages",
+      "VLSI, system-on-chip design, and physical implementation",
+      "Memory, storage, interconnects, and hardware interfaces",
+      "Hardware design automation, verification, and validation",
+      "Power, performance, thermal behavior, and reliability engineering",
+      "Hardware integration, manufacturing, standards, and lifecycle engineering"
     ],
     "subject-core-computer-engineering-processor-design": [
-      "Foundations, models, and computational principles",
-      "Architecture, components, and system design",
-      "Algorithms, methods, and implementation",
-      "Data, representation, and information management",
-      "Development workflows, tools, and engineering practice",
-      "Testing, evaluation, reliability, and quality",
-      "Security, privacy, ethics, and governance",
-      "Applications, integration, and emerging technologies"
+      "Instruction-set architecture and processor design foundations",
+      "Datapath organization, control units, and microarchitecture",
+      "Instruction pipelining, hazards, and instruction-level parallelism",
+      "Branch prediction, speculative execution, and execution models",
+      "Memory hierarchy, cache organization, and coherence",
+      "Multicore, parallel, and heterogeneous processor architectures",
+      "Processor performance, power, energy, and thermal optimization",
+      "Processor modeling, verification, and implementation"
     ],
     "subject-core-computer-engineering-hardware-security": [
-      "Foundations, models, and computational principles",
-      "Architecture, components, and system design",
-      "Algorithms, methods, and implementation",
-      "Data, representation, and information management",
-      "Development workflows, tools, and engineering practice",
-      "Testing, evaluation, reliability, and quality",
-      "Security, privacy, ethics, and governance",
-      "Applications, integration, and emerging technologies"
+      "Hardware security foundations, assets, and threat modeling",
+      "Roots of trust, secure boot, and platform integrity",
+      "Hardware security architectures, isolation, and trusted execution",
+      "Firmware protection, update integrity, and platform resilience",
+      "Physical attack surfaces, side-channel risks, and fault considerations",
+      "Secure hardware design, verification, and assurance",
+      "Hardware supply-chain security and component provenance",
+      "Security evaluation, recovery, and hardware security governance"
     ],
     "subject-core-computer-engineering-internet-of-things-engineering": [
-      "Foundations, models, and computational principles",
-      "Architecture, components, and system design",
-      "Algorithms, methods, and implementation",
-      "Data, representation, and information management",
-      "Development workflows, tools, and engineering practice",
-      "Testing, evaluation, reliability, and quality",
-      "Security, privacy, ethics, and governance",
-      "Applications, integration, and emerging technologies"
+      "IoT system architectures, reference models, and design principles",
+      "Sensing, actuation, and embedded device engineering",
+      "Connectivity, networking, and communication protocols",
+      "Edge, fog, cloud, and distributed IoT data processing",
+      "Interoperability, information models, and systems integration",
+      "Device identity, cybersecurity, and privacy engineering",
+      "Reliability, energy management, and lifecycle operations",
+      "IoT applications, human and environmental context, and sustainability"
     ],
     "subject-core-computer-engineering-real-time-computing-systems": [
-      "Foundations, models, and computational principles",
-      "Architecture, components, and system design",
-      "Algorithms, methods, and implementation",
-      "Data, representation, and information management",
-      "Development workflows, tools, and engineering practice",
-      "Testing, evaluation, reliability, and quality",
-      "Security, privacy, ethics, and governance",
-      "Applications, integration, and emerging technologies"
+      "Temporal requirements, deadlines, and real-time task models",
+      "Task scheduling, resource allocation, and schedulability analysis",
+      "Real-time operating systems, services, and resource management",
+      "Concurrency, synchronization, and shared-resource control",
+      "Interrupt handling, I/O, communication, and network timing",
+      "Real-time architectures, embedded platforms, and hardware-software co-design",
+      "Timing analysis, performance measurement, testing, and verification",
+      "Fault tolerance, safety, reliability, and assurance"
     ],
     "subject-core-computer-engineering-computer-systems-integration": [
       "Foundations, models, and computational principles",
@@ -48975,6 +48975,31 @@
       "name": "IEEE Computer Society — SWEBOK Guide V4.0a",
       "url": "https://www.computer.org/education/bodies-of-knowledge/software-engineering",
       "use": "Validate distinct software engineering knowledge areas, including requirements, architecture, design, construction, testing, operations, maintenance, configuration management, quality, and security."
+    },
+    {
+      "name": "ACM/IEEE-CS/AAAI — Computer Science Curricula 2023, Architecture and Organization",
+      "url": "https://csed.acm.org/wp-content/uploads/2025/11/CS2023-Report.htm",
+      "use": "Cross-check processor architecture, datapaths, pipelining, memory hierarchy, performance and energy efficiency, heterogeneous architectures, and secure processor architectures."
+    },
+    {
+      "name": "NIST — SP 800-193, Platform Firmware Resiliency Guidelines",
+      "url": "https://csrc.nist.gov/pubs/sp/800/193/final",
+      "use": "Validate platform firmware protection, integrity, detection of unauthorized changes, and secure recovery as hardware-security topics."
+    },
+    {
+      "name": "IEEE Standards Association — IEEE 2413-2019, Architectural Framework for the Internet of Things",
+      "url": "https://standards.ieee.org/ieee/2413/6226/",
+      "use": "Cross-check IoT architecture, stakeholder concerns, viewpoints, and cross-domain system integration."
+    },
+    {
+      "name": "NASA — Real-Time Operating Systems (RTOS) 101",
+      "url": "https://www.nasa.gov/wp-content/uploads/2016/10/482489main_4100_-_rtos_101.pdf",
+      "use": "Cross-check real-time task deadlines, deterministic behavior, scheduling, synchronization, interrupt latency, and RTOS architecture."
+    },
+    {
+      "name": "Cambridge University Press — Real-Time Systems and Scheduling Concepts",
+      "url": "https://doi.org/10.1017/CBO9780511973345.009",
+      "use": "Cross-check functional and temporal correctness, deadline behavior, schedulability analysis, and reliability in real-time systems."
     }
   ]
 }
