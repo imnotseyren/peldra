@@ -23080,14 +23080,14 @@
       "Applications, integration, and emerging technologies"
     ],
     "subject-core-software-engineering-software-maintenance-and-evolution": [
-      "Foundational concepts, scope, and terminology",
-      "Structures, systems, and classification",
-      "Molecular, cellular, and organismal mechanisms",
-      "Regulation, interaction, and functional processes",
-      "Methods, measurement, and laboratory techniques",
-      "Data analysis, modelling, and research design",
-      "Applications, diagnosis, intervention, or management",
-      "Ethics, safety, translation, and emerging research"
+      "Software maintenance foundations and lifecycle",
+      "Program comprehension and reverse engineering",
+      "Change management and impact analysis",
+      "Refactoring, restructuring, and reengineering",
+      "Maintenance testing and quality assurance",
+      "Configuration, version, and release management",
+      "Legacy systems, modernization, and migration",
+      "Maintainability, technical debt, and software evolution"
     ],
     "subject-core-software-engineering-devops-and-software-delivery": [
       "Foundations, models, and computational principles",
@@ -23710,14 +23710,14 @@
       "Applications, integration, and emerging technologies"
     ],
     "subject-core-information-systems-enterprise-resource-planning-systems": [
-      "Foundations, systems, and environmental context",
-      "Physical, chemical, and biological processes",
-      "Resources, habitats, and system interactions",
-      "Monitoring, sampling, and field methods",
-      "Measurement, modelling, and spatial analysis",
-      "Management, planning, and policy frameworks",
-      "Impacts, risk, resilience, and sustainability",
-      "Applied methods and emerging research"
+      "ERP foundations and enterprise process integration",
+      "Enterprise architecture and platform design",
+      "Functional modules and business process management",
+      "Enterprise data, master data, and transaction management",
+      "ERP configuration, customization, and extensibility",
+      "Systems integration, interoperability, and data migration",
+      "Implementation, project management, and organizational change",
+      "Operations, security, governance, and enterprise analytics"
     ],
     "subject-core-information-systems-customer-relationship-management-systems": [
       "Foundations, models, and computational principles",
@@ -24560,14 +24560,14 @@
       "Applications, integration, and emerging technologies"
     ],
     "subject-core-artificial-intelligence-evolutionary-computation": [
-      "Foundational concepts, scope, and terminology",
-      "Structures, systems, and classification",
-      "Molecular, cellular, and organismal mechanisms",
-      "Regulation, interaction, and functional processes",
-      "Methods, measurement, and laboratory techniques",
-      "Data analysis, modelling, and research design",
-      "Applications, diagnosis, intervention, or management",
-      "Ethics, safety, translation, and emerging research"
+      "Foundations, principles, and theoretical models",
+      "Problem representation, fitness functions, and population models",
+      "Selection, variation, and evolutionary operators",
+      "Genetic algorithms and evolutionary strategies",
+      "Genetic programming and evolutionary programming",
+      "Differential evolution, swarm intelligence, and hybrid methods",
+      "Constraint handling and multiobjective optimization",
+      "Experimental design, benchmarking, and applications"
     ],
     "subject-core-artificial-intelligence-swarm-intelligence": [
       "Foundations, models, and computational principles",
@@ -48935,6 +48935,36 @@
       "name": "Swiss National Science Foundation — Classification of Research Disciplines",
       "url": "https://www.snf.ch/en/researchinfrastructure/research-disciplines",
       "use": "Cross-check current specialist research disciplines across biological, biomedical, chemical and earth sciences."
+    },
+    {
+      "name": "IEEE Computer Society — Guide to the Software Engineering Body of Knowledge (SWEBOK)",
+      "url": "https://www.computer.org/education/bodies-of-knowledge/software-engineering",
+      "use": "Validate software maintenance, software architecture, testing, configuration management and software engineering lifecycle concepts."
+    },
+    {
+      "name": "Cambridge University Press — Enterprise Resource Planning Systems, ERP Systems Background",
+      "url": "https://www.cambridge.org/core/books/abs/enterprise-resource-planning-systems/erp-systems-background/C5E447608EABDEE64A41600343A084EF",
+      "use": "Validate ERP foundations, integrated enterprise processes, functional modules, enterprise-wide data and real-time transaction processing."
+    },
+    {
+      "name": "Dr. B. R. Ambedkar University Delhi — Enterprise Resource Planning course",
+      "url": "https://aud.delhi.gov.in/enterprise-resource-planning",
+      "use": "Cross-check ERP functional scope, business process integration, implementation lifecycle, transition, deployment and operations."
+    },
+    {
+      "name": "Wright State University — CS 766 Evolutionary Computation syllabus",
+      "url": "https://corescholar.libraries.wright.edu/cecs_syllabi/145/",
+      "use": "Cross-check genetic algorithms, evolutionary programming, evolutionary strategies, genetic programming, representation, genetic operators and applications."
+    },
+    {
+      "name": "Adelaide University — Evolutionary Computation course",
+      "url": "https://adelaide.edu.au/study/courses/comp-3033/",
+      "use": "Cross-check evolutionary algorithms, constraint handling, multiobjective methods, co-evolution, hybrid approaches and experimental evaluation."
+    },
+    {
+      "name": "IIT Guwahati — Evolutionary Computation",
+      "url": "https://www.iitg.ac.in/mech/academics/pg-courses-electives/latest/evolutionary-computation/",
+      "use": "Cross-check differential evolution, particle swarm optimization, multiobjective optimization, evolutionary strategies and algorithm customization."
     }
   ]
 }
