@@ -330,7 +330,32 @@
               <h1>Documents</h1>
               <p class="muted">A focused workspace for writing, organizing, and studying.</p>
             </div>
-            <button id="newDocument" class="primary-button">＋ New document</button>
+            <button id="newDocument" class="primary-button">＋ New local draft</button>
+          </div>
+
+          <section class="docs-center-hero" aria-label="Document actions">
+            <div class="docs-center-copy">
+              <span class="docs-center-kicker">YOUR IDEAS, ORGANIZED</span>
+              <h2>Turn your notes into knowledge.</h2>
+              <p>Create in Google Docs, bring in the files you choose, then build quizzes from what you study.</p>
+            </div>
+            <div class="docs-center-actions">
+              <button id="documentTurnQuizTop" class="docs-hero-quiz" type="button">▦ Turn into Quiz</button>
+              <button id="connectGoogleDrive" class="docs-hero-connect" type="button">Connect Google Drive</button>
+            </div>
+            <div class="docs-center-status" id="googleDriveStatus"><span class="docs-status-dot"></span><span>Google Drive isn't connected yet. Connect it to create and import Google Docs.</span></div>
+          </section>
+          <div class="docs-create-strip">
+            <div class="docs-create-card docs-google-create">
+              <span class="docs-create-icon">G</span>
+              <div><strong>New Google Doc</strong><small>Opens the real Google Docs editor.</small></div>
+              <button id="newGoogleDocument" type="button" disabled>＋ Create</button>
+            </div>
+            <div class="docs-create-card">
+              <span class="docs-create-icon">↥</span>
+              <div><strong>Import from Google Drive</strong><small>Choose only the documents you want here.</small></div>
+              <button id="importGoogleDocuments" type="button" disabled>Import</button>
+            </div>
           </div>
 
           <div id="documentsWorkspace" class="docs-workspace">
@@ -343,7 +368,7 @@
                 <button id="newFolder" class="icon-button docs-add-folder" title="Create folder" aria-label="Create folder">＋</button>
               </div>
               <div id="documentFolderTree" class="docs-folder-tree"></div>
-              <div class="docs-sidebar-foot">Documents and folders are stored in this browser on this device only.</div>
+              <div class="docs-sidebar-foot">This library will contain PELDRA-created Google Docs and documents you explicitly import. External Drive files stay hidden until you choose them.</div>
             </aside>
 
             <div class="docs-library">
@@ -429,7 +454,7 @@
             </div>
             <div class="docs-editor-footer">
               <span id="documentWordCount">0 words</span>
-              <span>Demo session only · changes are not saved</span>
+              <span>Local draft · not a Google Doc</span>
             </div>
           </section>
         </section>
