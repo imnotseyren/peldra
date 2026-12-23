@@ -405,3 +405,13 @@ Always fetch current versions before making edits; these SHAs are historical aud
 - Post-write static validation: both current JSON inventories re-fetched and parsed; target has exactly 8 unique expected groups; mapping/group counts unchanged; no Topic collision. No runtime/browser test; application code unchanged.
 - Audit report commit: `99536f04421ad8f79ac0da9d8e2daf4f0ea61877`.
 - Next: refine another generic mapping in a bounded, source-backed batch, preferably Geochronology or IT Infrastructure. Re-fetch files before every write and preserve existing Topic mappings.
+
+
+## Completed batch — 2026-12-23, Software Engineering Topic expansion 20
+- Audit report: [Software Engineering Topic Expansion — Batch 020](catalog-audits/2026-12-23-software-engineering-topic-expansion-batch-020.md).
+- Topic inventory commit: `b76c73a149dc443b5981eacdcba8d0ccb7338125`.
+- Added Topic inventories for Software Configuration Management, Software Reliability Engineering, and Software Metrics.
+- Added 8 aligned Topic groups per Subject and 32 Topics per Subject (96 total).
+- Topic inventory now contains 109 Subject keys and 3,172 Topic records.
+- Post-write static validation: saved JSON parses; all 3 Subjects have exactly 8 matching Core Topic groups; all 96 entries are valid strings with no within-group duplicates. No runtime/browser test; application code unchanged.
+- Source basis: IEEE Computer Society SWEBOK V4.0a. This is an initial Topic expansion, not an exhaustive coverage claim.
