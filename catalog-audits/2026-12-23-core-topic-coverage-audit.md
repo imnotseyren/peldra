@@ -42,13 +42,9 @@ Several broad, template-like Core Topic names recur across large numbers of Subj
 
 These are review candidates, not automatically invalid in every discipline. However, their unusually broad reuse suggests that many Subjects may have received templated rather than sufficiently discipline-specific Core Topic coverage. They must be checked against each Subject's recognized subfields, theories, methods, applications, and professional practice. Do not delete or rename them in bulk without reviewing parent Subject context.
 
-### 2. One duplicate within a Subject
+### 2. One case-insensitive inventory collision (handled by the loader)
 
-A case-insensitive duplicate was detected under Computer Science:
-- `Software Systems`
-- `Software systems`
-
-The existing loader's merge step avoids adding an inventory name when an equivalent name is already present, but the duplicate already exists in the base Subject data. Review the two entries and their child content before deciding whether to merge or preserve them separately.
+The Computer Science base Subject contains `Software Systems`, while the supplemental Core Topic inventory also lists `Software systems`. These are a case-insensitive name collision, not two groups in the final merged catalog: the current `app.js` loader detects the existing name and skips the supplemental entry. The retained base group has 2 Topics and 6 Lessons. No content was deleted or changed. Keep this collision documented and avoid treating it as a duplicate in merged-catalog counts.
 
 ### 3. Uneven group counts
 
