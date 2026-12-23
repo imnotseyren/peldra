@@ -476,3 +476,13 @@ Always fetch current versions before making edits; these SHAs are historical aud
 - Topic inventory now contains 126 Subject keys and 3,668 Topic records.
 - Post-write static validation: saved JSON parses; all 3 Subjects have exactly 6 matching Core Topic groups; all 72 entries are valid non-empty strings with no within-group duplicates. No runtime/browser test; application code unchanged.
 - This is an initial Topic expansion; specialist source-backed review remains necessary.
+
+
+## Completed batch — 2026-12-23, Physiology Topic expansion 27
+- Audit report: [Physiology Topic Expansion — Batch 027](catalog-audits/2026-12-23-physiology-topic-expansion-batch-027.md).
+- Topic inventory commit: `593ce1aa5640dfb322c774b79be954777af1de10`.
+- Added Topic inventories for Cell Physiology, Systems Physiology, and Cardiovascular Physiology.
+- Added Topics beneath all 6 existing Core Topic groups for each Subject: 24 per Subject, 72 total.
+- Topic inventory now contains 129 Subject keys and 3,740 Topic records.
+- Post-write static validation: saved JSON parses; all 3 Subjects have exactly 6 matching Core Topic groups; all 72 entries are valid non-empty strings with no within-group duplicates. No runtime/browser test; application code unchanged.
+- This is an initial Topic expansion; specialist source-backed review remains necessary.
