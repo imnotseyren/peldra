@@ -21030,14 +21030,14 @@
       "Reconfigurable system integration, security, reliability, and applications"
     ],
     "subject-core-computer-engineering-quantum-computer-engineering": [
-      "Foundations, models, and computational principles",
-      "Architecture, components, and system design",
-      "Algorithms, methods, and implementation",
-      "Data, representation, and information management",
-      "Development workflows, tools, and engineering practice",
-      "Testing, evaluation, reliability, and quality",
-      "Security, privacy, ethics, and governance",
-      "Applications, integration, and emerging technologies"
+      "Quantum computer engineering foundations and system requirements",
+      "Quantum processor architectures and physical qubit platforms",
+      "Qubit devices, materials, fabrication, and characterization",
+      "Quantum control, microwave and optical interfaces, and readout",
+      "Cryogenic systems, vacuum, packaging, and thermal engineering",
+      "Classical control electronics, FPGA systems, and processor integration",
+      "Quantum processor calibration, noise, error correction, and testing",
+      "Scalability, interconnects, reliability, and quantum system integration"
     ],
     "subject-core-computer-engineering-computer-interconnects": [
       "Computer interconnect foundations, topologies, and design metrics",
@@ -21080,44 +21080,44 @@
       "Microarchitectural performance, power, security, and verification"
     ],
     "subject-core-computer-engineering-memory-system-design": [
-      "Foundations, models, and computational principles",
-      "Architecture, components, and system design",
-      "Algorithms, methods, and implementation",
-      "Data, representation, and information management",
-      "Development workflows, tools, and engineering practice",
-      "Testing, evaluation, reliability, and quality",
-      "Security, privacy, ethics, and governance",
-      "Applications, integration, and emerging technologies"
+      "Memory system architectures and hierarchical organization",
+      "Semiconductor memory technologies and device characteristics",
+      "Cache architecture, mapping, replacement, and write policies",
+      "Virtual memory, address translation, and memory protection",
+      "Memory controllers, channels, banks, and scheduling",
+      "Memory consistency, coherence, and multicore sharing",
+      "Memory reliability, error detection, correction, and protection",
+      "Memory performance, power, capacity, and emerging technologies"
     ],
     "subject-core-computer-engineering-hardware-description-languages": [
-      "Foundations, models, and computational principles",
-      "Architecture, components, and system design",
-      "Algorithms, methods, and implementation",
-      "Data, representation, and information management",
-      "Development workflows, tools, and engineering practice",
-      "Testing, evaluation, reliability, and quality",
-      "Security, privacy, ethics, and governance",
-      "Applications, integration, and emerging technologies"
+      "Hardware description language foundations and modeling abstraction",
+      "Structural, dataflow, and behavioral description",
+      "Combinational and sequential logic modeling",
+      "Clocking, timing, concurrency, and simulation semantics",
+      "SystemVerilog and VHDL design constructs and coding practice",
+      "Testbenches, assertions, verification, and coverage",
+      "Synthesis constraints, RTL optimization, and implementation flows",
+      "Language interoperability, reusable IP, and design methodology"
     ],
     "subject-core-computer-engineering-fpga-system-design": [
-      "Foundations, models, and computational principles",
-      "Architecture, components, and system design",
-      "Algorithms, methods, and implementation",
-      "Data, representation, and information management",
-      "Development workflows, tools, and engineering practice",
-      "Testing, evaluation, reliability, and quality",
-      "Security, privacy, ethics, and governance",
-      "Applications, integration, and emerging technologies"
+      "FPGA architectures, logic resources, and device fundamentals",
+      "RTL design, hardware description, and design entry",
+      "Logic synthesis, technology mapping, and implementation",
+      "Configurable interconnects, I/O, clocks, and timing constraints",
+      "Embedded processors, memory, and peripheral integration",
+      "High-level synthesis, soft IP, and hardware acceleration",
+      "Simulation, verification, debugging, and on-board validation",
+      "Power, performance, security, reliability, and FPGA lifecycle"
     ],
     "subject-core-computer-engineering-computer-hardware-prototyping": [
-      "Foundations, models, and computational principles",
-      "Architecture, components, and system design",
-      "Algorithms, methods, and implementation",
-      "Data, representation, and information management",
-      "Development workflows, tools, and engineering practice",
-      "Testing, evaluation, reliability, and quality",
-      "Security, privacy, ethics, and governance",
-      "Applications, integration, and emerging technologies"
+      "Hardware prototyping objectives, requirements, and planning",
+      "Prototype architectures, platforms, and component selection",
+      "Board-level design, schematics, layout, and interconnects",
+      "Power delivery, signal integrity, thermal, and mechanical integration",
+      "FPGA and emulation-based hardware prototyping",
+      "Bring-up, instrumentation, debugging, and characterization",
+      "Prototype verification, validation, iteration, and documentation",
+      "Manufacturability, safety, reliability, and transition to production"
     ],
     "subject-core-aerospace-engineering-aerodynamics": [
       "Engineering foundations, principles, and requirements",
@@ -49000,6 +49000,21 @@
       "name": "Cambridge University Press — Real-Time Systems and Scheduling Concepts",
       "url": "https://doi.org/10.1017/CBO9780511973345.009",
       "use": "Cross-check functional and temporal correctness, deadline behavior, schedulability analysis, and reliability in real-time systems."
+    },
+    {
+      "name": "University of Toronto — ECE435H1 Quantum Computing Hardware",
+      "url": "https://engineering.calendar.utoronto.ca/course/ece435h1",
+      "use": "Validate quantum processor architecture, qubit and control/readout circuit modeling, fabrication, characterization, and testing."
+    },
+    {
+      "name": "TU Delft — QIST4400 Quantum Computer Architecture",
+      "url": "https://bioelectronics.tudelft.nl/Education/coursedetail.php?mi=212",
+      "use": "Cross-check quantum processor architecture, classical controllers, cryogenic electronics, control/readout chains, FPGA and system integration."
+    },
+    {
+      "name": "NPTEL / IIT Roorkee — Cryogenic Electronics for Quantum Computing",
+      "url": "https://nptel.ac.in/courses/117107724",
+      "use": "Validate cryogenic device and circuit engineering, quantum processor interfaces, cryogenic ADCs, low-noise amplifiers, and control hardware."
     }
   ]
 }
