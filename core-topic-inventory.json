@@ -21020,14 +21020,14 @@
       "Safety, risk, resilience, and lifecycle reliability management"
     ],
     "subject-core-computer-engineering-reconfigurable-computing": [
-      "Foundations, models, and computational principles",
-      "Architecture, components, and system design",
-      "Algorithms, methods, and implementation",
-      "Data, representation, and information management",
-      "Development workflows, tools, and engineering practice",
-      "Testing, evaluation, reliability, and quality",
-      "Security, privacy, ethics, and governance",
-      "Applications, integration, and emerging technologies"
+      "Reconfigurable computing foundations and architectural models",
+      "Programmable logic fabrics, FPGA and adaptive platforms",
+      "Reconfigurable logic design, configuration, and resource mapping",
+      "High-level synthesis, hardware description, and design flows",
+      "Runtime reconfiguration, partial reconfiguration, and adaptation",
+      "Processor, memory, and interconnect architectures for reconfigurable systems",
+      "Design optimization, verification, testing, and performance evaluation",
+      "Reconfigurable system integration, security, reliability, and applications"
     ],
     "subject-core-computer-engineering-quantum-computer-engineering": [
       "Foundations, models, and computational principles",
@@ -21040,44 +21040,44 @@
       "Applications, integration, and emerging technologies"
     ],
     "subject-core-computer-engineering-computer-interconnects": [
-      "Foundations, models, and computational principles",
-      "Architecture, components, and system design",
-      "Algorithms, methods, and implementation",
-      "Data, representation, and information management",
-      "Development workflows, tools, and engineering practice",
-      "Testing, evaluation, reliability, and quality",
-      "Security, privacy, ethics, and governance",
-      "Applications, integration, and emerging technologies"
+      "Computer interconnect foundations, topologies, and design metrics",
+      "On-chip buses, crossbars, and network-on-chip architectures",
+      "Board-level, peripheral, and system expansion interconnects",
+      "High-speed serial links, signaling, and physical-layer design",
+      "Coherence, cache interconnects, and memory communication",
+      "Switching, routing, flow control, and congestion management",
+      "Bandwidth, latency, power, signal integrity, and reliability",
+      "Interconnect verification, interoperability, standards, and evolution"
     ],
     "subject-core-computer-engineering-computer-performance-evaluation": [
-      "Foundations, models, and computational principles",
-      "Architecture, components, and system design",
-      "Algorithms, methods, and implementation",
-      "Data, representation, and information management",
-      "Development workflows, tools, and engineering practice",
-      "Testing, evaluation, reliability, and quality",
-      "Security, privacy, ethics, and governance",
-      "Applications, integration, and emerging technologies"
+      "Performance evaluation foundations, metrics, and measurement goals",
+      "Workload characterization, benchmarks, and representative test design",
+      "Processor, memory, storage, and I/O performance analysis",
+      "System-level profiling, tracing, and bottleneck identification",
+      "Analytical modeling, simulation, and performance prediction",
+      "Throughput, latency, scalability, and parallel efficiency",
+      "Power, energy, thermal, and performance-per-watt evaluation",
+      "Experimental methodology, statistical analysis, and reproducibility"
     ],
     "subject-core-computer-engineering-computer-hardware-verification": [
-      "Foundations, models, and computational principles",
-      "Architecture, components, and system design",
-      "Algorithms, methods, and implementation",
-      "Data, representation, and information management",
-      "Development workflows, tools, and engineering practice",
-      "Testing, evaluation, reliability, and quality",
-      "Security, privacy, ethics, and governance",
-      "Applications, integration, and emerging technologies"
+      "Hardware verification foundations, plans, and coverage objectives",
+      "Specification analysis, assertions, and properties",
+      "Simulation-based functional verification and testbench design",
+      "Formal verification, model checking, and equivalence checking",
+      "Constrained-random testing, coverage closure, and regression",
+      "Hardware-software co-verification and system-level validation",
+      "Design-for-test, manufacturing test, and fault diagnosis",
+      "Verification sign-off, safety assurance, and verification management"
     ],
     "subject-core-computer-engineering-processor-microarchitecture": [
-      "Foundations, models, and computational principles",
-      "Architecture, components, and system design",
-      "Algorithms, methods, and implementation",
-      "Data, representation, and information management",
-      "Development workflows, tools, and engineering practice",
-      "Testing, evaluation, reliability, and quality",
-      "Security, privacy, ethics, and governance",
-      "Applications, integration, and emerging technologies"
+      "Microarchitectural foundations and processor implementation models",
+      "Instruction decoding, dispatch, issue, and execution organization",
+      "Pipeline design, hazards, forwarding, and scheduling",
+      "Branch prediction, speculation, and out-of-order execution",
+      "Register renaming, reorder buffers, and precise state",
+      "Cache hierarchies, memory dependence, and coherence",
+      "Multithreading, multicore integration, and execution resources",
+      "Microarchitectural performance, power, security, and verification"
     ],
     "subject-core-computer-engineering-memory-system-design": [
       "Foundations, models, and computational principles",
