@@ -4118,6 +4118,156 @@
         "Software aging, architectural drift, and evolution",
         "Long-term sustainability and lifecycle improvement"
       ]
+    },
+    "subject-core-software-engineering-devops-and-software-delivery": {
+      "DevOps principles, culture, and delivery-system foundations": [
+        "DevOps principles, collaboration, and shared ownership",
+        "Continuous delivery as an organizational capability",
+        "Value streams, feedback loops, and flow efficiency",
+        "Platform, product, and operations team responsibilities"
+      ],
+      "Version control, collaboration, and trunk-based development": [
+        "Distributed version control and repository workflows",
+        "Branching, merging, and trunk-based development",
+        "Code review, collaboration, and change integration",
+        "Commit quality, history management, and repository governance"
+      ],
+      "Continuous integration, build automation, and artifact management": [
+        "Continuous integration pipeline design and triggers",
+        "Build automation, dependency resolution, and caching",
+        "Artifact repositories, metadata, and promotion",
+        "Reproducible builds and software provenance"
+      ],
+      "Continuous delivery, deployment strategies, and release engineering": [
+        "Continuous delivery principles and release readiness",
+        "Blue-green, canary, rolling, and progressive deployments",
+        "Release orchestration, approvals, and deployment automation",
+        "Rollback, feature flags, and release risk management"
+      ],
+      "Infrastructure as code, configuration, and environment management": [
+        "Infrastructure as code principles and declarative models",
+        "Configuration management and desired-state control",
+        "Environment provisioning and drift detection",
+        "Secrets, configuration data, and environment consistency"
+      ],
+      "Containers, orchestration, and platform engineering": [
+        "Container images, registries, and runtime isolation",
+        "Container orchestration and workload scheduling",
+        "Service platforms, internal developer platforms, and golden paths",
+        "Cluster operations, scaling, and platform lifecycle"
+      ],
+      "Observability, operational feedback, and site reliability practices": [
+        "Logs, metrics, traces, and service instrumentation",
+        "Service-level indicators, objectives, and error budgets",
+        "Incident response, postmortems, and operational learning",
+        "Reliability engineering, capacity, and performance feedback"
+      ],
+      "Delivery security, governance, resilience, and continuous improvement": [
+        "Secure pipeline design and identity management",
+        "Supply-chain controls, artifact signing, and provenance",
+        "Policy as code, compliance, and delivery governance",
+        "Pipeline resilience, recovery, and continuous improvement"
+      ]
+    },
+    "subject-core-software-engineering-secure-software-engineering": {
+      "Secure software engineering foundations and security requirements": [
+        "Security objectives, principles, and secure development lifecycle",
+        "Security requirements elicitation and specification",
+        "Threat-informed security planning and assurance goals",
+        "Security roles, responsibilities, and governance"
+      ],
+      "Threat modeling, risk analysis, and security architecture": [
+        "Threat identification, assets, and trust boundaries",
+        "Attack trees, abuse cases, and threat modeling methods",
+        "Risk assessment, prioritization, and treatment",
+        "Security architecture and defense-in-depth design"
+      ],
+      "Secure design principles, trust boundaries, and attack-surface reduction": [
+        "Least privilege, fail-safe defaults, and complete mediation",
+        "Input validation, output encoding, and trust-boundary control",
+        "Secure session, state, and resource management",
+        "Attack-surface analysis and secure design review"
+      ],
+      "Secure coding, dependency management, and implementation practices": [
+        "Memory safety, input handling, and secure language practices",
+        "Authentication and authorization implementation patterns",
+        "Cryptographic API use and sensitive-data handling",
+        "Dependency selection, updating, and vulnerability controls"
+      ],
+      "Identity, authentication, authorization, and data protection": [
+        "Identity lifecycle and credential management",
+        "Authentication protocols and multi-factor authentication",
+        "Authorization models, access control, and policy enforcement",
+        "Encryption, key management, and data protection"
+      ],
+      "Security testing, analysis, verification, and assurance": [
+        "Static and dynamic application security testing",
+        "Software composition analysis and dependency scanning",
+        "Penetration testing, fuzzing, and security test design",
+        "Formal analysis, security verification, and assurance evidence"
+      ],
+      "Vulnerability response, patching, and secure maintenance": [
+        "Vulnerability intake, triage, and coordinated disclosure",
+        "Patch development, testing, and deployment",
+        "Security monitoring and incident response",
+        "Secure maintenance, support, and end-of-life handling"
+      ],
+      "Software supply-chain security, governance, and lifecycle assurance": [
+        "Software bill of materials and component transparency",
+        "Build integrity, signing, and artifact provenance",
+        "Third-party supplier and open-source risk management",
+        "Security standards, governance, and lifecycle assurance"
+      ]
+    },
+    "subject-core-software-engineering-software-project-management": {
+      "Software project foundations, objectives, and organizational context": [
+        "Software project characteristics and success criteria",
+        "Project initiation, business case, and feasibility",
+        "Organizational structures and project governance",
+        "Stakeholder identification and project context"
+      ],
+      "Project scope, requirements, and delivery planning": [
+        "Scope definition, boundaries, and deliverables",
+        "Requirements planning and backlog organization",
+        "Work breakdown structures and task decomposition",
+        "Project plans, assumptions, dependencies, and baselines"
+      ],
+      "Estimation, scheduling, budgeting, and resource management": [
+        "Software size, effort, and cost estimation",
+        "Scheduling, milestones, and critical-path concepts",
+        "Budget planning, forecasting, and financial control",
+        "Team capacity, skills, and resource allocation"
+      ],
+      "Team organization, leadership, communication, and collaboration": [
+        "Software team structures and role definition",
+        "Leadership, motivation, and team development",
+        "Communication planning and stakeholder reporting",
+        "Distributed collaboration and cross-functional coordination"
+      ],
+      "Risk, uncertainty, dependencies, and issue management": [
+        "Project risk identification and analysis",
+        "Risk response, contingency, and monitoring",
+        "Dependency, assumption, and constraint management",
+        "Issue escalation, resolution, and decision tracking"
+      ],
+      "Agile, iterative, predictive, and hybrid project approaches": [
+        "Predictive lifecycle planning and control",
+        "Agile principles, Scrum, and iterative delivery",
+        "Kanban, lean flow, and adaptive planning",
+        "Hybrid methods and lifecycle tailoring"
+      ],
+      "Progress monitoring, metrics, quality, and project control": [
+        "Progress tracking, earned value, and delivery forecasting",
+        "Project metrics, dashboards, and status reporting",
+        "Quality planning, assurance, and control",
+        "Change control, corrective action, and project governance"
+      ],
+      "Delivery, transition, closure, evaluation, and continuous learning": [
+        "Release, deployment, and operational transition planning",
+        "Project acceptance, handover, and closure",
+        "Post-project evaluation and benefits realization",
+        "Lessons learned and continuous project improvement"
+      ]
     }
   }
 }
