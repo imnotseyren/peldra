@@ -1043,8 +1043,11 @@ function initializeApp() {
   loadData();
   loadCatalog();
 
-  // Seven-second introduction.
-  setTimeout(showAuthentication, 7000);
+  // Start the seven-second intro only after the visitor's first tap/key.
+  // Mobile browsers require a user gesture before they allow audio playback.
+  window.addEventListener("peldra-intro-started", () => {
+    setTimeout(showAuthentication, 7000);
+  }, { once: true });
 }
 
 initializeApp();
