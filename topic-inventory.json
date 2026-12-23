@@ -5268,6 +5268,120 @@
         "SLSA levels, provenance, and build assurance concepts",
         "Continuous monitoring, audit evidence, and assurance reporting"
       ]
+    },
+    "subject-core-neuroscience-neuroethology": {
+      "Evolution of neural behavior": [
+        "Evolutionary origins of neural systems and behavior",
+        "Comparative neuroethology across animal groups",
+        "Behavioral adaptation and natural selection",
+        "Evolution of learning, cognition, and social behavior"
+      ],
+      "Sensory-guided natural behavior": [
+        "Sensory ecology and environmental information",
+        "Foraging, prey detection, and predator avoidance",
+        "Sensory integration in natural behavior",
+        "Behavioral responses to changing sensory conditions"
+      ],
+      "Navigation and orientation": [
+        "Spatial orientation and landmark use",
+        "Path integration and homing behavior",
+        "Magnetic, celestial, and chemical navigation",
+        "Neural mechanisms of spatial navigation"
+      ],
+      "Communication and signaling": [
+        "Acoustic communication and auditory processing",
+        "Visual, chemical, and tactile signaling",
+        "Neural control of communication behavior",
+        "Social signaling, recognition, and coordination"
+      ],
+      "Comparative neural circuits": [
+        "Comparative organization of neural circuits",
+        "Central pattern generators and rhythmic behavior",
+        "Sensorimotor circuit organization",
+        "Circuit plasticity and behavioral adaptation"
+      ],
+      "Field and laboratory methods": [
+        "Behavioral observation and ethological sampling",
+        "Experimental design for natural behavior studies",
+        "Neural recording and manipulation in animal models",
+        "Quantitative behavioral analysis and reproducibility"
+      ]
+    },
+    "subject-core-neuroscience-neurotechnology": {
+      "Neural sensors and interfaces": [
+        "Neural signal sources and measurement principles",
+        "Electrode materials, arrays, and sensor architectures",
+        "Invasive and non-invasive neural sensing",
+        "Signal acquisition, noise, and interface calibration"
+      ],
+      "Brain-computer interface principles": [
+        "BCI system architecture and signal pathways",
+        "Neural feature extraction and decoding",
+        "User training, feedback, and closed-loop interaction",
+        "BCI performance evaluation and usability"
+      ],
+      "Neuromodulation technologies": [
+        "Electrical neuromodulation principles and systems",
+        "Magnetic and focused-energy stimulation approaches",
+        "Closed-loop neuromodulation and adaptive control",
+        "Stimulation targeting, calibration, and outcome measurement"
+      ],
+      "Neuroprosthetics and assistive systems": [
+        "Neural control of prosthetic devices",
+        "Sensory feedback and bidirectional interfaces",
+        "Assistive communication and mobility technologies",
+        "Neuroprosthetic integration and user-centered design"
+      ],
+      "Neural data engineering": [
+        "Neural data acquisition and synchronization",
+        "Signal processing and artifact management",
+        "Neural datasets, metadata, and data standards",
+        "Machine learning workflows for neural data"
+      ],
+      "Safety, privacy, and responsible innovation": [
+        "Electrical, biological, and device safety considerations",
+        "Neural data privacy and informed consent",
+        "Security, reliability, and device risk management",
+        "Accessibility, ethics, and responsible neurotechnology governance"
+      ]
+    },
+    "subject-core-neuroscience-translational-neuroscience": {
+      "From mechanism to clinical target": [
+        "Translational research frameworks and stages",
+        "Identifying mechanisms with therapeutic relevance",
+        "Target validation and biological plausibility",
+        "Preclinical-to-clinical evidence pathways"
+      ],
+      "Preclinical models and validation": [
+        "Cellular and molecular models of neurological conditions",
+        "Animal models and model-selection criteria",
+        "Model validity, reproducibility, and limitations",
+        "Preclinical efficacy, safety, and target engagement"
+      ],
+      "Human experimental neuroscience": [
+        "Human neurophysiology and experimental paradigms",
+        "Neuroimaging and functional measurement methods",
+        "Experimental design, controls, and participant variability",
+        "Human target engagement and mechanistic validation"
+      ],
+      "Biomarker and outcome development": [
+        "Biomarker discovery and qualification",
+        "Diagnostic, prognostic, and predictive biomarkers",
+        "Clinical outcome measures and endpoint selection",
+        "Analytical validity and clinical utility"
+      ],
+      "Clinical trial design": [
+        "Translational clinical trial phases and objectives",
+        "Participant selection, randomization, and controls",
+        "Dose selection, safety monitoring, and adaptive designs",
+        "Efficacy endpoints and statistical interpretation"
+      ],
+      "Implementation and translational ethics": [
+        "Research ethics and participant protection",
+        "Clinical implementation and real-world effectiveness",
+        "Health-system adoption and implementation barriers",
+        "Equity, access, and responsible translation"
+      ]
     }
   }
 }
