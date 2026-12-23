@@ -230,3 +230,13 @@ Always fetch current versions before making edits; these SHAs are historical aud
 - Post-write static validation: saved catalog and Topic inventory re-fetched and parsed; all five IDs present; each has 8 unique groups; mapping count remains 4,613.
 - No application code changed; no browser/runtime test was needed for this data-only batch.
 - Next: refine remaining Software Engineering Subjects, then continue across other disciplines.
+
+
+## Completed batch — 2026-12-23, Computer Engineering Topic expansion 07
+- Audit report: [Computer Engineering Topic Expansion — Batch 007](catalog-audits/2026-12-23-computer-engineering-topic-expansion-batch-007.md).
+- Topic inventory commit: `fda56515f4721868547f7b07fd7515455110dbd8`.
+- Added Topic inventories for Computer Hardware Engineering, Processor Design, and Hardware Security.
+- Added 8 aligned Topic groups per Subject and 32 Topics per Subject (96 total).
+- Topic inventory now contains 68 Subject keys and 1,836 Topic records.
+- Post-write static validation: saved JSON parses; all 3 Subjects have exactly 8 group labels matching Core Topics; all 96 Topic entries are valid strings with no within-group duplicates. No runtime/browser test; application code unchanged.
+- Source basis: ACM/IEEE-CS CE2016 and NIST SP 800-193. This is an initial Topic expansion, not an exhaustive coverage claim.
