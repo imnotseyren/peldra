@@ -5168,6 +5168,106 @@
         "Retention, cost control, and signal value optimization",
         "Observability standards, ownership, and governance"
       ]
+    },
+    "subject-core-software-engineering-software-architecture-patterns": {
+      "Architectural pattern foundations, context, and trade-offs": [
+        "Architectural patterns, styles, and reusable structures",
+        "Pattern context, forces, and intended consequences",
+        "Architectural pattern selection and trade-off analysis",
+        "Pattern composition, constraints, and anti-patterns"
+      ],
+      "Layered, modular, and hexagonal architectures": [
+        "Layered and n-tier architecture patterns",
+        "Modular monoliths and modular system decomposition",
+        "Hexagonal, ports-and-adapters architecture",
+        "Clean architecture and dependency direction"
+      ],
+      "Client-server, peer-to-peer, and distributed patterns": [
+        "Client-server and multi-tier interaction patterns",
+        "Peer-to-peer and decentralized architectures",
+        "Broker, proxy, and distributed communication patterns",
+        "Replication, partitioning, and distributed coordination"
+      ],
+      "Event-driven, message-oriented, and reactive architectures": [
+        "Event-driven architecture and event notification",
+        "Message queues, brokers, and publish-subscribe patterns",
+        "Event sourcing and CQRS concepts",
+        "Reactive systems, streams, and back-pressure"
+      ],
+      "Microkernel, plugin, and extensible system patterns": [
+        "Microkernel architecture and core services",
+        "Plugin architectures and extension points",
+        "Dynamic module loading and component lifecycle",
+        "Extensibility, isolation, and plugin governance"
+      ],
+      "Service-oriented, microservices, and cloud-native patterns": [
+        "Service-oriented architecture and service contracts",
+        "Microservices decomposition and service boundaries",
+        "API gateway, service mesh, and backend-for-frontend patterns",
+        "Cloud-native deployment and resilience patterns"
+      ],
+      "Data-centric, pipeline, and repository architectures": [
+        "Repository and shared-data architectures",
+        "Data pipeline and batch-processing patterns",
+        "Stream-processing and dataflow architectures",
+        "Data lake, warehouse, and event-driven data patterns"
+      ],
+      "Pattern selection, evaluation, evolution, and documentation": [
+        "Pattern evaluation against quality attributes",
+        "Architecture decision records and pattern documentation",
+        "Pattern adaptation, composition, and evolution",
+        "Pattern risks, maintenance, and governance"
+      ]
+    },
+    "subject-core-software-engineering-software-supply-chain-security": {
+      "Software supply chain foundations, assets, and threat models": [
+        "Software supply chain concepts and lifecycle stages",
+        "Supply chain assets, actors, and trust relationships",
+        "Threat modeling for source, build, and distribution systems",
+        "Supply chain risk assessment and security objectives"
+      ],
+      "Third-party components, dependencies, and provenance": [
+        "Open-source and commercial dependency governance",
+        "Dependency inventory, selection, and risk evaluation",
+        "Component provenance and origin verification",
+        "Transitive dependencies and dependency confusion risks"
+      ],
+      "Secure source control, code review, and development workflows": [
+        "Repository access controls and branch protection",
+        "Secure contribution, review, and approval workflows",
+        "Commit signing, identity, and source integrity",
+        "Secrets prevention and secure developer environments"
+      ],
+      "Build systems, artifact integrity, and reproducible builds": [
+        "Build environment hardening and isolation",
+        "Build provenance and reproducible build practices",
+        "Artifact signing, attestations, and integrity verification",
+        "Build system access control and compromise recovery"
+      ],
+      "Package registries, distribution, and dependency verification": [
+        "Package registry security and namespace protection",
+        "Package signing, checksums, and integrity validation",
+        "Dependency pinning, lockfiles, and update controls",
+        "Artifact distribution, mirrors, and repository governance"
+      ],
+      "Software bills of materials and component transparency": [
+        "SBOM concepts, formats, and generation",
+        "Component inventory and dependency relationship analysis",
+        "Vulnerability correlation and SBOM consumption",
+        "SBOM maintenance, exchange, and transparency practices"
+      ],
+      "Supply chain risk assessment, vulnerability response, and recovery": [
+        "Supplier and third-party risk assessment",
+        "Dependency vulnerability monitoring and prioritization",
+        "Coordinated response, patching, and remediation",
+        "Compromised component containment and recovery"
+      ],
+      "Governance, assurance, standards, and continuous monitoring": [
+        "Supply chain security policies and responsibilities",
+        "NIST SSDF and secure development practices",
+        "SLSA levels, provenance, and build assurance concepts",
+        "Continuous monitoring, audit evidence, and assurance reporting"
+      ]
     }
   }
 }
