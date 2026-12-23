@@ -534,6 +534,25 @@
     if((event.ctrlKey||event.metaKey)&&event.key.toLowerCase()==="s"){event.preventDefault();saveActiveDocument();}
   });
   window.addEventListener("beforeunload",function(){if(activeDocumentId)saveActiveDocument();});
+
+  // Google Drive actions remain gated until a real OAuth client is configured.
+  function explainGoogleSetup() {
+    alert("Google Docs integration is not connected yet. PELDRA needs its Google Cloud OAuth client ID, Google Docs API, Drive API, and Picker configuration before it can create or import real Drive documents. No document has been created or imported.");
+  }
+  var connectDriveButton = el("connectGoogleDrive");
+  if (connectDriveButton) connectDriveButton.addEventListener("click", explainGoogleSetup);
+  var newGoogleButton = el("newGoogleDocument");
+  if (newGoogleButton) newGoogleButton.addEventListener("click", explainGoogleSetup);
+  var importGoogleButton = el("importGoogleDocuments");
+  if (importGoogleButton) importGoogleButton.addEventListener("click", explainGoogleSetup);
+  var topQuizButton = el("documentTurnQuizTop");
+  if (topQuizButton) topQuizButton.addEventListener("click", function () {
+    var first = (appData.documents || []).find(function (doc) { return doc && doc.id; });
+    if (!first) { alert("There are no local drafts yet. Create or import a document first."); return; }
+    openDocumentEditor(first.id);
+    beginQuizFromDocument();
+  });
+
   window.loadDocumentsForUser=loadDocumentsForUser;
   window.renderDocuments=renderDocuments;
   window.renderDocumentQuizLibrary=renderDocumentQuizLibrary;
