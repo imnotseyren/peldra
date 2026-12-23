@@ -153,3 +153,14 @@ Always fetch current versions before making edits; these SHAs are historical aud
 - Post-write static validation: saved JSON re-fetched and parsed; all five IDs present; each has 8 unique groups; mapping count remains 4,613.
 - No application code changed; no browser/runtime test was needed for this data-only batch.
 - Next: continue remaining Computer Engineering Subjects in a bounded batch, then move across the remaining disciplines.
+
+
+## Completed batch — 2026-12-23, Computer Engineering refinement 08
+- Audit report: [Computer Engineering Core Topic Refinement — Batch 008](catalog-audits/2026-12-23-computer-engineering-refinement-batch-08.md).
+- Catalog update commit: `a228f1914dc915e939a9653f8df31b0348a29b21`.
+- Refined five Subjects: Reconfigurable Computing, Computer Interconnects, Computer Performance Evaluation, Computer Hardware Verification, and Processor Microarchitecture.
+- Added 40 distinct Core Topic group labels (8 per Subject), reusing the existing CE2016 source record.
+- Preserved Subject IDs and all 4,613 mapping keys. No Topic-inventory mappings were overwritten.
+- Post-write static validation: saved catalog and Topic inventory re-fetched and parsed; all five IDs present; each has 8 unique groups; mapping count remains 4,613.
+- No application code changed; no browser/runtime test was needed for this data-only batch.
+- Next: continue the remaining Computer Engineering Subjects in another bounded batch.
