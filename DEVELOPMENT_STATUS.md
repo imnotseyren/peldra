@@ -456,3 +456,13 @@ Always fetch current versions before making edits; these SHAs are historical aud
 - Post-write static validation: saved JSON parses; both Subjects have exactly 8 matching Core Topic groups; all 64 entries are valid strings with no within-group duplicates. No runtime/browser test; application code unchanged.
 - Source basis: IEEE Computer Society SWEBOK V4.0a, NIST SP 800-218, and SLSA. This is an initial Topic expansion, not an exhaustive coverage claim.
 - Initial Topic expansion pass is now structurally complete for all 29 Software Engineering Subjects.
+
+
+## Completed batch — 2026-12-23, Neuroscience Topic expansion 25
+- Audit report: [Neuroscience Topic Expansion — Batch 025](catalog-audits/2026-12-23-neuroscience-topic-expansion-batch-025.md).
+- Topic inventory commit: `ee14d67c3016fcb62f8650765f8a1dd5c0ae3cde`.
+- Added Topic inventories for Neuroethology, Neurotechnology, and Translational Neuroscience.
+- Added Topics beneath all 6 existing Core Topic groups for each Subject: 24 per Subject, 72 total.
+- Topic inventory now contains 123 Subject keys and 3,596 Topic records.
+- Post-write static validation: saved JSON parses; all 3 Subjects have exactly 6 matching Core Topic groups; all 72 entries are valid non-empty strings with no within-group duplicates. No runtime/browser test; application code unchanged.
+- This is an initial Topic expansion; specialist source-backed review remains necessary.
