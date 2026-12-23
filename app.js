@@ -349,22 +349,24 @@ $("menuButton").addEventListener("click", () => {
 
 async function loadCatalog() {
   try {
-    const [catalogResponse, subjectResponse, coreTopicResponse, topicResponse] = await Promise.all([
+    const [catalogResponse, subjectResponse, coreTopicResponse, topicResponse, lessonResponse] = await Promise.all([
       fetch("data.json"),
       fetch("subject-inventory.json"),
       fetch("core-topic-inventory.json"),
-      fetch("topic-inventory.json")
+      fetch("topic-inventory.json"),
+      fetch("lesson-inventory.json")
     ]);
 
-    if (!catalogResponse.ok || !subjectResponse.ok || !coreTopicResponse.ok || !topicResponse.ok) {
+    if (!catalogResponse.ok || !subjectResponse.ok || !coreTopicResponse.ok || !topicResponse.ok || !lessonResponse.ok) {
       throw new Error("Catalog data could not be loaded.");
     }
 
-    const [data, inventoryData, coreTopicData, topicData] = await Promise.all([
+    const [data, inventoryData, coreTopicData, topicData, lessonData] = await Promise.all([
       catalogResponse.json(),
       subjectResponse.json(),
       coreTopicResponse.json(),
-      topicResponse.json()
+      topicResponse.json(),
+      lessonResponse.json()
     ]);
 
     catalogData = data.catalog || [];
@@ -546,6 +548,35 @@ async function loadCatalog() {
     });
     mergeTopicsIntoSubject(molecularNeuroscience, molecularTopics);
     mergeTopicsIntoSubject(cellularNeuroscience, cellularTopics);
+
+    // Merge independently maintained Lesson content after all Topic nodes
+    // have been reconstructed from the base catalog and Topic inventory.
+    const lessonInventory = lessonData.lessons || {};
+    let mergedLessonCount = 0;
+    catalogData.forEach(core => {
+      (core.subjects || []).forEach(subject => {
+        const subjectLessons = lessonInventory[subject.id] || {};
+        (subject.coreTopics || []).forEach(group => {
+          const groupLessons = subjectLessons[group.name] || {};
+          (group.topics || []).forEach(topic => {
+            const lessons = groupLessons[topic.name];
+            if (!Array.isArray(lessons) || !lessons.length) return;
+            topic.lessons = topic.lessons || [];
+            const existing = new Set(topic.lessons.map(lesson =>
+              String(lesson.id || lesson.title || "").trim().toLowerCase()
+            ));
+            lessons.forEach(lesson => {
+              const key = String(lesson.id || lesson.title || "").trim().toLowerCase();
+              if (!key || existing.has(key)) return;
+              topic.lessons.push(lesson);
+              existing.add(key);
+              mergedLessonCount++;
+            });
+          });
+        });
+      });
+    });
+    console.info("PELDRA Lesson inventory loaded:", mergedLessonCount, "lessons.");
 
     catalogPath = [];
     renderCatalog();
