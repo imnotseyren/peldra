@@ -249,7 +249,8 @@ strong {
       #090b13 65%
     );
 
-  animation: introFade 7s ease forwards;
+  opacity: 1;
+  visibility: visible;
 }
 
 .intro-content {
@@ -3144,3 +3145,25 @@ body {
 .task-reminder-toast { position:fixed; right:22px; bottom:22px; z-index:1200; max-width:min(390px,calc(100vw - 32px)); padding:15px 18px; border:1px solid #617bb5; border-radius:13px; background:#172541; color:#eef3ff; box-shadow:0 15px 45px #0008; font-size:12px; line-height:1.55; }
 @media(max-width:1000px) { .tasks-summary-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .tasks-main-grid { grid-template-columns:1fr; } }
 @media(max-width:650px) { .page-container { padding:16px 12px 28px; } .topbar { padding-inline:12px; } .nav-link { min-height:48px; margin-inline:8px; } .tasks-page-heading { display:block; } .tasks-page-heading .progress-session-label { display:inline-flex; margin-top:12px; } .tasks-summary-grid { gap:8px; } .tasks-summary-card { gap:8px; padding:12px 10px; } .tasks-summary-card>span { width:31px; height:31px; flex-basis:31px; font-size:15px; } .tasks-summary-card strong { font-size:20px; } .tasks-form-row { grid-template-columns:1fr; gap:7px; } .tasks-reminder-panel { grid-template-columns:1fr; } .tasks-list-heading { align-items:stretch; flex-direction:column; } .tasks-filter { width:100%; } .tasks-inline-form button { padding-inline:12px; } .task-item { padding:11px; gap:9px; } .task-reminder-toast { right:12px; bottom:12px; } }
+
+
+.intro-start-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 30px;
+  padding: 14px 24px;
+  border: 1px solid rgba(255,255,255,.38);
+  border-radius: 999px;
+  background: rgba(255,255,255,.09);
+  color: #fff;
+  font: 700 12px/1.2 "DM Sans", sans-serif;
+  letter-spacing: .16em;
+  cursor: pointer;
+  pointer-events: auto;
+  position: relative;
+  z-index: 101;
+  transition: transform .2s ease, background .2s ease, border-color .2s ease;
+}
+.intro-start-button:hover { transform: translateY(-2px); background: rgba(255,255,255,.16); border-color: rgba(255,255,255,.7); }
+.intro-start-button:active { transform: scale(.97); }
