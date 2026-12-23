@@ -131,3 +131,14 @@ Always fetch current versions before making edits; these SHAs are historical aud
 - Audit report commit: `03a874e1e931082bf98e8770dbc256b908597243`.
 - Next: continue remaining Computer Engineering and Software Engineering Subjects in small, source-backed batches. Do not blanket-replace shared templates.
 
+
+
+## Completed batch — 2026-12-23, Computer Engineering refinement 06
+- Audit report: [Computer Engineering Core Topic Refinement — Batch 006](catalog-audits/2026-12-23-computer-engineering-refinement-batch-06.md).
+- Catalog update commit: `876625ef74c0e06810bb454b1113646eb0b70376`.
+- Refined five Subjects: Computer Systems Integration, Computer Engineering Networks, Computer System-on-Chip Design, VLSI Computer Architecture, and Parallel Computer Architecture.
+- Added 40 distinct Core Topic group labels (8 per Subject), reusing the existing ACM/IEEE-CS CE2016 source record; source registry remains at 18 records.
+- Preserved Subject IDs and all 4,613 mapping keys. No existing Topic-inventory mappings were overwritten.
+- Post-write static validation: re-fetched saved JSON; parsed successfully; all five IDs present; each has 8 unique groups; mapping count remains 4,613.
+- No application code changed; no browser/runtime test was needed for this data-only batch.
+- Next: continue remaining Computer Engineering Subject refinement in another bounded source-backed batch.
