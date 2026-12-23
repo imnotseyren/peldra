@@ -3968,6 +3968,156 @@
         "Trade-off analysis, lifecycle cost, and technical debt economics",
         "Software contracts, acquisition, licensing, and economic risk"
       ]
+    },
+    "subject-core-software-engineering-software-construction": {
+      "Software construction fundamentals and coding practices": [
+        "Software construction principles and implementation workflows",
+        "Coding conventions, readability, and maintainable code",
+        "Error handling, defensive programming, and robustness",
+        "Code organization, modularity, and implementation trade-offs"
+      ],
+      "Programming languages, environments, and construction tools": [
+        "Programming language paradigms and language selection",
+        "Compilers, interpreters, and development environments",
+        "Build tools, IDEs, debuggers, and developer workflows",
+        "Language ecosystems, runtimes, and toolchain configuration"
+      ],
+      "Detailed design and implementation techniques": [
+        "Translating design models into executable code",
+        "Data structures, algorithms, and implementation choices",
+        "Concurrency, asynchronous programming, and resource handling",
+        "Implementation of interfaces, components, and services"
+      ],
+      "Build systems, dependencies, and package management": [
+        "Build automation and dependency graphs",
+        "Package managers, registries, and dependency resolution",
+        "Version constraints, lockfiles, and reproducible builds",
+        "Artifact generation, storage, and release packaging"
+      ],
+      "Code review, static analysis, and coding standards": [
+        "Peer review practices and review checklists",
+        "Static analysis, linting, and code quality rules",
+        "Secure coding standards and defect prevention",
+        "Review findings, remediation, and continuous feedback"
+      ],
+      "Unit-level verification, debugging, and defect correction": [
+        "Unit testing and test doubles",
+        "Debugging techniques and root-cause investigation",
+        "Defect reproduction, isolation, and correction",
+        "Code coverage, mutation testing, and test effectiveness"
+      ],
+      "Reuse, frameworks, libraries, and component integration": [
+        "Library selection, evaluation, and integration",
+        "Framework conventions and extension mechanisms",
+        "Component interfaces, dependencies, and compatibility",
+        "Reusable code, internal packages, and shared components"
+      ],
+      "Construction workflows, automation, and AI-assisted development": [
+        "Automated coding workflows and developer productivity",
+        "Continuous integration for construction activities",
+        "AI code assistants, generated code, and review obligations",
+        "Construction metrics, workflow improvement, and team practices"
+      ]
+    },
+    "subject-core-software-engineering-software-testing-and-quality": {
+      "Software testing principles, objectives, and terminology": [
+        "Testing objectives, verification, and validation",
+        "Errors, defects, failures, and fault terminology",
+        "Test oracle, test basis, and test condition concepts",
+        "Testing principles, limitations, and quality responsibilities"
+      ],
+      "Test levels, test types, and testing processes": [
+        "Component, integration, system, and acceptance test levels",
+        "Functional, non-functional, and structural testing",
+        "Confirmation testing, regression testing, and maintenance testing",
+        "Test planning, monitoring, control, and closure"
+      ],
+      "Test design techniques and test case specification": [
+        "Equivalence partitioning and boundary-value analysis",
+        "Decision tables, state transitions, and use-case testing",
+        "Pairwise, combinatorial, and risk-based test design",
+        "Test cases, procedures, data, and expected results"
+      ],
+      "Black-box, white-box, and experience-based testing": [
+        "Specification-based and black-box test techniques",
+        "Statement, branch, condition, and path coverage",
+        "Exploratory testing and experience-based techniques",
+        "Code-based testing and coverage interpretation"
+      ],
+      "Unit, integration, system, and acceptance testing": [
+        "Unit testing and component isolation",
+        "Integration strategies and interface testing",
+        "System testing and end-to-end validation",
+        "User acceptance, operational acceptance, and release readiness"
+      ],
+      "Test automation, continuous testing, and test environments": [
+        "Test automation frameworks and scripting",
+        "Test data, environments, and infrastructure management",
+        "Continuous testing in CI/CD pipelines",
+        "Flaky tests, test maintenance, and automation reliability"
+      ],
+      "Non-functional testing: performance, usability, reliability, and security": [
+        "Performance, load, stress, and scalability testing",
+        "Usability, accessibility, and compatibility testing",
+        "Reliability, resilience, and recovery testing",
+        "Security testing, privacy testing, and vulnerability assessment"
+      ],
+      "Test measurement, defect management, and quality evaluation": [
+        "Test metrics, coverage, and progress indicators",
+        "Defect reporting, triage, prioritization, and lifecycle",
+        "Quality models, product quality, and acceptance thresholds",
+        "Test effectiveness, process improvement, and quality reporting"
+      ]
+    },
+    "subject-core-software-engineering-software-maintenance-and-evolution": {
+      "Software maintenance foundations and lifecycle": [
+        "Maintenance objectives, categories, and lifecycle processes",
+        "Corrective, adaptive, perfective, and preventive maintenance",
+        "Maintenance planning, service levels, and operational context",
+        "Maintenance economics, effort, and organizational responsibilities"
+      ],
+      "Program comprehension and reverse engineering": [
+        "Program understanding and codebase exploration",
+        "Static and dynamic program analysis",
+        "Reverse engineering and architecture recovery",
+        "Documentation recovery and knowledge preservation"
+      ],
+      "Change management and impact analysis": [
+        "Change request intake, classification, and prioritization",
+        "Dependency analysis and change impact assessment",
+        "Risk analysis, approval, and implementation planning",
+        "Traceability, change history, and stakeholder communication"
+      ],
+      "Refactoring, restructuring, and reengineering": [
+        "Refactoring principles and behavior preservation",
+        "Code and architectural restructuring",
+        "Legacy system reengineering and redesign",
+        "Automated refactoring tools and regression safeguards"
+      ],
+      "Maintenance testing and quality assurance": [
+        "Regression test strategy and test selection",
+        "Maintenance verification and change-focused testing",
+        "Compatibility, integration, and system regression",
+        "Quality assurance for patches, upgrades, and hotfixes"
+      ],
+      "Configuration, version, and release management": [
+        "Configuration identification and baseline management",
+        "Branching, merging, and maintenance release workflows",
+        "Patch management and release packaging",
+        "Version compatibility and deployment coordination"
+      ],
+      "Legacy systems, modernization, and migration": [
+        "Legacy system assessment and modernization planning",
+        "Platform, language, and database migration",
+        "Incremental replacement and strangler migration patterns",
+        "Data migration, interoperability, and transition validation"
+      ],
+      "Maintainability, technical debt, and software evolution": [
+        "Maintainability attributes and measurement",
+        "Technical debt identification and management",
+        "Software aging, architectural drift, and evolution",
+        "Long-term sustainability and lifecycle improvement"
+      ]
     }
   }
 }
