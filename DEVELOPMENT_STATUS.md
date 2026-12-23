@@ -142,3 +142,14 @@ Always fetch current versions before making edits; these SHAs are historical aud
 - Post-write static validation: re-fetched saved JSON; parsed successfully; all five IDs present; each has 8 unique groups; mapping count remains 4,613.
 - No application code changed; no browser/runtime test was needed for this data-only batch.
 - Next: continue remaining Computer Engineering Subject refinement in another bounded source-backed batch.
+
+
+## Completed batch — 2026-12-23, Computer Engineering refinement 07
+- Audit report: [Computer Engineering Core Topic Refinement — Batch 007](catalog-audits/2026-12-23-computer-engineering-refinement-batch-07.md).
+- Catalog update commit: `56b0fa98ba05ec5eb799fed8439aba2171a08d74`.
+- Refined five Subjects: High-Performance Computing Systems, Edge Computing Hardware, Hardware-Software Co-Design, Computer Storage Systems, and Computer Reliability Engineering.
+- Added 40 distinct Core Topic group labels (8 per Subject), reusing the existing CE2016 curriculum source.
+- Preserved Subject IDs and all 4,613 mapping keys. No Topic-inventory mappings were overwritten.
+- Post-write static validation: saved JSON re-fetched and parsed; all five IDs present; each has 8 unique groups; mapping count remains 4,613.
+- No application code changed; no browser/runtime test was needed for this data-only batch.
+- Next: continue remaining Computer Engineering Subjects in a bounded batch, then move across the remaining disciplines.
