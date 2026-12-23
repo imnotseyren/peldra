@@ -5496,6 +5496,120 @@
         "Salinity, flooding, and oxidative stress responses",
         "Plant defense, acclimation, and stress signaling"
       ]
+    },
+    "subject-core-physiology-cell-physiology": {
+      "Cell membranes and transport": [
+        "Membrane structure, fluidity, and membrane proteins",
+        "Passive transport, diffusion, and osmosis",
+        "Active transport, pumps, and electrochemical gradients",
+        "Vesicular transport, endocytosis, and exocytosis"
+      ],
+      "Cell signaling and communication": [
+        "Receptor classes and ligand binding",
+        "Second messengers and intracellular signaling pathways",
+        "Cell-cell communication and junctions",
+        "Signal integration, amplification, and feedback"
+      ],
+      "Cellular energetics": [
+        "ATP production and cellular energy coupling",
+        "Mitochondrial respiration and oxidative phosphorylation",
+        "Glycolysis, fermentation, and metabolic pathways",
+        "Cellular energy sensing and metabolic regulation"
+      ],
+      "Intracellular organization": [
+        "Organelle function and intracellular compartmentalization",
+        "Cytoskeleton, motor proteins, and intracellular transport",
+        "Protein trafficking, secretion, and degradation",
+        "Intracellular pH, ions, and compartment homeostasis"
+      ],
+      "Cell cycle and homeostasis": [
+        "Cell-cycle phases and regulatory checkpoints",
+        "Cell growth, division, and differentiation",
+        "Cellular homeostatic control mechanisms",
+        "Apoptosis, senescence, and regulated cell fate"
+      ],
+      "Cellular adaptation and stress": [
+        "Cellular responses to oxidative and metabolic stress",
+        "Heat shock, unfolded protein, and stress responses",
+        "Autophagy and cellular quality control",
+        "Adaptation, injury, and cellular recovery"
+      ]
+    },
+    "subject-core-physiology-systems-physiology": {
+      "Integrated organ-system function": [
+        "Coordination among major organ systems",
+        "Organ-system interactions in resting conditions",
+        "Integrated responses to changing physiological demand",
+        "Physiological reserve and system-level compensation"
+      ],
+      "Neural and hormonal coordination": [
+        "Neural control of organ-system activity",
+        "Endocrine signaling and hormonal feedback",
+        "Neuroendocrine integration and stress responses",
+        "Autonomic regulation and physiological coordination"
+      ],
+      "Cardiorespiratory integration": [
+        "Cardiac output and ventilation during changing demand",
+        "Gas transport and tissue oxygen delivery",
+        "Exercise and activity-related cardiorespiratory responses",
+        "Integrated regulation of blood pressure and gas exchange"
+      ],
+      "Metabolic and temperature regulation": [
+        "Energy balance and metabolic homeostasis",
+        "Glucose, lipid, and protein metabolism integration",
+        "Thermoregulatory control and heat exchange",
+        "Metabolic and thermal responses to stress"
+      ],
+      "Fluid balance and homeostasis": [
+        "Body fluid compartments and osmotic regulation",
+        "Renal, cardiovascular, and endocrine fluid control",
+        "Electrolyte and acid-base integration",
+        "Homeostatic responses to dehydration and fluid loading"
+      ],
+      "Systems modeling and measurement": [
+        "Physiological control-system models",
+        "Integrated physiological measurement and monitoring",
+        "Experimental approaches to whole-system function",
+        "Data integration and interpretation in systems physiology"
+      ]
+    },
+    "subject-core-physiology-cardiovascular-physiology": {
+      "Cardiac structure and electrophysiology": [
+        "Cardiac chambers, valves, and myocardial organization",
+        "Cardiac action potentials and conduction pathways",
+        "Pacemaker activity and electrocardiographic principles",
+        "Excitation-contraction coupling in cardiac muscle"
+      ],
+      "Cardiac cycle and output": [
+        "Phases of the cardiac cycle and pressure-volume relationships",
+        "Stroke volume, heart rate, and cardiac output",
+        "Preload, afterload, and myocardial contractility",
+        "Regulation of cardiac performance"
+      ],
+      "Vascular function and blood pressure": [
+        "Arterial, venous, and microvascular structure",
+        "Vascular resistance, compliance, and blood flow",
+        "Determinants and regulation of arterial blood pressure",
+        "Local, neural, and hormonal control of vascular tone"
+      ],
+      "Microcirculation and exchange": [
+        "Capillary exchange and Starling forces",
+        "Lymphatic circulation and interstitial fluid balance",
+        "Tissue perfusion and local blood-flow regulation",
+        "Microvascular control and exchange abnormalities"
+      ],
+      "Cardiovascular regulation": [
+        "Baroreceptor and chemoreceptor reflexes",
+        "Autonomic regulation of heart and vessels",
+        "Renin-angiotensin-aldosterone and hormonal regulation",
+        "Integrated cardiovascular responses to posture and exercise"
+      ],
+      "Cardiovascular adaptation and disease": [
+        "Cardiovascular adaptation to exercise and training",
+        "Responses to blood loss and circulatory stress",
+        "Aging and cardiovascular functional change",
+        "Physiological mechanisms underlying cardiovascular disorders"
+      ]
     }
   }
 }
