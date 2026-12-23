@@ -240,3 +240,14 @@ Always fetch current versions before making edits; these SHAs are historical aud
 - Topic inventory now contains 68 Subject keys and 1,836 Topic records.
 - Post-write static validation: saved JSON parses; all 3 Subjects have exactly 8 group labels matching Core Topics; all 96 Topic entries are valid strings with no within-group duplicates. No runtime/browser test; application code unchanged.
 - Source basis: ACM/IEEE-CS CE2016 and NIST SP 800-193. This is an initial Topic expansion, not an exhaustive coverage claim.
+
+
+## Completed batch — 2026-12-23, Software Engineering refinement 14
+- Audit report: [Software Engineering Core Topic Refinement — Batch 014](catalog-audits/2026-12-23-software-engineering-refinement-batch-14.md).
+- Catalog update commit: `69e0703049665b47a4be3d6c50fea24cee286d63`.
+- Refined the final four Software Engineering Subjects: Microservices Engineering, Software Observability, Software Architecture Patterns, and Software Supply Chain Security.
+- Added 32 distinct Core Topic group labels (8 per Subject), reusing the established SWEBOK V4.0a source record.
+- Preserved Subject IDs and all 4,613 mapping keys. No Topic-inventory mappings were overwritten.
+- Post-write static validation: saved catalog and Topic inventory re-fetched and parsed; all four IDs present; each has 8 unique groups; mapping count remains 4,613.
+- No application code changed; no browser/runtime test was needed for this data-only batch.
+- The 29 Software Engineering Subjects have now received specialist mappings across the earlier corrections/refinements and Batches 010–014. Next: continue the wider System 001 Core Topic quality review across other disciplines.
