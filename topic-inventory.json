@@ -3232,6 +3232,156 @@
         "Lifecycle reliability planning and obsolescence management",
         "Reliability governance, field data, and continuous improvement"
       ]
+    },
+    "subject-core-computer-engineering-reconfigurable-computing": {
+      "Reconfigurable computing foundations and architectural models": [
+        "Reconfigurable computing concepts and system architectures",
+        "Static and dynamic reconfiguration models",
+        "Reconfigurable acceleration and application mapping",
+        "Design trade-offs among flexibility, performance, and energy"
+      ],
+      "Programmable logic fabrics, FPGA and adaptive platforms": [
+        "FPGA logic blocks, routing, and programmable resources",
+        "Adaptive system-on-chip and programmable platforms",
+        "Configuration memory and device architecture",
+        "Platform selection and resource-capacity analysis"
+      ],
+      "Reconfigurable logic design, configuration, and resource mapping": [
+        "RTL design for programmable logic fabrics",
+        "Logic mapping, placement, and resource utilization",
+        "Configuration bitstreams and device programming",
+        "Resource sharing and design partitioning"
+      ],
+      "High-level synthesis, hardware description, and design flows": [
+        "High-level synthesis models and constraints",
+        "HDL-based design and synthesis workflows",
+        "High-level design optimization and scheduling",
+        "Design automation and implementation toolchains"
+      ],
+      "Runtime reconfiguration, partial reconfiguration, and adaptation": [
+        "Runtime reconfiguration architecture and control",
+        "Partial reconfiguration regions and interfaces",
+        "Dynamic adaptation to workload and operating context",
+        "Safe reconfiguration, state transfer, and recovery"
+      ],
+      "Processor, memory, and interconnect architectures for reconfigurable systems": [
+        "Processor-coupled and standalone reconfigurable architectures",
+        "Memory systems and data movement for accelerators",
+        "Interconnects between processors and programmable logic",
+        "Host-device communication and shared-resource coordination"
+      ],
+      "Design optimization, verification, testing, and performance evaluation": [
+        "Timing, area, and power optimization",
+        "Functional verification and equivalence checking",
+        "FPGA testing, fault diagnosis, and debugging",
+        "Performance benchmarking and design evaluation"
+      ],
+      "Reconfigurable system integration, security, reliability, and applications": [
+        "Embedded and system-level integration of reconfigurable devices",
+        "Bitstream security and configuration integrity",
+        "Reliability, fault tolerance, and platform recovery",
+        "Application domains and deployment considerations"
+      ]
+    },
+    "subject-core-computer-engineering-quantum-computer-engineering": {
+      "Quantum computer engineering foundations and system requirements": [
+        "Quantum computing system architectures and engineering constraints",
+        "Quantum processor requirements and performance measures",
+        "Classical-quantum system partitioning and control hierarchy",
+        "Quantum hardware development lifecycle and system integration"
+      ],
+      "Quantum processor architectures and physical qubit platforms": [
+        "Superconducting qubit processor architectures",
+        "Trapped-ion and neutral-atom processor platforms",
+        "Photonic and spin-based quantum processor approaches",
+        "Qubit connectivity, layout, and processor scaling"
+      ],
+      "Qubit devices, materials, fabrication, and characterization": [
+        "Qubit device structures and material systems",
+        "Nanofabrication and quantum device process integration",
+        "Qubit characterization and device parameter extraction",
+        "Materials defects, variability, and device yield"
+      ],
+      "Quantum control, microwave and optical interfaces, and readout": [
+        "Microwave control and signal-generation systems",
+        "Optical control and photonic interface systems",
+        "Qubit measurement, readout chains, and signal acquisition",
+        "Calibration, pulse control, and feedback systems"
+      ],
+      "Cryogenic systems, vacuum, packaging, and thermal engineering": [
+        "Cryogenic refrigeration and temperature-stage design",
+        "Vacuum systems and environmental isolation",
+        "Quantum packaging, interconnects, and chip mounting",
+        "Thermal management and heat-load engineering"
+      ],
+      "Classical control electronics, FPGA systems, and processor integration": [
+        "Low-noise control electronics and signal conditioning",
+        "FPGA-based timing, sequencing, and control",
+        "Classical processors and orchestration software interfaces",
+        "Real-time feedback and hybrid control architecture"
+      ],
+      "Quantum processor calibration, noise, error correction, and testing": [
+        "Calibration procedures and control-system characterization",
+        "Noise sources, coherence, and device error mechanisms",
+        "Quantum error correction hardware requirements",
+        "Processor benchmarking, validation, and system testing"
+      ],
+      "Scalability, interconnects, reliability, and quantum system integration": [
+        "Qubit connectivity and modular processor interconnects",
+        "Scaling control, readout, and cryogenic infrastructure",
+        "Reliability, maintainability, and system availability",
+        "Integration of quantum processors with classical computing systems"
+      ]
+    },
+    "subject-core-computer-engineering-computer-interconnects": {
+      "Computer interconnect foundations, topologies, and design metrics": [
+        "Interconnect architecture and communication requirements",
+        "Bus, crossbar, ring, mesh, and tree topologies",
+        "Bandwidth, latency, throughput, and scalability metrics",
+        "Interconnect cost, power, and design trade-offs"
+      ],
+      "On-chip buses, crossbars, and network-on-chip architectures": [
+        "Shared bus and hierarchical bus architectures",
+        "Crossbar switching and arbitration",
+        "Network-on-chip topologies and routing",
+        "Quality of service and traffic isolation on chip"
+      ],
+      "Board-level, peripheral, and system expansion interconnects": [
+        "Board-level buses and backplane architectures",
+        "Peripheral expansion and device interconnect standards",
+        "Point-to-point board and system links",
+        "Hot-plug, enumeration, and device discovery"
+      ],
+      "High-speed serial links, signaling, and physical-layer design": [
+        "High-speed serial transceiver architecture",
+        "Encoding, equalization, and clock-data recovery",
+        "Differential signaling and channel characteristics",
+        "Signal integrity, jitter, and link training"
+      ],
+      "Coherence, cache interconnects, and memory communication": [
+        "Cache-coherent interconnect principles",
+        "Coherence protocols and directory-based communication",
+        "Memory fabric and processor-to-memory links",
+        "Ordering, consistency, and shared-memory communication"
+      ],
+      "Switching, routing, flow control, and congestion management": [
+        "Circuit and packet switching architectures",
+        "Routing algorithms and path selection",
+        "Credit-based and virtual-channel flow control",
+        "Congestion detection, avoidance, and deadlock management"
+      ],
+      "Bandwidth, latency, power, signal integrity, and reliability": [
+        "Latency and bandwidth modeling and measurement",
+        "Power consumption and energy-efficient interconnect design",
+        "Crosstalk, attenuation, and signal-integrity analysis",
+        "Link reliability, error detection, and recovery"
+      ],
+      "Interconnect verification, interoperability, standards, and evolution": [
+        "Protocol verification and compliance testing",
+        "Interoperability, compatibility, and link negotiation",
+        "Interconnect standards and specification management",
+        "Emerging chiplet, optical, and composable-system interconnects"
+      ]
     }
   }
 }
