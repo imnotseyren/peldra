@@ -251,3 +251,13 @@ Always fetch current versions before making edits; these SHAs are historical aud
 - Post-write static validation: saved catalog and Topic inventory re-fetched and parsed; all four IDs present; each has 8 unique groups; mapping count remains 4,613.
 - No application code changed; no browser/runtime test was needed for this data-only batch.
 - The 29 Software Engineering Subjects have now received specialist mappings across the earlier corrections/refinements and Batches 010–014. Next: continue the wider System 001 Core Topic quality review across other disciplines.
+
+
+## Completed batch — 2026-12-23, Computer Engineering Topic expansion 08
+- Audit report: [Computer Engineering Topic Expansion — Batch 008](catalog-audits/2026-12-23-computer-engineering-topic-expansion-batch-008.md).
+- Topic inventory commit: `e691116b803f0a340c239cf4516cdd20d6d94a59`.
+- Added Topic inventories for Internet of Things Engineering, Real-Time Computing Systems, and Computer Systems Integration.
+- Added 8 aligned Topic groups per Subject and 32 Topics per Subject (96 total).
+- Topic inventory now contains 71 Subject keys and 1,932 Topic records.
+- Post-write static validation: saved JSON parses; all 3 Subjects have exactly 8 matching Core Topic groups; all 96 entries are valid strings with no within-group duplicates. No runtime/browser test; application code unchanged.
+- Source basis: ACM/IEEE-CS CE2016, NASA RTOS 101, and IEEE 2413-2019. This is an initial Topic expansion, not an exhaustive coverage claim.
