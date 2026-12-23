@@ -109,3 +109,13 @@ Always fetch current versions before making edits; these SHAs are historical aud
 - Updated `core-topic-inventory.json` blob SHA: `3f96837aa1b77f772330c24642a2f669b1eb56db`.
 - Next: review common computing template in domain-specific batches, then scientific-template review. Avoid bulk replacement.
 
+
+## Completed batch — 2026-12-23, Computing domain-specific refinement 04
+- Audit report: [Computing Domain-Specific Refinement — Batch 04](catalog-audits/2026-12-23-computing-domain-refinement-batch-04.md).
+- Catalog update commit: `66300f1e83471b8cd694c9add7fac3c35ea315e7`.
+- Reviewed Computer Engineering (28 Subjects) and Software Engineering (29 Subjects) against ACM/IEEE-CS CE2016 and IEEE Computer Society SWEBOK V4.0a.
+- Refined 7 specialist Subject mappings: Computer Architecture, Embedded Systems, Digital Systems Design, Software Architecture, Software Design, Software Construction, and Software Testing and Quality.
+- Each updated Subject has 8 discipline-specific Core Topic groups; all Subject IDs preserved.
+- Added 2 authoritative framework source records. No matching Topic-inventory mappings existed for the 7 updated IDs, so no Topic records were overwritten.
+- Static validation: JSON parse passed; 7 target IDs confirmed; each has 8 groups; total mapping count and unique-key count unchanged at 4613; no Topic-inventory collisions; source records 13. No browser/runtime test.
+- Next: continue the remaining Computer Engineering and Software Engineering Subjects in small, source-backed batches; do not apply blanket template replacements.
