@@ -119,3 +119,15 @@ Always fetch current versions before making edits; these SHAs are historical aud
 - Added 2 authoritative framework source records. No matching Topic-inventory mappings existed for the 7 updated IDs, so no Topic records were overwritten.
 - Static validation: JSON parse passed; 7 target IDs confirmed; each has 8 groups; total mapping count and unique-key count unchanged at 4613; no Topic-inventory collisions; source records 13. No browser/runtime test.
 - Next: continue the remaining Computer Engineering and Software Engineering Subjects in small, source-backed batches; do not apply blanket template replacements.
+
+## Completed batch — 2026-12-23, Computer Engineering refinement 05
+- Audit report: [Computer Engineering Core Topic Refinement — Batch 05](catalog-audits/2026-12-23-computer-engineering-refinement-batch-05.md).
+- Catalog update commit: `68adcf5af99e3d90f60e6fc339edfc0b069e7197`.
+- Refined 5 Computer Engineering Subjects: Computer Hardware Engineering, Processor Design, Hardware Security, Internet of Things Engineering, and Real-Time Computing Systems.
+- Replaced generic mappings with 40 distinct, discipline-specific Core Topic groups (8 per Subject).
+- Preserved all five Subject IDs; total Core Topic inventory keys remain 4,613.
+- Added 6 authoritative/discipline-relevant source records; total source records now 18.
+- Static validation: latest JSON fetched and parsed; all five IDs present; each has exactly 8 unique group labels; inventory key count unchanged. No browser/runtime test (application code unchanged).
+- Audit report commit: `03a874e1e931082bf98e8770dbc256b908597243`.
+- Next: continue remaining Computer Engineering and Software Engineering Subjects in small, source-backed batches. Do not blanket-replace shared templates.
+
