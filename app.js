@@ -393,9 +393,42 @@ async function loadCatalog() {
       });
     });
 
+    // Ensure every inventory Subject ID has a real Subject node.
+    // This repairs older inventory entries whose Subject was not included
+    // in the independently maintained Subject inventory.
+    const coreTopicInventory = coreTopicData.coreTopics || {};
+    const topicInventory = topicData.topics || {};
+    const inventorySubjectIds = new Set([
+      ...Object.keys(coreTopicInventory),
+      ...Object.keys(topicInventory).filter(id => id !== "neuroscience")
+    ]);
+    const subjectNameOverrides = {
+      "subject-core-business-management-and-finance-accounting-information-systems": "Accounting Information Systems",
+      "subject-core-business-management-and-finance-financial-reporting": "Financial Reporting",
+      "subject-core-business-management-and-finance-real-estate-finance": "Real Estate Finance",
+      "subject-core-law-governance-and-public-service-public-integrity": "Public Integrity"
+    };
+
+    inventorySubjectIds.forEach(subjectId => {
+      const alreadyExists = catalogData.some(core =>
+        (core.subjects || []).some(subject => subject.id === subjectId)
+      );
+      if (alreadyExists) return;
+
+      const parentCore = catalogData.find(core =>
+        subjectId.startsWith("subject-" + core.id + "-")
+      );
+      if (!parentCore) return;
+
+      const suffix = subjectId.slice(("subject-" + parentCore.id + "-").length);
+      const subjectName = subjectNameOverrides[subjectId] ||
+        suffix.split("-").map(part => part.charAt(0).toUpperCase() + part.slice(1)).join(" ");
+      parentCore.subjects = parentCore.subjects || [];
+      parentCore.subjects.push({ id: subjectId, name: subjectName, coreTopics: [] });
+    });
+
     // Merge curated Core Topic groups by stable Subject ID. Existing groups
     // are retained; matching names are not duplicated.
-    const coreTopicInventory = coreTopicData.coreTopics || {};
     catalogData.forEach(core => {
       (core.subjects || []).forEach(subject => {
         const names = coreTopicInventory[subject.id] || [];
@@ -420,37 +453,99 @@ async function loadCatalog() {
       });
     });
 
-    // Merge curated Topics by Subject ID and Core Topic group name.
-    // Preserve existing Topics and Lessons; append only distinct missing names.
-    const topicInventory = topicData.topics || {};
-    catalogData.forEach(core => {
-      (core.subjects || []).forEach(subject => {
-        const subjectTopics = topicInventory[subject.id] || {};
-        Object.entries(subjectTopics).forEach(([groupName, topicNames]) => {
-          const group = (subject.coreTopics || []).find(item =>
-            String(item.name || "").trim().toLowerCase() === String(groupName || "").trim().toLowerCase()
-          );
-          if (!group || !Array.isArray(topicNames)) return;
-          group.topics = group.topics || [];
-          const existing = new Set(group.topics.map(topic =>
-            String(topic.name || "").trim().toLowerCase()
-          ));
-          topicNames.forEach(name => {
-            const cleanName = String(name || "").trim();
-            const key = cleanName.toLowerCase();
-            if (!cleanName || existing.has(key)) return;
-            const slug = key.replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-            const groupSlug = String(group.name || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-            group.topics.push({
-              id: "topic-" + subject.id + "-" + groupSlug + "-" + slug,
-              name: cleanName,
-              lessons: []
-            });
-            existing.add(key);
+    // Add Topics without discarding valid inventory content. If an inventory
+    // group name is absent from the Core Topic list, create that Core Topic
+    // group rather than silently dropping its Topics.
+    function mergeTopicsIntoSubject(subject, subjectTopics) {
+      if (!subject || !subjectTopics || typeof subjectTopics !== "object") return;
+
+      Object.entries(subjectTopics).forEach(([groupName, topicNames]) => {
+        if (!Array.isArray(topicNames)) return;
+        const cleanGroupName = String(groupName || "").trim();
+        if (!cleanGroupName) return;
+
+        subject.coreTopics = subject.coreTopics || [];
+        let group = subject.coreTopics.find(item =>
+          String(item.name || "").trim().toLowerCase() === cleanGroupName.toLowerCase()
+        );
+
+        if (!group) {
+          const groupSlug = cleanGroupName.toLowerCase()
+            .replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+          group = {
+            id: "core-topic-" + subject.id + "-" + groupSlug,
+            name: cleanGroupName,
+            topics: []
+          };
+          subject.coreTopics.push(group);
+        }
+
+        group.topics = group.topics || [];
+        const existing = new Set(group.topics.map(topic =>
+          String(topic.name || "").trim().toLowerCase()
+        ));
+
+        topicNames.forEach(name => {
+          const cleanName = String(name || "").trim();
+          const key = cleanName.toLowerCase();
+          if (!cleanName || existing.has(key)) return;
+          const slug = key.replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+          const groupSlug = String(group.name || "").toLowerCase()
+            .replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+          group.topics.push({
+            id: "topic-" + subject.id + "-" + groupSlug + "-" + slug,
+            name: cleanName,
+            lessons: []
           });
+          existing.add(key);
         });
       });
+    }
+
+    // Merge all Subject-keyed Topic inventories, including groups that need
+    // to be restored as Core Topics.
+    catalogData.forEach(core => {
+      (core.subjects || []).forEach(subject => {
+        mergeTopicsIntoSubject(subject, topicInventory[subject.id] || {});
+      });
     });
+
+    // Legacy Neuroscience inventory: its ten group labels belong under the
+    // Molecular Neuroscience and Cellular Neuroscience Subjects.
+    const neuroscienceCore = catalogData.find(core => core.id === "core-neuroscience");
+    const neuroscienceSubjects = neuroscienceCore?.subjects || [];
+    const molecularNeuroscience = neuroscienceSubjects.find(subject =>
+      subject.id === "subject-core-neuroscience-molecular-neuroscience"
+    );
+    const cellularNeuroscience = neuroscienceSubjects.find(subject =>
+      subject.id === "subject-core-neuroscience-cellular-neuroscience"
+    );
+    const legacyNeuroscience = topicInventory.neuroscience || {};
+    const molecularGroups = [
+      "Neuronal and glial molecular architecture",
+      "Neurotransmitters and neuromodulators",
+      "Molecular signaling pathways",
+      "Gene expression and epigenetic regulation",
+      "Synaptic proteins and plasticity",
+      "Molecular mechanisms of neurological disease"
+    ];
+    const cellularGroups = [
+      "Neuronal cell types and morphology",
+      "Glial cell biology",
+      "Membrane excitability",
+      "Synaptic transmission"
+    ];
+
+    const molecularTopics = {};
+    const cellularTopics = {};
+    molecularGroups.forEach(name => {
+      if (legacyNeuroscience[name]) molecularTopics[name] = legacyNeuroscience[name];
+    });
+    cellularGroups.forEach(name => {
+      if (legacyNeuroscience[name]) cellularTopics[name] = legacyNeuroscience[name];
+    });
+    mergeTopicsIntoSubject(molecularNeuroscience, molecularTopics);
+    mergeTopicsIntoSubject(cellularNeuroscience, cellularTopics);
 
     catalogPath = [];
     renderCatalog();
