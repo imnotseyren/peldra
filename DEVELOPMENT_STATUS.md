@@ -95,3 +95,17 @@ Always fetch current versions before making edits; these SHAs are historical aud
 - Catalog changes: none. Validation: static mapping reconstruction, full group-array signature comparison, anomaly inspection, and source cross-check. No runtime/browser test.
 - Next: propose precise replacements for the three mismatch candidates, then review shared templates in domain-specific batches. Do not bulk-replace all 214.
 
+
+
+## Completed batch — 2026-12-23, Computing classification corrections 03
+- Audit report: [Computing Classification Corrections — Batch 03](catalog-audits/2026-12-23-computing-classification-corrections-batch-03.md).
+- Report commit: `1fd47e5b2990a33ba40ec9b8cf066176a18c885f`.
+- Updated `core-topic-inventory.json` only: corrected the eight-group mappings for Software Maintenance and Evolution, Enterprise Resource Planning Systems, and Evolutionary Computation.
+- Preserved all three Subject IDs and all 4,613 unique Subject mappings.
+- Added six source records covering SWEBOK, ERP curricula/references, and evolutionary-computation curricula.
+- Confirmed no existing Topic-inventory mappings existed for the three IDs; no Topic records were overwritten.
+- Post-write validation: JSON parses; 4,613 unique Subject keys remain; all three corrected IDs have exactly eight expected groups; source count is now 11.
+- Catalog hierarchy and application code unchanged. Static validation only; no browser/runtime test.
+- Updated `core-topic-inventory.json` blob SHA: `3f96837aa1b77f772330c24642a2f669b1eb56db`.
+- Next: review common computing template in domain-specific batches, then scientific-template review. Avoid bulk replacement.
+
