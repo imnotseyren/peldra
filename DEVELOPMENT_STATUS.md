@@ -616,3 +616,19 @@ Always fetch current versions before making edits; these SHAs are historical aud
 - Topic inventory commit: `6cb389d71dceeab4c2cee307d541ff6ac0b4406f`.
 - Lesson inventory commit: `c118cb0fcb5b2ce2d25ac6ab07c055ce42c89301`.
 - Audit report: `catalog-audits/2026-12-23-expansion-500-topics-500-lessons.md`.
+
+
+## Completed batch — 2026-12-23, 250 Topic + 250 Lesson expansion
+
+- Added 250 Topics across five existing Anatomy Subjects: Gross Anatomy, Regional Anatomy, Systemic Anatomy, Microscopic Anatomy, and Histology.
+- Topics were distributed across 10 existing Core Topic groups (25 each); no hierarchy levels were skipped and no new Subject/Core Topic IDs were introduced.
+- Added 250 corresponding Lessons, one per new Topic. Combined Lesson records across the main and supplemental inventories: 1,500.
+- Topic inventory now contains 5,912 Topic entries across 162 Subject keys.
+- To preserve the existing large main Lesson inventory, the new records are stored in `lesson-inventory-batch-2026-12-23-250.json`. Updated `app.js` to fetch and merge the supplemental nested inventory into the existing Lesson records.
+- Static audit: all 250 Lesson records resolve to an existing Topic; 0 duplicate IDs within the batch; 0 collisions with existing Lesson IDs; 0 malformed required records; both JSON inventories parse successfully.
+- Browser/runtime verification was not performed. Lesson content is foundational draft material pending specialist review and source validation.
+- Topic inventory commit: `ae3876ec6e5fa46801246731fa9aa6535cbca5ea`.
+- Supplemental Lesson inventory commit: `fe503678e4b3dc9dbdb49384207dcde74ad1586c`.
+- Loader integration commit: `c1c198fb9ca797c474a58af116ee946afdf61a72`.
+- Audit report: `catalog-audits/2026-12-23-expansion-250-topics-250-lessons.md`.
+- **Batch target reached: 250 / 250 Topics and 250 / 250 Lessons.**
