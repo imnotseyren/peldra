@@ -2632,6 +2632,156 @@
         "Incident response, recovery, and platform reconstitution",
         "Security standards, governance, and assurance lifecycle"
       ]
+    },
+    "subject-core-computer-engineering-internet-of-things-engineering": {
+      "IoT system architectures, reference models, and design principles": [
+        "IoT system layers, components, and reference architectures",
+        "Device-to-cloud and distributed IoT deployment models",
+        "Requirements, use cases, and system design constraints",
+        "Interoperability, scalability, and lifecycle design principles"
+      ],
+      "Sensing, actuation, and embedded device engineering": [
+        "Sensor types, characteristics, and device selection",
+        "Actuator technologies and control interfaces",
+        "Embedded IoT hardware, microcontrollers, and device platforms",
+        "Signal conditioning, sampling, and edge data acquisition"
+      ],
+      "Connectivity, networking, and communication protocols": [
+        "Short-range wireless communication for IoT",
+        "LPWAN and cellular IoT connectivity",
+        "IP networking, addressing, and transport for IoT",
+        "Application messaging protocols and communication patterns"
+      ],
+      "Edge, fog, cloud, and distributed IoT data processing": [
+        "Edge processing and local decision-making",
+        "Fog architectures and distributed processing",
+        "Cloud ingestion, storage, and IoT platform services",
+        "Stream processing, event handling, and data pipelines"
+      ],
+      "Interoperability, information models, and systems integration": [
+        "IoT data models, schemas, and semantic interoperability",
+        "Device discovery, registration, and management interfaces",
+        "API integration and cross-platform communication",
+        "Digital twins and system representation"
+      ],
+      "Device identity, cybersecurity, and privacy engineering": [
+        "Device identity, credentials, and lifecycle provisioning",
+        "Authentication, authorization, and secure communication",
+        "IoT firmware security and vulnerability management",
+        "Privacy, data minimization, and secure device configuration"
+      ],
+      "Reliability, energy management, and lifecycle operations": [
+        "Energy harvesting, battery management, and low-power operation",
+        "Device reliability, resilience, and fault recovery",
+        "Remote monitoring, diagnostics, and fleet management",
+        "Provisioning, maintenance, updates, and end-of-life handling"
+      ],
+      "IoT applications, human and environmental context, and sustainability": [
+        "Industrial, infrastructure, and smart-environment applications",
+        "Connected health, buildings, transport, and agriculture use cases",
+        "Human factors, accessibility, and responsible deployment",
+        "Environmental impact, resource efficiency, and sustainable IoT"
+      ]
+    },
+    "subject-core-computer-engineering-real-time-computing-systems": {
+      "Temporal requirements, deadlines, and real-time task models": [
+        "Hard, firm, and soft real-time system requirements",
+        "Periodic, sporadic, and aperiodic task models",
+        "Deadlines, release times, execution times, and timing constraints",
+        "Temporal correctness and end-to-end response requirements"
+      ],
+      "Task scheduling, resource allocation, and schedulability analysis": [
+        "Fixed-priority and rate-monotonic scheduling",
+        "Earliest-deadline-first and dynamic-priority scheduling",
+        "Preemption, blocking, and resource-sharing effects",
+        "Schedulability tests, utilization, and response-time analysis"
+      ],
+      "Real-time operating systems, services, and resource management": [
+        "Real-time kernel architecture and task management",
+        "Scheduling services, timers, and clock management",
+        "Memory, device, and resource management in RTOSs",
+        "RTOS configuration, portability, and system integration"
+      ],
+      "Concurrency, synchronization, and shared-resource control": [
+        "Concurrent task design and execution models",
+        "Mutexes, semaphores, events, and message queues",
+        "Priority inversion and priority inheritance protocols",
+        "Deadlock, race conditions, and bounded resource access"
+      ],
+      "Interrupt handling, I/O, communication, and network timing": [
+        "Interrupt architecture, latency, and response behavior",
+        "Real-time I/O and deterministic device interaction",
+        "Real-time communication protocols and network scheduling",
+        "End-to-end latency, jitter, and time synchronization"
+      ],
+      "Real-time architectures, embedded platforms, and hardware-software co-design": [
+        "Real-time system architectures and platform partitioning",
+        "Embedded processors, timers, and hardware support",
+        "Hardware-software partitioning for timing guarantees",
+        "Distributed and networked real-time system architectures"
+      ],
+      "Timing analysis, performance measurement, testing, and verification": [
+        "Worst-case execution-time analysis and measurement",
+        "Timing instrumentation, tracing, and profiling",
+        "Real-time simulation, testing, and verification",
+        "Timing analysis under contention and operating conditions"
+      ],
+      "Fault tolerance, safety, reliability, and assurance": [
+        "Fault models, detection, and recovery strategies",
+        "Redundancy, graceful degradation, and fail-safe behavior",
+        "Safety engineering and hazard analysis for real-time systems",
+        "Reliability assurance, certification, and lifecycle evidence"
+      ]
+    },
+    "subject-core-computer-engineering-computer-systems-integration": {
+      "System integration foundations, requirements, and lifecycle models": [
+        "System-of-systems concepts and integration terminology",
+        "Stakeholder needs, operational concepts, and requirements",
+        "Integration strategies, increments, and lifecycle models",
+        "Interface requirements and integration planning"
+      ],
+      "System architectures, interfaces, and component interoperability": [
+        "System architecture views and component boundaries",
+        "Interface control documents and interface contracts",
+        "Hardware, software, and data interface compatibility",
+        "Standards-based interoperability and conformance"
+      ],
+      "Hardware-software integration and platform compatibility": [
+        "Processor, firmware, operating system, and application integration",
+        "Drivers, middleware, and hardware abstraction layers",
+        "Platform dependencies, configuration, and compatibility",
+        "Cross-layer debugging and integration issue resolution"
+      ],
+      "Data, services, and communication integration": [
+        "Data exchange formats, schemas, and transformation",
+        "Service interfaces, APIs, and service orchestration",
+        "Messaging, event-driven integration, and communication patterns",
+        "Data consistency, synchronization, and integration quality"
+      ],
+      "Integration engineering, configuration, and deployment": [
+        "Integration sequencing, environments, and build management",
+        "Configuration management and dependency control",
+        "Continuous integration and automated deployment pipelines",
+        "Release packaging, installation, and deployment coordination"
+      ],
+      "System verification, validation, and acceptance testing": [
+        "Integration test planning and interface testing",
+        "System verification against technical requirements",
+        "Operational validation and user acceptance",
+        "Regression, interoperability, and end-to-end testing"
+      ],
+      "Reliability, safety, security, and resilience across integrated systems": [
+        "System-level hazard analysis and safety requirements",
+        "Security boundaries, trust relationships, and threat analysis",
+        "Reliability allocation, failure propagation, and resilience",
+        "Recovery, continuity, and degraded-mode operation"
+      ],
+      "System operation, maintenance, evolution, and lifecycle management": [
+        "System commissioning, monitoring, and operational readiness",
+        "Maintenance planning, diagnostics, and service management",
+        "System upgrades, migration, and configuration evolution",
+        "Lifecycle support, obsolescence, and retirement planning"
+      ]
     }
   }
 }
