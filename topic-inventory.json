@@ -3732,6 +3732,156 @@
         "Reliability screening and environmental qualification",
         "Production readiness, handoff, and lifecycle support"
       ]
+    },
+    "subject-core-software-engineering-software-requirements-engineering": {
+      "Requirements engineering foundations, scope, and stakeholder context": [
+        "Requirements engineering concepts, terminology, and lifecycle",
+        "Business, system, and software requirement boundaries",
+        "Stakeholder roles, concerns, and responsibilities",
+        "Requirements context, assumptions, and constraints"
+      ],
+      "Requirements elicitation, discovery, and stakeholder engagement": [
+        "Elicitation planning and preparation",
+        "Interviews, workshops, observation, and surveys",
+        "Document analysis, interface analysis, and domain discovery",
+        "Stakeholder collaboration and ongoing engagement"
+      ],
+      "Requirements analysis, modeling, and prioritization": [
+        "Requirements classification and decomposition",
+        "Use cases, scenarios, and user stories",
+        "Domain, process, and information modeling",
+        "Prioritization, dependency analysis, and trade-off resolution"
+      ],
+      "Functional, quality, interface, and constraint specification": [
+        "Functional requirements and system behavior",
+        "Quality attributes and non-functional requirements",
+        "External interface and interoperability requirements",
+        "Business rules, constraints, and regulatory requirements"
+      ],
+      "Requirements validation, negotiation, and acceptance criteria": [
+        "Requirements reviews, inspections, and walkthroughs",
+        "Consistency, completeness, feasibility, and testability checks",
+        "Conflict resolution and requirements negotiation",
+        "Acceptance criteria and validation planning"
+      ],
+      "Requirements traceability, change, and configuration control": [
+        "Requirements identifiers and traceability relationships",
+        "Requirements baselines and configuration management",
+        "Change requests, impact analysis, and approval",
+        "Bidirectional traceability and change history"
+      ],
+      "Requirements risk, feasibility, and lifecycle management": [
+        "Technical, operational, economic, and schedule feasibility",
+        "Requirements uncertainty, volatility, and risk analysis",
+        "Requirements management across iterative lifecycles",
+        "Requirements monitoring, maintenance, and retirement"
+      ],
+      "Requirements tools, documentation, and process improvement": [
+        "Requirements specifications and documentation structures",
+        "Requirements repositories and management tools",
+        "Modeling, collaboration, and traceability tool support",
+        "Requirements process measurement and improvement"
+      ]
+    },
+    "subject-core-software-engineering-software-architecture": {
+      "Software architecture foundations, scope, and principles": [
+        "Architecture concepts, definitions, and system boundaries",
+        "Architectural drivers, concerns, and stakeholder needs",
+        "Principles of modularity, separation of concerns, and abstraction",
+        "Architecture roles, governance, and lifecycle context"
+      ],
+      "Architectural views, viewpoints, and documentation": [
+        "Stakeholder concerns and architectural viewpoints",
+        "Structural, behavioral, deployment, and data views",
+        "Architecture description languages and modeling notations",
+        "Architecture documentation, rationale, and decision records"
+      ],
+      "Architectural styles, patterns, and reference architectures": [
+        "Layered, client-server, and modular architectural styles",
+        "Event-driven, message-oriented, and reactive architectures",
+        "Service-oriented and microservices architectures",
+        "Reference architectures and domain-specific patterns"
+      ],
+      "Architectural design decisions and trade-off analysis": [
+        "Architectural decisions, alternatives, and rationale",
+        "Design constraints, dependencies, and consequences",
+        "Architecture trade-off analysis methods",
+        "Decision documentation and architecture knowledge management"
+      ],
+      "Quality attributes and architecture tactics": [
+        "Performance, scalability, and resource efficiency",
+        "Availability, reliability, and fault tolerance",
+        "Security, privacy, and safety architecture",
+        "Modifiability, testability, usability, and deployability"
+      ],
+      "Architecture evaluation, analysis, and validation": [
+        "Scenario-based architecture evaluation",
+        "Architecture reviews and structured assessment methods",
+        "Prototyping, simulation, and analytical evaluation",
+        "Architecture conformance, validation, and risk identification"
+      ],
+      "Architecture evolution, refactoring, and technical risk": [
+        "Architecture erosion, drift, and technical debt",
+        "Architectural refactoring and restructuring",
+        "Migration, modernization, and incremental evolution",
+        "Architectural risk management and lifecycle governance"
+      ],
+      "Distributed, cloud-native, and service-oriented architectures": [
+        "Distributed system boundaries and communication models",
+        "Service decomposition, orchestration, and choreography",
+        "Cloud-native deployment and platform architectures",
+        "Resilience, observability, and distributed data concerns"
+      ]
+    },
+    "subject-core-software-engineering-software-design": {
+      "Software design foundations, principles, and processes": [
+        "Software design objectives, activities, and deliverables",
+        "Abstraction, decomposition, and separation of concerns",
+        "Design principles, heuristics, and trade-off reasoning",
+        "Design workflows, reviews, and iterative refinement"
+      ],
+      "Modularity, abstraction, cohesion, and coupling": [
+        "Module boundaries and information hiding",
+        "Cohesion, coupling, and dependency management",
+        "Layering, encapsulation, and responsibility allocation",
+        "Modularization trade-offs and design quality"
+      ],
+      "Structural and behavioral software modeling": [
+        "Class, component, package, and deployment models",
+        "Sequence, activity, and interaction models",
+        "State machines and behavioral specifications",
+        "UML and complementary modeling notations"
+      ],
+      "Object-oriented and component-based design": [
+        "Object responsibilities and collaboration",
+        "Inheritance, composition, and polymorphism in design",
+        "Component interfaces, contracts, and composition",
+        "Reusable components and framework-based design"
+      ],
+      "Interface, API, and interaction design": [
+        "Interface contracts and operation design",
+        "API resource, method, and data modeling",
+        "User interaction flows and interface consistency",
+        "Error handling, compatibility, and interface evolution"
+      ],
+      "Data design and persistence models": [
+        "Conceptual, logical, and physical data models",
+        "Relational, document, and key-value data structures",
+        "Persistence, transactions, and data access patterns",
+        "Data integrity, migration, and schema evolution"
+      ],
+      "Design patterns, frameworks, and reusable solutions": [
+        "Creational, structural, and behavioral design patterns",
+        "Architectural and concurrency design patterns",
+        "Framework extension and inversion of control",
+        "Pattern selection, adaptation, and misuse considerations"
+      ],
+      "Design quality, evaluation, and design documentation": [
+        "Design correctness, consistency, and completeness",
+        "Maintainability, extensibility, and testability evaluation",
+        "Design reviews, metrics, and technical risk assessment",
+        "Design specifications, rationale, and traceability"
+      ]
     }
   }
 }
