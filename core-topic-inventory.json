@@ -23030,14 +23030,14 @@
       "Applied methods and emerging research"
     ],
     "subject-core-software-engineering-software-requirements-engineering": [
-      "Foundations, models, and computational principles",
-      "Architecture, components, and system design",
-      "Algorithms, methods, and implementation",
-      "Data, representation, and information management",
-      "Development workflows, tools, and engineering practice",
-      "Testing, evaluation, reliability, and quality",
-      "Security, privacy, ethics, and governance",
-      "Applications, integration, and emerging technologies"
+      "Requirements engineering foundations, scope, and stakeholder context",
+      "Requirements elicitation, discovery, and stakeholder engagement",
+      "Requirements analysis, modeling, and prioritization",
+      "Functional, quality, interface, and constraint specification",
+      "Requirements validation, negotiation, and acceptance criteria",
+      "Requirements traceability, change, and configuration control",
+      "Requirements risk, feasibility, and lifecycle management",
+      "Requirements tools, documentation, and process improvement"
     ],
     "subject-core-software-engineering-software-architecture": [
       "Software architecture foundations, scope, and principles",
@@ -23090,44 +23090,44 @@
       "Maintainability, technical debt, and software evolution"
     ],
     "subject-core-software-engineering-devops-and-software-delivery": [
-      "Foundations, models, and computational principles",
-      "Architecture, components, and system design",
-      "Algorithms, methods, and implementation",
-      "Data, representation, and information management",
-      "Development workflows, tools, and engineering practice",
-      "Testing, evaluation, reliability, and quality",
-      "Security, privacy, ethics, and governance",
-      "Applications, integration, and emerging technologies"
+      "DevOps principles, culture, and delivery-system foundations",
+      "Version control, collaboration, and trunk-based development",
+      "Continuous integration, build automation, and artifact management",
+      "Continuous delivery, deployment strategies, and release engineering",
+      "Infrastructure as code, configuration, and environment management",
+      "Containers, orchestration, and platform engineering",
+      "Observability, operational feedback, and site reliability practices",
+      "Delivery security, governance, resilience, and continuous improvement"
     ],
     "subject-core-software-engineering-secure-software-engineering": [
-      "Foundations, models, and computational principles",
-      "Architecture, components, and system design",
-      "Algorithms, methods, and implementation",
-      "Data, representation, and information management",
-      "Development workflows, tools, and engineering practice",
-      "Testing, evaluation, reliability, and quality",
-      "Security, privacy, ethics, and governance",
-      "Applications, integration, and emerging technologies"
+      "Secure software engineering foundations and security requirements",
+      "Threat modeling, risk analysis, and security architecture",
+      "Secure design principles, trust boundaries, and attack-surface reduction",
+      "Secure coding, dependency management, and implementation practices",
+      "Identity, authentication, authorization, and data protection",
+      "Security testing, analysis, verification, and assurance",
+      "Vulnerability response, patching, and secure maintenance",
+      "Software supply-chain security, governance, and lifecycle assurance"
     ],
     "subject-core-software-engineering-software-project-management": [
-      "Foundations, models, and computational principles",
-      "Architecture, components, and system design",
-      "Algorithms, methods, and implementation",
-      "Data, representation, and information management",
-      "Development workflows, tools, and engineering practice",
-      "Testing, evaluation, reliability, and quality",
-      "Security, privacy, ethics, and governance",
-      "Applications, integration, and emerging technologies"
+      "Software project foundations, objectives, and organizational context",
+      "Project scope, requirements, and delivery planning",
+      "Estimation, scheduling, budgeting, and resource management",
+      "Team organization, leadership, communication, and collaboration",
+      "Risk, uncertainty, dependencies, and issue management",
+      "Agile, iterative, predictive, and hybrid project approaches",
+      "Progress monitoring, metrics, quality, and project control",
+      "Delivery, transition, closure, evaluation, and continuous learning"
     ],
     "subject-core-software-engineering-formal-methods": [
-      "Foundations, models, and computational principles",
-      "Architecture, components, and system design",
-      "Algorithms, methods, and implementation",
-      "Data, representation, and information management",
-      "Development workflows, tools, and engineering practice",
-      "Testing, evaluation, reliability, and quality",
-      "Security, privacy, ethics, and governance",
-      "Applications, integration, and emerging technologies"
+      "Formal methods foundations, logic, and mathematical specification",
+      "State-based, algebraic, and model-based specification techniques",
+      "Formal semantics, invariants, and refinement",
+      "Theorem proving, proof assistants, and deductive verification",
+      "Model checking, temporal logic, and state-space analysis",
+      "Program verification, contracts, and correctness arguments",
+      "Formal analysis of concurrent, distributed, and reactive systems",
+      "Formal methods integration, toolchains, limitations, and assurance"
     ],
     "subject-core-software-engineering-requirements-elicitation": [
       "Foundations, models, and computational principles",
