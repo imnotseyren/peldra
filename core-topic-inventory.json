@@ -18420,14 +18420,14 @@
       "Applications, impacts, and current research"
     ],
     "subject-core-renewable-energy-solar-energy-systems": [
-      "Engineering foundations, principles, and requirements",
-      "Materials, components, and physical systems",
-      "Analysis, modelling, and design methods",
-      "Processes, fabrication, and implementation",
-      "Instrumentation, measurement, and control",
-      "Testing, reliability, safety, and standards",
-      "Optimization, sustainability, and lifecycle",
-      "Applications, integration, and emerging technologies"
+      "Solar Resource Assessment and Irradiance",
+      "Photovoltaic Cells, Modules, and Materials",
+      "Solar Thermal and Concentrating Solar Technologies",
+      "Solar System Architecture and Balance of System",
+      "Power Conversion, Controls, and Performance Monitoring",
+      "Energy Storage, Hybrid Systems, and Microgrids",
+      "Grid Integration, Power Quality, and System Operations",
+      "Reliability, Safety, Economics, and Lifecycle Sustainability"
     ],
     "subject-core-renewable-energy-wind-energy-systems": [
       "Engineering foundations, principles, and requirements",
@@ -49015,6 +49015,16 @@
       "name": "NPTEL / IIT Roorkee — Cryogenic Electronics for Quantum Computing",
       "url": "https://nptel.ac.in/courses/117107724",
       "use": "Validate cryogenic device and circuit engineering, quantum processor interfaces, cryogenic ADCs, low-noise amplifiers, and control hardware."
+    },
+    {
+      "name": "International Energy Agency — Energy Technology Classification 2025",
+      "url": "https://www.iea.org/files/5cdf3c1f-43ba-4a11-b14d-990639c51321/IEAEnergyTechnologyClassification_2025.pdf",
+      "use": "Differentiate solar PV cells, modules, complete PV systems, building-integrated PV, solar heating/cooling, resource assessment, and lifecycle analysis."
+    },
+    {
+      "name": "World Bank — Grid Integration Requirements for Variable Renewable Energy",
+      "url": "https://documents1.worldbank.org/curated/en/934921562859528380/pdf/Grid-Integration-Requirements-for-Variable-Renewable-Energy.pdf",
+      "use": "Cross-check PV system architecture, balance-of-system components, inverters, controls, optional storage, and grid integration."
     }
   ]
 }
