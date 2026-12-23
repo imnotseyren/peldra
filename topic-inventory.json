@@ -1,7 +1,7 @@
 {
   "system": "001",
   "title": "PELDRA Topic Inventory",
-  "coverage": "Incremental Topic expansion: subject-specific Topic inventories are added in validated domain batches beneath the exact Subject ID and matching Core Topic group labels. Counts are structural progress indicators; academic completeness requires continued source-backed review.",
+  "coverage": "Incremental Topic expansion: subject-specific Topic inventories are added in validated domain batches beneath the exact Subject ID and matching Core Topic group labels. Counts are structural progress indicators; academic completeness requires continued source-backed review. A 500-Topic expansion was committed on 2026-12-23 across 20 existing Subjects; entries were added only beneath existing Core Topic groups, with duplicate-name screening. This is a structural expansion and does not imply lesson content or source validation is complete.",
   "topics": {
     "mathematics": {
       "Number and Quantity": [
@@ -52,7 +52,12 @@
         "Ordered Fields and Algebraic Extensions",
         "p-adic Numbers and Valuation Theory",
         "Ordinal and Cardinal Number Systems",
-        "Numeral Systems and Bases of Representation"
+        "Numeral Systems and Bases of Representation",
+        "Natural number axioms and successor structure",
+        "Peano arithmetic and induction",
+        "Integer construction from natural numbers",
+        "Rational number equivalence classes",
+        "Real number completeness and least upper bounds"
       ],
       "Arithmetic and Elementary Operations": [
         "Addition, Subtraction, Multiplication and Division",
@@ -62,7 +67,12 @@
         "Powers, Roots and Order of Operations",
         "Divisibility Rules, Factors and Multiples",
         "Prime Factorization and Greatest Common Divisors",
-        "Approximation, Rounding and Error"
+        "Approximation, Rounding and Error",
+        "Signed-number arithmetic and magnitude",
+        "Divisibility algorithms and Euclidean division",
+        "Prime distribution and elementary estimates",
+        "Modular arithmetic in everyday computation",
+        "Numerical precision and significant figures"
       ],
       "Algebraic Expressions and Equations": [
         "Variables, Constants and Algebraic Notation",
@@ -72,7 +82,12 @@
         "Quadratic Equations and Polynomial Roots",
         "Rational, Radical and Absolute-Value Equations",
         "Systems of Equations and Constraints",
-        "Parameters, Identities and Algebraic Proof"
+        "Parameters, Identities and Algebraic Proof",
+        "Systems of polynomial equations",
+        "Symmetric polynomials and identities",
+        "Inequalities and algebraic bounds",
+        "Complex roots and the fundamental theorem of algebra",
+        "Algebraic fractions and domain restrictions"
       ],
       "Functions, Relations and Mappings": [
         "Relations, Domains, Codomains and Ranges",
@@ -82,7 +97,12 @@
         "Polynomial, Rational and Piecewise Functions",
         "Exponential, Logarithmic and Trigonometric Functions",
         "Sequences, Recursive Functions and Iteration",
-        "Transformations, Graphs and Function Behavior"
+        "Transformations, Graphs and Function Behavior",
+        "Piecewise-defined functions and continuity",
+        "Monotonicity, extrema and boundedness",
+        "Periodic functions and symmetry",
+        "Implicitly defined functions",
+        "Functional equations and solution strategies"
       ],
       "Euclidean and Non-Euclidean Geometry": [
         "Euclidean Axioms, Postulates and Constructions",
@@ -92,7 +112,12 @@
         "Transformational and Projective Geometry",
         "Spherical and Hyperbolic Geometry",
         "Affine and Differential Geometry",
-        "Geometric Proof and Logical Structure"
+        "Geometric Proof and Logical Structure",
+        "Conic sections and their geometric properties",
+        "Locus problems and geometric constraints",
+        "Incidence geometry and configurations",
+        "Geometric inequalities and optimization",
+        "Tessellations and symmetry groups"
       ],
       "Measurement and Dimensional Reasoning": [
         "Units, Standards and Measurement Systems",
@@ -476,7 +501,12 @@
         "Tumor biology in the nervous system — Evidence, data interpretation and analysis",
         "Tumor biology in the nervous system — Applications, case studies and practical contexts",
         "Tumor biology in the nervous system — Limitations, challenges and unresolved questions",
-        "Tumor biology in the nervous system — Current research and emerging directions"
+        "Tumor biology in the nervous system — Current research and emerging directions",
+        "Glioma cell states and intratumoral diversity",
+        "Clonal evolution in central nervous system tumors",
+        "Neural lineage origins of brain neoplasms",
+        "Tumor metabolism in the brain environment",
+        "Invasion patterns in diffuse gliomas"
       ],
       "Molecular classification of brain tumors": [
         "Molecular classification of brain tumors — Core concepts, terminology and scope",
@@ -488,7 +518,12 @@
         "Molecular classification of brain tumors — Evidence, data interpretation and analysis",
         "Molecular classification of brain tumors — Applications, case studies and practical contexts",
         "Molecular classification of brain tumors — Limitations, challenges and unresolved questions",
-        "Molecular classification of brain tumors — Current research and emerging directions"
+        "Molecular classification of brain tumors — Current research and emerging directions",
+        "Integrated histological and molecular diagnosis",
+        "IDH mutation status and tumor classification",
+        "1p/19q codeletion and oligodendroglial tumors",
+        "H3-altered diffuse gliomas",
+        "DNA methylation profiling in tumor classification"
       ],
       "Tumor microenvironment and immunity": [
         "Tumor microenvironment and immunity — Core concepts, terminology and scope",
@@ -500,7 +535,12 @@
         "Tumor microenvironment and immunity — Evidence, data interpretation and analysis",
         "Tumor microenvironment and immunity — Applications, case studies and practical contexts",
         "Tumor microenvironment and immunity — Limitations, challenges and unresolved questions",
-        "Tumor microenvironment and immunity — Current research and emerging directions"
+        "Tumor microenvironment and immunity — Current research and emerging directions",
+        "Blood-brain barrier changes in brain tumors",
+        "Myeloid cells in the brain tumor niche",
+        "T-cell exclusion and immune suppression",
+        "Hypoxia and vascular signaling in tumors",
+        "Tumor-associated astrocytes and microglia"
       ],
       "Neurological effects of cancer": [
         "Neurological effects of cancer — Core concepts, terminology and scope",
@@ -512,7 +552,12 @@
         "Neurological effects of cancer — Evidence, data interpretation and analysis",
         "Neurological effects of cancer — Applications, case studies and practical contexts",
         "Neurological effects of cancer — Limitations, challenges and unresolved questions",
-        "Neurological effects of cancer — Current research and emerging directions"
+        "Neurological effects of cancer — Current research and emerging directions",
+        "Paraneoplastic neurological syndromes",
+        "Cancer-associated cognitive impairment",
+        "Leptomeningeal disease and neurological function",
+        "Seizures associated with intracranial tumors",
+        "Neurological complications of systemic cancer"
       ],
       "Neuroimaging and diagnostic pathology": [
         "Neuroimaging and diagnostic pathology — Core concepts, terminology and scope",
@@ -524,7 +569,12 @@
         "Neuroimaging and diagnostic pathology — Evidence, data interpretation and analysis",
         "Neuroimaging and diagnostic pathology — Applications, case studies and practical contexts",
         "Neuroimaging and diagnostic pathology — Limitations, challenges and unresolved questions",
-        "Neuroimaging and diagnostic pathology — Current research and emerging directions"
+        "Neuroimaging and diagnostic pathology — Current research and emerging directions",
+        "Perfusion MRI in brain tumor assessment",
+        "Diffusion imaging and tumor characterization",
+        "Amino-acid PET in neuro-oncology",
+        "Neuropathology tissue sampling principles",
+        "Radiogenomics and imaging biomarkers"
       ],
       "Multidisciplinary treatment and survivorship": [
         "Multidisciplinary treatment and survivorship — Core concepts, terminology and scope",
@@ -550,7 +600,12 @@
         "Early brain patterning — Evidence, data interpretation and analysis",
         "Early brain patterning — Applications, case studies and practical contexts",
         "Early brain patterning — Limitations, challenges and unresolved questions",
-        "Early brain patterning — Current research and emerging directions"
+        "Early brain patterning — Current research and emerging directions",
+        "Neural plate formation and neurulation",
+        "Anterior-posterior neural patterning",
+        "Dorsal-ventral patterning signals",
+        "Neural crest specification and migration",
+        "Regional identity of the developing brain"
       ],
       "Neural circuit formation": [
         "Neural circuit formation — Core concepts, terminology and scope",
@@ -562,7 +617,12 @@
         "Neural circuit formation — Evidence, data interpretation and analysis",
         "Neural circuit formation — Applications, case studies and practical contexts",
         "Neural circuit formation — Limitations, challenges and unresolved questions",
-        "Neural circuit formation — Current research and emerging directions"
+        "Neural circuit formation — Current research and emerging directions",
+        "Axon guidance cues and growth cones",
+        "Dendritic arborization and maturation",
+        "Synapse formation and refinement",
+        "Activity-dependent circuit selection",
+        "Critical periods in sensory circuit development"
       ],
       "Language and cognitive development": [
         "Language and cognitive development — Core concepts, terminology and scope",
@@ -574,7 +634,12 @@
         "Language and cognitive development — Evidence, data interpretation and analysis",
         "Language and cognitive development — Applications, case studies and practical contexts",
         "Language and cognitive development — Limitations, challenges and unresolved questions",
-        "Language and cognitive development — Current research and emerging directions"
+        "Language and cognitive development — Current research and emerging directions",
+        "Development of executive functions",
+        "Early memory systems and maturation",
+        "Joint attention and social communication",
+        "Numeracy and mathematical cognition development",
+        "Development of reasoning and problem solving"
       ],
       "Adolescent brain maturation": [
         "Adolescent brain maturation — Core concepts, terminology and scope",
@@ -586,7 +651,12 @@
         "Adolescent brain maturation — Evidence, data interpretation and analysis",
         "Adolescent brain maturation — Applications, case studies and practical contexts",
         "Adolescent brain maturation — Limitations, challenges and unresolved questions",
-        "Adolescent brain maturation — Current research and emerging directions"
+        "Adolescent brain maturation — Current research and emerging directions",
+        "Prefrontal network development",
+        "Reward circuitry across adolescence",
+        "Sleep and circadian development",
+        "Social learning and peer-context effects",
+        "Adolescent neuroplasticity and learning"
       ],
       "Neurodevelopmental conditions": [
         "Neurodevelopmental conditions — Core concepts, terminology and scope",
@@ -598,7 +668,12 @@
         "Neurodevelopmental conditions — Evidence, data interpretation and analysis",
         "Neurodevelopmental conditions — Applications, case studies and practical contexts",
         "Neurodevelopmental conditions — Limitations, challenges and unresolved questions",
-        "Neurodevelopmental conditions — Current research and emerging directions"
+        "Neurodevelopmental conditions — Current research and emerging directions",
+        "Autism-related neurodevelopmental research frameworks",
+        "Attention regulation and developmental pathways",
+        "Intellectual development and adaptive functioning",
+        "Developmental language disorder neuroscience",
+        "Neurodevelopmental assessment principles"
       ],
       "Developmental assessment and support": [
         "Developmental assessment and support — Core concepts, terminology and scope",
@@ -624,7 +699,12 @@
         "Mechanisms of neuronal vulnerability — Evidence, data interpretation and analysis",
         "Mechanisms of neuronal vulnerability — Applications, case studies and practical contexts",
         "Mechanisms of neuronal vulnerability — Limitations, challenges and unresolved questions",
-        "Mechanisms of neuronal vulnerability — Current research and emerging directions"
+        "Mechanisms of neuronal vulnerability — Current research and emerging directions",
+        "Selective neuronal vulnerability",
+        "Axonal transport failure",
+        "Excitotoxicity and calcium dysregulation",
+        "Oxidative stress and redox imbalance",
+        "Proteostasis failure in vulnerable neurons"
       ],
       "Protein aggregation and clearance": [
         "Protein aggregation and clearance — Core concepts, terminology and scope",
@@ -636,7 +716,12 @@
         "Protein aggregation and clearance — Evidence, data interpretation and analysis",
         "Protein aggregation and clearance — Applications, case studies and practical contexts",
         "Protein aggregation and clearance — Limitations, challenges and unresolved questions",
-        "Protein aggregation and clearance — Current research and emerging directions"
+        "Protein aggregation and clearance — Current research and emerging directions",
+        "Amyloid precursor protein processing",
+        "Tau phosphorylation and aggregation",
+        "Alpha-synuclein biology",
+        "TDP-43 proteinopathy",
+        "Autophagy and lysosomal clearance"
       ],
       "Mitochondrial and metabolic dysfunction": [
         "Mitochondrial and metabolic dysfunction — Core concepts, terminology and scope",
@@ -648,7 +733,12 @@
         "Mitochondrial and metabolic dysfunction — Evidence, data interpretation and analysis",
         "Mitochondrial and metabolic dysfunction — Applications, case studies and practical contexts",
         "Mitochondrial and metabolic dysfunction — Limitations, challenges and unresolved questions",
-        "Mitochondrial and metabolic dysfunction — Current research and emerging directions"
+        "Mitochondrial and metabolic dysfunction — Current research and emerging directions",
+        "Mitochondrial dynamics and mitophagy",
+        "Neuronal energy metabolism",
+        "Mitochondrial DNA damage and repair",
+        "Lipid metabolism in neurodegeneration",
+        "Glucose utilization and brain energy supply"
       ],
       "Neuroinflammation in degeneration": [
         "Neuroinflammation in degeneration — Core concepts, terminology and scope",
@@ -660,7 +750,12 @@
         "Neuroinflammation in degeneration — Evidence, data interpretation and analysis",
         "Neuroinflammation in degeneration — Applications, case studies and practical contexts",
         "Neuroinflammation in degeneration — Limitations, challenges and unresolved questions",
-        "Neuroinflammation in degeneration — Current research and emerging directions"
+        "Neuroinflammation in degeneration — Current research and emerging directions",
+        "Microglial activation states in disease",
+        "Astrocyte reactivity and neurodegeneration",
+        "Complement signaling and synapse loss",
+        "Peripheral immune contributions to neurodegeneration",
+        "Inflammatory resolution and neural repair"
       ],
       "Major neurodegenerative syndromes": [
         "Major neurodegenerative syndromes — Core concepts, terminology and scope",
@@ -672,7 +767,12 @@
         "Major neurodegenerative syndromes — Evidence, data interpretation and analysis",
         "Major neurodegenerative syndromes — Applications, case studies and practical contexts",
         "Major neurodegenerative syndromes — Limitations, challenges and unresolved questions",
-        "Major neurodegenerative syndromes — Current research and emerging directions"
+        "Major neurodegenerative syndromes — Current research and emerging directions",
+        "Alzheimer disease clinical and biological spectrum",
+        "Parkinson disease mechanisms and progression",
+        "Huntington disease and CAG expansion",
+        "Amyotrophic lateral sclerosis pathology",
+        "Frontotemporal lobar degeneration"
       ],
       "Neuroprotection and disease biomarkers": [
         "Neuroprotection and disease biomarkers — Core concepts, terminology and scope",
@@ -698,7 +798,12 @@
         "Neural stem and progenitor cells — Evidence, data interpretation and analysis",
         "Neural stem and progenitor cells — Applications, case studies and practical contexts",
         "Neural stem and progenitor cells — Limitations, challenges and unresolved questions",
-        "Neural stem and progenitor cells — Current research and emerging directions"
+        "Neural stem and progenitor cells — Current research and emerging directions",
+        "Radial glia as neural progenitors",
+        "Neural stem-cell niche organization",
+        "Symmetric and asymmetric stem-cell division",
+        "Quiescence and activation of neural stem cells",
+        "Lineage commitment of neural progenitors"
       ],
       "Embryonic neurogenesis": [
         "Embryonic neurogenesis — Core concepts, terminology and scope",
@@ -710,7 +815,12 @@
         "Embryonic neurogenesis — Evidence, data interpretation and analysis",
         "Embryonic neurogenesis — Applications, case studies and practical contexts",
         "Embryonic neurogenesis — Limitations, challenges and unresolved questions",
-        "Embryonic neurogenesis — Current research and emerging directions"
+        "Embryonic neurogenesis — Current research and emerging directions",
+        "Neuroepithelial cell proliferation",
+        "Cortical progenitor zones",
+        "Excitatory neuron birth and migration",
+        "Inhibitory interneuron origins and migration",
+        "Temporal control of neuronal subtype production"
       ],
       "Adult neurogenesis": [
         "Adult neurogenesis — Core concepts, terminology and scope",
@@ -722,7 +832,12 @@
         "Adult neurogenesis — Evidence, data interpretation and analysis",
         "Adult neurogenesis — Applications, case studies and practical contexts",
         "Adult neurogenesis — Limitations, challenges and unresolved questions",
-        "Adult neurogenesis — Current research and emerging directions"
+        "Adult neurogenesis — Current research and emerging directions",
+        "Adult hippocampal neurogenesis evidence",
+        "Dentate gyrus progenitor maturation",
+        "New neuron survival and integration",
+        "Experience and activity effects on adult neurogenesis",
+        "Species differences in adult neurogenesis"
       ],
       "Niche signals and cell fate": [
         "Niche signals and cell fate — Core concepts, terminology and scope",
@@ -734,7 +849,12 @@
         "Niche signals and cell fate — Evidence, data interpretation and analysis",
         "Niche signals and cell fate — Applications, case studies and practical contexts",
         "Niche signals and cell fate — Limitations, challenges and unresolved questions",
-        "Niche signals and cell fate — Current research and emerging directions"
+        "Niche signals and cell fate — Current research and emerging directions",
+        "Notch signaling in neural stem cells",
+        "Wnt signaling and neural progenitor fate",
+        "Shh signaling in neural patterning",
+        "Growth factors in progenitor maintenance",
+        "Epigenetic control of neural cell fate"
       ],
       "Migration and neuronal integration": [
         "Migration and neuronal integration — Core concepts, terminology and scope",
@@ -746,7 +866,12 @@
         "Migration and neuronal integration — Evidence, data interpretation and analysis",
         "Migration and neuronal integration — Applications, case studies and practical contexts",
         "Migration and neuronal integration — Limitations, challenges and unresolved questions",
-        "Migration and neuronal integration — Current research and emerging directions"
+        "Migration and neuronal integration — Current research and emerging directions",
+        "Radial migration in the developing cortex",
+        "Tangential neuronal migration",
+        "Guidance of migrating neuroblasts",
+        "Synaptic integration of newborn neurons",
+        "Cellular mechanisms of migration disorders"
       ],
       "Neurogenesis research methods": [
         "Neurogenesis research methods — Core concepts, terminology and scope",
@@ -772,7 +897,12 @@
         "Synaptic strengthening and weakening — Evidence, data interpretation and analysis",
         "Synaptic strengthening and weakening — Applications, case studies and practical contexts",
         "Synaptic strengthening and weakening — Limitations, challenges and unresolved questions",
-        "Synaptic strengthening and weakening — Current research and emerging directions"
+        "Synaptic strengthening and weakening — Current research and emerging directions",
+        "Long-term potentiation mechanisms",
+        "Long-term depression mechanisms",
+        "Spike-timing-dependent plasticity",
+        "Homeostatic synaptic scaling",
+        "Metaplasticity and plasticity thresholds"
       ],
       "Structural plasticity": [
         "Structural plasticity — Core concepts, terminology and scope",
@@ -784,7 +914,12 @@
         "Structural plasticity — Evidence, data interpretation and analysis",
         "Structural plasticity — Applications, case studies and practical contexts",
         "Structural plasticity — Limitations, challenges and unresolved questions",
-        "Structural plasticity — Current research and emerging directions"
+        "Structural plasticity — Current research and emerging directions",
+        "Dendritic spine formation and elimination",
+        "Experience-dependent dendritic remodeling",
+        "Axonal sprouting and collateral formation",
+        "Synapse turnover across the lifespan",
+        "Structural plasticity after learning"
       ],
       "Experience-dependent circuit change": [
         "Experience-dependent circuit change — Core concepts, terminology and scope",
@@ -796,7 +931,12 @@
         "Experience-dependent circuit change — Evidence, data interpretation and analysis",
         "Experience-dependent circuit change — Applications, case studies and practical contexts",
         "Experience-dependent circuit change — Limitations, challenges and unresolved questions",
-        "Experience-dependent circuit change — Current research and emerging directions"
+        "Experience-dependent circuit change — Current research and emerging directions",
+        "Sensory map reorganization",
+        "Motor learning and cortical adaptation",
+        "Learning-related hippocampal plasticity",
+        "Environmental enrichment and neural change",
+        "Experience-dependent inhibitory plasticity"
       ],
       "Plasticity across development and aging": [
         "Plasticity across development and aging — Core concepts, terminology and scope",
@@ -808,7 +948,12 @@
         "Plasticity across development and aging — Evidence, data interpretation and analysis",
         "Plasticity across development and aging — Applications, case studies and practical contexts",
         "Plasticity across development and aging — Limitations, challenges and unresolved questions",
-        "Plasticity across development and aging — Current research and emerging directions"
+        "Plasticity across development and aging — Current research and emerging directions",
+        "Critical-period opening and closure",
+        "Maturation of inhibitory circuits",
+        "Plasticity in the aging brain",
+        "Lifespan changes in learning capacity",
+        "Neuromodulators and developmental plasticity"
       ],
       "Recovery after neural injury": [
         "Recovery after neural injury — Core concepts, terminology and scope",
@@ -820,7 +965,12 @@
         "Recovery after neural injury — Evidence, data interpretation and analysis",
         "Recovery after neural injury — Applications, case studies and practical contexts",
         "Recovery after neural injury — Limitations, challenges and unresolved questions",
-        "Recovery after neural injury — Current research and emerging directions"
+        "Recovery after neural injury — Current research and emerging directions",
+        "Cortical reorganization after stroke",
+        "Spinal circuit adaptation after injury",
+        "Rehabilitation-driven neural plasticity",
+        "Compensatory network recruitment",
+        "Limits of functional recovery"
       ],
       "Plasticity limits and maladaptation": [
         "Plasticity limits and maladaptation — Core concepts, terminology and scope",
@@ -846,7 +996,12 @@
         "Neural data standards and repositories — Evidence, data interpretation and analysis",
         "Neural data standards and repositories — Applications, case studies and practical contexts",
         "Neural data standards and repositories — Limitations, challenges and unresolved questions",
-        "Neural data standards and repositories — Current research and emerging directions"
+        "Neural data standards and repositories — Current research and emerging directions",
+        "BIDS organization for neuroimaging data",
+        "Neurodata Without Borders data models",
+        "Brain imaging data provenance",
+        "Metadata harmonization across studies",
+        "FAIR principles for neuroscience datasets"
       ],
       "Neuroimaging data processing": [
         "Neuroimaging data processing — Core concepts, terminology and scope",
@@ -858,7 +1013,12 @@
         "Neuroimaging data processing — Evidence, data interpretation and analysis",
         "Neuroimaging data processing — Applications, case studies and practical contexts",
         "Neuroimaging data processing — Limitations, challenges and unresolved questions",
-        "Neuroimaging data processing — Current research and emerging directions"
+        "Neuroimaging data processing — Current research and emerging directions",
+        "MRI preprocessing quality control",
+        "Functional connectivity estimation",
+        "Diffusion MRI tract reconstruction",
+        "EEG and MEG source estimation",
+        "PET image preprocessing and quantification"
       ],
       "Electrophysiology data analysis": [
         "Electrophysiology data analysis — Core concepts, terminology and scope",
@@ -870,7 +1030,12 @@
         "Electrophysiology data analysis — Evidence, data interpretation and analysis",
         "Electrophysiology data analysis — Applications, case studies and practical contexts",
         "Electrophysiology data analysis — Limitations, challenges and unresolved questions",
-        "Electrophysiology data analysis — Current research and emerging directions"
+        "Electrophysiology data analysis — Current research and emerging directions",
+        "Spike sorting and unit identification",
+        "Local field potential analysis",
+        "Event-related potential methods",
+        "Neural oscillation time-frequency analysis",
+        "Single-neuron and population coding metrics"
       ],
       "Brain atlases and connectomics": [
         "Brain atlases and connectomics — Core concepts, terminology and scope",
@@ -882,7 +1047,12 @@
         "Brain atlases and connectomics — Evidence, data interpretation and analysis",
         "Brain atlases and connectomics — Applications, case studies and practical contexts",
         "Brain atlases and connectomics — Limitations, challenges and unresolved questions",
-        "Brain atlases and connectomics — Current research and emerging directions"
+        "Brain atlases and connectomics — Current research and emerging directions",
+        "Reference brain atlas registration",
+        "Structural connectome construction",
+        "Functional connectome comparison",
+        "Cell-type-specific connectivity maps",
+        "Connectome visualization and graph metrics"
       ],
       "Multimodal data integration": [
         "Multimodal data integration — Core concepts, terminology and scope",
@@ -894,7 +1064,12 @@
         "Multimodal data integration — Evidence, data interpretation and analysis",
         "Multimodal data integration — Applications, case studies and practical contexts",
         "Multimodal data integration — Limitations, challenges and unresolved questions",
-        "Multimodal data integration — Current research and emerging directions"
+        "Multimodal data integration — Current research and emerging directions",
+        "Joint analysis of imaging and behavior",
+        "Imaging-genetics association workflows",
+        "Cross-modal neural representation analysis",
+        "Longitudinal multimodal data alignment",
+        "Machine learning for multimodal neuroscience"
       ],
       "Open neuroscience and reproducibility": [
         "Open neuroscience and reproducibility — Core concepts, terminology and scope",
@@ -920,7 +1095,12 @@
         "Neural organization of language — Evidence, data interpretation and analysis",
         "Neural organization of language — Applications, case studies and practical contexts",
         "Neural organization of language — Limitations, challenges and unresolved questions",
-        "Neural organization of language — Current research and emerging directions"
+        "Neural organization of language — Current research and emerging directions",
+        "Dorsal and ventral language pathways",
+        "Language lateralization and hemispheric specialization",
+        "Semantic network organization",
+        "Syntactic processing networks",
+        "Neural basis of discourse comprehension"
       ],
       "Speech perception and production": [
         "Speech perception and production — Core concepts, terminology and scope",
@@ -932,7 +1112,12 @@
         "Speech perception and production — Evidence, data interpretation and analysis",
         "Speech perception and production — Applications, case studies and practical contexts",
         "Speech perception and production — Limitations, challenges and unresolved questions",
-        "Speech perception and production — Current research and emerging directions"
+        "Speech perception and production — Current research and emerging directions",
+        "Auditory phoneme categorization",
+        "Speech motor planning and execution",
+        "Prosody perception and production",
+        "Speech-in-noise neural processing",
+        "Sensorimotor integration in speech"
       ],
       "Reading and writing networks": [
         "Reading and writing networks — Core concepts, terminology and scope",
@@ -944,7 +1129,12 @@
         "Reading and writing networks — Evidence, data interpretation and analysis",
         "Reading and writing networks — Applications, case studies and practical contexts",
         "Reading and writing networks — Limitations, challenges and unresolved questions",
-        "Reading and writing networks — Current research and emerging directions"
+        "Reading and writing networks — Current research and emerging directions",
+        "Visual word-form processing",
+        "Orthographic and phonological pathways",
+        "Reading fluency and neural efficiency",
+        "Handwriting and neural motor networks",
+        "Neural mechanisms of spelling"
       ],
       "Bilingualism and multilingual processing": [
         "Bilingualism and multilingual processing — Core concepts, terminology and scope",
@@ -956,7 +1146,12 @@
         "Bilingualism and multilingual processing — Evidence, data interpretation and analysis",
         "Bilingualism and multilingual processing — Applications, case studies and practical contexts",
         "Bilingualism and multilingual processing — Limitations, challenges and unresolved questions",
-        "Bilingualism and multilingual processing — Current research and emerging directions"
+        "Bilingualism and multilingual processing — Current research and emerging directions",
+        "Language control in bilingual speakers",
+        "Code-switching and neural control",
+        "Age of acquisition and language networks",
+        "Cross-language lexical access",
+        "Multilingual speech monitoring"
       ],
       "Language development and disorders": [
         "Language development and disorders — Core concepts, terminology and scope",
@@ -968,7 +1163,12 @@
         "Language development and disorders — Evidence, data interpretation and analysis",
         "Language development and disorders — Applications, case studies and practical contexts",
         "Language development and disorders — Limitations, challenges and unresolved questions",
-        "Language development and disorders — Current research and emerging directions"
+        "Language development and disorders — Current research and emerging directions",
+        "Neural foundations of early language acquisition",
+        "Developmental dyslexia neuroscience",
+        "Aphasia profiles and language networks",
+        "Developmental language disorder mechanisms",
+        "Language recovery and neuroplasticity"
       ],
       "Neurolinguistic assessment methods": [
         "Neurolinguistic assessment methods — Core concepts, terminology and scope",
@@ -994,7 +1194,12 @@
         "Computational models of symptoms — Evidence, data interpretation and analysis",
         "Computational models of symptoms — Applications, case studies and practical contexts",
         "Computational models of symptoms — Limitations, challenges and unresolved questions",
-        "Computational models of symptoms — Current research and emerging directions"
+        "Computational models of symptoms — Current research and emerging directions",
+        "Latent-variable models of symptom dimensions",
+        "Computational phenotyping of mood symptoms",
+        "Modeling compulsive behavior",
+        "Computational accounts of anhedonia",
+        "Symptom dynamics and state-space models"
       ],
       "Reinforcement learning and decision processes": [
         "Reinforcement learning and decision processes — Core concepts, terminology and scope",
@@ -1006,7 +1211,12 @@
         "Reinforcement learning and decision processes — Evidence, data interpretation and analysis",
         "Reinforcement learning and decision processes — Applications, case studies and practical contexts",
         "Reinforcement learning and decision processes — Limitations, challenges and unresolved questions",
-        "Reinforcement learning and decision processes — Current research and emerging directions"
+        "Reinforcement learning and decision processes — Current research and emerging directions",
+        "Reward prediction error models",
+        "Model-based and model-free learning",
+        "Explore-exploit decision strategies",
+        "Value-based choice under uncertainty",
+        "Social reinforcement learning"
       ],
       "Bayesian models of perception and belief": [
         "Bayesian models of perception and belief — Core concepts, terminology and scope",
@@ -1018,7 +1228,12 @@
         "Bayesian models of perception and belief — Evidence, data interpretation and analysis",
         "Bayesian models of perception and belief — Applications, case studies and practical contexts",
         "Bayesian models of perception and belief — Limitations, challenges and unresolved questions",
-        "Bayesian models of perception and belief — Current research and emerging directions"
+        "Bayesian models of perception and belief — Current research and emerging directions",
+        "Predictive processing models",
+        "Precision weighting and belief updating",
+        "Perceptual inference under uncertainty",
+        "Hierarchical Bayesian learning",
+        "Computational models of altered belief formation"
       ],
       "Computational biomarkers": [
         "Computational biomarkers — Core concepts, terminology and scope",
@@ -1030,7 +1245,12 @@
         "Computational biomarkers — Evidence, data interpretation and analysis",
         "Computational biomarkers — Applications, case studies and practical contexts",
         "Computational biomarkers — Limitations, challenges and unresolved questions",
-        "Computational biomarkers — Current research and emerging directions"
+        "Computational biomarkers — Current research and emerging directions",
+        "Digital behavioral phenotyping principles",
+        "Model-derived markers of cognitive control",
+        "Longitudinal computational biomarkers",
+        "Reliability and validation of predictive markers",
+        "Generalizability across clinical populations"
       ],
       "Model-based clinical research": [
         "Model-based clinical research — Core concepts, terminology and scope",
@@ -1042,7 +1262,12 @@
         "Model-based clinical research — Evidence, data interpretation and analysis",
         "Model-based clinical research — Applications, case studies and practical contexts",
         "Model-based clinical research — Limitations, challenges and unresolved questions",
-        "Model-based clinical research — Current research and emerging directions"
+        "Model-based clinical research — Current research and emerging directions",
+        "Computational task design for clinical studies",
+        "Parameter estimation and model identifiability",
+        "Out-of-sample validation of clinical models",
+        "Transdiagnostic computational study design",
+        "Reproducibility in computational psychiatry"
       ],
       "Ethics and limits of predictive models": [
         "Ethics and limits of predictive models — Core concepts, terminology and scope",
@@ -1242,27 +1467,52 @@
       "Clinical immune assessment": [
         "Clinical immune assessment: Clinical features and underlying mechanisms",
         "Clinical immune assessment: Diagnostic approaches and interpretation",
-        "Clinical immune assessment: Management principles and outcome monitoring"
+        "Clinical immune assessment: Management principles and outcome monitoring",
+        "Clinical history in suspected immune disorders",
+        "Interpretation of complete blood count patterns",
+        "Quantitative immunoglobulin assessment",
+        "Lymphocyte subset evaluation",
+        "Functional antibody response assessment"
       ],
       "Primary immunodeficiency": [
         "Primary immunodeficiency: Clinical features and underlying mechanisms",
         "Primary immunodeficiency: Diagnostic approaches and interpretation",
-        "Primary immunodeficiency: Management principles and outcome monitoring"
+        "Primary immunodeficiency: Management principles and outcome monitoring",
+        "Combined immunodeficiency classifications",
+        "Antibody deficiency phenotypes",
+        "Phagocyte function disorders",
+        "Complement deficiency patterns",
+        "Inborn errors of immune regulation"
       ],
       "Secondary immunodeficiency": [
         "Secondary immunodeficiency: Clinical features and underlying mechanisms",
         "Secondary immunodeficiency: Diagnostic approaches and interpretation",
-        "Secondary immunodeficiency: Management principles and outcome monitoring"
+        "Secondary immunodeficiency: Management principles and outcome monitoring",
+        "Medication-associated immune suppression",
+        "Infection-associated immune deficiency",
+        "Malnutrition and immune function",
+        "Hematological disease and immune impairment",
+        "Age-related immune changes"
       ],
       "Autoimmune and inflammatory disorders": [
         "Autoimmune and inflammatory disorders: Clinical features and underlying mechanisms",
         "Autoimmune and inflammatory disorders: Diagnostic approaches and interpretation",
-        "Autoimmune and inflammatory disorders: Management principles and outcome monitoring"
+        "Autoimmune and inflammatory disorders: Management principles and outcome monitoring",
+        "Systemic lupus immune mechanisms",
+        "Rheumatoid arthritis immunopathology",
+        "Vasculitis and immune-mediated injury",
+        "Autoinflammatory disease distinctions",
+        "Immune-mediated organ involvement"
       ],
       "Allergy and hypersensitivity": [
         "Allergy and hypersensitivity: Clinical features and underlying mechanisms",
         "Allergy and hypersensitivity: Diagnostic approaches and interpretation",
-        "Allergy and hypersensitivity: Management principles and outcome monitoring"
+        "Allergy and hypersensitivity: Management principles and outcome monitoring",
+        "Immediate hypersensitivity mechanisms",
+        "Delayed-type hypersensitivity",
+        "Allergic sensitization and exposure",
+        "Mast-cell activation disorders",
+        "Clinical interpretation of allergy tests"
       ],
       "Immunotherapy and clinical management": [
         "Immunotherapy and clinical management: Clinical features and underlying mechanisms",
@@ -1335,27 +1585,52 @@
       "Mechanisms of self-tolerance": [
         "Mechanisms of self-tolerance: Loss of tolerance and disease mechanisms",
         "Mechanisms of self-tolerance: Genetic, environmental and cellular contributors",
-        "Mechanisms of self-tolerance: Clinical patterns and diagnostic monitoring"
+        "Mechanisms of self-tolerance: Clinical patterns and diagnostic monitoring",
+        "Central deletion of autoreactive lymphocytes",
+        "Receptor editing in B-cell tolerance",
+        "Peripheral anergy and deletion",
+        "Regulatory T-cell maintenance of tolerance",
+        "Immune checkpoint contributions to tolerance"
       ],
       "Genetic and environmental susceptibility": [
         "Genetic and environmental susceptibility: Loss of tolerance and disease mechanisms",
         "Genetic and environmental susceptibility: Genetic, environmental and cellular contributors",
-        "Genetic and environmental susceptibility: Clinical patterns and diagnostic monitoring"
+        "Genetic and environmental susceptibility: Clinical patterns and diagnostic monitoring",
+        "HLA associations in autoimmune disease",
+        "Non-HLA risk loci and immune regulation",
+        "Epigenetic influences on autoimmunity",
+        "Microbiome contributions to autoimmune risk",
+        "Environmental triggers and gene interactions"
       ],
       "Autoantibodies and autoreactive cells": [
         "Autoantibodies and autoreactive cells: Loss of tolerance and disease mechanisms",
         "Autoantibodies and autoreactive cells: Genetic, environmental and cellular contributors",
-        "Autoantibodies and autoreactive cells: Clinical patterns and diagnostic monitoring"
+        "Autoantibodies and autoreactive cells: Clinical patterns and diagnostic monitoring",
+        "Breakdown of B-cell tolerance",
+        "Autoreactive T-cell activation",
+        "Epitope spreading in autoimmune responses",
+        "Autoantibody affinity and pathogenicity",
+        "Germinal center activity in autoimmunity"
       ],
       "Organ-specific autoimmunity": [
         "Organ-specific autoimmunity: Loss of tolerance and disease mechanisms",
         "Organ-specific autoimmunity: Genetic, environmental and cellular contributors",
-        "Organ-specific autoimmunity: Clinical patterns and diagnostic monitoring"
+        "Organ-specific autoimmunity: Clinical patterns and diagnostic monitoring",
+        "Autoimmune thyroid disease mechanisms",
+        "Type 1 diabetes immune pathology",
+        "Multiple sclerosis immune mechanisms",
+        "Autoimmune liver disease",
+        "Autoimmune blistering skin disease"
       ],
       "Systemic autoimmune disease": [
         "Systemic autoimmune disease: Loss of tolerance and disease mechanisms",
         "Systemic autoimmune disease: Genetic, environmental and cellular contributors",
-        "Systemic autoimmune disease: Clinical patterns and diagnostic monitoring"
+        "Systemic autoimmune disease: Clinical patterns and diagnostic monitoring",
+        "Systemic lupus disease mechanisms",
+        "Systemic sclerosis immunopathology",
+        "Sjögren disease immune features",
+        "Inflammatory myopathy autoimmunity",
+        "Antiphospholipid antibody syndrome"
       ],
       "Autoimmune diagnostics and monitoring": [
         "Autoimmune diagnostics and monitoring: Loss of tolerance and disease mechanisms",
@@ -1428,22 +1703,42 @@
       "Vaccine antigen design": [
         "Vaccine antigen design: Antigen selection and formulation principles",
         "Vaccine antigen design: Innate activation and adaptive response development",
-        "Vaccine antigen design: Immune correlates and durability"
+        "Vaccine antigen design: Immune correlates and durability",
+        "Antigen selection and protective targets",
+        "Conformational epitope preservation",
+        "Antigen stability and formulation",
+        "Multivalent antigen design principles",
+        "Antigen presentation and immunogenicity"
       ],
       "Innate sensing and adjuvants": [
         "Innate sensing and adjuvants: Antigen selection and formulation principles",
         "Innate sensing and adjuvants: Innate activation and adaptive response development",
-        "Innate sensing and adjuvants: Immune correlates and durability"
+        "Innate sensing and adjuvants: Immune correlates and durability",
+        "Pattern-recognition receptor engagement",
+        "Adjuvant mechanisms of action",
+        "Inflammasome-related vaccine responses",
+        "Innate signals and adaptive priming",
+        "Adjuvant safety and reactogenicity"
       ],
       "Antibody and cellular responses": [
         "Antibody and cellular responses: Antigen selection and formulation principles",
         "Antibody and cellular responses: Innate activation and adaptive response development",
-        "Antibody and cellular responses: Immune correlates and durability"
+        "Antibody and cellular responses: Immune correlates and durability",
+        "Neutralizing antibody response characteristics",
+        "Antibody affinity maturation after vaccination",
+        "CD4 T-cell help in vaccine responses",
+        "CD8 T-cell vaccine responses",
+        "Mucosal antibody response measurement"
       ],
       "Immune memory and durability": [
         "Immune memory and durability: Antigen selection and formulation principles",
         "Immune memory and durability: Innate activation and adaptive response development",
-        "Immune memory and durability: Immune correlates and durability"
+        "Immune memory and durability: Immune correlates and durability",
+        "Long-lived plasma cell formation",
+        "Memory B-cell development",
+        "Memory T-cell subsets",
+        "Antibody waning and immune persistence",
+        "Recall responses after booster immunization"
       ],
       "Mucosal and therapeutic vaccines": [
         "Mucosal and therapeutic vaccines: Antigen selection and formulation principles",
@@ -1452,7 +1747,12 @@
       ],
       "Vaccine evaluation and correlates of protection": [
         "Vaccine evaluation and correlates of protection: Antigen selection and formulation principles",
-        "Vaccine evaluation and correlates of protection: Innate activation and adaptive response development"
+        "Vaccine evaluation and correlates of protection: Innate activation and adaptive response development",
+        "Immunogenicity endpoint selection",
+        "Correlates and surrogates of protection",
+        "Vaccine effectiveness study designs",
+        "Immune response assay standardization",
+        "Post-authorization safety monitoring"
       ]
     },
     "subject-core-immunology-immunochemistry": {
@@ -1877,27 +2177,52 @@
       "Immune sequence analysis": [
         "Immune sequence analysis: Sequence, repertoire and epitope data analysis",
         "Immune sequence analysis: Prediction, modeling and machine-learning methods",
-        "Immune sequence analysis: Benchmarking and reproducible interpretation"
+        "Immune sequence analysis: Benchmarking and reproducible interpretation",
+        "Antibody variable-region annotation",
+        "T-cell receptor sequence processing",
+        "Somatic hypermutation analysis",
+        "Germline allele assignment",
+        "Immune repertoire quality control"
       ],
       "Repertoire and clonotype analysis": [
         "Repertoire and clonotype analysis: Sequence, repertoire and epitope data analysis",
         "Repertoire and clonotype analysis: Prediction, modeling and machine-learning methods",
-        "Repertoire and clonotype analysis: Benchmarking and reproducible interpretation"
+        "Repertoire and clonotype analysis: Benchmarking and reproducible interpretation",
+        "Clonotype definition and grouping",
+        "Repertoire diversity metrics",
+        "Clonal expansion analysis",
+        "Repertoire overlap and similarity",
+        "Longitudinal repertoire tracking"
       ],
       "Epitope prediction": [
         "Epitope prediction: Sequence, repertoire and epitope data analysis",
         "Epitope prediction: Prediction, modeling and machine-learning methods",
-        "Epitope prediction: Benchmarking and reproducible interpretation"
+        "Epitope prediction: Benchmarking and reproducible interpretation",
+        "MHC class I binding prediction concepts",
+        "MHC class II binding prediction concepts",
+        "B-cell epitope prediction limitations",
+        "Peptide processing and presentation models",
+        "Epitope prediction benchmarking"
       ],
       "Immune network modeling": [
         "Immune network modeling: Sequence, repertoire and epitope data analysis",
         "Immune network modeling: Prediction, modeling and machine-learning methods",
-        "Immune network modeling: Benchmarking and reproducible interpretation"
+        "Immune network modeling: Benchmarking and reproducible interpretation",
+        "Cytokine interaction network construction",
+        "Cell-cell communication inference",
+        "Immune signaling pathway models",
+        "Host-response dynamical systems",
+        "Network robustness and sensitivity"
       ],
       "Machine learning in immunology": [
         "Machine learning in immunology: Sequence, repertoire and epitope data analysis",
         "Machine learning in immunology: Prediction, modeling and machine-learning methods",
-        "Machine learning in immunology: Benchmarking and reproducible interpretation"
+        "Machine learning in immunology: Benchmarking and reproducible interpretation",
+        "Feature engineering for immune datasets",
+        "Supervised immune phenotype classification",
+        "Unsupervised immune-cell state discovery",
+        "Model validation and data leakage prevention",
+        "Interpretable machine learning for immune studies"
       ],
       "Reproducible computational workflows": [
         "Reproducible computational workflows: Sequence, repertoire and epitope data analysis"
@@ -1967,27 +2292,52 @@
       "Immunoassay platforms": [
         "Immunoassay platforms: Assay principles, platforms and performance",
         "Immunoassay platforms: Specimen analysis, controls and quality",
-        "Immunoassay platforms: Clinical interpretation and limitations"
+        "Immunoassay platforms: Clinical interpretation and limitations",
+        "Enzyme-linked immunosorbent assay principles",
+        "Chemiluminescent immunoassay methods",
+        "Multiplex bead-based immunoassays",
+        "Lateral-flow immunoassay design",
+        "Immunoassay interference and cross-reactivity"
       ],
       "Flow cytometry and cell phenotyping": [
         "Flow cytometry and cell phenotyping: Assay principles, platforms and performance",
         "Flow cytometry and cell phenotyping: Specimen analysis, controls and quality",
-        "Flow cytometry and cell phenotyping: Clinical interpretation and limitations"
+        "Flow cytometry and cell phenotyping: Clinical interpretation and limitations",
+        "Fluorochrome selection and compensation",
+        "Gating strategy development",
+        "Multicolor panel design",
+        "Cell viability and sample quality controls",
+        "Flow cytometry standardization and reporting"
       ],
       "Autoantibody testing": [
         "Autoantibody testing: Assay principles, platforms and performance",
         "Autoantibody testing: Specimen analysis, controls and quality",
-        "Autoantibody testing: Clinical interpretation and limitations"
+        "Autoantibody testing: Clinical interpretation and limitations",
+        "Antinuclear antibody testing principles",
+        "Extractable nuclear antigen profiles",
+        "Organ-specific autoantibody assays",
+        "Antibody titer and pattern interpretation",
+        "Autoantibody assay limitations"
       ],
       "Allergy and hypersensitivity testing": [
         "Allergy and hypersensitivity testing: Assay principles, platforms and performance",
         "Allergy and hypersensitivity testing: Specimen analysis, controls and quality",
-        "Allergy and hypersensitivity testing: Clinical interpretation and limitations"
+        "Allergy and hypersensitivity testing: Clinical interpretation and limitations",
+        "Skin-prick testing principles",
+        "Specific IgE measurement",
+        "Basophil activation testing",
+        "Patch testing for delayed hypersensitivity",
+        "Allergy test predictive values"
       ],
       "Immune function testing": [
         "Immune function testing: Assay principles, platforms and performance",
         "Immune function testing: Specimen analysis, controls and quality",
-        "Immune function testing: Clinical interpretation and limitations"
+        "Immune function testing: Clinical interpretation and limitations",
+        "Lymphocyte proliferation assays",
+        "Neutrophil oxidative burst testing",
+        "Complement functional assays",
+        "Vaccine antibody response testing",
+        "Cytokine release measurement"
       ],
       "Diagnostic interpretation and quality assurance": [
         "Diagnostic interpretation and quality assurance: Assay principles, platforms and performance"
@@ -2338,25 +2688,45 @@
         "Instruction-set architecture components and design principles",
         "Instruction formats, encoding, and instruction length",
         "Addressing modes, operands, and data types",
-        "Assembly language, machine code, and instruction execution"
+        "Assembly language, machine code, and instruction execution",
+        "Instruction encoding and decoding",
+        "Addressing modes and operand access",
+        "Calling conventions and procedure linkage",
+        "Interrupts, exceptions and privilege levels",
+        "ISA extensions and compatibility"
       ],
       "Processor organization, datapaths, and control units": [
         "Processor datapath components and data movement",
         "Arithmetic logic units and execution units",
         "Hardwired and microprogrammed control organization",
-        "Instruction fetch, decode, execute, and retirement"
+        "Instruction fetch, decode, execute, and retirement",
+        "Single-cycle and multicycle datapaths",
+        "Hardwired and microprogrammed control",
+        "Pipeline stage organization",
+        "Data hazards and forwarding logic",
+        "Control hazards and branch handling"
       ],
       "Computer arithmetic and data representation": [
         "Binary, signed, and floating-point representations",
         "Integer arithmetic circuits and overflow behavior",
         "Floating-point arithmetic and IEEE 754 representation",
-        "Precision, rounding, and numerical representation trade-offs"
+        "Precision, rounding, and numerical representation trade-offs",
+        "Fixed-point number representation",
+        "Floating-point formats and rounding",
+        "Overflow detection and arithmetic exceptions",
+        "Signed multiplication and division algorithms",
+        "Arithmetic logic unit design"
       ],
       "Memory hierarchy, caches, and virtual memory": [
         "Memory hierarchy principles and locality",
         "Cache organization, mapping, and replacement",
         "Cache coherence and memory consistency foundations",
-        "Virtual memory, address translation, and protection"
+        "Virtual memory, address translation, and protection",
+        "Cache associativity and replacement",
+        "Write-through and write-back policies",
+        "Translation lookaside buffers",
+        "Page tables and address translation",
+        "Memory protection and isolation"
       ],
       "Input/output organization and peripheral interfaces": [
         "I/O system organization and device controllers",
@@ -2374,7 +2744,12 @@
         "Shared-memory multiprocessor organization",
         "Multicore and many-core architecture models",
         "Distributed-memory systems and message passing",
-        "Parallel execution, synchronization, and scalability"
+        "Parallel execution, synchronization, and scalability",
+        "Cache coherence protocols",
+        "Memory consistency models",
+        "Simultaneous multithreading",
+        "NUMA system organization",
+        "Heterogeneous CPU and accelerator integration"
       ],
       "Performance evaluation, power, reliability, and architectural security": [
         "Performance metrics, benchmarks, and workload characterization",
@@ -2388,31 +2763,56 @@
         "Embedded-system characteristics, constraints, and classifications",
         "Microcontroller, microprocessor, and system-on-chip platforms",
         "Embedded system architecture and component organization",
-        "Platform selection and hardware-software requirements"
+        "Platform selection and hardware-software requirements",
+        "Microcontroller-based system architecture",
+        "Application processor embedded platforms",
+        "Distributed embedded control architecture",
+        "Safety-critical embedded platform structure",
+        "Embedded platform selection trade-offs"
       ],
       "Microcontrollers, embedded processors, and system-on-chip platforms": [
         "Microcontroller architecture, peripherals, and memory maps",
         "Embedded processor cores and instruction architectures",
         "System-on-chip components and integration",
-        "Boot processes, clocks, reset, and platform initialization"
+        "Boot processes, clocks, reset, and platform initialization",
+        "Microcontroller core and peripheral organization",
+        "Interrupt controller architecture",
+        "On-chip timer and counter modules",
+        "DMA controller operation",
+        "SoC boot and initialization sequence"
       ],
       "Firmware structure and embedded programming": [
         "Firmware architecture, modules, and execution flow",
         "Bare-metal programming and hardware abstraction",
         "Device drivers, interrupts, and peripheral control",
-        "Memory-safe and resource-aware embedded software practices"
+        "Memory-safe and resource-aware embedded software practices",
+        "Bare-metal firmware organization",
+        "Hardware abstraction layer design",
+        "Interrupt service routine design",
+        "Bootloaders and firmware update architecture",
+        "Persistent configuration and nonvolatile storage"
       ],
       "Real-time operating systems and task scheduling": [
         "Real-time operating system services and architecture",
         "Tasks, threads, priorities, and scheduling policies",
         "Inter-task communication and synchronization",
-        "Timing constraints, deadlines, and real-time performance"
+        "Timing constraints, deadlines, and real-time performance",
+        "Task states and scheduling policies",
+        "Priority inversion and inheritance",
+        "Real-time synchronization primitives",
+        "Deadline and response-time analysis",
+        "Inter-task communication patterns"
       ],
       "Peripheral interfaces, buses, and device communication": [
         "GPIO, timers, counters, and serial interfaces",
         "UART, SPI, I2C, and peripheral bus operation",
         "USB, CAN, Ethernet, and specialized embedded interfaces",
-        "Protocol integration, device discovery, and interoperability"
+        "Protocol integration, device discovery, and interoperability",
+        "UART communication and framing",
+        "SPI bus operation and device selection",
+        "I2C addressing and transaction structure",
+        "CAN bus message arbitration",
+        "USB device and host architecture"
       ],
       "Sensor acquisition, actuator control, and signal interfacing": [
         "Sensor characteristics, calibration, and signal conditioning",
@@ -2438,31 +2838,56 @@
         "Binary, octal, decimal, and hexadecimal number systems",
         "Signed number representations and fixed-point formats",
         "Binary addition, subtraction, multiplication, and division",
-        "Character codes, numeric encodings, and data representation"
+        "Character codes, numeric encodings, and data representation",
+        "Two's-complement arithmetic circuits",
+        "Fixed-width arithmetic and overflow",
+        "Gray code and cyclic encodings",
+        "BCD and decimal arithmetic",
+        "Error-detecting codes for digital data"
       ],
       "Boolean algebra and logic minimization": [
         "Boolean variables, operators, and algebraic identities",
         "Truth tables and canonical logic expressions",
         "Karnaugh maps and systematic minimization",
-        "Combinational optimization using Boolean algebra"
+        "Combinational optimization using Boolean algebra",
+        "Canonical sum-of-products forms",
+        "Canonical product-of-sums forms",
+        "Karnaugh map minimization",
+        "Quine-McCluskey minimization",
+        "Hazard detection in combinational logic"
       ],
       "Combinational logic design and implementation": [
         "Logic gates and combinational circuit construction",
         "Multiplexers, decoders, encoders, and code converters",
         "Adders, comparators, and arithmetic circuits",
-        "Hazards, propagation delay, and combinational timing"
+        "Hazards, propagation delay, and combinational timing",
+        "Multiplexer and demultiplexer design",
+        "Encoder and decoder circuits",
+        "Comparator circuit design",
+        "Adder and subtractor architectures",
+        "Programmable combinational logic"
       ],
       "Sequential logic, registers, and counters": [
         "Latches and flip-flop characteristics",
         "Registers, shift registers, and data storage",
         "Synchronous and asynchronous counter design",
-        "Clocking, setup and hold times, and sequential timing"
+        "Clocking, setup and hold times, and sequential timing",
+        "Latch and flip-flop characteristics",
+        "Synchronous and asynchronous reset",
+        "Shift register architectures",
+        "Synchronous counter design",
+        "Clock-domain crossing fundamentals"
       ],
       "Finite-state machines, datapaths, and control logic": [
         "Finite-state machine models and state diagrams",
         "State encoding and state assignment",
         "Datapath components and control-signal generation",
-        "Controller design and datapath-control integration"
+        "Controller design and datapath-control integration",
+        "Moore and Mealy machine design",
+        "State encoding strategies",
+        "State minimization and equivalence",
+        "Datapath control sequencing",
+        "Finite-state machine verification"
       ],
       "Hardware description languages and simulation": [
         "HDL design abstraction and module structure",
@@ -2788,25 +3213,45 @@
         "Network components, topologies, and layered architectures",
         "OSI and TCP/IP reference models",
         "Network services, encapsulation, and protocol interaction",
-        "Network standards, addressing, and architectural design"
+        "Network standards, addressing, and architectural design",
+        "Layered network architecture principles",
+        "Encapsulation and protocol data units",
+        "Client-server and peer-to-peer models",
+        "Network service primitives",
+        "Protocol interoperability and standardization"
       ],
       "Physical, data-link, and network-layer technologies": [
         "Transmission media, signaling, and physical-layer fundamentals",
         "Ethernet, switching, and data-link framing",
         "IP addressing, subnetting, and packet forwarding",
-        "Link reliability, error detection, and media access"
+        "Link reliability, error detection, and media access",
+        "Ethernet framing and switching basics",
+        "MAC addressing and neighbor discovery",
+        "IPv4 addressing and subnetting",
+        "IPv6 addressing and extension headers",
+        "MTU, fragmentation and path discovery"
       ],
       "Transport protocols, end-to-end services, and network applications": [
         "Transport services, ports, and multiplexing",
         "TCP connection management, reliability, and congestion control",
         "UDP and transport alternatives",
-        "Application protocols, naming, and end-to-end services"
+        "Application protocols, naming, and end-to-end services",
+        "TCP connection establishment and teardown",
+        "TCP congestion control principles",
+        "UDP service model and use cases",
+        "DNS resolution architecture",
+        "HTTP request-response and transport behavior"
       ],
       "Routing, switching, addressing, and network control": [
         "Routing tables, metrics, and path selection",
         "Distance-vector and link-state routing concepts",
         "Switching architectures, VLANs, and segmentation",
-        "Network control, configuration, and traffic engineering"
+        "Network control, configuration, and traffic engineering",
+        "Static and dynamic routing principles",
+        "Link-state routing algorithms",
+        "Distance-vector routing behavior",
+        "VLAN segmentation and trunking",
+        "Spanning tree and loop prevention"
       ],
       "Wireless, mobile, sensor, and specialized computer networks": [
         "Wireless LAN architecture and Wi-Fi operation",
@@ -2818,7 +3263,12 @@
         "Bandwidth, throughput, latency, jitter, and loss",
         "Traffic characterization and network measurement",
         "Quality-of-service models and traffic prioritization",
-        "Capacity planning, congestion, and performance optimization"
+        "Capacity planning, congestion, and performance optimization",
+        "Latency, jitter and packet loss measurement",
+        "Queue management and congestion avoidance",
+        "Traffic shaping and policing",
+        "Differentiated services architecture",
+        "Network capacity planning and forecasting"
       ],
       "Network security, resilience, monitoring, and management": [
         "Network threats, trust boundaries, and security architecture",
@@ -3788,31 +4238,56 @@
         "Architecture concepts, definitions, and system boundaries",
         "Architectural drivers, concerns, and stakeholder needs",
         "Principles of modularity, separation of concerns, and abstraction",
-        "Architecture roles, governance, and lifecycle context"
+        "Architecture roles, governance, and lifecycle context",
+        "Architectural drivers and constraints",
+        "Separation of concerns at system scale",
+        "Architectural decomposition and boundaries",
+        "Dependency direction and control",
+        "Architecture principles and governance"
       ],
       "Architectural views, viewpoints, and documentation": [
         "Stakeholder concerns and architectural viewpoints",
         "Structural, behavioral, deployment, and data views",
         "Architecture description languages and modeling notations",
-        "Architecture documentation, rationale, and decision records"
+        "Architecture documentation, rationale, and decision records",
+        "Module and component views",
+        "Runtime process and concurrency views",
+        "Deployment and infrastructure views",
+        "Data-flow and information views",
+        "Architecture decision records"
       ],
       "Architectural styles, patterns, and reference architectures": [
         "Layered, client-server, and modular architectural styles",
         "Event-driven, message-oriented, and reactive architectures",
         "Service-oriented and microservices architectures",
-        "Reference architectures and domain-specific patterns"
+        "Reference architectures and domain-specific patterns",
+        "Layered architecture trade-offs",
+        "Hexagonal and ports-and-adapters architecture",
+        "Event-driven architecture patterns",
+        "Microkernel and plugin architectures",
+        "CQRS and event-sourcing architecture"
       ],
       "Architectural design decisions and trade-off analysis": [
         "Architectural decisions, alternatives, and rationale",
         "Design constraints, dependencies, and consequences",
         "Architecture trade-off analysis methods",
-        "Decision documentation and architecture knowledge management"
+        "Decision documentation and architecture knowledge management",
+        "Architecture decision analysis methods",
+        "Quality attribute scenario development",
+        "Trade-offs among consistency and availability",
+        "Cost and complexity evaluation",
+        "Architecture risk assessment"
       ],
       "Quality attributes and architecture tactics": [
         "Performance, scalability, and resource efficiency",
         "Availability, reliability, and fault tolerance",
         "Security, privacy, and safety architecture",
-        "Modifiability, testability, usability, and deployability"
+        "Modifiability, testability, usability, and deployability",
+        "Availability and fault containment tactics",
+        "Scalability and elasticity tactics",
+        "Security architecture tactics",
+        "Modifiability and evolvability tactics",
+        "Observability and diagnosability tactics"
       ],
       "Architecture evaluation, analysis, and validation": [
         "Scenario-based architecture evaluation",
@@ -4024,25 +4499,45 @@
         "Testing objectives, verification, and validation",
         "Errors, defects, failures, and fault terminology",
         "Test oracle, test basis, and test condition concepts",
-        "Testing principles, limitations, and quality responsibilities"
+        "Testing principles, limitations, and quality responsibilities",
+        "Test oracle design and expected results",
+        "Test basis and coverage criteria",
+        "Verification versus validation",
+        "Test independence and review roles",
+        "Risk-based testing principles"
       ],
       "Test levels, test types, and testing processes": [
         "Component, integration, system, and acceptance test levels",
         "Functional, non-functional, and structural testing",
         "Confirmation testing, regression testing, and maintenance testing",
-        "Test planning, monitoring, control, and closure"
+        "Test planning, monitoring, control, and closure",
+        "Component integration strategies",
+        "End-to-end workflow testing",
+        "Regression and confirmation testing",
+        "Exploratory testing sessions",
+        "User acceptance and operational acceptance"
       ],
       "Test design techniques and test case specification": [
         "Equivalence partitioning and boundary-value analysis",
         "Decision tables, state transitions, and use-case testing",
         "Pairwise, combinatorial, and risk-based test design",
-        "Test cases, procedures, data, and expected results"
+        "Test cases, procedures, data, and expected results",
+        "Equivalence partitioning",
+        "Boundary value analysis",
+        "Decision table testing",
+        "State transition testing",
+        "Pairwise and combinatorial testing"
       ],
       "Black-box, white-box, and experience-based testing": [
         "Specification-based and black-box test techniques",
         "Statement, branch, condition, and path coverage",
         "Exploratory testing and experience-based techniques",
-        "Code-based testing and coverage interpretation"
+        "Code-based testing and coverage interpretation",
+        "Statement and branch coverage",
+        "Condition and multiple-condition coverage",
+        "Control-flow and data-flow testing",
+        "Error guessing and checklist-based testing",
+        "Model-based test design"
       ],
       "Unit, integration, system, and acceptance testing": [
         "Unit testing and component isolation",
@@ -4054,7 +4549,12 @@
         "Test automation frameworks and scripting",
         "Test data, environments, and infrastructure management",
         "Continuous testing in CI/CD pipelines",
-        "Flaky tests, test maintenance, and automation reliability"
+        "Flaky tests, test maintenance, and automation reliability",
+        "Test automation pyramid and portfolio design",
+        "API contract testing",
+        "Test doubles, stubs and mocks",
+        "Flaky test detection and stabilization",
+        "Continuous testing pipeline integration"
       ],
       "Non-functional testing: performance, usability, reliability, and security": [
         "Performance, load, stress, and scalability testing",
@@ -5611,5 +6111,16 @@
         "Physiological mechanisms underlying cardiovascular disorders"
       ]
     }
-  }
+  },
+  "expansionLog": [
+    {
+      "date": "2026-12-23",
+      "batch": "PELDRA-001-TOPIC-EXPANSION-500",
+      "additions": 500,
+      "subjects": 20,
+      "method": "Added 500 distinct Topic names to existing Subject/Core Topic mappings; duplicate names were screened across the full Topic inventory.",
+      "validation": "Exact count, subject/group existence, and global duplicate-name screening passed before write.",
+      "note": "Lesson nodes are created empty by the existing loader; lesson authoring and subject-level source review remain follow-up work."
+    }
+  ]
 }
