@@ -164,3 +164,14 @@ Always fetch current versions before making edits; these SHAs are historical aud
 - Post-write static validation: saved catalog and Topic inventory re-fetched and parsed; all five IDs present; each has 8 unique groups; mapping count remains 4,613.
 - No application code changed; no browser/runtime test was needed for this data-only batch.
 - Next: continue the remaining Computer Engineering Subjects in another bounded batch.
+
+
+## Completed batch — 2026-12-23, Computer Engineering refinement 09
+- Audit report: [Computer Engineering Core Topic Refinement — Batch 009](catalog-audits/2026-12-23-computer-engineering-refinement-batch-09.md).
+- Catalog update commit: `cc3970db718811a18f0a5366091f5f22b1738544`.
+- Refined the remaining five Computer Engineering Subjects: Memory System Design, Hardware Description Languages, FPGA System Design, Computer Hardware Prototyping, and Quantum Computer Engineering.
+- Added 40 distinct Core Topic group labels (8 per Subject). Added three focused quantum hardware source records; source registry now has 21 records.
+- Preserved Subject IDs and all 4,613 mapping keys. No Topic-inventory mappings were overwritten.
+- Post-write static validation: saved catalog and Topic inventory re-fetched and parsed; all five IDs present; each has 8 unique groups; mapping count remains 4,613.
+- No application code changed; no browser/runtime test was needed for this data-only batch.
+- Computer Engineering's 28 listed Subjects have now all received specialist mappings across prior refinements and Batches 005–009. Next: proceed to Software Engineering refinement, then continue across other disciplines.
