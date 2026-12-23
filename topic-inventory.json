@@ -5018,6 +5018,156 @@
         "Portfolio performance and investment review",
         "Continuous discovery and product strategy evolution"
       ]
+    },
+    "subject-core-software-engineering-api-engineering": {
+      "API engineering foundations, contracts, and design principles": [
+        "API concepts, roles, and engineering lifecycle",
+        "API-first design and contract-driven development",
+        "Resource, operation, and interface design principles",
+        "API consistency, usability, and compatibility"
+      ],
+      "API styles, resource modeling, and interface semantics": [
+        "REST resource modeling and HTTP semantics",
+        "RPC, GraphQL, and query-oriented API styles",
+        "Event-driven and asynchronous API models",
+        "Resource identity, operations, and representation design"
+      ],
+      "API specification, schemas, and documentation": [
+        "OpenAPI and machine-readable API specifications",
+        "Schema design, validation, and data contracts",
+        "API documentation and developer reference generation",
+        "Examples, error models, and contract discoverability"
+      ],
+      "API implementation, gateways, and service integration": [
+        "API implementation patterns and service adapters",
+        "API gateways, routing, and mediation",
+        "Backend integration and service composition",
+        "Rate limiting, caching, and request lifecycle management"
+      ],
+      "Authentication, authorization, and API security": [
+        "API authentication and token-based identity",
+        "Authorization scopes, roles, and policy enforcement",
+        "Transport security, secrets, and credential handling",
+        "Input validation, abuse prevention, and API threat mitigation"
+      ],
+      "Versioning, compatibility, deprecation, and lifecycle governance": [
+        "API versioning strategies and compatibility policies",
+        "Backward-compatible evolution and change management",
+        "Deprecation, sunset, and migration planning",
+        "API lifecycle governance and ownership"
+      ],
+      "API testing, performance, observability, and reliability": [
+        "Contract, schema, and conformance testing",
+        "Functional, integration, and consumer-driven testing",
+        "Latency, throughput, caching, and performance evaluation",
+        "API telemetry, error monitoring, and reliability objectives"
+      ],
+      "Developer experience, ecosystems, and API product management": [
+        "Developer portals, onboarding, and API discovery",
+        "SDKs, client libraries, and code generation",
+        "API catalogs, marketplaces, and ecosystem governance",
+        "API adoption, feedback, and product lifecycle management"
+      ]
+    },
+    "subject-core-software-engineering-microservices-engineering": {
+      "Microservices foundations, service boundaries, and decomposition": [
+        "Microservices principles and distributed system trade-offs",
+        "Service boundary identification and decomposition",
+        "Monolith decomposition and incremental migration",
+        "Service granularity and ownership decisions"
+      ],
+      "Domain-driven design, bounded contexts, and service ownership": [
+        "Domain-driven design concepts and ubiquitous language",
+        "Bounded contexts and context mapping",
+        "Aggregates, domain events, and service boundaries",
+        "Team ownership and domain-aligned architecture"
+      ],
+      "Service communication, APIs, messaging, and event-driven patterns": [
+        "Synchronous service communication and API contracts",
+        "Asynchronous messaging and event-driven integration",
+        "Event schemas, versioning, and compatibility",
+        "Service orchestration, choreography, and workflow coordination"
+      ],
+      "Data ownership, consistency, and distributed transactions": [
+        "Database-per-service and data ownership",
+        "Distributed consistency and eventual consistency",
+        "Sagas, compensating actions, and transaction coordination",
+        "Data replication, integration, and cross-service queries"
+      ],
+      "Service discovery, configuration, and traffic management": [
+        "Service registration and discovery mechanisms",
+        "Centralized and distributed configuration",
+        "Load balancing, routing, and traffic policies",
+        "API gateways, ingress, and service mesh traffic control"
+      ],
+      "Resilience, fault isolation, scalability, and performance": [
+        "Timeouts, retries, circuit breakers, and bulkheads",
+        "Fault isolation and graceful degradation",
+        "Horizontal scaling, autoscaling, and capacity management",
+        "Latency, throughput, and distributed performance analysis"
+      ],
+      "Microservices security, observability, and operational engineering": [
+        "Service identity and zero-trust communication",
+        "Authorization, secrets, and service-to-service security",
+        "Distributed logs, metrics, and tracing",
+        "Incident response, SLOs, and operational readiness"
+      ],
+      "Deployment, evolution, governance, and migration strategies": [
+        "Independent deployment and release coordination",
+        "Containers, orchestration, and platform automation",
+        "Service versioning, evolution, and compatibility",
+        "Architecture governance, cost, and migration evaluation"
+      ]
+    },
+    "subject-core-software-engineering-software-observability": {
+      "Observability foundations, objectives, and system signals": [
+        "Observability concepts and operational objectives",
+        "Logs, metrics, traces, and event signals",
+        "Monitoring versus observability and diagnostic capability",
+        "Service context, system boundaries, and signal relationships"
+      ],
+      "Logging, structured events, and log management": [
+        "Log levels, event semantics, and structured logging",
+        "Correlation identifiers and contextual metadata",
+        "Log collection, parsing, indexing, and retention",
+        "Sensitive data handling and log governance"
+      ],
+      "Metrics, telemetry collection, and time-series analysis": [
+        "Counters, gauges, histograms, and distributions",
+        "Metric instrumentation and collection pipelines",
+        "Time-series aggregation, labels, and cardinality",
+        "Metric analysis, alert thresholds, and anomaly detection"
+      ],
+      "Distributed tracing, context propagation, and service maps": [
+        "Trace spans, parent-child relationships, and trace context",
+        "Context propagation across services and asynchronous work",
+        "Sampling strategies and trace storage",
+        "Service dependency maps and distributed request analysis"
+      ],
+      "Instrumentation, sampling, and telemetry pipelines": [
+        "Application and infrastructure instrumentation",
+        "OpenTelemetry concepts and telemetry standards",
+        "Collectors, agents, exporters, and processing pipelines",
+        "Sampling, filtering, enrichment, and telemetry routing"
+      ],
+      "Service-level indicators, objectives, and error budgets": [
+        "Service-level indicators and measurement definitions",
+        "Service-level objectives and reliability targets",
+        "Error budgets, burn rates, and alerting policies",
+        "Availability, latency, and correctness objectives"
+      ],
+      "Incident investigation, diagnosis, and operational feedback": [
+        "Incident detection, triage, and investigation workflows",
+        "Signal correlation and root-cause analysis",
+        "Dashboards, runbooks, and operational decision support",
+        "Post-incident learning and engineering feedback loops"
+      ],
+      "Observability architecture, privacy, cost, and governance": [
+        "Observability platform architecture and scaling",
+        "Telemetry access, privacy, and data protection",
+        "Retention, cost control, and signal value optimization",
+        "Observability standards, ownership, and governance"
+      ]
     }
   }
 }
