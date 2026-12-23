@@ -208,3 +208,14 @@ Always fetch current versions before making edits; these SHAs are historical aud
 - Post-write static validation: saved catalog and Topic inventory re-fetched and parsed; all five IDs present; each has 8 unique groups; mapping count remains 4,613.
 - No application code changed; no browser/runtime test was needed for this data-only batch.
 - Next: continue remaining Software Engineering Subjects in another bounded batch.
+
+
+## Completed batch — 2026-12-23, Computer Engineering Topic expansion 06
+- Audit report: [Computer Engineering Topic Expansion — Batch 006](catalog-audits/2026-12-23-computer-engineering-topic-expansion-batch-006.md).
+- Topic inventory commit: `1723d31997fe5964dcf9c2130003b9fdd59ebf91`.
+- Added Topic inventories for Computer Architecture, Embedded Systems, and Digital Systems Design.
+- Added 8 Topic groups per Subject, aligned exactly to the matching Core Topic group labels, with 32 Topics per Subject (96 total).
+- Topic inventory increased from 62 to 65 Subject keys and from 1,644 to 1,740 Topic records.
+- Post-write static validation: JSON parses; all 3 Subject mappings have 8 exact matching groups; all 96 entries are valid strings; no within-group duplicate labels. Existing records preserved. No runtime/browser test; application code unchanged.
+- Source basis: ACM/IEEE-CS CE2016 and CS2023. This is an initial expansion, not a completeness claim.
+- Workflow adjustment: run bounded Topic expansion batches alongside the remaining Core Topic quality review to increase throughput, without skipping the mandatory hierarchy. Next: continue Computer Engineering Topic expansion with the next unpopulated Subjects, while preserving exact group alignment.
