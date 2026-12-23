@@ -1,7 +1,7 @@
 {
   "system": "001",
   "title": "PELDRA Topic Inventory",
-  "coverage": "Incremental Topic expansion. This batch adds 100 distinct Biology Topics across Cellular Biology, Organisms, and Ecology and Life. Entries are organized as Subject ID → Core Topic group → Topics.",
+  "coverage": "Incremental Topic expansion: subject-specific Topic inventories are added in validated domain batches beneath the exact Subject ID and matching Core Topic group labels. Counts are structural progress indicators; academic completeness requires continued source-backed review.",
   "topics": {
     "mathematics": {
       "Number and Quantity": [
@@ -2331,6 +2331,156 @@
         "Pollution Ecology and Environmental Toxicology",
         "Climate Change Ecology and Ecosystem Responses",
         "Human Ecology and Sustainable Resource Use"
+      ]
+    },
+    "subject-core-computer-engineering-computer-architecture": {
+      "Instruction set architecture and machine-level programming": [
+        "Instruction-set architecture components and design principles",
+        "Instruction formats, encoding, and instruction length",
+        "Addressing modes, operands, and data types",
+        "Assembly language, machine code, and instruction execution"
+      ],
+      "Processor organization, datapaths, and control units": [
+        "Processor datapath components and data movement",
+        "Arithmetic logic units and execution units",
+        "Hardwired and microprogrammed control organization",
+        "Instruction fetch, decode, execute, and retirement"
+      ],
+      "Computer arithmetic and data representation": [
+        "Binary, signed, and floating-point representations",
+        "Integer arithmetic circuits and overflow behavior",
+        "Floating-point arithmetic and IEEE 754 representation",
+        "Precision, rounding, and numerical representation trade-offs"
+      ],
+      "Memory hierarchy, caches, and virtual memory": [
+        "Memory hierarchy principles and locality",
+        "Cache organization, mapping, and replacement",
+        "Cache coherence and memory consistency foundations",
+        "Virtual memory, address translation, and protection"
+      ],
+      "Input/output organization and peripheral interfaces": [
+        "I/O system organization and device controllers",
+        "Programmed I/O, interrupts, and direct memory access",
+        "Peripheral buses and standard interface concepts",
+        "I/O performance, buffering, and device coordination"
+      ],
+      "Interconnects and system communication": [
+        "Bus architectures and communication protocols",
+        "Point-to-point links and switched interconnects",
+        "On-chip communication and network-on-chip foundations",
+        "Interconnect bandwidth, latency, and flow control"
+      ],
+      "Multicore, parallel, and distributed architectures": [
+        "Shared-memory multiprocessor organization",
+        "Multicore and many-core architecture models",
+        "Distributed-memory systems and message passing",
+        "Parallel execution, synchronization, and scalability"
+      ],
+      "Performance evaluation, power, reliability, and architectural security": [
+        "Performance metrics, benchmarks, and workload characterization",
+        "Power, energy, thermal, and performance trade-offs",
+        "Reliability, availability, and fault-tolerant architecture",
+        "Architectural security, isolation, and side-channel considerations"
+      ]
+    },
+    "subject-core-computer-engineering-embedded-systems": {
+      "Embedded-system architectures and computing platforms": [
+        "Embedded-system characteristics, constraints, and classifications",
+        "Microcontroller, microprocessor, and system-on-chip platforms",
+        "Embedded system architecture and component organization",
+        "Platform selection and hardware-software requirements"
+      ],
+      "Microcontrollers, embedded processors, and system-on-chip platforms": [
+        "Microcontroller architecture, peripherals, and memory maps",
+        "Embedded processor cores and instruction architectures",
+        "System-on-chip components and integration",
+        "Boot processes, clocks, reset, and platform initialization"
+      ],
+      "Firmware structure and embedded programming": [
+        "Firmware architecture, modules, and execution flow",
+        "Bare-metal programming and hardware abstraction",
+        "Device drivers, interrupts, and peripheral control",
+        "Memory-safe and resource-aware embedded software practices"
+      ],
+      "Real-time operating systems and task scheduling": [
+        "Real-time operating system services and architecture",
+        "Tasks, threads, priorities, and scheduling policies",
+        "Inter-task communication and synchronization",
+        "Timing constraints, deadlines, and real-time performance"
+      ],
+      "Peripheral interfaces, buses, and device communication": [
+        "GPIO, timers, counters, and serial interfaces",
+        "UART, SPI, I2C, and peripheral bus operation",
+        "USB, CAN, Ethernet, and specialized embedded interfaces",
+        "Protocol integration, device discovery, and interoperability"
+      ],
+      "Sensor acquisition, actuator control, and signal interfacing": [
+        "Sensor characteristics, calibration, and signal conditioning",
+        "Analog-to-digital and digital-to-analog conversion",
+        "Actuator drivers, motor control, and output stages",
+        "Sampling, filtering, and real-time data acquisition"
+      ],
+      "Timing, power, memory, and resource constraints": [
+        "Clocking, timers, and execution-time measurement",
+        "Static and dynamic memory management",
+        "Low-power modes, energy budgets, and power management",
+        "Resource budgeting and optimization under constraints"
+      ],
+      "Embedded integration, verification, safety, and security": [
+        "Hardware-software integration and system bring-up",
+        "Unit, integration, and hardware-in-the-loop testing",
+        "Embedded safety engineering and risk assessment",
+        "Secure boot, firmware updates, and device lifecycle security"
+      ]
+    },
+    "subject-core-computer-engineering-digital-systems-design": {
+      "Number systems, binary arithmetic, and digital encoding": [
+        "Binary, octal, decimal, and hexadecimal number systems",
+        "Signed number representations and fixed-point formats",
+        "Binary addition, subtraction, multiplication, and division",
+        "Character codes, numeric encodings, and data representation"
+      ],
+      "Boolean algebra and logic minimization": [
+        "Boolean variables, operators, and algebraic identities",
+        "Truth tables and canonical logic expressions",
+        "Karnaugh maps and systematic minimization",
+        "Combinational optimization using Boolean algebra"
+      ],
+      "Combinational logic design and implementation": [
+        "Logic gates and combinational circuit construction",
+        "Multiplexers, decoders, encoders, and code converters",
+        "Adders, comparators, and arithmetic circuits",
+        "Hazards, propagation delay, and combinational timing"
+      ],
+      "Sequential logic, registers, and counters": [
+        "Latches and flip-flop characteristics",
+        "Registers, shift registers, and data storage",
+        "Synchronous and asynchronous counter design",
+        "Clocking, setup and hold times, and sequential timing"
+      ],
+      "Finite-state machines, datapaths, and control logic": [
+        "Finite-state machine models and state diagrams",
+        "State encoding and state assignment",
+        "Datapath components and control-signal generation",
+        "Controller design and datapath-control integration"
+      ],
+      "Hardware description languages and simulation": [
+        "HDL design abstraction and module structure",
+        "Verilog and VHDL descriptions of combinational logic",
+        "Sequential logic modeling and clocked processes",
+        "Testbenches, simulation, and waveform interpretation"
+      ],
+      "Programmable logic devices and FPGA implementation": [
+        "Programmable logic device architectures",
+        "FPGA logic blocks, routing, and I/O resources",
+        "RTL synthesis, constraints, and implementation flow",
+        "FPGA configuration, debugging, and prototyping"
+      ],
+      "Timing analysis, design verification, and testability": [
+        "Static timing concepts and timing constraints",
+        "Functional simulation and assertion-based verification",
+        "Design-for-test principles and scan concepts",
+        "Fault models, test coverage, and verification closure"
       ]
     }
   }
