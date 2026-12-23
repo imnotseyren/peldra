@@ -1044,7 +1044,7 @@ function initializeApp() {
   loadCatalog();
 
   // Play the cinematic intro automatically, then continue to authentication.
-  setTimeout(showAuthentication, 7000);
+  setTimeout(showAuthentication, 12800);
 }
 
 initializeApp();
