@@ -6946,6 +6946,120 @@
         "Crop resilience, yield stability, and stress tolerance",
         "Breeding, biotechnology, and management for resilience"
       ]
+    },
+    "subject-core-anatomy-gross-anatomy": {
+      "Regional organization of the body": [
+        "Anatomical position, planes, directions, and terminology",
+        "Body regions, cavities, and compartmental organization",
+        "Fascial planes, spaces, and regional relationships",
+        "Surface landmarks and topographic orientation"
+      ],
+      "Musculoskeletal structures": [
+        "Bone organization, landmarks, and articulations",
+        "Skeletal muscle groups, attachments, and actions",
+        "Joints, ligaments, and movement relationships",
+        "Fascia, tendons, and supporting structures"
+      ],
+      "Thoracic and abdominal organs": [
+        "Thoracic cavity, mediastinum, and pleural spaces",
+        "Heart, lungs, and major thoracic structures",
+        "Abdominal organs, peritoneum, and mesenteries",
+        "Pelvic organs and regional relationships"
+      ],
+      "Head, neck, and neurovascular structures": [
+        "Cranial bones, facial structures, and spaces",
+        "Neck compartments and visceral structures",
+        "Major arteries, veins, and lymphatic pathways",
+        "Cranial nerves, peripheral nerves, and neurovascular routes"
+      ],
+      "Anatomical relationships and spaces": [
+        "Organ relations and spatial orientation",
+        "Potential spaces, compartments, and fascial planes",
+        "Neurovascular bundles and anatomical corridors",
+        "Anatomical variation and clinically relevant relationships"
+      ],
+      "Clinical surface and sectional anatomy": [
+        "Surface anatomy and physical examination landmarks",
+        "Cross-sectional anatomy in axial, coronal, and sagittal planes",
+        "Radiological anatomy and image orientation",
+        "Anatomical correlations in clinical procedures"
+      ]
+    },
+    "subject-core-anatomy-regional-anatomy": {
+      "Upper limb": [
+        "Pectoral girdle, axilla, and shoulder region",
+        "Arm and cubital fossa",
+        "Forearm compartments and neurovascular structures",
+        "Wrist, hand, and functional anatomy"
+      ],
+      "Lower limb": [
+        "Gluteal region, hip, and thigh compartments",
+        "Knee joint and popliteal fossa",
+        "Leg compartments and neurovascular structures",
+        "Ankle, foot, and arches"
+      ],
+      "Thorax": [
+        "Thoracic wall, ribs, and intercostal spaces",
+        "Pleura, lungs, and bronchial tree",
+        "Mediastinum, heart, and great vessels",
+        "Diaphragm and thoracic inlet"
+      ],
+      "Abdomen and pelvis": [
+        "Anterior abdominal wall and inguinal region",
+        "Peritoneal cavity and abdominal viscera",
+        "Retroperitoneum and posterior abdominal wall",
+        "Pelvic walls, floor, organs, and perineum"
+      ],
+      "Head and neck": [
+        "Scalp, face, and facial spaces",
+        "Oral cavity, pharynx, and larynx",
+        "Orbit, ear, and cranial fossae",
+        "Neck triangles and neurovascular compartments"
+      ],
+      "Back and vertebral regions": [
+        "Vertebral column and regional curvatures",
+        "Intrinsic and extrinsic back muscles",
+        "Spinal canal, meninges, and spinal nerves",
+        "Dorsal thoracic and lumbar surface anatomy"
+      ]
+    },
+    "subject-core-anatomy-systemic-anatomy": {
+      "Skeletal system": [
+        "Axial skeleton and skull",
+        "Appendicular skeleton and limb bones",
+        "Bone structure, growth, and remodeling",
+        "Joints, cartilage, and ligament systems"
+      ],
+      "Muscular system": [
+        "Skeletal muscle organization and compartments",
+        "Muscle groups and functional actions",
+        "Smooth and cardiac muscle distribution",
+        "Tendons, fascia, and muscle attachments"
+      ],
+      "Nervous system": [
+        "Central nervous system gross organization",
+        "Peripheral nerves and plexuses",
+        "Autonomic nervous system anatomy",
+        "Meninges, ventricles, and cerebrospinal fluid pathways"
+      ],
+      "Cardiovascular and lymphatic systems": [
+        "Heart chambers, valves, and conduction anatomy",
+        "Arterial and venous circulation",
+        "Lymphatic vessels, nodes, and organs",
+        "Regional vascular and lymphatic drainage"
+      ],
+      "Respiratory and digestive systems": [
+        "Upper and lower respiratory tract anatomy",
+        "Lungs, pleura, and airway branching",
+        "Gastrointestinal tract and accessory organs",
+        "Peritoneal relations and digestive organ blood supply"
+      ],
+      "Urinary and reproductive systems": [
+        "Kidneys, ureters, bladder, and urethra",
+        "Male reproductive tract and accessory glands",
+        "Female reproductive organs and supporting structures",
+        "Pelvic neurovascular supply and reproductive anatomy"
+      ]
     }
   },
   "expansionLog": [
