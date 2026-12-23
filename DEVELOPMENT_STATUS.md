@@ -486,3 +486,16 @@ Always fetch current versions before making edits; these SHAs are historical aud
 - Topic inventory now contains 129 Subject keys and 3,740 Topic records.
 - Post-write static validation: saved JSON parses; all 3 Subjects have exactly 6 matching Core Topic groups; all 72 entries are valid non-empty strings with no within-group duplicates. No runtime/browser test; application code unchanged.
 - This is an initial Topic expansion; specialist source-backed review remains necessary.
+
+
+## Completed batch — 2026-12-23, 500-Topic System 001 expansion
+- Audit report: [500-Topic Expansion Audit](catalog-audits/2026-12-23-topic-expansion-500.md).
+- Topic inventory commit: `bc1febc75397a452a9d421b1b2ed91472a768db9`.
+- Added exactly 500 Topic entries across 20 existing Subjects (25 per Subject), under existing Core Topic groups.
+- Subject coverage: Mathematics; 8 Neuroscience Subjects; 5 Immunology Subjects; 4 Computer Engineering Subjects; and 2 Software Engineering Subjects.
+- Re-fetched JSON parses successfully; expansion metadata records 500 additions and 20 Subjects. Current inventory snapshot: 4,240 Topic entries across 129 Subject keys.
+- Pre-write duplicate screening found no duplicate among the proposed additions. The current full inventory still has 5 repeated Topic names and 4 legacy Topic group labels not present in the Core Topic inventory; these are separate pre-existing cleanup items.
+- New Topic nodes receive empty Lessons arrays through the existing app loader. Lesson authoring and specialist source-backed review remain outstanding.
+- No app code changed and no browser/runtime test was performed.
+- Audit report commit: `dfda3c0ccd069b3aef69bcf2ace726d04db951af`.
+- **500-addition target reached: 500 / 500.** Continue both app repair and quality-led catalog expansion; this milestone does not mean System 001 is complete.
