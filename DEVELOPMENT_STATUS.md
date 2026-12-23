@@ -593,3 +593,13 @@ Always fetch current versions before making edits; these SHAs are historical aud
 - Topic inventory now contains 154 Subject keys and 4,840 Topic records.
 - Post-write static validation: saved JSON parses; all 3 Subjects have exactly 6 matching Core Topic groups; all 72 entries are valid non-empty strings with no within-group duplicates. No runtime/browser test; application code unchanged.
 - This is an initial Topic expansion; specialist source-backed review remains necessary.
+
+
+## Completed batch — 2026-12-23, Anatomy Topic expansion 36
+- Audit report: [Anatomy Topic Expansion — Batch 036](catalog-audits/2026-12-23-anatomy-topic-expansion-batch-036.md).
+- Topic inventory commit: `55d6f0846a690f33a271aae6974cf9acafea157a`.
+- Added Topic inventories for Microscopic Anatomy, Histology, and Developmental Anatomy.
+- Added Topics beneath all 6 existing Core Topic groups for each Subject: 24 per Subject, 72 total.
+- Topic inventory now contains 157 Subject keys and 4,912 Topic records.
+- Post-write static validation: saved JSON parses; all 3 Subjects have exactly 6 matching Core Topic groups; all 72 entries are valid non-empty strings with no within-group duplicates. No runtime/browser test; application code unchanged.
+- This is an initial Topic expansion; specialist source-backed review remains necessary.
