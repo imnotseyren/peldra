@@ -603,3 +603,16 @@ Always fetch current versions before making edits; these SHAs are historical aud
 - Topic inventory now contains 157 Subject keys and 4,912 Topic records.
 - Post-write static validation: saved JSON parses; all 3 Subjects have exactly 6 matching Core Topic groups; all 72 entries are valid non-empty strings with no within-group duplicates. No runtime/browser test; application code unchanged.
 - This is an initial Topic expansion; specialist source-backed review remains necessary.
+
+
+## 2026-12-23 — 500 Topic + 500 Lesson expansion
+
+- Added 500 new Topics and 500 corresponding Lessons across 50 existing Subjects, under Core Topic groups already defined in the core-topic inventory.
+- Topic inventory total after expansion: 5,412 Topics.
+- Lesson inventory total after expansion: 1,000 Lessons.
+- Static validation: 0 missing Topic references, 0 duplicate Lesson IDs, 0 malformed required Lesson records.
+- Confirmed the existing `app.js` loader fetches `lesson-inventory.json` and merges Lesson records into Topic nodes. No loader modification was necessary for this batch.
+- Browser/runtime verification was not performed. New Lesson material remains foundational draft content pending specialist review and source validation.
+- Topic inventory commit: `6cb389d71dceeab4c2cee307d541ff6ac0b4406f`.
+- Lesson inventory commit: `c118cb0fcb5b2ce2d25ac6ab07c055ce42c89301`.
+- Audit report: `catalog-audits/2026-12-23-expansion-500-topics-500-lessons.md`.
