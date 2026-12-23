@@ -4568,6 +4568,156 @@
         "Governance, roles, and organizational processes",
         "Cost-benefit analysis and continuous improvement"
       ]
+    },
+    "subject-core-software-engineering-software-configuration-management": {
+      "Configuration management foundations, scope, and planning": [
+        "Configuration management objectives and terminology",
+        "Configuration management planning and responsibilities",
+        "Configuration items, relationships, and controlled assets",
+        "Configuration management across software lifecycles"
+      ],
+      "Configuration identification, baselines, and item control": [
+        "Configuration item identification and naming",
+        "Versioned baselines and release snapshots",
+        "Configuration status and item relationships",
+        "Configuration selection, labeling, and control"
+      ],
+      "Version control, branching, merging, and collaboration": [
+        "Version control models and repository architecture",
+        "Branching strategies and merge workflows",
+        "Conflict resolution and collaborative development",
+        "History integrity, tagging, and repository administration"
+      ],
+      "Change control, review, approval, and traceability": [
+        "Change request submission and classification",
+        "Change impact analysis and review workflows",
+        "Change approval, authorization, and implementation",
+        "Traceability from changes to requirements and releases"
+      ],
+      "Build, release, and configuration automation": [
+        "Build configuration and reproducible build environments",
+        "Release packaging and deployment configuration",
+        "Automated configuration and release pipelines",
+        "Build provenance and artifact traceability"
+      ],
+      "Dependency, environment, and artifact management": [
+        "Dependency identification and version constraints",
+        "Environment configuration and infrastructure definitions",
+        "Artifact repositories and package management",
+        "Third-party component and toolchain configuration"
+      ],
+      "Configuration status accounting, auditing, and compliance": [
+        "Configuration status reporting and inventory",
+        "Configuration audits and baseline verification",
+        "Compliance evidence and configuration records",
+        "Configuration discrepancy and corrective action"
+      ],
+      "Configuration process improvement, governance, and lifecycle": [
+        "Configuration management policies and governance",
+        "Roles, access controls, and separation of duties",
+        "Process metrics, maturity, and improvement",
+        "Configuration lifecycle, retention, and retirement"
+      ]
+    },
+    "subject-core-software-engineering-software-reliability-engineering": {
+      "Software reliability foundations, models, and quality attributes": [
+        "Software reliability concepts and operational definitions",
+        "Reliability relationships with availability and maintainability",
+        "Failure intensity, reliability growth, and quality attributes",
+        "Reliability requirements and service expectations"
+      ],
+      "Reliability requirements, operational profiles, and usage modeling": [
+        "Operational profiles and usage distributions",
+        "Reliability targets and quantitative requirements",
+        "Workload characterization and mission profiles",
+        "Usage modeling and reliability planning"
+      ],
+      "Failure behavior, fault models, and failure data analysis": [
+        "Software faults, errors, and externally visible failures",
+        "Failure classification and root-cause analysis",
+        "Failure data collection and operational reporting",
+        "Statistical analysis of failure occurrence and severity"
+      ],
+      "Reliability prediction, estimation, and statistical assessment": [
+        "Reliability growth models and assumptions",
+        "Failure rate estimation and confidence bounds",
+        "Prediction from test and operational data",
+        "Uncertainty, model selection, and estimation limitations"
+      ],
+      "Fault prevention, tolerance, recovery, and graceful degradation": [
+        "Fault avoidance and defect prevention practices",
+        "Fault containment and isolation strategies",
+        "Recovery, restart, and state restoration",
+        "Graceful degradation and resilient service design"
+      ],
+      "Reliability testing, growth, and operational measurement": [
+        "Reliability-oriented test planning and execution",
+        "Operational testing and accelerated reliability assessment",
+        "Reliability growth tracking and release decisions",
+        "Field reliability measurement and feedback"
+      ],
+      "Availability, maintainability, and service continuity": [
+        "Availability models and service uptime objectives",
+        "Maintainability and restoration-time analysis",
+        "Redundancy, failover, and continuity strategies",
+        "Service-level management and operational resilience"
+      ],
+      "Reliability assurance, risk management, and lifecycle improvement": [
+        "Reliability assurance plans and evidence",
+        "Reliability risk analysis and mitigation",
+        "Reliability reviews and release readiness",
+        "Lifecycle improvement using field and test data"
+      ]
+    },
+    "subject-core-software-engineering-software-metrics": {
+      "Software measurement foundations, concepts, and terminology": [
+        "Measurement theory, scales, and measurement principles",
+        "Measures, metrics, indicators, and interpretation",
+        "Measurement validity, reliability, and limitations",
+        "Measurement planning and information needs"
+      ],
+      "Measurement objectives, questions, indicators, and planning": [
+        "Goal-question-metric and related approaches",
+        "Stakeholder objectives and measurement questions",
+        "Indicator definitions, thresholds, and targets",
+        "Measurement plans, ownership, and governance"
+      ],
+      "Product metrics for size, complexity, and structural quality": [
+        "Software size and functional size measures",
+        "Code complexity and structural metrics",
+        "Architecture, coupling, and dependency measures",
+        "Maintainability and internal product quality metrics"
+      ],
+      "Process and project metrics for effort, schedule, and flow": [
+        "Effort, cost, and productivity measurement",
+        "Schedule, estimation accuracy, and delivery predictability",
+        "Flow metrics, cycle time, and work in progress",
+        "Process performance and project health indicators"
+      ],
+      "Quality, reliability, maintainability, and security measures": [
+        "Defect density, escape rates, and defect trends",
+        "Reliability, availability, and failure measures",
+        "Maintainability, technical debt, and changeability metrics",
+        "Security findings, exposure, and remediation measures"
+      ],
+      "Data collection, instrumentation, and measurement repositories": [
+        "Measurement sources, collection methods, and sampling",
+        "Automated instrumentation and telemetry",
+        "Data quality, normalization, and repository design",
+        "Privacy, access, and measurement data stewardship"
+      ],
+      "Statistical analysis, interpretation, and uncertainty": [
+        "Descriptive statistics and distribution analysis",
+        "Correlation, regression, and relationship analysis",
+        "Variation, confidence intervals, and uncertainty",
+        "Trend analysis, segmentation, and responsible interpretation"
+      ],
+      "Metric validation, reporting, governance, and ethical use": [
+        "Metric validation and fitness for purpose",
+        "Dashboards, visualization, and stakeholder reporting",
+        "Metric gaming, unintended incentives, and ethical risks",
+        "Measurement governance and continuous improvement"
+      ]
     }
   }
 }
