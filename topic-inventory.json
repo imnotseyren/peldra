@@ -2932,6 +2932,156 @@
         "Yield analysis, process variation, and defect considerations",
         "Reliability, aging, and design-for-manufacturability"
       ]
+    },
+    "subject-core-computer-engineering-parallel-computer-architecture": {
+      "Parallel computing models and architectural foundations": [
+        "Parallelism, concurrency, and architectural models",
+        "Flynn's taxonomy and processor organization models",
+        "Shared-memory and distributed-memory abstractions",
+        "Parallel workload characteristics and architectural constraints"
+      ],
+      "Instruction-level, data-level, and task-level parallelism": [
+        "Instruction-level parallelism and dependency analysis",
+        "Vector processing and SIMD execution",
+        "Data-parallel architectures and workload mapping",
+        "Task parallelism, threads, and parallel execution models"
+      ],
+      "Multicore and many-core processor organization": [
+        "Multicore organization and shared processor resources",
+        "Many-core architectures and scalable core arrays",
+        "On-chip networks and processor communication",
+        "Heterogeneous cores and asymmetric multiprocessing"
+      ],
+      "Shared-memory, distributed-memory, and hybrid systems": [
+        "Shared-memory multiprocessor organization",
+        "Distributed-memory nodes and message passing",
+        "Hybrid memory models and programming abstractions",
+        "NUMA organization and locality-aware execution"
+      ],
+      "Cache coherence, memory consistency, and synchronization": [
+        "Cache coherence protocols and directory structures",
+        "Memory consistency models and ordering",
+        "Atomic operations, locks, and synchronization primitives",
+        "False sharing, contention, and coherence performance"
+      ],
+      "Interconnection networks and communication architectures": [
+        "Interconnection topology and network properties",
+        "Switching, routing, and flow-control mechanisms",
+        "Collective communication and data exchange",
+        "Network latency, bandwidth, and congestion analysis"
+      ],
+      "Parallel performance, scalability, energy, and workload evaluation": [
+        "Speedup, efficiency, and scalability metrics",
+        "Strong and weak scaling analysis",
+        "Parallel benchmarking and workload characterization",
+        "Energy efficiency and performance-per-watt evaluation"
+      ],
+      "Fault tolerance, programming models, and heterogeneous acceleration": [
+        "Parallel programming models and runtime systems",
+        "GPU and accelerator programming architecture",
+        "Fault detection, recovery, and resilient parallel execution",
+        "Parallel system reliability and resource management"
+      ]
+    },
+    "subject-core-computer-engineering-high-performance-computing-systems": {
+      "High-performance computing architectures and system models": [
+        "HPC system components and reference architectures",
+        "Cluster, supercomputer, and cloud HPC models",
+        "Compute-node architecture and system balance",
+        "HPC workload requirements and architecture selection"
+      ],
+      "Parallel processing, accelerators, and heterogeneous compute": [
+        "Multicore and many-core processing in HPC",
+        "GPU architecture and accelerator integration",
+        "Heterogeneous compute programming and scheduling",
+        "Vector processing and specialized compute engines"
+      ],
+      "Cluster, supercomputer, and distributed system organization": [
+        "Cluster node, rack, and system organization",
+        "Supercomputer interconnect and system topology",
+        "Distributed resource coordination and orchestration",
+        "HPC system software and cluster management"
+      ],
+      "High-speed interconnects, network fabrics, and communication": [
+        "Low-latency interconnect architectures and network fabrics",
+        "InfiniBand and high-performance Ethernet concepts",
+        "Message passing and collective communication",
+        "Network topology, congestion, and communication optimization"
+      ],
+      "Parallel storage, data movement, and I/O subsystems": [
+        "Parallel file systems and shared storage architectures",
+        "Storage tiers, burst buffers, and data staging",
+        "High-throughput I/O and checkpoint data movement",
+        "I/O performance analysis and workload optimization"
+      ],
+      "Workload scheduling, resource management, and system software": [
+        "Batch scheduling, queues, and job allocation",
+        "Resource management and fair-share policies",
+        "Containers, modules, and reproducible HPC environments",
+        "Workflow orchestration and distributed execution"
+      ],
+      "Performance modeling, benchmarking, scalability, and energy efficiency": [
+        "HPC performance metrics and benchmark suites",
+        "Profiling, tracing, and bottleneck analysis",
+        "Scaling studies and performance modeling",
+        "Energy-aware scheduling and system efficiency"
+      ],
+      "Reliability, fault tolerance, operations, and HPC system lifecycle": [
+        "Checkpointing, restart, and fault recovery",
+        "Resilience to node, network, and storage failures",
+        "Monitoring, maintenance, and operational management",
+        "HPC procurement, upgrades, and lifecycle planning"
+      ]
+    },
+    "subject-core-computer-engineering-edge-computing-hardware": {
+      "Edge computing architectures and hardware platform requirements": [
+        "Edge computing models and deployment architectures",
+        "Edge device, gateway, and edge-server roles",
+        "Latency, bandwidth, privacy, and locality requirements",
+        "Edge platform selection and workload placement"
+      ],
+      "Edge processors, accelerators, and heterogeneous devices": [
+        "Low-power processors and embedded compute platforms",
+        "Edge GPUs, NPUs, and AI accelerators",
+        "Heterogeneous compute and hardware acceleration",
+        "Performance and energy trade-offs in edge devices"
+      ],
+      "Embedded platforms, gateways, and edge server design": [
+        "Embedded edge boards and system-on-module platforms",
+        "Industrial gateways and protocol aggregation devices",
+        "Compact edge servers and ruggedized platforms",
+        "Platform management, expansion, and hardware integration"
+      ],
+      "Sensor, actuator, and peripheral integration at the edge": [
+        "Sensor interfaces and local data acquisition",
+        "Actuator control and real-time edge response",
+        "Industrial I/O, fieldbus, and peripheral connectivity",
+        "Local preprocessing and signal conditioning"
+      ],
+      "Edge connectivity, networking, and hardware interfaces": [
+        "Wired Ethernet, industrial networking, and field interfaces",
+        "Wi-Fi, cellular, and low-power wireless connectivity",
+        "Network interface controllers and hardware offload",
+        "Secure device connectivity and network segmentation"
+      ],
+      "Power, thermal, memory, and resource-constrained optimization": [
+        "Power budgeting and low-energy operation",
+        "Thermal design and passive or active cooling",
+        "Memory capacity, bandwidth, and storage constraints",
+        "Resource-aware hardware optimization and monitoring"
+      ],
+      "Hardware security, trusted execution, and device resilience": [
+        "Hardware roots of trust and secure device startup",
+        "Trusted execution and hardware-backed isolation",
+        "Physical protection and tamper-aware platform design",
+        "Resilient updates, recovery, and edge device integrity"
+      ],
+      "Edge platform deployment, manageability, reliability, and lifecycle": [
+        "Remote provisioning and fleet hardware management",
+        "Device health monitoring and predictive maintenance",
+        "Ruggedization, environmental qualification, and reliability",
+        "Edge hardware upgrades, serviceability, and end-of-life"
+      ]
     }
   }
 }
