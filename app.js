@@ -349,24 +349,26 @@ $("menuButton").addEventListener("click", () => {
 
 async function loadCatalog() {
   try {
-    const [catalogResponse, subjectResponse, coreTopicResponse, topicResponse, lessonResponse] = await Promise.all([
+    const [catalogResponse, subjectResponse, coreTopicResponse, topicResponse, lessonResponse, supplementalLessonResponse] = await Promise.all([
       fetch("data.json"),
       fetch("subject-inventory.json"),
       fetch("core-topic-inventory.json"),
       fetch("topic-inventory.json"),
-      fetch("lesson-inventory.json")
+      fetch("lesson-inventory.json"),
+      fetch("lesson-inventory-batch-2026-12-23-250.json")
     ]);
 
-    if (!catalogResponse.ok || !subjectResponse.ok || !coreTopicResponse.ok || !topicResponse.ok || !lessonResponse.ok) {
+    if (!catalogResponse.ok || !subjectResponse.ok || !coreTopicResponse.ok || !topicResponse.ok || !lessonResponse.ok || !supplementalLessonResponse.ok) {
       throw new Error("Catalog data could not be loaded.");
     }
 
-    const [data, inventoryData, coreTopicData, topicData, lessonData] = await Promise.all([
+    const [data, inventoryData, coreTopicData, topicData, lessonData, supplementalLessonData] = await Promise.all([
       catalogResponse.json(),
       subjectResponse.json(),
       coreTopicResponse.json(),
       topicResponse.json(),
-      lessonResponse.json()
+      lessonResponse.json(),
+      supplementalLessonResponse.json()
     ]);
 
     catalogData = data.catalog || [];
@@ -552,6 +554,16 @@ async function loadCatalog() {
     // Merge independently maintained Lesson content after all Topic nodes
     // have been reconstructed from the base catalog and Topic inventory.
     const lessonInventory = lessonData.lessons || {};
+    const supplementalLessonInventory = supplementalLessonData.lessons || {};
+    Object.entries(supplementalLessonInventory).forEach(([subjectId, groups]) => {
+      const subjectTarget = lessonInventory[subjectId] || (lessonInventory[subjectId] = {});
+      Object.entries(groups || {}).forEach(([groupName, topics]) => {
+        const groupTarget = subjectTarget[groupName] || (subjectTarget[groupName] = {});
+        Object.entries(topics || {}).forEach(([topicName, records]) => {
+          groupTarget[topicName] = [...(groupTarget[topicName] || []), ...(records || [])];
+        });
+      });
+    });
     let mergedLessonCount = 0;
     catalogData.forEach(core => {
       (core.subjects || []).forEach(subject => {
