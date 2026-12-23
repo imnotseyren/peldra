@@ -7060,6 +7060,120 @@
         "Female reproductive organs and supporting structures",
         "Pelvic neurovascular supply and reproductive anatomy"
       ]
+    },
+    "subject-core-anatomy-microscopic-anatomy": {
+      "Tissue organization": [
+        "Cellular organization and extracellular matrix",
+        "Tissue architecture and cellular polarity",
+        "Cell junctions and tissue integrity",
+        "Tissue compartments and functional organization"
+      ],
+      "Epithelial and connective tissues": [
+        "Epithelial classification and glandular organization",
+        "Basement membranes and epithelial specialization",
+        "Connective tissue cells and extracellular matrix",
+        "Cartilage, bone, and supporting connective tissues"
+      ],
+      "Muscle and nervous tissues": [
+        "Skeletal, cardiac, and smooth muscle histology",
+        "Neurons, glia, and nervous tissue organization",
+        "Neuromuscular and neurovascular interfaces",
+        "Specialized muscle and neural tissue structures"
+      ],
+      "Organ microarchitecture": [
+        "Microanatomy of cardiovascular and respiratory organs",
+        "Digestive and accessory organ microarchitecture",
+        "Renal and reproductive tissue organization",
+        "Endocrine and lymphoid organ histology"
+      ],
+      "Histological staining and microscopy": [
+        "Light microscopy and specimen preparation",
+        "Routine histological stains and tissue contrast",
+        "Special stains, immunohistochemistry, and labeling",
+        "Microscopy resolution, imaging, and interpretation"
+      ],
+      "Tissue remodeling and pathology": [
+        "Cell turnover and tissue renewal",
+        "Repair, fibrosis, and extracellular matrix remodeling",
+        "Inflammatory and degenerative tissue changes",
+        "Microscopic features of tissue injury and disease"
+      ]
+    },
+    "subject-core-anatomy-histology": {
+      "Cell and tissue preparation": [
+        "Fixation, processing, and embedding methods",
+        "Sectioning, mounting, and specimen handling",
+        "Frozen sections and specialized preparation",
+        "Artifact recognition and specimen quality"
+      ],
+      "Epithelial tissue": [
+        "Simple, stratified, and pseudostratified epithelia",
+        "Glandular epithelium and secretion",
+        "Epithelial surface specializations",
+        "Epithelial renewal and barrier functions"
+      ],
+      "Connective and supporting tissues": [
+        "Loose and dense connective tissue",
+        "Adipose, cartilage, and bone histology",
+        "Blood and hematopoietic tissue",
+        "Extracellular matrix and connective tissue cells"
+      ],
+      "Muscle and nervous tissue": [
+        "Skeletal, cardiac, and smooth muscle microscopy",
+        "Neurons, glial cells, and nerve tissue",
+        "Peripheral nerve and ganglion organization",
+        "Neuromuscular junction and specialized structures"
+      ],
+      "Organ histology": [
+        "Cardiovascular and respiratory organ histology",
+        "Digestive tract and accessory organ histology",
+        "Urinary and reproductive organ histology",
+        "Endocrine, lymphoid, and integumentary histology"
+      ],
+      "Histological interpretation and diagnostics": [
+        "Tissue identification and microscopic pattern recognition",
+        "Normal histological variation and comparison",
+        "Histological changes in injury and inflammation",
+        "Diagnostic staining and correlation with tissue function"
+      ]
+    },
+    "subject-core-anatomy-developmental-anatomy": {
+      "Early embryonic organization": [
+        "Fertilization, cleavage, and blastocyst formation",
+        "Implantation and early embryonic development",
+        "Bilaminar and trilaminar embryonic stages",
+        "Early body organization and embryonic folding"
+      ],
+      "Germ layers and body axes": [
+        "Formation and derivatives of ectoderm, mesoderm, and endoderm",
+        "Establishment of cranial-caudal and dorsal-ventral axes",
+        "Left-right asymmetry and laterality",
+        "Neural induction and early nervous system patterning"
+      ],
+      "Organogenesis": [
+        "Development of the cardiovascular system",
+        "Formation of respiratory and digestive organs",
+        "Development of urinary and reproductive systems",
+        "Formation of musculoskeletal and nervous structures"
+      ],
+      "Development of body regions": [
+        "Development of head, face, and neck",
+        "Development of limbs and body wall",
+        "Development of thoracic and abdominal regions",
+        "Development of vertebral column and body cavities"
+      ],
+      "Congenital variation and anomalies": [
+        "Developmental mechanisms underlying congenital anomalies",
+        "Common structural variations and malformations",
+        "Genetic, environmental, and multifactorial influences",
+        "Developmental timing, risk, and prevention concepts"
+      ],
+      "Developmental imaging and models": [
+        "Embryological staging and anatomical models",
+        "Ultrasound and prenatal imaging foundations",
+        "Three-dimensional reconstruction and developmental imaging",
+        "Model organisms and experimental developmental anatomy"
+      ]
     }
   },
   "expansionLog": [
