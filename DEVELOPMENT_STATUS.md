@@ -435,3 +435,13 @@ Always fetch current versions before making edits; these SHAs are historical aud
 - Topic inventory now contains 115 Subject keys and 3,364 Topic records.
 - Post-write static validation: saved JSON parses; all 3 Subjects have exactly 8 matching Core Topic groups; all 96 entries are valid strings with no within-group duplicates. No runtime/browser test; application code unchanged.
 - Source basis: IEEE Computer Society SWEBOK V4.0a and ACM/IEEE-CS CS2023. AI-assisted engineering map requires continued updates.
+
+
+## Completed batch — 2026-12-23, Software Engineering Topic expansion 23
+- Audit report: [Software Engineering Topic Expansion — Batch 023](catalog-audits/2026-12-23-software-engineering-topic-expansion-batch-023.md).
+- Topic inventory commit: `d269382d5d7a4ca975aff4133687877e5b86646e`.
+- Added Topic inventories for API Engineering, Microservices Engineering, and Software Observability.
+- Added 8 aligned Topic groups per Subject and 32 Topics per Subject (96 total).
+- Topic inventory now contains 118 Subject keys and 3,460 Topic records.
+- Post-write static validation: saved JSON parses; all 3 Subjects have exactly 8 matching Core Topic groups; all 96 entries are valid strings with no within-group duplicates. No runtime/browser test; application code unchanged.
+- Source basis: IEEE Computer Society SWEBOK V4.0a and OpenTelemetry documentation. This is an initial Topic expansion, not an exhaustive coverage claim.
