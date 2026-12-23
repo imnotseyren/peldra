@@ -4868,6 +4868,156 @@
         "Cloud cost allocation, optimization, and FinOps practices",
         "Capacity, performance, and lifecycle modernization"
       ]
+    },
+    "subject-core-software-engineering-ai-assisted-software-engineering": {
+      "AI-assisted software engineering foundations and use cases": [
+        "AI-assisted development concepts and engineering workflows",
+        "AI coding assistants and developer interaction models",
+        "Use-case selection and task suitability assessment",
+        "Human responsibility and oversight in AI-supported work"
+      ],
+      "AI-supported requirements discovery, analysis, and modeling": [
+        "AI assistance for stakeholder feedback and requirements discovery",
+        "Requirements classification, summarization, and consistency analysis",
+        "AI-supported user stories, scenarios, and modeling",
+        "Validation of generated requirements and traceability"
+      ],
+      "Code generation, completion, and developer assistance": [
+        "Code completion, generation, and transformation",
+        "Prompting and context engineering for coding tasks",
+        "Repository-aware code assistance and navigation",
+        "Generated code review, testing, and acceptance"
+      ],
+      "AI-supported testing, debugging, and defect analysis": [
+        "Test generation and test-data assistance",
+        "Automated defect localization and debugging support",
+        "Code explanation, static analysis, and vulnerability discovery",
+        "AI-supported regression analysis and failure triage"
+      ],
+      "Software maintenance, documentation, and knowledge assistance": [
+        "Codebase summarization and program comprehension",
+        "Documentation generation and maintenance",
+        "Migration, refactoring, and modernization assistance",
+        "Knowledge retrieval and engineering support workflows"
+      ],
+      "Human oversight, review, verification, and accountability": [
+        "Human-in-the-loop development and review checkpoints",
+        "Verification of generated code and technical claims",
+        "Accountability, provenance, and decision traceability",
+        "Developer skills, judgment, and automation boundaries"
+      ],
+      "Data privacy, security, bias, and intellectual property considerations": [
+        "Confidentiality and privacy risks in development tools",
+        "Secure use of models, plugins, and external services",
+        "Bias, reliability, and unsafe output considerations",
+        "Licensing, copyright, and intellectual property review"
+      ],
+      "Evaluation, reliability, governance, and responsible integration": [
+        "Quality, correctness, and productivity evaluation",
+        "Benchmarking AI-assisted engineering outcomes",
+        "Tool governance, access controls, and policy",
+        "Responsible adoption, monitoring, and continuous assessment"
+      ]
+    },
+    "subject-core-software-engineering-software-architecture-evaluation": {
+      "Architecture evaluation foundations, goals, and quality attributes": [
+        "Architecture evaluation objectives and decision context",
+        "Quality attribute definitions and measurable concerns",
+        "Evaluation scope, stakeholders, and constraints",
+        "Evaluation planning and success criteria"
+      ],
+      "Stakeholder concerns, scenarios, and evaluation preparation": [
+        "Stakeholder identification and architectural concerns",
+        "Quality attribute scenarios and scenario refinement",
+        "Evaluation preparation, documentation, and evidence gathering",
+        "Prioritization of scenarios and evaluation questions"
+      ],
+      "Architecture trade-off analysis and structured evaluation methods": [
+        "Architecture Tradeoff Analysis Method concepts",
+        "Scenario-based evaluation and structured review",
+        "Trade-off points, sensitivity points, and risks",
+        "Comparative evaluation of architectural alternatives"
+      ],
+      "Performance, scalability, and resource evaluation": [
+        "Performance scenarios, workload models, and response measures",
+        "Capacity, throughput, latency, and scalability analysis",
+        "Resource utilization and cost-performance evaluation",
+        "Performance modeling, prototyping, and load validation"
+      ],
+      "Security, privacy, safety, and resilience evaluation": [
+        "Security architecture review and threat-informed evaluation",
+        "Privacy, data protection, and trust boundary analysis",
+        "Safety, hazard, and failure consequence evaluation",
+        "Resilience, fault tolerance, and recovery assessment"
+      ],
+      "Maintainability, modifiability, and evolvability assessment": [
+        "Modifiability scenarios and change impact analysis",
+        "Maintainability, testability, and modularity evaluation",
+        "Extensibility, portability, and interoperability assessment",
+        "Architecture debt and long-term evolution analysis"
+      ],
+      "Architecture risk, sensitivity, and decision analysis": [
+        "Architectural risk identification and prioritization",
+        "Sensitivity and trade-off point analysis",
+        "Uncertainty, assumptions, and scenario variation",
+        "Decision support and risk mitigation planning"
+      ],
+      "Evaluation reporting, governance, and architecture improvement": [
+        "Evaluation findings and evidence documentation",
+        "Architecture review reports and recommendations",
+        "Governance, decision records, and follow-up actions",
+        "Architecture improvement planning and re-evaluation"
+      ]
+    },
+    "subject-core-software-engineering-software-product-management": {
+      "Software product management foundations and product strategy": [
+        "Product management roles, scope, and responsibilities",
+        "Product vision, strategy, and positioning",
+        "Product lifecycle and portfolio context",
+        "Product outcomes, value, and success measures"
+      ],
+      "Market, user, and stakeholder research": [
+        "Market segmentation and competitive analysis",
+        "User research, interviews, and behavioral insights",
+        "Customer needs, pain points, and opportunity discovery",
+        "Stakeholder feedback and market validation"
+      ],
+      "Product vision, positioning, and value proposition": [
+        "Product vision and strategic narrative",
+        "Value proposition and differentiated benefits",
+        "Target users, personas, and positioning",
+        "Product principles and strategic alignment"
+      ],
+      "Roadmapping, prioritization, and portfolio alignment": [
+        "Product roadmaps and strategic themes",
+        "Feature prioritization and decision frameworks",
+        "Portfolio alignment, dependencies, and investment choices",
+        "Roadmap communication and change management"
+      ],
+      "Requirements discovery, product backlog, and release planning": [
+        "Product discovery and problem framing",
+        "Backlog structure, refinement, and prioritization",
+        "Release planning, scope, and sequencing",
+        "Acceptance criteria and outcome-based requirements"
+      ],
+      "Product analytics, experimentation, and outcome measurement": [
+        "Product metrics and key performance indicators",
+        "Usage analytics, funnels, and retention analysis",
+        "A/B testing and controlled experimentation",
+        "Outcome evaluation and evidence-based decisions"
+      ],
+      "Cross-functional delivery, launch, and lifecycle management": [
+        "Product development collaboration and delivery coordination",
+        "Go-to-market planning and product launch",
+        "Adoption, onboarding, and customer success feedback",
+        "Product support, maintenance, and lifecycle evolution"
+      ],
+      "Product governance, business models, and continuous evolution": [
+        "Business models, pricing, and monetization concepts",
+        "Product governance, compliance, and risk",
+        "Portfolio performance and investment review",
+        "Continuous discovery and product strategy evolution"
+      ]
     }
   }
 }
