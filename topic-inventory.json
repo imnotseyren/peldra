@@ -4718,6 +4718,156 @@
         "Metric gaming, unintended incentives, and ethical risks",
         "Measurement governance and continuous improvement"
       ]
+    },
+    "subject-core-software-engineering-software-process-improvement": {
+      "Software process foundations, models, and assessment": [
+        "Software process concepts, lifecycle, and terminology",
+        "Process reference models and maturity frameworks",
+        "Process assessment methods and capability levels",
+        "Process context, tailoring, and organizational constraints"
+      ],
+      "Process measurement, baselines, and capability evaluation": [
+        "Process performance measures and indicators",
+        "Process baselines and quantitative characterization",
+        "Capability assessment and process benchmarking",
+        "Measurement interpretation and assessment limitations"
+      ],
+      "Process diagnosis, root-cause analysis, and improvement planning": [
+        "Process problem identification and diagnosis",
+        "Root-cause analysis and causal investigation",
+        "Improvement opportunity selection and prioritization",
+        "Improvement roadmaps, objectives, and action plans"
+      ],
+      "Agile, lean, iterative, and continuous improvement practices": [
+        "Agile process improvement and team retrospectives",
+        "Lean principles, waste reduction, and flow improvement",
+        "Iterative experimentation and continuous improvement cycles",
+        "Value-stream mapping and delivery process optimization"
+      ],
+      "Process definition, tailoring, deployment, and adoption": [
+        "Standard process definition and documentation",
+        "Process tailoring for project and organizational context",
+        "Process deployment, training, and adoption",
+        "Process compliance, exceptions, and local adaptation"
+      ],
+      "Quality management, standards, and organizational learning": [
+        "Software quality management systems and practices",
+        "Process standards and organizational policies",
+        "Knowledge sharing, communities, and lessons learned",
+        "Audits, reviews, and organizational learning mechanisms"
+      ],
+      "Improvement metrics, evaluation, and sustainability": [
+        "Improvement outcome measurement and evaluation",
+        "Before-and-after comparison and benefit realization",
+        "Improvement sustainability and regression monitoring",
+        "Continuous improvement governance and feedback"
+      ],
+      "Process governance, culture, and change management": [
+        "Process ownership, roles, and governance structures",
+        "Organizational culture and improvement readiness",
+        "Change management, communication, and stakeholder engagement",
+        "Leadership support and long-term improvement strategy"
+      ]
+    },
+    "subject-core-software-engineering-continuous-integration-and-delivery": {
+      "CI/CD principles, pipeline architecture, and delivery flow": [
+        "Continuous integration and delivery concepts",
+        "Pipeline stages, triggers, and workflow architecture",
+        "Commit-to-release flow and feedback mechanisms",
+        "Pipeline design principles and delivery performance"
+      ],
+      "Source control workflows, integration strategies, and triggers": [
+        "Repository organization and source control conventions",
+        "Branching, trunk-based development, and merge strategies",
+        "Pull requests, code review, and integration policies",
+        "Webhook, schedule, and event-based pipeline triggers"
+      ],
+      "Automated builds, dependency resolution, and artifact handling": [
+        "Build automation and build graph design",
+        "Dependency resolution, caching, and package management",
+        "Artifact repositories, metadata, and retention",
+        "Reproducible builds and build provenance"
+      ],
+      "Automated testing, quality gates, and verification pipelines": [
+        "Unit, integration, and system test automation",
+        "Static analysis, linting, and code quality gates",
+        "Security and dependency scanning in pipelines",
+        "Test reporting, flaky test management, and release criteria"
+      ],
+      "Continuous delivery, release orchestration, and deployment patterns": [
+        "Continuous delivery readiness and release automation",
+        "Deployment strategies and progressive delivery",
+        "Release orchestration, approvals, and change management",
+        "Rollback, roll-forward, and feature-flag strategies"
+      ],
+      "Environment provisioning, configuration, and infrastructure automation": [
+        "Infrastructure as code and environment provisioning",
+        "Configuration management and environment parity",
+        "Container images and deployment packaging",
+        "Secrets, credentials, and environment configuration"
+      ],
+      "Pipeline security, provenance, secrets, and compliance": [
+        "Pipeline identity, permissions, and access boundaries",
+        "Secret management and credential rotation",
+        "Artifact signing, attestations, and provenance",
+        "Policy enforcement, audit trails, and compliance evidence"
+      ],
+      "Deployment observability, rollback, reliability, and optimization": [
+        "Deployment health checks and release monitoring",
+        "Logs, metrics, traces, and deployment telemetry",
+        "Automated rollback and recovery mechanisms",
+        "Pipeline performance, reliability, and continuous optimization"
+      ]
+    },
+    "subject-core-software-engineering-cloud-software-engineering": {
+      "Cloud-native software engineering foundations and service models": [
+        "Cloud computing service models and engineering implications",
+        "Cloud-native principles and distributed application design",
+        "Shared responsibility and cloud operating models",
+        "Cloud architecture constraints and service selection"
+      ],
+      "Cloud application architecture, scalability, and resilience": [
+        "Elastic application architecture and scaling models",
+        "Stateless services, session management, and state externalization",
+        "Availability zones, regions, and resilience patterns",
+        "Capacity planning and workload elasticity"
+      ],
+      "Distributed services, APIs, and service communication": [
+        "Service boundaries and distributed application decomposition",
+        "REST, messaging, and remote procedure communication",
+        "Service discovery, routing, and API gateway patterns",
+        "Timeouts, retries, idempotency, and distributed failure handling"
+      ],
+      "Containers, orchestration, and cloud platform engineering": [
+        "Containerization and image lifecycle",
+        "Kubernetes and container orchestration concepts",
+        "Platform engineering and internal developer platforms",
+        "Service mesh, ingress, and workload networking"
+      ],
+      "Cloud data systems, storage, and state management": [
+        "Managed relational and NoSQL data services",
+        "Object, block, and file storage models",
+        "Distributed caching and data consistency",
+        "Backup, replication, and cloud data recovery"
+      ],
+      "Infrastructure as code, automation, and environment management": [
+        "Declarative infrastructure and resource provisioning",
+        "Configuration management and policy as code",
+        "Environment promotion and deployment automation",
+        "Cloud resource tagging, inventory, and drift management"
+      ],
+      "Cloud security, identity, privacy, and compliance engineering": [
+        "Cloud identity, roles, and access control",
+        "Network segmentation, encryption, and secrets management",
+        "Data privacy, residency, and tenant isolation",
+        "Cloud security posture, compliance, and audit evidence"
+      ],
+      "Cloud observability, reliability, cost, and lifecycle optimization": [
+        "Cloud monitoring, logging, tracing, and alerting",
+        "Service-level objectives and reliability engineering",
+        "Cloud cost allocation, optimization, and FinOps practices",
+        "Capacity, performance, and lifecycle modernization"
+      ]
     }
   }
 }
