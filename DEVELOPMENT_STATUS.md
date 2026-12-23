@@ -261,3 +261,13 @@ Always fetch current versions before making edits; these SHAs are historical aud
 - Topic inventory now contains 71 Subject keys and 1,932 Topic records.
 - Post-write static validation: saved JSON parses; all 3 Subjects have exactly 8 matching Core Topic groups; all 96 entries are valid strings with no within-group duplicates. No runtime/browser test; application code unchanged.
 - Source basis: ACM/IEEE-CS CE2016, NASA RTOS 101, and IEEE 2413-2019. This is an initial Topic expansion, not an exhaustive coverage claim.
+
+
+## Completed batch — 2026-12-23, Computer Engineering Topic expansion 09
+- Audit report: [Computer Engineering Topic Expansion — Batch 009](catalog-audits/2026-12-23-computer-engineering-topic-expansion-batch-009.md).
+- Topic inventory commit: `8c0c7414bb1d430eec6181425e08a46f02fac6c6`.
+- Added Topic inventories for Computer Engineering Networks, Computer System-on-Chip Design, and VLSI Computer Architecture.
+- Added 8 aligned Topic groups per Subject and 32 Topics per Subject (96 total).
+- Topic inventory now contains 74 Subject keys and 2,028 Topic records.
+- Post-write static validation: saved JSON parses; all 3 Subjects have exactly 8 matching Core Topic groups; all 96 entries are valid strings with no within-group duplicates. No runtime/browser test; application code unchanged.
+- Source basis: ACM/IEEE-CS CE2016 and CS2023. This is an initial Topic expansion, not an exhaustive coverage claim.
