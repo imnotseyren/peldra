@@ -4268,6 +4268,156 @@
         "Post-project evaluation and benefits realization",
         "Lessons learned and continuous project improvement"
       ]
+    },
+    "subject-core-software-engineering-formal-methods": {
+      "Formal methods foundations, logic, and mathematical specification": [
+        "Formal specification objectives and mathematical foundations",
+        "Propositional and predicate logic for software systems",
+        "Sets, relations, functions, and discrete structures",
+        "Specification languages and formal reasoning principles"
+      ],
+      "State-based, algebraic, and model-based specification techniques": [
+        "State machines and transition-system specifications",
+        "Algebraic specification and abstract data types",
+        "Model-based specification and system behavior",
+        "Preconditions, postconditions, and design by contract"
+      ],
+      "Formal semantics, invariants, and refinement": [
+        "Operational, denotational, and axiomatic semantics",
+        "State invariants and inductive reasoning",
+        "Data refinement and representation relations",
+        "Stepwise refinement and correctness-preserving transformation"
+      ],
+      "Theorem proving, proof assistants, and deductive verification": [
+        "Deductive proof methods and proof obligations",
+        "Interactive theorem proving and proof assistants",
+        "Automated reasoning and SMT-based verification",
+        "Proof construction, checking, and reusable libraries"
+      ],
+      "Model checking, temporal logic, and state-space analysis": [
+        "Finite-state model checking and transition systems",
+        "Linear and branching temporal logic",
+        "State-space exploration and reduction techniques",
+        "Counterexamples, abstraction, and verification limits"
+      ],
+      "Program verification, contracts, and correctness arguments": [
+        "Hoare logic and program correctness",
+        "Preconditions, postconditions, and loop invariants",
+        "Separation logic and reasoning about memory",
+        "Contracts, specifications, and compositional verification"
+      ],
+      "Formal analysis of concurrent, distributed, and reactive systems": [
+        "Concurrency models and process calculi",
+        "Temporal properties of distributed protocols",
+        "Deadlock, liveness, and fairness analysis",
+        "Reactive systems, synchronization, and communication verification"
+      ],
+      "Formal methods integration, toolchains, limitations, and assurance": [
+        "Formal verification tools and workflow integration",
+        "Combining testing, analysis, and formal proof",
+        "Scalability, abstraction, and practical limitations",
+        "Assurance cases, evidence, and regulated-system applications"
+      ]
+    },
+    "subject-core-software-engineering-requirements-elicitation": {
+      "Stakeholder identification, analysis, and engagement": [
+        "Stakeholder mapping and influence analysis",
+        "Stakeholder goals, concerns, and expectations",
+        "Stakeholder access, representation, and participation",
+        "Engagement planning and relationship management"
+      ],
+      "Elicitation planning, techniques, and facilitation": [
+        "Elicitation objectives, scope, and preparation",
+        "Technique selection and elicitation session planning",
+        "Facilitation, questioning, and active listening",
+        "Remote, hybrid, and distributed elicitation practices"
+      ],
+      "Interviews, workshops, observation, and contextual inquiry": [
+        "Structured and semi-structured stakeholder interviews",
+        "Requirements workshops and collaborative discovery",
+        "Work observation, contextual inquiry, and field studies",
+        "Surveys, focus groups, and complementary techniques"
+      ],
+      "Prototyping, scenarios, use cases, and user stories": [
+        "Low- and high-fidelity prototyping for discovery",
+        "Use cases, scenarios, and task narratives",
+        "User stories, personas, and acceptance examples",
+        "Story mapping and scenario-based exploration"
+      ],
+      "Collaborative discovery, conflict resolution, and negotiation": [
+        "Collaborative requirements discovery and co-design",
+        "Conflicting stakeholder needs and prioritization",
+        "Negotiation strategies and consensus building",
+        "Decision recording and unresolved issue management"
+      ],
+      "Requirements discovery in complex, agile, and distributed contexts": [
+        "Elicitation in large and complex systems",
+        "Agile discovery, backlog refinement, and continuous elicitation",
+        "Distributed stakeholder engagement and cultural context",
+        "Requirements discovery across suppliers and system boundaries"
+      ],
+      "Elicitation documentation, validation, and traceability": [
+        "Elicitation notes, findings, and decision records",
+        "Recording assumptions, constraints, and open questions",
+        "Early validation and stakeholder confirmation",
+        "Linking discovered needs to requirements and models"
+      ],
+      "Ethics, accessibility, inclusion, and elicitation quality": [
+        "Inclusive stakeholder participation and accessibility",
+        "Privacy, consent, and ethical field research",
+        "Bias, power differences, and underrepresented perspectives",
+        "Elicitation quality, completeness, and process reflection"
+      ]
+    },
+    "subject-core-software-engineering-software-modeling": {
+      "Software modeling foundations, purposes, and abstraction": [
+        "Modeling goals, abstraction, and model scope",
+        "Conceptual, logical, and implementation-level models",
+        "Model elements, relationships, constraints, and semantics",
+        "Model selection and communication purposes"
+      ],
+      "Structural modeling of systems, components, and data": [
+        "Class and object structure models",
+        "Component, package, and deployment structure",
+        "Domain models and conceptual data structures",
+        "Architecture structure and dependency models"
+      ],
+      "Behavioral modeling of states, activities, and interactions": [
+        "Use-case and activity modeling",
+        "Sequence and communication diagrams",
+        "State machines and lifecycle behavior",
+        "Workflow, event, and interaction modeling"
+      ],
+      "Requirements and domain modeling techniques": [
+        "Domain concepts, terminology, and glossary models",
+        "Business process and capability modeling",
+        "Requirements models and traceability links",
+        "Context diagrams and system boundary models"
+      ],
+      "Architecture and design modeling with standardized notations": [
+        "UML structural and behavioral notations",
+        "Architecture description viewpoints and views",
+        "Interface, component, and deployment modeling",
+        "Modeling conventions and notation consistency"
+      ],
+      "Model-driven engineering, transformations, and code generation": [
+        "Model-driven development concepts and workflows",
+        "Model transformations and transformation rules",
+        "Code generation and model-to-text techniques",
+        "Model synchronization and round-trip engineering"
+      ],
+      "Model validation, consistency, and traceability": [
+        "Well-formedness rules and model validation",
+        "Cross-model consistency and dependency checks",
+        "Model-to-requirement and model-to-code traceability",
+        "Model review, verification, and change impact"
+      ],
+      "Modeling tools, collaboration, and lifecycle integration": [
+        "Modeling environments and repository management",
+        "Collaborative modeling and version control",
+        "Model interchange, APIs, and tool interoperability",
+        "Model lifecycle governance and documentation maintenance"
+      ]
     }
   }
 }
