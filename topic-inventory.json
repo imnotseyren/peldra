@@ -6680,6 +6680,120 @@
         "Acclimation to changing aquatic environments",
         "Physiological responses to migration and habitat shifts"
       ]
+    },
+    "subject-core-physiology-avian-physiology": {
+      "Avian respiration and circulation": [
+        "Avian respiratory anatomy and air sac system",
+        "Unidirectional airflow and parabronchial gas exchange",
+        "Avian heart structure and cardiovascular function",
+        "Oxygen transport and high-demand flight physiology"
+      ],
+      "Flight energetics and muscle function": [
+        "Flight muscle structure and fiber characteristics",
+        "Aerodynamic demands and metabolic cost of flight",
+        "Fuel utilization during sustained and migratory flight",
+        "Muscle performance, fatigue, and recovery"
+      ],
+      "Thermoregulation and water balance": [
+        "Avian body temperature regulation",
+        "Feather insulation and heat exchange",
+        "Water conservation and renal adaptations",
+        "Thermal responses to heat, cold, and dehydration"
+      ],
+      "Digestive specialization": [
+        "Beak, crop, and digestive tract specialization",
+        "Gizzard function and mechanical digestion",
+        "Nutrient absorption and digestive efficiency",
+        "Dietary adaptation and seasonal digestive changes"
+      ],
+      "Reproduction and migration physiology": [
+        "Avian reproductive cycles and endocrine regulation",
+        "Egg formation, incubation, and parental physiology",
+        "Migratory orientation and physiological preparation",
+        "Energy storage, endurance, and migration timing"
+      ],
+      "Avian sensory and neural systems": [
+        "Avian visual systems and high-acuity processing",
+        "Auditory, vestibular, and mechanosensory function",
+        "Navigation, magnetoreception, and spatial orientation",
+        "Neural control of vocalization and complex behavior"
+      ]
+    },
+    "subject-core-physiology-mammalian-physiology": {
+      "Mammalian organ-system function": [
+        "Comparative mammalian organ-system organization",
+        "Specialization of mammalian tissues and organs",
+        "Integrated function of major organ systems",
+        "Physiological variation among mammalian groups"
+      ],
+      "Thermoregulation and metabolism": [
+        "Mammalian endothermy and heat balance",
+        "Basal and active metabolic rate",
+        "Thermogenesis, insulation, and evaporative cooling",
+        "Metabolic adaptation to seasonal and environmental change"
+      ],
+      "Cardiorespiratory physiology": [
+        "Mammalian cardiac structure and circulation",
+        "Pulmonary ventilation and alveolar gas exchange",
+        "Oxygen transport and tissue perfusion",
+        "Cardiorespiratory responses to activity and stress"
+      ],
+      "Renal and digestive regulation": [
+        "Mammalian nephron function and urine concentration",
+        "Water, electrolyte, and acid-base balance",
+        "Gastrointestinal digestion and nutrient absorption",
+        "Integrated renal, digestive, and endocrine regulation"
+      ],
+      "Reproductive physiology": [
+        "Mammalian reproductive anatomy and gametogenesis",
+        "Estrous and menstrual cycle physiology",
+        "Pregnancy, placentation, and fetal development",
+        "Parturition, lactation, and parental investment"
+      ],
+      "Comparative mammalian adaptation": [
+        "Physiological adaptation to habitat and climate",
+        "Diving, hibernation, and torpor strategies",
+        "Locomotor and energetic specialization",
+        "Evolutionary constraints and physiological trade-offs"
+      ]
+    },
+    "subject-core-physiology-developmental-physiology": {
+      "Physiological change before birth": [
+        "Embryonic development and early physiological differentiation",
+        "Fetal circulation and respiratory conditions",
+        "Placental exchange and fetal homeostasis",
+        "Maternal-fetal endocrine and metabolic interactions"
+      ],
+      "Organ maturation": [
+        "Development of cardiovascular and respiratory function",
+        "Renal, digestive, and metabolic maturation",
+        "Neural and sensory system maturation",
+        "Immune and endocrine system development"
+      ],
+      "Neonatal transition": [
+        "Cardiorespiratory transition at birth",
+        "Changes in circulation and oxygenation",
+        "Thermoregulation, feeding, and fluid balance after birth",
+        "Neonatal adaptation and homeostatic challenges"
+      ],
+      "Growth and endocrine regulation": [
+        "Growth patterns and developmental trajectories",
+        "Growth hormone, thyroid, and metabolic regulation",
+        "Nutritional influences on growth and development",
+        "Bone, muscle, and tissue maturation"
+      ],
+      "Puberty and reproductive maturation": [
+        "Hypothalamic-pituitary-gonadal axis activation",
+        "Gonadal development and sex hormone changes",
+        "Secondary sexual development and reproductive function",
+        "Timing, variability, and environmental influences on puberty"
+      ],
+      "Physiology across the lifespan": [
+        "Physiological changes during childhood and adolescence",
+        "Adult physiological function and reserve",
+        "Aging, senescence, and organ-system change",
+        "Lifespan adaptation, resilience, and homeostasis"
+      ]
     }
   },
   "expansionLog": [
