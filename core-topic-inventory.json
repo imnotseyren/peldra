@@ -20840,34 +20840,34 @@
       "Applications, integration, and emerging technologies"
     ],
     "subject-core-computer-engineering-computer-architecture": [
-      "Foundations, models, and computational principles",
-      "Architecture, components, and system design",
-      "Algorithms, methods, and implementation",
-      "Data, representation, and information management",
-      "Development workflows, tools, and engineering practice",
-      "Testing, evaluation, reliability, and quality",
-      "Security, privacy, ethics, and governance",
-      "Applications, integration, and emerging technologies"
+      "Instruction set architecture and machine-level programming",
+      "Processor organization, datapaths, and control units",
+      "Computer arithmetic and data representation",
+      "Memory hierarchy, caches, and virtual memory",
+      "Input/output organization and peripheral interfaces",
+      "Interconnects and system communication",
+      "Multicore, parallel, and distributed architectures",
+      "Performance evaluation, power, reliability, and architectural security"
     ],
     "subject-core-computer-engineering-embedded-systems": [
-      "Foundations, models, and computational principles",
-      "Architecture, components, and system design",
-      "Algorithms, methods, and implementation",
-      "Data, representation, and information management",
-      "Development workflows, tools, and engineering practice",
-      "Testing, evaluation, reliability, and quality",
-      "Security, privacy, ethics, and governance",
-      "Applications, integration, and emerging technologies"
+      "Embedded-system architectures and computing platforms",
+      "Microcontrollers, embedded processors, and system-on-chip platforms",
+      "Firmware structure and embedded programming",
+      "Real-time operating systems and task scheduling",
+      "Peripheral interfaces, buses, and device communication",
+      "Sensor acquisition, actuator control, and signal interfacing",
+      "Timing, power, memory, and resource constraints",
+      "Embedded integration, verification, safety, and security"
     ],
     "subject-core-computer-engineering-digital-systems-design": [
-      "Foundations, models, and computational principles",
-      "Architecture, components, and system design",
-      "Algorithms, methods, and implementation",
-      "Data, representation, and information management",
-      "Development workflows, tools, and engineering practice",
-      "Testing, evaluation, reliability, and quality",
-      "Security, privacy, ethics, and governance",
-      "Applications, integration, and emerging technologies"
+      "Number systems, binary arithmetic, and digital encoding",
+      "Boolean algebra and logic minimization",
+      "Combinational logic design and implementation",
+      "Sequential logic, registers, and counters",
+      "Finite-state machines, datapaths, and control logic",
+      "Hardware description languages and simulation",
+      "Programmable logic devices and FPGA implementation",
+      "Timing analysis, design verification, and testability"
     ],
     "subject-core-computer-engineering-computer-hardware-engineering": [
       "Foundations, models, and computational principles",
@@ -23040,44 +23040,44 @@
       "Applications, integration, and emerging technologies"
     ],
     "subject-core-software-engineering-software-architecture": [
-      "Foundations, models, and computational principles",
-      "Architecture, components, and system design",
-      "Algorithms, methods, and implementation",
-      "Data, representation, and information management",
-      "Development workflows, tools, and engineering practice",
-      "Testing, evaluation, reliability, and quality",
-      "Security, privacy, ethics, and governance",
-      "Applications, integration, and emerging technologies"
+      "Software architecture foundations, scope, and principles",
+      "Architectural views, viewpoints, and documentation",
+      "Architectural styles, patterns, and reference architectures",
+      "Architectural design decisions and trade-off analysis",
+      "Quality attributes and architecture tactics",
+      "Architecture evaluation, analysis, and validation",
+      "Architecture evolution, refactoring, and technical risk",
+      "Distributed, cloud-native, and service-oriented architectures"
     ],
     "subject-core-software-engineering-software-design": [
-      "Foundations, models, and computational principles",
-      "Architecture, components, and system design",
-      "Algorithms, methods, and implementation",
-      "Data, representation, and information management",
-      "Development workflows, tools, and engineering practice",
-      "Testing, evaluation, reliability, and quality",
-      "Security, privacy, ethics, and governance",
-      "Applications, integration, and emerging technologies"
+      "Software design foundations, principles, and processes",
+      "Modularity, abstraction, cohesion, and coupling",
+      "Structural and behavioral software modeling",
+      "Object-oriented and component-based design",
+      "Interface, API, and interaction design",
+      "Data design and persistence models",
+      "Design patterns, frameworks, and reusable solutions",
+      "Design quality, evaluation, and design documentation"
     ],
     "subject-core-software-engineering-software-construction": [
-      "Foundations, models, and computational principles",
-      "Architecture, components, and system design",
-      "Algorithms, methods, and implementation",
-      "Data, representation, and information management",
-      "Development workflows, tools, and engineering practice",
-      "Testing, evaluation, reliability, and quality",
-      "Security, privacy, ethics, and governance",
-      "Applications, integration, and emerging technologies"
+      "Software construction fundamentals and coding practices",
+      "Programming languages, environments, and construction tools",
+      "Detailed design and implementation techniques",
+      "Build systems, dependencies, and package management",
+      "Code review, static analysis, and coding standards",
+      "Unit-level verification, debugging, and defect correction",
+      "Reuse, frameworks, libraries, and component integration",
+      "Construction workflows, automation, and AI-assisted development"
     ],
     "subject-core-software-engineering-software-testing-and-quality": [
-      "Foundations, models, and computational principles",
-      "Architecture, components, and system design",
-      "Algorithms, methods, and implementation",
-      "Data, representation, and information management",
-      "Development workflows, tools, and engineering practice",
-      "Testing, evaluation, reliability, and quality",
-      "Security, privacy, ethics, and governance",
-      "Applications, integration, and emerging technologies"
+      "Software testing principles, objectives, and terminology",
+      "Test levels, test types, and testing processes",
+      "Test design techniques and test case specification",
+      "Black-box, white-box, and experience-based testing",
+      "Unit, integration, system, and acceptance testing",
+      "Test automation, continuous testing, and test environments",
+      "Non-functional testing: performance, usability, reliability, and security",
+      "Test measurement, defect management, and quality evaluation"
     ],
     "subject-core-software-engineering-software-maintenance-and-evolution": [
       "Software maintenance foundations and lifecycle",
@@ -48965,6 +48965,16 @@
       "name": "IIT Guwahati — Evolutionary Computation",
       "url": "https://www.iitg.ac.in/mech/academics/pg-courses-electives/latest/evolutionary-computation/",
       "use": "Cross-check differential evolution, particle swarm optimization, multiobjective optimization, evolutionary strategies and algorithm customization."
+    },
+    {
+      "name": "ACM/IEEE-CS — Computer Engineering 2016 (CE2016) Final Curriculum Report",
+      "url": "https://www.acm.org/binaries/content/assets/education/ce2016-final-report.pdf",
+      "use": "Validate computer engineering knowledge areas and specialist coverage for computer architecture and organization, digital design, embedded systems, computing algorithms, networks, information security, systems engineering, and software design."
+    },
+    {
+      "name": "IEEE Computer Society — SWEBOK Guide V4.0a",
+      "url": "https://www.computer.org/education/bodies-of-knowledge/software-engineering",
+      "use": "Validate distinct software engineering knowledge areas, including requirements, architecture, design, construction, testing, operations, maintenance, configuration management, quality, and security."
     }
   ]
 }
