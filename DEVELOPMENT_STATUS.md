@@ -175,3 +175,14 @@ Always fetch current versions before making edits; these SHAs are historical aud
 - Post-write static validation: saved catalog and Topic inventory re-fetched and parsed; all five IDs present; each has 8 unique groups; mapping count remains 4,613.
 - No application code changed; no browser/runtime test was needed for this data-only batch.
 - Computer Engineering's 28 listed Subjects have now all received specialist mappings across prior refinements and Batches 005–009. Next: proceed to Software Engineering refinement, then continue across other disciplines.
+
+
+## Completed batch — 2026-12-23, Software Engineering refinement 10
+- Audit report: [Software Engineering Core Topic Refinement — Batch 010](catalog-audits/2026-12-23-software-engineering-refinement-batch-10.md).
+- Catalog update commit: `33577343f30ba5154e2c81dc52d0df144280fcc1`.
+- Refined five Subjects: Software Requirements Engineering, DevOps and Software Delivery, Secure Software Engineering, Software Project Management, and Formal Methods.
+- Added 40 distinct Core Topic group labels (8 per Subject), reusing the existing SWEBOK V4.0a source record.
+- Preserved Subject IDs and all 4,613 mapping keys. No Topic-inventory mappings were overwritten.
+- Post-write static validation: saved catalog and Topic inventory re-fetched and parsed; all five IDs present; each has 8 unique groups; mapping count remains 4,613.
+- No application code changed; no browser/runtime test was needed for this data-only batch.
+- Next: continue Software Engineering Subject refinement in another bounded batch.
