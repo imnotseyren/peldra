@@ -6566,6 +6566,120 @@
         "Environmental exposure, health risk, and resilience",
         "Acclimation, adaptation, and population variability"
       ]
+    },
+    "subject-core-physiology-comparative-animal-physiology": {
+      "Animal system comparisons": [
+        "Comparative organization of animal organ systems",
+        "Physiological differences among vertebrate and invertebrate groups",
+        "Organ-system evolution and functional specialization",
+        "Comparative methods and physiological evidence"
+      ],
+      "Metabolic scaling": [
+        "Metabolic rate and body-size relationships",
+        "Allometric scaling of physiological traits",
+        "Temperature effects on metabolic scaling",
+        "Scaling of energy use, growth, and activity"
+      ],
+      "Circulatory and respiratory diversity": [
+        "Open and closed circulatory systems",
+        "Heart structure and circulatory organization across taxa",
+        "Gills, lungs, tracheal systems, and cutaneous exchange",
+        "Respiratory pigment diversity and oxygen transport"
+      ],
+      "Thermal and water balance": [
+        "Ectothermy, endothermy, and heterothermy",
+        "Behavioral and physiological thermoregulation",
+        "Osmoregulation across aquatic and terrestrial habitats",
+        "Water conservation and excretory adaptations"
+      ],
+      "Reproductive strategies": [
+        "Sexual and asexual reproductive strategies",
+        "Gametogenesis and reproductive cycles across taxa",
+        "Internal and external fertilization",
+        "Parental investment and reproductive physiology"
+      ],
+      "Adaptation and evolutionary constraints": [
+        "Physiological adaptation to environmental conditions",
+        "Phenotypic plasticity and acclimation",
+        "Evolutionary trade-offs and functional constraints",
+        "Comparative evidence for physiological adaptation"
+      ]
+    },
+    "subject-core-physiology-insect-physiology": {
+      "Insect integument and molting": [
+        "Insect cuticle structure and barrier function",
+        "Cuticle formation, sclerotization, and maintenance",
+        "Ecdysis and molting cycles",
+        "Ecdysteroids and hormonal control of molting"
+      ],
+      "Insect nervous and sensory systems": [
+        "Insect central and peripheral nervous systems",
+        "Sensory organs for vision, olfaction, and mechanoreception",
+        "Neural circuits and insect behavior",
+        "Neuroendocrine control of insect physiology"
+      ],
+      "Gas exchange and circulation": [
+        "Tracheal system organization and ventilation",
+        "Diffusion and convective gas exchange",
+        "Open circulatory system and hemolymph function",
+        "Respiratory adaptation to activity and environment"
+      ],
+      "Feeding and digestion": [
+        "Insect feeding structures and food acquisition",
+        "Gut organization and digestive processes",
+        "Digestive enzymes and nutrient absorption",
+        "Diet specialization and digestive adaptation"
+      ],
+      "Endocrine control and reproduction": [
+        "Insect endocrine glands and hormone signaling",
+        "Juvenile hormone and ecdysteroid regulation",
+        "Gametogenesis and reproductive physiology",
+        "Reproductive behavior and physiological coordination"
+      ],
+      "Insect metabolism and environmental responses": [
+        "Carbohydrate, lipid, and protein metabolism",
+        "Energy balance, diapause, and metabolic suppression",
+        "Thermal, water, and osmotic stress responses",
+        "Physiological adaptation to environmental variation"
+      ]
+    },
+    "subject-core-physiology-fish-physiology": {
+      "Gill function and gas exchange": [
+        "Gill structure, lamellae, and respiratory surface",
+        "Water flow, blood flow, and countercurrent exchange",
+        "Oxygen uptake and carbon dioxide excretion",
+        "Gill ventilation and respiratory regulation"
+      ],
+      "Osmoregulation in aquatic environments": [
+        "Osmotic challenges in freshwater and seawater",
+        "Ion uptake and secretion across gill epithelia",
+        "Renal and intestinal contributions to osmoregulation",
+        "Hormonal regulation of salt and water balance"
+      ],
+      "Fish circulation and metabolism": [
+        "Fish heart structure and circulatory organization",
+        "Blood oxygen transport and cardiovascular regulation",
+        "Metabolic rate, aerobic scope, and energy allocation",
+        "Cardiorespiratory responses to activity"
+      ],
+      "Sensory and locomotor physiology": [
+        "Lateral line and mechanosensory function",
+        "Vision, olfaction, and sensory adaptation",
+        "Swim bladder, buoyancy, and locomotor energetics",
+        "Muscle fiber recruitment and swimming performance"
+      ],
+      "Reproduction and development": [
+        "Gonadal development and reproductive cycles",
+        "Endocrine regulation of spawning",
+        "Fertilization, embryonic development, and hatching",
+        "Reproductive strategies and parental care"
+      ],
+      "Environmental stress and adaptation": [
+        "Temperature effects and thermal tolerance",
+        "Hypoxia, salinity, and water-quality stress",
+        "Acclimation to changing aquatic environments",
+        "Physiological responses to migration and habitat shifts"
+      ]
     }
   },
   "expansionLog": [
