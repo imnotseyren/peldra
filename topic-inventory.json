@@ -5382,6 +5382,120 @@
         "Health-system adoption and implementation barriers",
         "Equity, access, and responsible translation"
       ]
+    },
+    "subject-core-physiology-human-physiology": {
+      "Cellular and tissue physiology": [
+        "Cell membrane function and cellular transport",
+        "Cell signaling, receptors, and intracellular pathways",
+        "Excitable tissues and cellular electrophysiology",
+        "Tissue organization, function, and physiological properties"
+      ],
+      "Nervous system regulation": [
+        "Central and peripheral nervous system organization",
+        "Autonomic regulation and neural reflexes",
+        "Neuroendocrine integration and homeostatic control",
+        "Neural control of movement and visceral function"
+      ],
+      "Cardiovascular and respiratory function": [
+        "Cardiac cycle, cardiac output, and vascular function",
+        "Blood pressure regulation and circulation",
+        "Pulmonary ventilation and gas exchange",
+        "Transport of oxygen, carbon dioxide, and acid-base balance"
+      ],
+      "Renal, fluid, and electrolyte balance": [
+        "Renal filtration, reabsorption, and secretion",
+        "Water balance and osmoregulation",
+        "Electrolyte regulation and acid-base homeostasis",
+        "Hormonal control of renal and fluid function"
+      ],
+      "Endocrine, digestive, and metabolic function": [
+        "Endocrine glands, hormones, and feedback regulation",
+        "Gastrointestinal motility, secretion, and absorption",
+        "Nutrient metabolism and energy balance",
+        "Integrated hormonal and metabolic responses"
+      ],
+      "Homeostasis and integrated responses": [
+        "Homeostatic control systems and feedback loops",
+        "Thermoregulation and physiological adaptation",
+        "Exercise, stress, and integrated organ responses",
+        "Aging, environmental challenge, and physiological resilience"
+      ]
+    },
+    "subject-core-physiology-animal-physiology": {
+      "Comparative body systems": [
+        "Comparative organization of animal organ systems",
+        "Body plans, tissue organization, and physiological diversity",
+        "Invertebrate and vertebrate physiological comparisons",
+        "Evolutionary adaptation of physiological systems"
+      ],
+      "Animal energetics and metabolism": [
+        "Energy budgets and metabolic rate",
+        "Nutrient processing and metabolic pathways",
+        "Thermoregulation and energy expenditure",
+        "Metabolic adaptation to activity and environment"
+      ],
+      "Neural and sensory function": [
+        "Animal nervous system organization",
+        "Sensory reception and information processing",
+        "Neural control of behavior and movement",
+        "Comparative sensory adaptations"
+      ],
+      "Circulation and gas exchange": [
+        "Circulatory system diversity and transport",
+        "Respiratory surfaces and gas exchange mechanisms",
+        "Oxygen transport and respiratory pigments",
+        "Cardiorespiratory adaptation to habitat"
+      ],
+      "Reproduction and development": [
+        "Reproductive strategies and reproductive physiology",
+        "Gametogenesis, fertilization, and reproductive cycles",
+        "Endocrine regulation of reproduction",
+        "Embryonic development and physiological transitions"
+      ],
+      "Physiological adaptation": [
+        "Acclimation and adaptation to environmental stress",
+        "Osmoregulation and ionic balance",
+        "Temperature, pressure, and oxygen adaptation",
+        "Physiological plasticity across life stages"
+      ]
+    },
+    "subject-core-physiology-plant-physiology": {
+      "Plant water relations": [
+        "Water potential and plant water movement",
+        "Root water uptake and xylem transport",
+        "Stomatal regulation and transpiration",
+        "Water stress, drought responses, and hydraulic adaptation"
+      ],
+      "Mineral nutrition and transport": [
+        "Essential mineral nutrients and deficiency symptoms",
+        "Root nutrient uptake and membrane transport",
+        "Long-distance mineral transport and allocation",
+        "Nutrient use efficiency and soil-plant interactions"
+      ],
+      "Photosynthesis and respiration": [
+        "Photosynthetic pigments and light reactions",
+        "Carbon fixation and C3, C4, and CAM pathways",
+        "Photorespiration and environmental effects on photosynthesis",
+        "Mitochondrial respiration and plant energy metabolism"
+      ],
+      "Plant growth regulators": [
+        "Auxins, gibberellins, and cytokinin functions",
+        "Abscisic acid, ethylene, and stress signaling",
+        "Hormone interactions and developmental regulation",
+        "Growth regulator signaling and physiological responses"
+      ],
+      "Growth, development, and reproduction": [
+        "Seed germination and seedling development",
+        "Meristems, cell expansion, and organ formation",
+        "Photoperiodism, flowering, and seasonal development",
+        "Pollination, fertilization, fruit, and seed development"
+      ],
+      "Responses to environmental stress": [
+        "Plant responses to heat, cold, and temperature extremes",
+        "Light stress, shade responses, and photoprotection",
+        "Salinity, flooding, and oxidative stress responses",
+        "Plant defense, acclimation, and stress signaling"
+      ]
     }
   }
 }
