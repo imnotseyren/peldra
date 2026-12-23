@@ -648,3 +648,13 @@ Always fetch current versions before making edits; these SHAs are historical aud
   - `style.css`: `d18970a45a1429ce1b87ad62257cec2af51989cf`
   - `documents.js`: `4dfb2590a9230f1ef3360bf5b0c2b515ea6e728e`
 - Next: configure Google Cloud OAuth/Docs API/Drive API/Picker, then implement and test real create/import/list/open/quiz-content flows. Do not claim System 002 Google integration is complete until those tests pass.
+
+
+## Completed batch — 2026-12-23, Monetization plan UI
+- Audit report: [PELDRA Monetization UI Implementation Audit](MONETIZATION_IMPLEMENTATION_AUDIT.md).
+- Added a Plans & Access navigation item and page.
+- Added PELDRA Pro at proposed pricing of ₱99/month, with all user-approved feature bullets and the statement that it includes Plus features.
+- Added PELDRA Institution with custom pricing, schools/educational organizations/learning institutions, classroom and group access, and administrative/institutional reporting.
+- Added mobile-responsive plan cards and a prominent preview-only commercial readiness notice.
+- No checkout, billing, payment collection, subscription entitlements, or institutional administration was added: the existing app uses temporary in-memory demo accounts and has no secure production backend.
+- Static insertion checks passed before writing. Browser/runtime testing remains pending.
