@@ -549,3 +549,17 @@ Always fetch current versions before making edits; these SHAs are historical aud
 - Topic inventory now contains 144 Subject keys and 4,600 Topic records.
 - Post-write static validation: saved JSON parses; all 3 Subjects have exactly 6 matching Core Topic groups; all 72 entries are valid non-empty strings with no within-group duplicates. No runtime/browser test; application code unchanged.
 - This is an initial Topic expansion; specialist source-backed review remains necessary.
+
+
+## Completed batch — 2026-12-23, 500-Lesson System 001 expansion
+- Audit report: [500-Lesson Expansion Audit](catalog-audits/2026-12-23-lesson-expansion-500.md).
+- Added 500 Lesson records in `lesson-inventory.json`, one for each Topic from the prior 500-Topic expansion across 20 Subjects.
+- Each Lesson includes a unique ID, title, description, four objectives, four instructional sections, one guided example, and three practice activities.
+- Updated `app.js` to load the Lesson inventory and merge it into reconstructed Topics by Subject ID, Core Topic name, and Topic name.
+- Post-write static validation: Lesson inventory parses; exactly 500 Lessons; all 500 match existing Topics; no missing Topic references, duplicate Lesson IDs, or malformed required fields.
+- Lesson content is foundational draft material requiring specialist review and references; it is not represented as fully peer-reviewed.
+- No browser/runtime test was performed. Live Learning Center verification remains outstanding.
+- Lesson inventory commit: `afca1fb94494b412ee24593f55fc82fb0f4058b9`.
+- Loader integration commit: `00b39a2322b441e59b3872386c93220b4adb108f`.
+- Audit report commit: `401c15757e7e4f1e6446efd263c449bcb3892cbd`.
+- **500-Lesson target reached: 500 / 500.**
