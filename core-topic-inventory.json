@@ -23280,44 +23280,44 @@
       "Developer experience, ecosystems, and API product management"
     ],
     "subject-core-software-engineering-microservices-engineering": [
-      "Foundations, models, and computational principles",
-      "Architecture, components, and system design",
-      "Algorithms, methods, and implementation",
-      "Data, representation, and information management",
-      "Development workflows, tools, and engineering practice",
-      "Testing, evaluation, reliability, and quality",
-      "Security, privacy, ethics, and governance",
-      "Applications, integration, and emerging technologies"
+      "Microservices foundations, service boundaries, and decomposition",
+      "Domain-driven design, bounded contexts, and service ownership",
+      "Service communication, APIs, messaging, and event-driven patterns",
+      "Data ownership, consistency, and distributed transactions",
+      "Service discovery, configuration, and traffic management",
+      "Resilience, fault isolation, scalability, and performance",
+      "Microservices security, observability, and operational engineering",
+      "Deployment, evolution, governance, and migration strategies"
     ],
     "subject-core-software-engineering-software-observability": [
-      "Foundations, models, and computational principles",
-      "Architecture, components, and system design",
-      "Algorithms, methods, and implementation",
-      "Data, representation, and information management",
-      "Development workflows, tools, and engineering practice",
-      "Testing, evaluation, reliability, and quality",
-      "Security, privacy, ethics, and governance",
-      "Applications, integration, and emerging technologies"
+      "Observability foundations, objectives, and system signals",
+      "Logging, structured events, and log management",
+      "Metrics, telemetry collection, and time-series analysis",
+      "Distributed tracing, context propagation, and service maps",
+      "Instrumentation, sampling, and telemetry pipelines",
+      "Service-level indicators, objectives, and error budgets",
+      "Incident investigation, diagnosis, and operational feedback",
+      "Observability architecture, privacy, cost, and governance"
     ],
     "subject-core-software-engineering-software-architecture-patterns": [
-      "Foundations, models, and computational principles",
-      "Architecture, components, and system design",
-      "Algorithms, methods, and implementation",
-      "Data, representation, and information management",
-      "Development workflows, tools, and engineering practice",
-      "Testing, evaluation, reliability, and quality",
-      "Security, privacy, ethics, and governance",
-      "Applications, integration, and emerging technologies"
+      "Architectural pattern foundations, context, and trade-offs",
+      "Layered, modular, and hexagonal architectures",
+      "Client-server, peer-to-peer, and distributed patterns",
+      "Event-driven, message-oriented, and reactive architectures",
+      "Microkernel, plugin, and extensible system patterns",
+      "Service-oriented, microservices, and cloud-native patterns",
+      "Data-centric, pipeline, and repository architectures",
+      "Pattern selection, evaluation, evolution, and documentation"
     ],
     "subject-core-software-engineering-software-supply-chain-security": [
-      "Foundations, models, and computational principles",
-      "Architecture, components, and system design",
-      "Algorithms, methods, and implementation",
-      "Data, representation, and information management",
-      "Development workflows, tools, and engineering practice",
-      "Testing, evaluation, reliability, and quality",
-      "Security, privacy, ethics, and governance",
-      "Applications, integration, and emerging technologies"
+      "Software supply chain foundations, assets, and threat models",
+      "Third-party components, dependencies, and provenance",
+      "Secure source control, code review, and development workflows",
+      "Build systems, artifact integrity, and reproducible builds",
+      "Package registries, distribution, and dependency verification",
+      "Software bills of materials and component transparency",
+      "Supply chain risk assessment, vulnerability response, and recovery",
+      "Governance, assurance, standards, and continuous monitoring"
     ],
     "subject-core-information-technology-it-infrastructure": [
       "Foundations, models, and computational principles",
