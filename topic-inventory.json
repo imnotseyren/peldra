@@ -3382,6 +3382,156 @@
         "Interconnect standards and specification management",
         "Emerging chiplet, optical, and composable-system interconnects"
       ]
+    },
+    "subject-core-computer-engineering-computer-performance-evaluation": {
+      "Performance evaluation foundations, metrics, and measurement goals": [
+        "Computer system performance concepts and evaluation objectives",
+        "Latency, throughput, response time, and utilization metrics",
+        "Benchmarking principles and measurement validity",
+        "Performance goals, constraints, and comparative evaluation"
+      ],
+      "Workload characterization, benchmarks, and representative test design": [
+        "Workload classes and application behavior characterization",
+        "Benchmark suite design and representative workloads",
+        "Input selection, workload scaling, and test reproducibility",
+        "Benchmark limitations, bias, and interpretation"
+      ],
+      "Processor, memory, storage, and I/O performance analysis": [
+        "Processor utilization, instruction throughput, and pipeline metrics",
+        "Cache, memory bandwidth, and memory latency analysis",
+        "Storage I/O, queue depth, and access-pattern performance",
+        "Peripheral and network I/O performance evaluation"
+      ],
+      "System-level profiling, tracing, and bottleneck identification": [
+        "System profiling and performance counter analysis",
+        "Tracing, event correlation, and execution timelines",
+        "Bottleneck identification and resource contention",
+        "Application and platform performance diagnosis"
+      ],
+      "Analytical modeling, simulation, and performance prediction": [
+        "Analytical performance models and assumptions",
+        "Queueing models and service-system behavior",
+        "Architecture simulation and workload-driven modeling",
+        "Model calibration, sensitivity, and prediction accuracy"
+      ],
+      "Throughput, latency, scalability, and parallel efficiency": [
+        "Throughput and response-time characterization",
+        "Speedup, efficiency, and scaling behavior",
+        "Contention, synchronization, and parallel overhead",
+        "Tail latency and performance variability"
+      ],
+      "Power, energy, thermal, and performance-per-watt evaluation": [
+        "Power measurement and energy consumption metrics",
+        "Energy-delay and performance-per-watt measures",
+        "Thermal behavior and sustained performance",
+        "Energy-aware workload and system evaluation"
+      ],
+      "Experimental methodology, statistical analysis, and reproducibility": [
+        "Experimental design and controlled comparisons",
+        "Sampling, variance, confidence intervals, and statistical tests",
+        "Measurement uncertainty and instrumentation effects",
+        "Reproducible performance studies and reporting"
+      ]
+    },
+    "subject-core-computer-engineering-computer-hardware-verification": {
+      "Hardware verification foundations, plans, and coverage objectives": [
+        "Verification goals, requirements, and acceptance criteria",
+        "Verification planning and risk-based prioritization",
+        "Functional, code, and assertion coverage objectives",
+        "Verification environments and sign-off criteria"
+      ],
+      "Specification analysis, assertions, and properties": [
+        "Hardware specification review and ambiguity analysis",
+        "Temporal properties and assertion-based verification",
+        "Protocol properties, invariants, and interface contracts",
+        "Property coverage and assertion management"
+      ],
+      "Simulation-based functional verification and testbench design": [
+        "Simulation models and verification testbench architecture",
+        "Directed testing and scenario-based stimulus",
+        "Drivers, monitors, scoreboards, and reference models",
+        "Regression automation and failure triage"
+      ],
+      "Formal verification, model checking, and equivalence checking": [
+        "Formal property checking and proof concepts",
+        "Model checking and state-space exploration",
+        "Combinational and sequential equivalence checking",
+        "Formal assumptions, constraints, and proof coverage"
+      ],
+      "Constrained-random testing, coverage closure, and regression": [
+        "Constrained-random stimulus generation",
+        "Functional coverage models and coverage-driven verification",
+        "Seed management, reproducibility, and regression strategy",
+        "Coverage closure and verification completeness assessment"
+      ],
+      "Hardware-software co-verification and system-level validation": [
+        "Firmware and RTL co-verification environments",
+        "Virtual platforms and transaction-level models",
+        "Hardware-in-the-loop and emulation-based validation",
+        "System integration scenarios and end-to-end verification"
+      ],
+      "Design-for-test, manufacturing test, and fault diagnosis": [
+        "Design-for-test architecture and scan insertion",
+        "Automatic test pattern generation concepts",
+        "Built-in self-test and memory test structures",
+        "Fault models, diagnosis, and test coverage analysis"
+      ],
+      "Verification sign-off, safety assurance, and verification management": [
+        "Verification review, traceability, and sign-off evidence",
+        "Safety-related verification and fault injection",
+        "Verification metrics, issue management, and closure",
+        "Verification plans, configuration, and lifecycle governance"
+      ]
+    },
+    "subject-core-computer-engineering-processor-microarchitecture": {
+      "Microarchitectural foundations and processor implementation models": [
+        "Microarchitecture, instruction execution, and implementation layers",
+        "In-order and out-of-order processor organizations",
+        "Processor pipeline structures and execution models",
+        "Microarchitectural constraints and design trade-offs"
+      ],
+      "Instruction decoding, dispatch, issue, and execution organization": [
+        "Instruction fetch, decode, and instruction queue design",
+        "Dispatch, issue logic, and scheduling structures",
+        "Execution ports, functional units, and operand selection",
+        "Retirement, commit, and precise execution state"
+      ],
+      "Pipeline design, hazards, forwarding, and scheduling": [
+        "Pipeline stage organization and pipeline depth",
+        "Structural, data, and control hazard analysis",
+        "Forwarding, interlocks, and pipeline stall mechanisms",
+        "Instruction scheduling and dependency management"
+      ],
+      "Branch prediction, speculation, and out-of-order execution": [
+        "Branch prediction structures and accuracy metrics",
+        "Speculative execution and control-flow recovery",
+        "Out-of-order issue and dynamic scheduling",
+        "Precise exceptions, misprediction recovery, and reorder control"
+      ],
+      "Register renaming, reorder buffers, and precise state": [
+        "Architectural and physical register organization",
+        "Register renaming and free-list management",
+        "Reorder buffers and in-order retirement",
+        "Precise state, exceptions, and recovery mechanisms"
+      ],
+      "Cache hierarchies, memory dependence, and coherence": [
+        "L1, L2, and last-level cache organization",
+        "Load-store queues and memory dependence prediction",
+        "Cache misses, prefetching, and memory-level parallelism",
+        "Coherence traffic and multicore memory interaction"
+      ],
+      "Multithreading, multicore integration, and execution resources": [
+        "Fine-grained and simultaneous multithreading",
+        "Thread scheduling and shared execution resources",
+        "Core-to-core communication and shared cache organization",
+        "Multicore resource partitioning and contention"
+      ],
+      "Microarchitectural performance, power, security, and verification": [
+        "Microarchitectural performance counters and bottleneck analysis",
+        "Power, thermal, and energy-aware microarchitecture",
+        "Side-channel exposure and speculative execution security",
+        "Microarchitecture verification and design validation"
+      ]
     }
   }
 }
