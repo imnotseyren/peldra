@@ -3082,6 +3082,156 @@
         "Ruggedization, environmental qualification, and reliability",
         "Edge hardware upgrades, serviceability, and end-of-life"
       ]
+    },
+    "subject-core-computer-engineering-hardware-software-co-design": {
+      "Co-design foundations, requirements, and system-level modeling": [
+        "Hardware-software co-design principles and design objectives",
+        "System requirements, constraints, and cross-domain trade-offs",
+        "Executable specifications and system-level modeling",
+        "Co-design flows, tools, and development processes"
+      ],
+      "Hardware-software partitioning and design-space exploration": [
+        "Hardware and software function partitioning",
+        "Partitioning metrics, constraints, and decision methods",
+        "Design-space exploration and architecture trade-offs",
+        "Co-optimization of performance, power, cost, and flexibility"
+      ],
+      "Instruction sets, processors, and software-visible architecture": [
+        "Instruction-set extensions for application-specific hardware",
+        "Processor architecture and software-visible interfaces",
+        "Accelerator integration and programming models",
+        "Architectural support for concurrency and specialized computation"
+      ],
+      "Embedded software, firmware, and hardware abstraction": [
+        "Firmware architecture and hardware abstraction layers",
+        "Device drivers, middleware, and platform services",
+        "Embedded operating systems and runtime support",
+        "Software portability across hardware configurations"
+      ],
+      "Communication, synchronization, and shared-resource interfaces": [
+        "Hardware-software communication mechanisms",
+        "Memory-mapped I/O, interrupts, and shared memory",
+        "Synchronization, arbitration, and resource ownership",
+        "Interconnect protocols and interface performance"
+      ],
+      "High-level synthesis, programmable logic, and implementation flows": [
+        "High-level synthesis models and design constraints",
+        "Hardware description and programmable logic implementation",
+        "Accelerator generation and interface integration",
+        "Synthesis optimization and implementation evaluation"
+      ],
+      "Co-simulation, verification, validation, and performance evaluation": [
+        "Hardware-software co-simulation and virtual platforms",
+        "Interface contracts and cross-domain verification",
+        "System-level validation and hardware-in-the-loop testing",
+        "Performance profiling and design trade-off evaluation"
+      ],
+      "Power, timing, security, reliability, and cross-layer optimization": [
+        "Power and energy optimization across hardware and software",
+        "Timing analysis and real-time co-design constraints",
+        "Cross-layer security and trusted interface design",
+        "Reliability, fault handling, and system resilience"
+      ]
+    },
+    "subject-core-computer-engineering-computer-storage-systems": {
+      "Storage system architectures, media, and device fundamentals": [
+        "Storage hierarchy and system architecture models",
+        "Magnetic, optical, and solid-state storage media",
+        "Storage device controllers and internal organization",
+        "Capacity, access patterns, and storage workload characteristics"
+      ],
+      "Memory technologies, hierarchies, and persistent memory": [
+        "DRAM, SRAM, and non-volatile memory technologies",
+        "Persistent memory models and storage-class memory",
+        "Memory hierarchy and caching relationships",
+        "Memory reliability, endurance, and retention characteristics"
+      ],
+      "Storage controllers, interfaces, buses, and interconnects": [
+        "Storage controller architecture and command processing",
+        "SATA, SAS, NVMe, and storage interface concepts",
+        "PCI Express and storage interconnect organization",
+        "Queue management, DMA, and controller performance"
+      ],
+      "RAID, redundancy, erasure coding, and data protection": [
+        "RAID levels and data layout strategies",
+        "Mirroring, parity, and reconstruction methods",
+        "Erasure coding and distributed redundancy",
+        "Data integrity, scrubbing, and protection policies"
+      ],
+      "File systems, block storage, and storage virtualization": [
+        "Block, file, and object storage interfaces",
+        "File system structures, metadata, and journaling",
+        "Logical volumes, snapshots, and storage virtualization",
+        "Distributed file systems and shared storage services"
+      ],
+      "Performance, caching, quality of service, and workload optimization": [
+        "IOPS, throughput, latency, and queue-depth metrics",
+        "Read/write caching and write-buffer strategies",
+        "Storage workload characterization and benchmarking",
+        "Quality of service, tiering, and performance optimization"
+      ],
+      "Storage reliability, integrity, security, and recovery": [
+        "Media errors, wear, and device failure mechanisms",
+        "Checksums, end-to-end integrity, and error correction",
+        "Encryption, access control, and secure erasure",
+        "Backup, replication, disaster recovery, and restoration"
+      ],
+      "Distributed, networked, and emerging storage architectures": [
+        "Network-attached and storage-area network architectures",
+        "Distributed storage and replication models",
+        "Cloud, object, and software-defined storage",
+        "Emerging storage technologies and composable architectures"
+      ]
+    },
+    "subject-core-computer-engineering-computer-reliability-engineering": {
+      "Reliability foundations, metrics, and failure models": [
+        "Reliability, availability, maintainability, and safety concepts",
+        "Failure rate, hazard rate, and lifetime distributions",
+        "Series, parallel, and complex system reliability models",
+        "Failure modes, effects, and criticality classification"
+      ],
+      "Hardware failure mechanisms, degradation, and lifetime behavior": [
+        "Semiconductor wear-out and aging mechanisms",
+        "Electromigration, thermal stress, and dielectric breakdown",
+        "Mechanical, connector, and interconnect failure mechanisms",
+        "Environmental stress, corrosion, and material degradation"
+      ],
+      "Reliability prediction, statistical analysis, and accelerated testing": [
+        "Reliability prediction methods and assumptions",
+        "Statistical life-data analysis and confidence intervals",
+        "Accelerated life testing and stress models",
+        "Reliability demonstration and sample-size considerations"
+      ],
+      "Fault detection, diagnosis, isolation, and monitoring": [
+        "Fault models and observable failure symptoms",
+        "Built-in diagnostics and health monitoring",
+        "Fault detection, localization, and root-cause analysis",
+        "Prognostics and condition-based monitoring"
+      ],
+      "Fault-tolerant architectures, redundancy, and graceful degradation": [
+        "Hardware redundancy and fault containment",
+        "Error detection, correction, and recovery mechanisms",
+        "Failover, graceful degradation, and reconfiguration",
+        "Fault-tolerant computing architectures and design trade-offs"
+      ],
+      "Availability, maintainability, repair, and service continuity": [
+        "Availability modeling and downtime analysis",
+        "Maintainability, repair time, and serviceability design",
+        "Preventive and corrective maintenance strategies",
+        "Service continuity and operational resilience"
+      ],
+      "Reliability verification, qualification, and environmental testing": [
+        "Reliability test planning and qualification criteria",
+        "Temperature, vibration, humidity, and shock testing",
+        "Burn-in, screening, and production reliability assessment",
+        "Failure analysis, corrective action, and reliability reporting"
+      ],
+      "Safety, risk, resilience, and lifecycle reliability management": [
+        "Reliability-centered risk assessment and prioritization",
+        "Hardware safety analysis and failure consequence evaluation",
+        "Lifecycle reliability planning and obsolescence management",
+        "Reliability governance, field data, and continuous improvement"
+      ]
     }
   }
 }
