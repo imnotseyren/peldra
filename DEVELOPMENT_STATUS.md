@@ -583,3 +583,13 @@ Always fetch current versions before making edits; these SHAs are historical aud
 - Topic inventory now contains 151 Subject keys and 4,768 Topic records.
 - Post-write static validation: saved JSON parses; all 4 Subjects have exactly 6 matching Core Topic groups; all 96 entries are valid non-empty strings with no within-group duplicates. No runtime/browser test; application code unchanged.
 - This completes the initial Topic expansion pass for all 28 Physiology Subjects, not an exhaustive coverage claim.
+
+
+## Completed batch — 2026-12-23, Anatomy Topic expansion 35
+- Audit report: [Anatomy Topic Expansion — Batch 035](catalog-audits/2026-12-23-anatomy-topic-expansion-batch-035.md).
+- Topic inventory commit: `86e77ae0e95688d1907f917e8cf381f4395431b9`.
+- Added Topic inventories for Gross Anatomy, Regional Anatomy, and Systemic Anatomy.
+- Added Topics beneath all 6 existing Core Topic groups for each Subject: 24 per Subject, 72 total.
+- Topic inventory now contains 154 Subject keys and 4,840 Topic records.
+- Post-write static validation: saved JSON parses; all 3 Subjects have exactly 6 matching Core Topic groups; all 72 entries are valid non-empty strings with no within-group duplicates. No runtime/browser test; application code unchanged.
+- This is an initial Topic expansion; specialist source-backed review remains necessary.
